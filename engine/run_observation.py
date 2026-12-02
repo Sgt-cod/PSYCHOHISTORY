@@ -11,7 +11,10 @@ def main(argv):
         try:
             out["collect"], report = collector.run()
             for r in report:
-                print(("OK   " if r["ok"] else "FAIL ") + r["source"] + (f" n={r['n']}" if r["ok"] else f" {r['error']}"))
+                line = ("OK   " if r["ok"] else "FAIL ") + r["source"] + (f" n={r['n']}" if r["ok"] else f" {r['error']}")
+                if r.get("note"):
+                    line += f"  [VAZIO: {r['note']}]"
+                print(line)
         except Exception as e:  # nunca apagar dados: apenas registrar
             storage.append_log("ERROR", "collector", f"falha na coleta: {e}")
             out["collect_error"] = str(e)

@@ -84,7 +84,7 @@ def build_gdelt_query(keywords, lang="english"):
     return f"({terms}) sourcelang:{lang}"
 
 
-def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session, timespan="12h", sleep=time.sleep, retry_waits=GDELT_RETRY_WAITS):
+def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session, timespan="12h", sleep=time.sleep, retry_waits=GDELT_RETRY_WAITS, diag=None):
     params = {"query": build_gdelt_query(keywords), "mode": "artlist", "format": "json",
               "maxrecords": int(max_records), "timespan": timespan, "sort": "datedesc"}
     r = session.get(doc_api, params=params, timeout=45, headers=UA)
@@ -99,6 +99,10 @@ def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session
     except ValueError:
         raise RuntimeError("GDELT retornou resposta não-JSON (possível limite de uso ou erro de consulta)")
     out = []
+    if diag is not None and not (data.get("articles") if isinstance(data, dict) else None):
+        # resposta vazia: guarda diagnóstico para o log (GDELT às vezes responde {} sem erro HTTP)
+        diag["note"] = sanitize(f"HTTP {r.status_code}; chaves={list(data)[:5] if isinstance(data, dict) else type(data).__name__}; "
+                                f"timespan={timespan}; texto={getattr(r, 'text', '')[:150]}", 300)
     for a in data.get("articles", []) or []:
         ev = make_event(collector="gdelt", category_hint=dimension, title=a.get("title"), summary="",
                         source=a.get("domain"), url=a.get("url"), published_at=parse_gdelt_date(a.get("seendate")),
@@ -177,10 +181,11 @@ def collect_news(settings, topics, sources, session, sleep, collected_at, slot=0
             if i:
                 sleep(GDELT_PAUSE_SECONDS)
             try:
+                diag = {}
                 ev = fetch_gdelt(dim, cfg["keywords"], sources["gdelt"]["doc_api"], per_dim, collected_at, session,
-                                 timespan=g["timespan"], sleep=sleep, retry_waits=tuple(g["retry_waits"]))
+                                 timespan=g["timespan"], sleep=sleep, retry_waits=tuple(g["retry_waits"]), diag=diag)
                 events += ev
-                report.append({"source": f"gdelt:{dim}", "ok": True, "n": len(ev)})
+                report.append({"source": f"gdelt:{dim}", "ok": True, "n": len(ev), **diag})
             except Exception as e:  # tolerância a falhas: segue para a próxima fonte
                 report.append({"source": f"gdelt:{dim}", "ok": False, "error": str(e)[:200]})
     if sources["rss"]["enabled"]:
