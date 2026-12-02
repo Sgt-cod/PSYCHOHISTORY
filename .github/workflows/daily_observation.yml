@@ -1,7 +1,7 @@
 name: Daily Observation
 on:
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "17 */4 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,7 +11,7 @@ concurrency:
 jobs:
   observe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
