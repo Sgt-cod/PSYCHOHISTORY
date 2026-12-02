@@ -5,6 +5,7 @@ Falha de uma fonte não interrompe as demais e nunca apaga dados anteriores.
 """
 import hashlib
 import html
+import os
 import re
 import time
 from datetime import datetime, timezone
@@ -17,8 +18,8 @@ from . import storage
 
 MODULE = "collector"
 UA = {"User-Agent": "PSYCHOHISTORY/0.1 (open research project)"}
-GDELT_PAUSE_SECONDS = 12  # GDELT pede no máx. 1 requisição a cada 5 s; IPs compartilhados do GitHub exigem folga
-GDELT_RETRY_WAITS = (30, 60, 90)  # espera (s) antes de cada nova tentativa após HTTP 429
+GDELT_PAUSE_SECONDS = 12  # GDELT pede no máx. 1 requisição a cada 5 s
+GDELT_RETRY_WAITS = (60,)  # espera (s) antes de cada nova tentativa após HTTP 429 (sobrescrito por settings)
 TAG_RE = re.compile(r"<[^>]+>")
 CTRL_RE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")
 
@@ -83,11 +84,11 @@ def build_gdelt_query(keywords, lang="english"):
     return f"({terms}) sourcelang:{lang}"
 
 
-def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session, timespan="24h", sleep=time.sleep):
+def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session, timespan="12h", sleep=time.sleep, retry_waits=GDELT_RETRY_WAITS):
     params = {"query": build_gdelt_query(keywords), "mode": "artlist", "format": "json",
               "maxrecords": int(max_records), "timespan": timespan, "sort": "datedesc"}
     r = session.get(doc_api, params=params, timeout=45, headers=UA)
-    for wait in GDELT_RETRY_WAITS:  # HTTP 429: espera e tenta de novo
+    for wait in retry_waits:  # HTTP 429: espera e tenta de novo
         if r.status_code != 429:
             break
         sleep(wait)
@@ -155,17 +156,29 @@ def merge_indicator(entry, country, new_points, fetched_at):
 
 
 # ---------------------------------------------------------------- orquestração
-def collect_news(settings, topics, sources, session, sleep, collected_at):
+def pick_dimensions(dims, slot, per_run, override=None):
+    """Rodízio determinístico: cada execução cobre `per_run` dimensões; em len(dims)/per_run execuções cobre todas."""
+    if override:
+        return [d for d in dims if d[0] == override]
+    n = len(dims)
+    start = (slot * per_run) % n
+    return [dims[(start + i) % n] for i in range(per_run)]
+
+
+def collect_news(settings, topics, sources, session, sleep, collected_at, slot=0):
+    g = settings["gdelt"]
     budget = settings["limits"]["max_news_per_run"]
     events, report = [], []
     dims = list(topics["dimensions"].items())
     if sources["gdelt"]["enabled"]:
-        per_dim = max(1, min(250, budget // len(dims)))
-        for i, (dim, cfg) in enumerate(dims):
+        chosen = pick_dimensions(dims, slot, g["dimensions_per_run"], os.environ.get("PSY_GDELT_DIMENSION"))
+        per_dim = max(1, min(250, g["max_records_per_run"] // max(1, len(chosen))))
+        for i, (dim, cfg) in enumerate(chosen):
             if i:
                 sleep(GDELT_PAUSE_SECONDS)
             try:
-                ev = fetch_gdelt(dim, cfg["keywords"], sources["gdelt"]["doc_api"], per_dim, collected_at, session, sleep=sleep)
+                ev = fetch_gdelt(dim, cfg["keywords"], sources["gdelt"]["doc_api"], per_dim, collected_at, session,
+                                 timespan=g["timespan"], sleep=sleep, retry_waits=tuple(g["retry_waits"]))
                 events += ev
                 report.append({"source": f"gdelt:{dim}", "ok": True, "n": len(ev)})
             except Exception as e:  # tolerância a falhas: segue para a próxima fonte
@@ -206,15 +219,19 @@ def collect_indicators(settings, sources, session, fetched_at):
     return report
 
 
-def run(session=None, sleep=time.sleep):
+def run(session=None, sleep=time.sleep, slot=None):
     settings = storage.load_config("settings.json")
     topics = storage.load_config("topics.json")
     sources = storage.load_config("sources.json")
     session = session or requests.Session()
     collected_at = storage.now_iso()
 
-    events, report = collect_news(settings, topics, sources, session, sleep, collected_at)
-    report += collect_indicators(settings, sources, session, collected_at)
+    g = settings["gdelt"]
+    if slot is None:
+        slot = int(time.time() // (g["slot_hours"] * 3600))
+    events, report = collect_news(settings, topics, sources, session, sleep, collected_at, slot)
+    if slot % g["indicators_every_n_slots"] == 0 or os.environ.get("PSY_FORCE_INDICATORS"):
+        report += collect_indicators(settings, sources, session, collected_at)
 
     doc = storage.load("events.json")
     known = {e["id"] for e in doc["events"]}
@@ -227,7 +244,7 @@ def run(session=None, sleep=time.sleep):
     storage.save("events.json", doc)
 
     failed = [r for r in report if not r["ok"]]
-    stats = {"collected": len(events), "new_events": len(new), "sources_ok": len(report) - len(failed),
+    stats = {"slot": slot, "collected": len(events), "new_events": len(new), "sources_ok": len(report) - len(failed),
              "sources_failed": len(failed)}
     storage.append_log("WARNING" if failed else "INFO", MODULE, "coleta concluída", {**stats, "failures": failed[:20]})
     return stats, report
