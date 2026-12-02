@@ -88,3 +88,10 @@ def test_rotation_covers_all_dimensions_and_indicators_are_periodic(data_dir):
     _, report = collector.run(sess, sleep=lambda s: None, slot=1)   # slot 1: 1 dimensão GDELT, sem World Bank
     assert sum(r["source"].startswith("gdelt") for r in report) == 1
     assert not any(r["source"].startswith("worldbank") for r in report)
+
+
+def test_empty_gdelt_response_leaves_diagnostic_note():
+    sess = FakeSession({"gdeltproject": FakeResp({})})
+    diag = {}
+    ev = collector.fetch_gdelt("society", ["protest"], "https://api.gdeltproject.org/x", 10, "t", sess, diag=diag)
+    assert ev == [] and "timespan=12h" in diag["note"]
