@@ -8,9 +8,10 @@ REPO = Path(__file__).resolve().parent.parent
 
 @pytest.fixture
 def data_dir(tmp_path, monkeypatch):
-    """Cópia isolada dos JSONs iniciais reais do repositório."""
+    """Cópia isolada dos JSONs INICIAIS VAZIOS (tests/initial_data), nunca dos dados reais coletados."""
     d = tmp_path / "data"
-    shutil.copytree(REPO / "data", d)
+    shutil.copytree(REPO / "tests" / "initial_data", d)
+    (d / "backups").mkdir()
     monkeypatch.setattr(storage, "DATA_DIR", d)
     return d
 
