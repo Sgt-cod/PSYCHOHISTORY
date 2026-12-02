@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "note": "Heur\u00edsticas iniciais e subjetivas de confiabilidade da fonte (0-1). Configur\u00e1veis e audit\u00e1veis; n\u00e3o s\u00e3o verdade factual.",
+  "default": 0.5,
+  "institutional": {
+    "un.org": 0.9,
+    "worldbank.org": 0.95,
+    "imf.org": 0.95,
+    "who.int": 0.95,
+    "oecd.org": 0.95,
+    "nasa.gov": 0.95,
+    "europa.eu": 0.9,
+    "wto.org": 0.95
+  },
+  "established_media": {
+    "bbc.co.uk": 0.75,
+    "bbc.com": 0.75,
+    "reuters.com": 0.8,
+    "apnews.com": 0.8,
+    "aljazeera.com": 0.7,
+    "ft.com": 0.75,
+    "nature.com": 0.85
+  }
+}

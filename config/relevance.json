@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "note": "Relev\u00e2ncia mede import\u00e2ncia estimada, N\u00c3O probabilidade de ocorr\u00eancia.",
+  "weights": {
+    "impact": 0.3,
+    "breadth": 0.15,
+    "reliability": 0.2,
+    "novelty": 0.15,
+    "trend_link": 0.1,
+    "coverage": 0.1
+  },
+  "cluster_similarity": 0.5,
+  "indicator_alert_zscore": 2.0,
+  "min_points_for_alert": 8,
+  "high_impact_terms": [
+    "war",
+    "invasion",
+    "nuclear",
+    "sanctions",
+    "default",
+    "recession",
+    "pandemic",
+    "coup",
+    "embargo",
+    "earthquake",
+    "famine",
+    "cyberattack",
+    "crisis",
+    "collapse",
+    "ceasefire",
+    "blockade"
+  ]
+}

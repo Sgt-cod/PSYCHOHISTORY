@@ -1,12 +1,15 @@
 # PSYCHOHISTORY — Global Civilization Intelligence & Prediction System
 
+> *The future is not known. It is modeled.*
+
 Sistema experimental, de custo zero, que coleta eventos mundiais, gera previsões probabilísticas verificáveis,
 preserva o histórico e audita a própria precisão (Brier Score). Não afirma conhecer o futuro.
 
 ## Status
 - [x] Etapa 1 — Estrutura
-- [ ] Etapa 2 — World Observer
-- [ ] Etapas 3–11
+- [x] Etapa 2 — World Observer
+- [x] Etapa 3 — Data Processor
+- [ ] Etapas 4–11
 
 ## Configuração
 1. Crie o repositório no GitHub e envie estes arquivos.
@@ -18,3 +21,8 @@ preserva o histórico e audita a própria precisão (Brier Score). Não afirma c
 pip install -r requirements.txt
 pytest
 ```
+
+Veja `ARCHITECTURE.md` para fluxo de dados, regras invariantes e limitações.
+
+## Rodar a observação
+Actions → *Daily Observation* → Run workflow. Resultado no Job summary e em `data/`.

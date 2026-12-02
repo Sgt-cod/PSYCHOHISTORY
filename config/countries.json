@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "note": "Gazetteer mínimo (detecção por nome no título/resumo). Ampliar conforme necessário.",
+  "countries": {
+    "United States": [
+      "USA",
+      "Americas"
+    ],
+    "Canada": [
+      "CAN",
+      "Americas"
+    ],
+    "Mexico": [
+      "MEX",
+      "Americas"
+    ],
+    "Brazil": [
+      "BRA",
+      "Americas"
+    ],
+    "Argentina": [
+      "ARG",
+      "Americas"
+    ],
+    "Venezuela": [
+      "VEN",
+      "Americas"
+    ],
+    "Colombia": [
+      "COL",
+      "Americas"
+    ],
+    "Chile": [
+      "CHL",
+      "Americas"
+    ],
+    "Cuba": [
+      "CUB",
+      "Americas"
+    ],
+    "United Kingdom": [
+      "GBR",
+      "Europe"
+    ],
+    "Britain": [
+      "GBR",
+      "Europe"
+    ],
+    "France": [
+      "FRA",
+      "Europe"
+    ],
+    "Germany": [
+      "DEU",
+      "Europe"
+    ],
+    "Italy": [
+      "ITA",
+      "Europe"
+    ],
+    "Spain": [
+      "ESP",
+      "Europe"
+    ],
+    "Poland": [
+      "POL",
+      "Europe"
+    ],
+    "Ukraine": [
+      "UKR",
+      "Europe"
+    ],
+    "Russia": [
+      "RUS",
+      "Europe"
+    ],
+    "Netherlands": [
+      "NLD",
+      "Europe"
+    ],
+    "Sweden": [
+      "SWE",
+      "Europe"
+    ],
+    "Hungary": [
+      "HUN",
+      "Europe"
+    ],
+    "China": [
+      "CHN",
+      "Asia"
+    ],
+    "Japan": [
+      "JPN",
+      "Asia"
+    ],
+    "India": [
+      "IND",
+      "Asia"
+    ],
+    "Pakistan": [
+      "PAK",
+      "Asia"
+    ],
+    "South Korea": [
+      "KOR",
+      "Asia"
+    ],
+    "North Korea": [
+      "PRK",
+      "Asia"
+    ],
+    "Taiwan": [
+      "TWN",
+      "Asia"
+    ],
+    "Indonesia": [
+      "IDN",
+      "Asia"
+    ],
+    "Vietnam": [
+      "VNM",
+      "Asia"
+    ],
+    "Philippines": [
+      "PHL",
+      "Asia"
+    ],
+    "Afghanistan": [
+      "AFG",
+      "Asia"
+    ],
+    "Myanmar": [
+      "MMR",
+      "Asia"
+    ],
+    "Bangladesh": [
+      "BGD",
+      "Asia"
+    ],
+    "Israel": [
+      "ISR",
+      "Middle East"
+    ],
+    "Iran": [
+      "IRN",
+      "Middle East"
+    ],
+    "Iraq": [
+      "IRQ",
+      "Middle East"
+    ],
+    "Syria": [
+      "SYR",
+      "Middle East"
+    ],
+    "Saudi Arabia": [
+      "SAU",
+      "Middle East"
+    ],
+    "Turkey": [
+      "TUR",
+      "Middle East"
+    ],
+    "Lebanon": [
+      "LBN",
+      "Middle East"
+    ],
+    "Yemen": [
+      "YEM",
+      "Middle East"
+    ],
+    "Gaza": [
+      "PSE",
+      "Middle East"
+    ],
+    "Egypt": [
+      "EGY",
+      "Africa"
+    ],
+    "Nigeria": [
+      "NGA",
+      "Africa"
+    ],
+    "South Africa": [
+      "ZAF",
+      "Africa"
+    ],
+    "Ethiopia": [
+      "ETH",
+      "Africa"
+    ],
+    "Kenya": [
+      "KEN",
+      "Africa"
+    ],
+    "Sudan": [
+      "SDN",
+      "Africa"
+    ],
+    "Congo": [
+      "COD",
+      "Africa"
+    ],
+    "Libya": [
+      "LBY",
+      "Africa"
+    ],
+    "Somalia": [
+      "SOM",
+      "Africa"
+    ],
+    "Australia": [
+      "AUS",
+      "Oceania"
+    ],
+    "New Zealand": [
+      "NZL",
+      "Oceania"
+    ]
+  }
+}

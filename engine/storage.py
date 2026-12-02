@@ -3,7 +3,10 @@ import json, os, shutil, tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-DATA_DIR = Path(os.environ.get("PSY_DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = Path(os.environ.get("PSY_DATA_DIR", ROOT / "data"))
+CONFIG_DIR = Path(os.environ.get("PSY_CONFIG_DIR", ROOT / "config"))
+MAX_LOG_ENTRIES = 1000
 
 
 def now_iso():
@@ -69,3 +72,20 @@ def add_revision(forecast_id, new_probability, evidence, justification):
         "justification": justification,
     })
     save("revisions.json", revs)
+
+
+def load_config(name):
+    with open(CONFIG_DIR / name, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def append_log(level, module, message, extra=None):
+    """Log operacional (limitado a MAX_LOG_ENTRIES; não faz parte da memória científica)."""
+    try:
+        data = load("system_log.json")
+    except FileNotFoundError:
+        data = {"schema_version": 1, "entries": []}
+    data["entries"].append({"time": now_iso(), "level": level, "module": module,
+                            "message": str(message)[:500], "extra": extra or {}})
+    data["entries"] = data["entries"][-MAX_LOG_ENTRIES:]
+    save("system_log.json", data)

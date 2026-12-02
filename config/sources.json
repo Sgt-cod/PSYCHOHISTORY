@@ -15,11 +15,38 @@
       "SP.POP.TOTL": "População total",
       "SP.POP.GROW": "Crescimento populacional (% anual)",
       "GC.DOD.TOTL.GD.ZS": "Dívida do governo central (% do PIB)"
-    }
+    },
+    "countries": [
+      "WLD",
+      "USA",
+      "CHN",
+      "IND",
+      "BRA",
+      "DEU",
+      "JPN",
+      "GBR"
+    ],
+    "start_year": 2000
   },
   "rss": {
     "enabled": true,
-    "feeds": [],
-    "notes": "Nenhum feed incluído ainda: cada URL será verificada manualmente na Etapa 2 antes de entrar aqui."
+    "feeds": [
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "category_hint": "geopolitics"
+      },
+      {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+        "category_hint": "society"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "category_hint": "geopolitics"
+      }
+    ],
+    "notes": "Feeds candidatos: URLs não puderam ser verificadas no ambiente de desenvolvimento. Se falharem, o coletor registra o erro no system_log e segue. Corrija/adicione feeds aqui."
   }
 }
