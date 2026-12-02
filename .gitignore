@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+logs/*.log
+.pytest_cache/
+observation_summary.txt
