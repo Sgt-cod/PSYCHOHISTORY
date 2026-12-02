@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "gdelt": {
+    "enabled": true,
+    "doc_api": "https://api.gdeltproject.org/api/v2/doc/doc",
+    "notes": "API pública sem chave. Parâmetros e limites serão validados na documentação oficial na Etapa 2."
+  },
+  "world_bank": {
+    "enabled": true,
+    "base_url": "https://api.worldbank.org/v2",
+    "indicators": {
+      "NY.GDP.MKTP.KD.ZG": "Crescimento do PIB (% anual)",
+      "FP.CPI.TOTL.ZG": "Inflação, preços ao consumidor (% anual)",
+      "SL.UEM.TOTL.ZS": "Desemprego (% da força de trabalho)",
+      "SP.POP.TOTL": "População total",
+      "SP.POP.GROW": "Crescimento populacional (% anual)",
+      "GC.DOD.TOTL.GD.ZS": "Dívida do governo central (% do PIB)"
+    }
+  },
+  "rss": {
+    "enabled": true,
+    "feeds": [],
+    "notes": "Nenhum feed incluído ainda: cada URL será verificada manualmente na Etapa 2 antes de entrar aqui."
+  }
+}

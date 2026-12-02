@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "project": "PSYCHOHISTORY",
+  "subtitle": "Global Civilization Intelligence & Prediction System",
+  "language": "pt-BR",
+  "limits": {
+    "max_news_per_run": 250,
+    "max_gemini_calls_per_day": 20,
+    "max_tokens_per_analysis": 6000,
+    "max_events_in_ai_context": 80,
+    "max_history_days_processed": 90,
+    "backup_every_days": 7
+  },
+  "ai": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "degraded_mode_without_ai": true
+  },
+  "forecast_horizons_days": [30, 90, 180, 365, 1095, 1825, 3650],
+  "scenario_years": [2030, 2040, 2050],
+  "dimensions": ["economy", "geopolitics", "technology", "demography", "environment", "society"]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "dimensions": {
+    "economy": {"label": "Economia global", "keywords": ["gdp", "inflation", "trade", "unemployment", "interest rates", "debt", "recession"]},
+    "geopolitics": {"label": "Geopolítica e relações internacionais", "keywords": ["war", "conflict", "sanctions", "diplomacy", "treaty", "election", "military"]},
+    "technology": {"label": "Tecnologia, IA e automação", "keywords": ["artificial intelligence", "automation", "semiconductor", "cybersecurity", "robotics"]},
+    "demography": {"label": "Demografia e migração", "keywords": ["population", "migration", "refugees", "birth rate", "aging"]},
+    "environment": {"label": "Meio ambiente, energia e recursos", "keywords": ["climate", "energy", "emissions", "drought", "oil", "renewable"]},
+    "society": {"label": "Sociedade, instituições e comportamento coletivo", "keywords": ["protest", "inequality", "public health", "institutions", "misinformation"]}
+  }
+}
