@@ -1,1 +1,57 @@
-{"schema_version":1,"entries":[]}
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "time": "2026-12-02T20:40:36+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "collected": 124,
+        "new_events": 124,
+        "sources_ok": 52,
+        "sources_failed": 5,
+        "failures": [
+          {
+            "source": "gdelt:economy",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28gdp+OR+inflation+OR+trade+OR+unemployment+OR+%22interest+rates%22+OR+debt+OR+recession%29+sourcelang%3"
+          },
+          {
+            "source": "gdelt:geopolitics",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28war+OR+conflict+OR+sanctions+OR+diplomacy+OR+treaty+OR+election+OR+military%29+sourcelang%3Aenglish&mo"
+          },
+          {
+            "source": "gdelt:technology",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22artificial+intelligence%22+OR+automation+OR+semiconductor+OR+cybersecurity+OR+robotics%29+sourcelan"
+          },
+          {
+            "source": "gdelt:demography",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28population+OR+migration+OR+refugees+OR+%22birth+rate%22+OR+aging%29+sourcelang%3Aenglish&mode=artlist&"
+          },
+          {
+            "source": "gdelt:society",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28protest+OR+inequality+OR+%22public+health%22+OR+institutions+OR+misinformation%29+sourcelang%3Aenglish"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-02T20:40:37+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 124,
+        "clusters": 118,
+        "new_or_rebuilt": 118,
+        "duplicates_merged": 6,
+        "indicator_alerts": 5
+      }
+    }
+  ]
+}

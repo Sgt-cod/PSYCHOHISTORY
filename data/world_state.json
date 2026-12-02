@@ -1,1 +1,56 @@
-{"schema_version":1,"status":"uninitialized","last_update":null,"events_monitored":0,"active_forecasts":0,"closed_forecasts":0}
+{
+  "schema_version": 1,
+  "status": "observing",
+  "last_update": "2026-12-02T20:40:37+00:00",
+  "events_monitored": 124,
+  "active_forecasts": 0,
+  "closed_forecasts": 0,
+  "clusters": 118,
+  "indicator_alerts": [
+    {
+      "indicator": "FP.CPI.TOTL.ZG",
+      "label": "Inflação, preços ao consumidor (% anual)",
+      "country": "JPN",
+      "date": "2025",
+      "value": 3.17253034260247,
+      "previous": 2.7385368163524,
+      "zscore": 2.29
+    },
+    {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "label": "Desemprego (% da força de trabalho)",
+      "country": "WLD",
+      "date": "2025",
+      "value": 4.7913330740211,
+      "previous": 4.80627976615483,
+      "zscore": -2.65
+    },
+    {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "label": "Desemprego (% da força de trabalho)",
+      "country": "IND",
+      "date": "2025",
+      "value": 4.219,
+      "previous": 4.173,
+      "zscore": -2.73
+    },
+    {
+      "indicator": "SP.POP.TOTL",
+      "label": "População total",
+      "country": "JPN",
+      "date": "2025",
+      "value": 123366734,
+      "previous": 123975371,
+      "zscore": -3.34
+    },
+    {
+      "indicator": "SP.POP.GROW",
+      "label": "Crescimento populacional (% anual)",
+      "country": "CHN",
+      "date": "2025",
+      "value": -0.169770885652674,
+      "previous": -0.123063407363995,
+      "zscore": -2.57
+    }
+  ]
+}
