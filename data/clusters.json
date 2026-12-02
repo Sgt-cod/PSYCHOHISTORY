@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:26:01+00:00",
+  "generated_at": "2026-12-02T21:35:29+00:00",
   "clusters": [
     {
       "id": "CLU-000ed652404eecc4",
@@ -31,7 +31,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -71,7 +71,7 @@
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -103,7 +103,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -139,7 +139,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -177,7 +177,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -213,7 +213,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -250,7 +250,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -282,7 +282,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -316,7 +316,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -348,7 +348,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -386,7 +386,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -422,7 +422,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -456,7 +456,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -495,7 +495,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -531,7 +531,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -569,7 +569,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -601,7 +601,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -635,7 +635,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -671,7 +671,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -703,7 +703,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -739,7 +739,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -775,7 +775,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -811,7 +811,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -843,7 +843,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -879,7 +879,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -913,7 +913,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -949,7 +949,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -981,7 +981,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1015,7 +1015,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1052,7 +1052,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1090,7 +1090,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -1124,7 +1124,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1156,7 +1156,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1188,7 +1188,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1220,7 +1220,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1257,7 +1257,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1295,7 +1295,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1327,7 +1327,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1363,7 +1363,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1395,7 +1395,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1431,7 +1431,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1469,7 +1469,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1503,7 +1503,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1535,7 +1535,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1575,7 +1575,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1607,7 +1607,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1639,7 +1639,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1675,7 +1675,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1713,7 +1713,7 @@
         "impact": 1.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1752,7 +1752,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1786,7 +1786,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1822,7 +1822,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1858,7 +1858,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1890,7 +1890,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1924,7 +1924,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1960,7 +1960,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1997,7 +1997,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2031,7 +2031,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2067,7 +2067,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2099,7 +2099,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2135,7 +2135,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2173,7 +2173,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2208,7 +2208,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2242,7 +2242,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2278,7 +2278,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2314,7 +2314,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2348,7 +2348,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2387,7 +2387,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2423,7 +2423,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2455,7 +2455,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2491,7 +2491,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2525,7 +2525,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2563,7 +2563,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2603,7 +2603,7 @@
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2637,7 +2637,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2671,7 +2671,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2703,7 +2703,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2739,7 +2739,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2773,7 +2773,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2811,7 +2811,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2852,7 +2852,7 @@
         "impact": 0.0,
         "breadth": 0.833,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2884,7 +2884,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2918,7 +2918,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2950,7 +2950,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2988,7 +2988,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3026,7 +3026,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3062,7 +3062,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3094,7 +3094,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3130,7 +3130,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3169,7 +3169,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3206,7 +3206,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3242,7 +3242,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3278,7 +3278,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3312,7 +3312,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3346,7 +3346,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3383,7 +3383,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3415,7 +3415,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3447,7 +3447,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3481,7 +3481,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3517,7 +3517,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3555,7 +3555,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3593,7 +3593,7 @@
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3627,7 +3627,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3663,7 +3663,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3699,7 +3699,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3733,7 +3733,7 @@
         "impact": 1.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -3765,7 +3765,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3797,7 +3797,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3834,7 +3834,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3870,7 +3870,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3902,7 +3902,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3934,7 +3934,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3966,7 +3966,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3998,7 +3998,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4032,7 +4032,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4066,7 +4066,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4102,7 +4102,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4136,7 +4136,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.989,
+        "novelty": 0.987,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4170,7 +4170,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4202,7 +4202,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4236,7 +4236,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4276,7 +4276,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.8
       }
@@ -4314,7 +4314,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4348,7 +4348,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4384,7 +4384,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4418,7 +4418,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4452,7 +4452,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4498,7 +4498,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -4535,7 +4535,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -4573,7 +4573,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4607,7 +4607,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4639,7 +4639,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4673,7 +4673,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4707,7 +4707,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4747,7 +4747,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4779,7 +4779,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4813,7 +4813,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4847,7 +4847,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4881,7 +4881,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4915,7 +4915,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4949,7 +4949,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4981,7 +4981,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5013,7 +5013,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5047,7 +5047,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5081,7 +5081,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5117,7 +5117,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -5151,7 +5151,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5185,7 +5185,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5219,7 +5219,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5255,7 +5255,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5294,7 +5294,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5332,7 +5332,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5366,7 +5366,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5400,7 +5400,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5434,7 +5434,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.995,
+        "novelty": 0.993,
         "trend_link": 0.0,
         "coverage": 0.2
       }
