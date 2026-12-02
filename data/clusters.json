@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T20:40:36+00:00",
+  "generated_at": "2026-12-02T21:26:01+00:00",
   "clusters": [
     {
       "id": "CLU-000ed652404eecc4",
@@ -26,12 +26,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -66,12 +66,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.56,
+      "relevance": 0.558,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -98,12 +98,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -134,12 +134,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -172,12 +172,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -208,12 +208,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -245,12 +245,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.395,
+      "relevance": 0.393,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -277,12 +277,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -311,12 +311,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -343,12 +343,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -381,12 +381,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -417,12 +417,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -451,12 +451,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -490,12 +490,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.535,
+      "relevance": 0.533,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -526,12 +526,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -564,12 +564,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -596,12 +596,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -630,12 +630,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -666,12 +666,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -698,12 +698,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -734,12 +734,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -770,12 +770,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -806,12 +806,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.55,
+      "relevance": 0.548,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -838,12 +838,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -874,12 +874,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -908,12 +908,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -944,12 +944,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -976,12 +976,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1010,12 +1010,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.5,
+      "relevance": 0.498,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1047,12 +1047,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.29,
+      "relevance": 0.288,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1085,12 +1085,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -1119,12 +1119,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1151,12 +1151,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1183,12 +1183,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1215,12 +1215,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1252,12 +1252,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.29,
+      "relevance": 0.288,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1290,12 +1290,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1322,12 +1322,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1358,12 +1358,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1390,12 +1390,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1426,12 +1426,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.29,
+      "relevance": 0.288,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1464,12 +1464,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1498,12 +1498,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1530,12 +1530,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1570,12 +1570,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1602,12 +1602,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1634,12 +1634,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1670,12 +1670,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1708,12 +1708,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.7,
+      "relevance": 0.698,
       "relevance_components": {
         "impact": 1.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1747,12 +1747,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.575,
+      "relevance": 0.573,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1781,12 +1781,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1817,12 +1817,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.55,
+      "relevance": 0.548,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1853,12 +1853,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1885,12 +1885,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1919,12 +1919,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1955,12 +1955,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1992,12 +1992,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.575,
+      "relevance": 0.573,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2026,12 +2026,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2062,12 +2062,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2094,12 +2094,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.5,
+      "relevance": 0.498,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2130,12 +2130,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2168,12 +2168,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2203,12 +2203,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.5,
+      "relevance": 0.498,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2237,12 +2237,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2273,12 +2273,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2309,12 +2309,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2343,12 +2343,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2382,12 +2382,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.345,
+      "relevance": 0.343,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2418,12 +2418,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2450,12 +2450,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2486,12 +2486,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2520,12 +2520,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2558,12 +2558,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.51,
+      "relevance": 0.508,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2598,12 +2598,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2632,12 +2632,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.47,
+      "relevance": 0.468,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2666,12 +2666,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2698,12 +2698,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2734,12 +2734,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.52,
+      "relevance": 0.518,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2768,12 +2768,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2806,12 +2806,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2847,12 +2847,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.475,
+      "relevance": 0.473,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.833,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2879,12 +2879,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2913,12 +2913,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2945,12 +2945,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2983,12 +2983,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3021,12 +3021,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3057,12 +3057,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.4,
+      "relevance": 0.398,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3089,12 +3089,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3125,12 +3125,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3164,12 +3164,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3201,12 +3201,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.425,
+      "relevance": 0.423,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3237,12 +3237,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.37,
+      "relevance": 0.368,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3273,12 +3273,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3307,12 +3307,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3341,12 +3341,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3378,12 +3378,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.385,
+      "relevance": 0.383,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3410,12 +3410,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3442,12 +3442,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3476,12 +3476,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3512,12 +3512,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3550,12 +3550,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.52,
+      "relevance": 0.518,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3588,12 +3588,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.42,
+      "relevance": 0.418,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3622,12 +3622,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3658,12 +3658,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3694,12 +3694,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3728,12 +3728,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.64,
+      "relevance": 0.638,
       "relevance_components": {
         "impact": 1.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -3760,12 +3760,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3792,12 +3792,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3829,12 +3829,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.425,
+      "relevance": 0.423,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3865,12 +3865,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3897,12 +3897,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.308,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3929,12 +3929,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.5,
+      "relevance": 0.498,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3961,12 +3961,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.35,
+      "relevance": 0.348,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3993,12 +3993,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.32,
+      "relevance": 0.318,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4027,12 +4027,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4061,12 +4061,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4097,12 +4097,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.358,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.989,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4131,18 +4131,1338 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.268,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.989,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-081625c3b26ba70a",
+      "title": "Are ERs Missing Chances to Give Young Overdose Survivors Naloxone ?",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-081625c3b26ba70a"
+      ],
+      "domains": [
+        "miragenews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0b4a28960a18eb8e",
+      "title": "US parents sue Google demanding removal of Gemini AI from schools",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0b4a28960a18eb8e"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T21:10:24+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.309,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1bd69b622458b346",
+      "title": "Roads and paths reflect our national thinking of suppressing the majority",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1bd69b622458b346"
+      ],
+      "domains": [
+        "standardmedia.co.ke"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Kenya"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1cd21d16f7b4521d",
+      "title": "Childhood food allergies fell 31 per cent after advice changed | Blue Mountains Gazette",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1cd21d16f7b4521d",
+        "EVT-49b679402e573beb",
+        "EVT-c1c293773337ddc3",
+        "EVT-c89785d209446e08"
+      ],
+      "domains": [
+        "bluemountainsgazette.com.au",
+        "muswellbrookchronicle.com.au",
+        "oberonreview.com.au",
+        "standard.net.au"
+      ],
+      "n_articles": 4,
+      "n_domains": 4,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.329,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.8
+      }
+    },
+    {
+      "id": "CLU-22409e5cf93fe895",
+      "title": "UN : Houthis Have Encircled Roughly One Million People in Yemen Taiz",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-22409e5cf93fe895"
+      ],
+      "domains": [
+        "english.aawsat.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "YEM"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "Syria"
+      ],
+      "first_published": "2026-12-02T05:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.319,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-24331756ddfb4476",
+      "title": "Delimitation bill addresses injustice to SCs , STs : LJP MP Arun Bharti",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-24331756ddfb4476"
+      ],
+      "domains": [
+        "business-standard.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2465ff6825c40c31",
+      "title": "U . S . Population Could Fall This Year For First Time In Nation History",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "population"
+      ],
+      "event_ids": [
+        "EVT-2465ff6825c40c31"
+      ],
+      "domains": [
+        "eurasiareview.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2bfc95451b51138c",
+      "title": "US immigration Fall in 2026 : US may lose 615 , 000 immigrants in 2026 as Trump crackdown bites : Report",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2bfc95451b51138c"
+      ],
+      "domains": [
+        "business-standard.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-398724fcaabb6c06",
+      "title": "Dublin and Belfast food tour : Guinness stew and the secrets behind Irish potatoes",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-398724fcaabb6c06"
+      ],
+      "domains": [
+        "nzherald.co.nz"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "New Zealand"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3d3f93eaac08a638",
+      "title": "Migration cuts could take big toll on nation budget",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "migration"
+      ],
+      "event_ids": [
+        "EVT-3d3f93eaac08a638",
+        "EVT-43f853cb5bda7891",
+        "EVT-53ad398470036d2c",
+        "EVT-a16515aa30cbd30d",
+        "EVT-aa2524f3ba9bb864",
+        "EVT-c159906a08d9c17f"
+      ],
+      "domains": [
+        "bluemountainsgazette.com.au",
+        "illawarramercury.com.au",
+        "muswellbrookchronicle.com.au",
+        "oberonreview.com.au",
+        "portnews.com.au",
+        "standard.net.au"
+      ],
+      "n_articles": 6,
+      "n_domains": 6,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.349,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "CLU-3ee486602b2f9ecf",
+      "title": "PNG parliament rejects Bougainville independence vote",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3ee486602b2f9ecf",
+        "EVT-8a575bf232e99a01"
+      ],
+      "domains": [
+        "enca.com",
+        "islandsbusiness.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Fiji",
+        "South Africa"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.289,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-4486dfe7d86a6459",
+      "title": "Congo - Kinshasa : Islamist Armed Group Wave of Killings",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4486dfe7d86a6459"
+      ],
+      "domains": [
+        "allafrica.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "COD"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.319,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-4539ead8fa7cdccb",
+      "title": "Former Paraguayan first lady Leticia Ocampos arrested in bank scandal",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4539ead8fa7cdccb"
+      ],
+      "domains": [
+        "wsbradio.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-4a6c7fa0c543993c",
+      "title": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4a6c7fa0c543993c"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T21:10:57+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.309,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5ce44e40d95b5329",
+      "title": "Fawad Khan celebrates turning 45 and shares encouraging life advice with Gen Z fans",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5ce44e40d95b5329"
+      ],
+      "domains": [
+        "dailytimes.com.pk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Pakistan"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-68a75478e0960830",
+      "title": "Delimitation : Strengthening the Foundations of Indian Democracy",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-68a75478e0960830"
+      ],
+      "domains": [
+        "sentinelassam.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-78f4e60db807711a",
+      "title": "Myanmar Military Arson Campaign Continues Despite Transition To Civilian Government",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "military"
+      ],
+      "event_ids": [
+        "EVT-78f4e60db807711a"
+      ],
+      "domains": [
+        "eurasiareview.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "MMR"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.319,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-79a315681a9ac05e",
+      "title": "US Congress passes a new Epstein files bill. What would it do?",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-79a315681a9ac05e"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T21:01:05+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.309,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7d3531757a91caa1",
+      "title": "Clancy Brown , the voice of Mr . Krabs , opens up about SpongeBob SquarePants ending .",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7d3531757a91caa1"
+      ],
+      "domains": [
+        "star1063.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7e50991e8a7f57dd",
+      "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7e50991e8a7f57dd"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-8b9ede1681f74c66",
+      "title": "Not yet 30 , already sitting on billion - won property",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-8b9ede1681f74c66"
+      ],
+      "domains": [
+        "koreaherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "South Korea"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-8c64c17e2478ca7e",
+      "title": "Why this thriving Lancashire town is perfect for a family day out",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-8c64c17e2478ca7e"
+      ],
+      "domains": [
+        "lancashiretelegraph.co.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-95d0cdc104cbea6c",
+      "title": "Quentin Tarantino Rethinks Retirement , Making Old Man Movie No Longer Sound So Bad",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-95d0cdc104cbea6c"
+      ],
+      "domains": [
+        "enstarz.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-9f48f43b71314851",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-9f48f43b71314851"
+      ],
+      "domains": [
+        "bbc.co.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T20:42:41+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.319,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.75,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a0d7da67a11b9d23",
+      "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a0d7da67a11b9d23"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T20:50:22+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.309,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a25ba4b524521d2e",
+      "title": "HC asks petitioner to study State Govt new aviation policy to increase flights at Dumna Airport",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a25ba4b524521d2e"
+      ],
+      "domains": [
+        "thehitavada.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a3158684df0c5027",
+      "title": "CM expresses gratitude to Prime Minister Narendra Modi",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a3158684df0c5027"
+      ],
+      "domains": [
+        "thehitavada.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-aa460c0561d17f8f",
+      "title": "Merril Kelly : Brian Bert Barnes found guilty of Quambatook grandmother murder after jury three - hour deliberation",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-aa460c0561d17f8f",
+        "EVT-f25169aadff7abb4"
+      ],
+      "domains": [
+        "brisbanetimes.com.au",
+        "theage.com.au"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.289,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-b93ba7bc3109a417",
+      "title": "IPL compensates players very well , says Ashwin amid debate over foreign player participation",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b93ba7bc3109a417"
+      ],
+      "domains": [
+        "mexicostar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Mexico"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c069b888f6d33572",
+      "title": "Philippine pork imports fill gap left by ASF",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c069b888f6d33572"
+      ],
+      "domains": [
+        "thepigsite.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c0cc20122d72c54a",
+      "title": "Assam CM Defends 2023 Delimitation , Cites Unique Geography and Indigenous Safeguards",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c0cc20122d72c54a"
+      ],
+      "domains": [
+        "sentinelassam.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c2fe728c61086549",
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c2fe728c61086549"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "PSE"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-02T20:56:13+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.359,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.7,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d3984db2912feeda",
+      "title": "Rubio: Russia-Ukraine war could spread across the globe",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-d3984db2912feeda"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "RUS",
+        "UKR"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-02T20:37:33+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.534,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.5,
+        "reliability": 0.7,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ea03c35919001908",
+      "title": "Rights group urges Vietnam to free five jailed over book on Ho Chi Minh",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ea03c35919001908"
+      ],
+      "domains": [
+        "whbl.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "VNM"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.319,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ec6b35241aadd00f",
+      "title": "Trump administration reposts USAID site , uploads 2 , 000+ pages on disinformation work",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ec6b35241aadd00f"
+      ],
+      "domains": [
+        "foxrochester.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T05:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fa376b95b29c9531",
+      "title": "CM Himanta Biswa Sarma Hails Passage of Delimitation and Women Reservation Bills",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-fa376b95b29c9531"
+      ],
+      "domains": [
+        "sentinelassam.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fcf01443ff2710df",
+      "title": "I still carry him with me : AIDS Memorial Quilt in Palm Springs honors lives lost on World AIDS Day",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-fcf01443ff2710df"
+      ],
+      "domains": [
+        "kesq.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-02T06:30:00+00:00",
+      "first_collected": "2026-12-02T21:05:45+00:00",
+      "last_collected": "2026-12-02T21:05:45+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.269,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.995,
         "trend_link": 0.0,
         "coverage": 0.2
       }
     }
   ],
   "relations": [
+    {
+      "a": "CLU-d3984db2912feeda",
+      "b": "CLU-cf226e5c85589f32",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "RUS",
+        "UKR"
+      ],
+      "shared_keywords": [],
+      "weight": 2
+    },
+    {
+      "a": "CLU-d3984db2912feeda",
+      "b": "CLU-c1a4011c5ee1a750",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "RUS",
+        "UKR"
+      ],
+      "shared_keywords": [],
+      "weight": 2
+    },
     {
       "a": "CLU-cf226e5c85589f32",
       "b": "CLU-c1a4011c5ee1a750",

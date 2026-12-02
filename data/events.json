@@ -1735,6 +1735,737 @@
       "published_at": "2026-12-02T15:26:09+00:00",
       "collected_at": "2026-12-02T20:38:42+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-a3158684df0c5027",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "CM expresses gratitude to Prime Minister Narendra Modi",
+      "summary": "",
+      "source": "thehitavada.com",
+      "domain": "thehitavada.com",
+      "url": "https://www.thehitavada.com/Encyc/2026/12/2/cm-expresses-gratitude-to-prime-minister-narendra-modi.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2465ff6825c40c31",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "U . S . Population Could Fall This Year For First Time In Nation History",
+      "summary": "",
+      "source": "eurasiareview.com",
+      "domain": "eurasiareview.com",
+      "url": "https://www.eurasiareview.com/02122026-u-s-population-could-fall-this-year-for-first-time-in-nations-history",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8b9ede1681f74c66",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Not yet 30 , already sitting on billion - won property",
+      "summary": "",
+      "source": "koreaherald.com",
+      "domain": "koreaherald.com",
+      "url": "https://www.koreaherald.com/article/10956820",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "South Korea",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-95d0cdc104cbea6c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Quentin Tarantino Rethinks Retirement , Making Old Man Movie No Longer Sound So Bad",
+      "summary": "",
+      "source": "enstarz.com",
+      "domain": "enstarz.com",
+      "url": "https://www.enstarz.com/articles/246813/20261201/quentin-tarantino-reconsiders-retirement-after-tenth-film.htm",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-78f4e60db807711a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Myanmar Military Arson Campaign Continues Despite Transition To Civilian Government",
+      "summary": "",
+      "source": "eurasiareview.com",
+      "domain": "eurasiareview.com",
+      "url": "https://www.eurasiareview.com/02122026-myanmar-militarys-arson-campaign-continues-despite-transition-to-civilian-government",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5ce44e40d95b5329",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fawad Khan celebrates turning 45 and shares encouraging life advice with Gen Z fans",
+      "summary": "",
+      "source": "dailytimes.com.pk",
+      "domain": "dailytimes.com.pk",
+      "url": "https://dailytimes.com.pk/1590127/fawad-khan-celebrates-turning-45-and-shares-encouraging-life-advice-with-gen-z-fans",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a16515aa30cbd30d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Migration cuts could take big toll on nation budget",
+      "summary": "",
+      "source": "oberonreview.com.au",
+      "domain": "oberonreview.com.au",
+      "url": "https://www.oberonreview.com.au/story/9402314/migration-cuts-could-take-big-toll-on-nations-budget",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fcf01443ff2710df",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "I still carry him with me : AIDS Memorial Quilt in Palm Springs honors lives lost on World AIDS Day",
+      "summary": "",
+      "source": "kesq.com",
+      "domain": "kesq.com",
+      "url": "https://kesq.com/news/2026/12/01/i-still-carry-him-with-me-aids-memorial-quilt-in-palm-springs-honors-lives-lost-on-world-aids-day",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c89785d209446e08",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Childhood food allergies fell 31 per cent after advice changed | Oberon Review",
+      "summary": "",
+      "source": "oberonreview.com.au",
+      "domain": "oberonreview.com.au",
+      "url": "https://www.oberonreview.com.au/story/9402059/childhood-food-allergies-fell-31-per-cent-after-advice-changed",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a575bf232e99a01",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PNG rejects independence for Bougainville region",
+      "summary": "",
+      "source": "enca.com",
+      "domain": "enca.com",
+      "url": "https://www.enca.com/opinion/png-rejects-independence-bougainville-region",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b93ba7bc3109a417",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "IPL compensates players very well , says Ashwin amid debate over foreign player participation",
+      "summary": "",
+      "source": "mexicostar.com",
+      "domain": "mexicostar.com",
+      "url": "http://www.mexicostar.com/news/279478501/ipl-compensates-players-very-well-says-ashwin-amid-debate-over-foreign-players-participation",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Mexico",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7d3531757a91caa1",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Clancy Brown , the voice of Mr . Krabs , opens up about SpongeBob SquarePants ending .",
+      "summary": "",
+      "source": "star1063.com.au",
+      "domain": "star1063.com.au",
+      "url": "https://www.star1063.com.au/trending/entertainment/clancy-brown-the-voice-of-mr-krabs-opens-up-about-spongebob-squarepants-ending",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1bd69b622458b346",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Roads and paths reflect our national thinking of suppressing the majority",
+      "summary": "",
+      "source": "standardmedia.co.ke",
+      "domain": "standardmedia.co.ke",
+      "url": "https://www.standardmedia.co.ke/xn-iraki/article/2001563477/roads-and-paths-reflect-our-national-thinking-of-suppressing-the-majority",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7e50991e8a7f57dd",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-398724fcaabb6c06",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Dublin and Belfast food tour : Guinness stew and the secrets behind Irish potatoes",
+      "summary": "",
+      "source": "nzherald.co.nz",
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/travel/dublin-and-belfast-food-tour-guinness-stew-and-the-secrets-behind-irish-potatoes/OHMNBVPDUNEGZCLGD4OVY2K75Q",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43f853cb5bda7891",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Migration cuts could take big toll on nation budget",
+      "summary": "",
+      "source": "standard.net.au",
+      "domain": "standard.net.au",
+      "url": "https://www.standard.net.au/story/9402314/migration-cuts-could-take-big-toll-on-nations-budget",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c159906a08d9c17f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Migration cuts could take big toll on nation budget",
+      "summary": "",
+      "source": "muswellbrookchronicle.com.au",
+      "domain": "muswellbrookchronicle.com.au",
+      "url": "https://www.muswellbrookchronicle.com.au/story/9402314/migration-cuts-could-take-big-toll-on-nations-budget",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea03c35919001908",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rights group urges Vietnam to free five jailed over book on Ho Chi Minh",
+      "summary": "",
+      "source": "whbl.com",
+      "domain": "whbl.com",
+      "url": "https://whbl.com/2026/12/01/rights-group-urges-vietnam-to-free-five-jailed-over-book-on-ho-chi-minh",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-081625c3b26ba70a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Are ERs Missing Chances to Give Young Overdose Survivors Naloxone ?",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/are-ers-missing-chances-to-give-young-overdose-1787016",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c64c17e2478ca7e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Why this thriving Lancashire town is perfect for a family day out",
+      "summary": "",
+      "source": "lancashiretelegraph.co.uk",
+      "domain": "lancashiretelegraph.co.uk",
+      "url": "https://www.lancashiretelegraph.co.uk/news/26779878.thriving-lancashire-town-perfect-family-day",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2bfc95451b51138c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US immigration Fall in 2026 : US may lose 615 , 000 immigrants in 2026 as Trump crackdown bites : Report",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/immigration/us-may-lose-615-000-immigrants-in-2026-as-trump-s-crackdown-bites-report-126120200282_1.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ee486602b2f9ecf",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PNG parliament rejects Bougainville independence vote",
+      "summary": "",
+      "source": "islandsbusiness.com",
+      "domain": "islandsbusiness.com",
+      "url": "https://islandsbusiness.com/news-break/png-parliament-rejects-bougainville-independence-vote",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Fiji",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aa2524f3ba9bb864",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Migration cuts could take big toll on nation budget",
+      "summary": "",
+      "source": "bluemountainsgazette.com.au",
+      "domain": "bluemountainsgazette.com.au",
+      "url": "https://www.bluemountainsgazette.com.au/story/9402314/migration-cuts-could-take-big-toll-on-nations-budget",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c1c293773337ddc3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Childhood food allergies fell 31 per cent after advice changed | The Standard",
+      "summary": "",
+      "source": "standard.net.au",
+      "domain": "standard.net.au",
+      "url": "https://www.standard.net.au/story/9402059/childhood-food-allergies-fell-31-per-cent-after-advice-changed",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-53ad398470036d2c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Migration cuts could take big toll on nation budget",
+      "summary": "",
+      "source": "illawarramercury.com.au",
+      "domain": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9402314/migration-cuts-could-take-big-toll-on-nations-budget",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-24331756ddfb4476",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Delimitation bill addresses injustice to SCs , STs : LJP MP Arun Bharti",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/india-news/delimitation-bill-addresses-injustice-to-scs-sts-ljp-mp-arun-bharti-126120101440_1.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1cd21d16f7b4521d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Childhood food allergies fell 31 per cent after advice changed | Blue Mountains Gazette",
+      "summary": "",
+      "source": "bluemountainsgazette.com.au",
+      "domain": "bluemountainsgazette.com.au",
+      "url": "https://www.bluemountainsgazette.com.au/story/9402059/childhood-food-allergies-fell-31-per-cent-after-advice-changed",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-68a75478e0960830",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Delimitation : Strengthening the Foundations of Indian Democracy",
+      "summary": "",
+      "source": "sentinelassam.com",
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/more-news/editorial/delimitation-strengthening-the-foundations-of-indian-democracy",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a25ba4b524521d2e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "HC asks petitioner to study State Govt new aviation policy to increase flights at Dumna Airport",
+      "summary": "",
+      "source": "thehitavada.com",
+      "domain": "thehitavada.com",
+      "url": "https://www.thehitavada.com/Encyc/2026/12/2/hc-asks-petitioner-to-study-state-govts-new-aviation-policy-to-increase-flights-at-dumna-airport.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c069b888f6d33572",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Philippine pork imports fill gap left by ASF",
+      "summary": "",
+      "source": "thepigsite.com",
+      "domain": "thepigsite.com",
+      "url": "https://www.thepigsite.com/news/2026/12/philippine-pork-imports-fill-gap-left-by-asf",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4486dfe7d86a6459",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Congo - Kinshasa : Islamist Armed Group Wave of Killings",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612020039.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d3f93eaac08a638",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Migration cuts could take big toll on nation budget",
+      "summary": "",
+      "source": "portnews.com.au",
+      "domain": "portnews.com.au",
+      "url": "https://www.portnews.com.au/story/9402314/migration-cuts-could-take-big-toll-on-nations-budget",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-49b679402e573beb",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Childhood food allergies fell 31 per cent after advice changed | Muswellbrook Chronicle",
+      "summary": "",
+      "source": "muswellbrookchronicle.com.au",
+      "domain": "muswellbrookchronicle.com.au",
+      "url": "https://www.muswellbrookchronicle.com.au/story/9402059/childhood-food-allergies-fell-31-per-cent-after-advice-changed",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f25169aadff7abb4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Merril Kelly : Brian Bert Barnes found guilty of Quambatook grandmother murder after jury three - hour deliberation",
+      "summary": "",
+      "source": "theage.com.au",
+      "domain": "theage.com.au",
+      "url": "https://www.theage.com.au/national/victoria/he-claimed-his-confession-as-a-dream-it-took-three-hours-to-find-him-guilty-of-brutally-killing-grandmother-20261202-p61ii7.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4539ead8fa7cdccb",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Former Paraguayan first lady Leticia Ocampos arrested in bank scandal",
+      "summary": "",
+      "source": "wsbradio.com",
+      "domain": "wsbradio.com",
+      "url": "https://www.wsbradio.com/news/paraguay-bank/USPGGXJMNM7W3CVBS5OWZO2QSM",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c0cc20122d72c54a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Assam CM Defends 2023 Delimitation , Cites Unique Geography and Indigenous Safeguards",
+      "summary": "",
+      "source": "sentinelassam.com",
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-cm-defends-2023-delimitation-cites-unique-geography-and-indigenous-safeguards",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aa460c0561d17f8f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Merril Kelly : Brian Bert Barnes found guilty of Quambatook grandmother murder after jury three - hour deliberation",
+      "summary": "",
+      "source": "brisbanetimes.com.au",
+      "domain": "brisbanetimes.com.au",
+      "url": "https://www.brisbanetimes.com.au/national/victoria/he-claimed-his-confession-as-a-dream-it-took-three-hours-to-find-him-guilty-of-brutally-killing-grandmother-20261202-p61ii7.html",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fa376b95b29c9531",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "CM Himanta Biswa Sarma Hails Passage of Delimitation and Women Reservation Bills",
+      "summary": "",
+      "source": "sentinelassam.com",
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/topheadlines/cm-himanta-biswa-sarma-hails-passage-of-delimitation-and-womens-reservation-bills",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22409e5cf93fe895",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "UN : Houthis Have Encircled Roughly One Million People in Yemen Taiz",
+      "summary": "",
+      "source": "english.aawsat.com",
+      "domain": "english.aawsat.com",
+      "url": "https://english.aawsat.com/arab-world/5347995-un-houthis-have-encircled-roughly-one-million-people-yemen%E2%80%99s-taiz",
+      "published_at": "2026-12-02T05:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec6b35241aadd00f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trump administration reposts USAID site , uploads 2 , 000+ pages on disinformation work",
+      "summary": "",
+      "source": "foxrochester.com",
+      "domain": "foxrochester.com",
+      "url": "https://foxrochester.com/news/nation-world/trump-administration-reposts-usaid-site-uploads-2000-pages-on-disinformation-work-state-department",
+      "published_at": "2026-12-02T05:30:00+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f48f43b71314851",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T20:42:41+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4a6c7fa0c543993c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
+      "summary": "Hezbollah supporters took to Beirut's streets for a second consecutive day",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
+      "published_at": "2026-12-02T21:10:57+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0b4a28960a18eb8e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US parents sue Google demanding removal of Gemini AI from schools",
+      "summary": "Parents allege Gemini AI harms students' critical thinking as company says it would consider claims.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+      "published_at": "2026-12-02T21:10:24+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-79a315681a9ac05e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Congress passes a new Epstein files bill. What would it do?",
+      "summary": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
+      "published_at": "2026-12-02T21:01:05+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2fe728c61086549",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "summary": "UN Secretary-General Antonio Guterres says that progress in Gaza remains difficult amid Israeli resistance.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
+      "published_at": "2026-12-02T20:56:13+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a0d7da67a11b9d23",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+      "summary": "Nvidia CEO Jensen Huang made an unannounced appearance at the company’s developers conference in Washington DC.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
+      "published_at": "2026-12-02T20:50:22+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d3984db2912feeda",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rubio: Russia-Ukraine war could spread across the globe",
+      "summary": "US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+      "published_at": "2026-12-02T20:37:33+00:00",
+      "collected_at": "2026-12-02T21:05:45+00:00",
+      "metadata": {}
     }
   ]
 }
