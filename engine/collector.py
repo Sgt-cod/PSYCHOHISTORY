@@ -17,7 +17,8 @@ from . import storage
 
 MODULE = "collector"
 UA = {"User-Agent": "PSYCHOHISTORY/0.1 (open research project)"}
-GDELT_PAUSE_SECONDS = 6  # GDELT pede no máximo 1 requisição a cada 5 s
+GDELT_PAUSE_SECONDS = 12  # GDELT pede no máx. 1 requisição a cada 5 s; IPs compartilhados do GitHub exigem folga
+GDELT_RETRY_WAITS = (30, 60, 90)  # espera (s) antes de cada nova tentativa após HTTP 429
 TAG_RE = re.compile(r"<[^>]+>")
 CTRL_RE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")
 
@@ -82,10 +83,15 @@ def build_gdelt_query(keywords, lang="english"):
     return f"({terms}) sourcelang:{lang}"
 
 
-def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session, timespan="24h"):
+def fetch_gdelt(dimension, keywords, doc_api, max_records, collected_at, session, timespan="24h", sleep=time.sleep):
     params = {"query": build_gdelt_query(keywords), "mode": "artlist", "format": "json",
               "maxrecords": int(max_records), "timespan": timespan, "sort": "datedesc"}
     r = session.get(doc_api, params=params, timeout=45, headers=UA)
+    for wait in GDELT_RETRY_WAITS:  # HTTP 429: espera e tenta de novo
+        if r.status_code != 429:
+            break
+        sleep(wait)
+        r = session.get(doc_api, params=params, timeout=45, headers=UA)
     r.raise_for_status()
     try:
         data = r.json()
@@ -159,7 +165,7 @@ def collect_news(settings, topics, sources, session, sleep, collected_at):
             if i:
                 sleep(GDELT_PAUSE_SECONDS)
             try:
-                ev = fetch_gdelt(dim, cfg["keywords"], sources["gdelt"]["doc_api"], per_dim, collected_at, session)
+                ev = fetch_gdelt(dim, cfg["keywords"], sources["gdelt"]["doc_api"], per_dim, collected_at, session, sleep=sleep)
                 events += ev
                 report.append({"source": f"gdelt:{dim}", "ok": True, "n": len(ev)})
             except Exception as e:  # tolerância a falhas: segue para a próxima fonte

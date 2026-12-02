@@ -146,21 +146,24 @@ def find_relations(clusters, top_n=200, max_rel=300):
 
 
 def indicator_alerts(indicators, rel_cfg):
-    """Sinaliza último valor muito distante da média histórica (z-score). Sinal estatístico, não previsão."""
+    """Sinaliza variação mais recente muito fora do padrão histórico de variações (z-score das diferenças).
+    Usa diferenças e não níveis para não marcar séries com tendência (ex.: população). Sinal estatístico, não previsão."""
     alerts = []
     for code, entry in indicators["series"].items():
         for country, pts in entry["countries"].items():
             vals = [p["value"] for p in pts]
             if len(vals) < rel_cfg["min_points_for_alert"]:
                 continue
-            hist, last = vals[:-1], vals[-1]
+            diffs = [b - a for a, b in zip(vals, vals[1:])]
+            hist, last = diffs[:-1], diffs[-1]
             sd = statistics.pstdev(hist)
             if sd == 0:
                 continue
             z = (last - statistics.mean(hist)) / sd
             if abs(z) >= rel_cfg["indicator_alert_zscore"]:
                 alerts.append({"indicator": code, "label": entry["label"], "country": country,
-                               "date": pts[-1]["date"], "value": last, "previous": vals[-2], "zscore": round(z, 2)})
+                               "date": pts[-1]["date"], "value": vals[-1], "previous": vals[-2],
+                               "change": round(last, 4), "zscore": round(z, 2)})
     return alerts
 
 
