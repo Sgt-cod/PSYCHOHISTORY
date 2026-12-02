@@ -2466,6 +2466,19 @@
       "published_at": "2026-12-02T20:37:33+00:00",
       "collected_at": "2026-12-02T21:05:45+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-b6cac4a886021421",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+      "summary": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+      "published_at": "2026-12-02T21:24:49+00:00",
+      "collected_at": "2026-12-02T21:44:59+00:00",
+      "metadata": {}
     }
   ]
 }
