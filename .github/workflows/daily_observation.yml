@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "17 */4 * * *"
   workflow_dispatch:
+    inputs:
+      gdelt_dimension:
+        description: "Forçar uma dimensão do GDELT (economy, geopolitics, technology, demography, environment, society). Vazio = rodízio."
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -22,6 +27,8 @@ jobs:
       - name: Tests (abort if broken)
         run: pytest -q
       - name: Observe (collect + process)
+        env:
+          PSY_GDELT_DIMENSION: ${{ github.event.inputs.gdelt_dimension }}
         run: python -m engine.run_observation | tee observation_summary.txt
       - name: Job summary
         run: |
