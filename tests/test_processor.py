@@ -44,8 +44,12 @@ def test_pipeline_dedup_relevance_and_state(data_dir):
     assert {c["id"] for c in storage.load("clusters.json")["clusters"]} == ids_before
 
 
-def test_indicator_alert():
+def test_indicator_alert_uses_changes_not_levels():
     cfg = storage.load_config("relevance.json")
-    pts = [{"date": str(2000 + i), "value": 3.0 + (i % 2) * 0.2} for i in range(15)] + [{"date": "2015", "value": -8.0}]
-    alerts = processor.indicator_alerts({"series": {"X": {"label": "x", "countries": {"WLD": pts}}}}, cfg)
-    assert alerts and alerts[0]["zscore"] < -2
+    # população crescente e regular: NÃO deve alertar
+    pop = [{"date": str(2000 + i), "value": 1000 + 10 * i + (i % 2)} for i in range(20)]
+    # PIB estável com choque no último ano: deve alertar
+    gdp = [{"date": str(2000 + i), "value": 3.0 + (i % 2) * 0.2} for i in range(15)] + [{"date": "2015", "value": -8.0}]
+    ind = {"series": {"POP": {"label": "pop", "countries": {"WLD": pop}}, "GDP": {"label": "gdp", "countries": {"WLD": gdp}}}}
+    alerts = processor.indicator_alerts(ind, cfg)
+    assert [a["indicator"] for a in alerts] == ["GDP"]

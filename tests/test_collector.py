@@ -59,3 +59,17 @@ def test_indicator_revision_is_logged(data_dir):
     entry = {"label": "x", "countries": {"WLD": [{"date": "2022", "value": 3.1}]}, "revisions_log": []}
     collector.merge_indicator(entry, "WLD", [{"date": "2022", "value": 3.3}], "t")
     assert entry["revisions_log"][0]["old"] == 3.1 and entry["revisions_log"][0]["new"] == 3.3
+
+
+def test_gdelt_retries_on_429_then_succeeds():
+    waits = []
+    sess = FakeSession({"gdeltproject": [FakeResp(status=429), FakeResp(status=429), FakeResp(GDELT)]})
+    ev = collector.fetch_gdelt("economy", ["gdp"], "https://api.gdeltproject.org/x", 10, "t", sess, sleep=waits.append)
+    assert len(ev) == 1 and waits == [30, 60]
+
+
+def test_gdelt_gives_up_after_retries():
+    import pytest
+    sess = FakeSession({"gdeltproject": FakeResp(status=429)})
+    with pytest.raises(RuntimeError):
+        collector.fetch_gdelt("economy", ["gdp"], "https://api.gdeltproject.org/x", 10, "t", sess, sleep=lambda s: None)

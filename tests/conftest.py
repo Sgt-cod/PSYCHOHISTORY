@@ -40,5 +40,7 @@ class FakeSession:
             if key in url:
                 if isinstance(val, Exception):
                     raise val
+                if isinstance(val, list):  # sequência de respostas
+                    return val.pop(0) if len(val) > 1 else val[0]
                 return val
         raise RuntimeError("rota não mockada: " + url)
