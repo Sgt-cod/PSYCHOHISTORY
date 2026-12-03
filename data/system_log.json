@@ -353,6 +353,45 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-03T21:16:13+00:00",
+      "level": "INFO",
+      "module": "evaluator",
+      "message": "avaliação concluída",
+      "extra": {
+        "resolved": 0,
+        "inconclusive": 0,
+        "awaiting": 0,
+        "pending_review": 0,
+        "errors": 0,
+        "n_scored": 0
+      }
+    },
+    {
+      "time": "2026-12-03T21:17:00+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-03T21:17:20+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-03T21:17:36+00:00",
+      "level": "INFO",
+      "module": "scenarios",
+      "message": "cenários gerados",
+      "extra": {
+        "status": "ok",
+        "has_anchors": true,
+        "edges": 12
+      }
     }
   ]
 }
