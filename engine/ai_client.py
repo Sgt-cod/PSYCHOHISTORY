@@ -83,8 +83,25 @@ def _err_msg(r):
         return str(getattr(r, "text", ""))[:120]
 
 
+def _model_state():
+    return load_or("ai_usage.json", {"schema_version": 1, "days": {}}).get("model_state", {})
+
+
+def _set_model_state(model, **kv):
+    usage = load_or("ai_usage.json", {"schema_version": 1, "days": {}})
+    usage.setdefault("model_state", {}).setdefault(model, {}).update(kv)
+    storage.save("ai_usage.json", usage)
+
+
+def _daily_quota_hit(status, msg):
+    m = msg.lower()
+    return status in (403, 404) or (status == 429 and ("perday" in m or "per day" in m or "daily" in m))
+
+
 def generate_json(prompt, schema, settings, session=None, sleep=time.sleep):
-    """Retorna (objeto_validado, modelo_usado). Levanta AIUnavailable ou AIError."""
+    """Retorna (objeto_validado, modelo_usado). Levanta AIUnavailable ou AIError.
+    Aprende por modelo: se o formato nativo der 400, passa a usar o legado direto (economiza cota);
+    se o modelo estiver sem cota diária/indisponível, é pulado pelo resto do dia."""
     ai = settings["ai"]
     key = os.environ.get(ai["api_key_env"], "")
     if not key:
@@ -93,7 +110,11 @@ def generate_json(prompt, schema, settings, session=None, sleep=time.sleep):
     headers = {"x-goog-api-key": key, "Content-Type": "application/json"}
     errors = []
     for model in ai["models"]:
-        for legacy in (False, True):
+        ms = _model_state().get(model, {})
+        if ms.get("unavailable_date") == _today():
+            errors.append(f"{model}: sem cota/indisponível hoje")
+            continue
+        for legacy in ((True,) if ms.get("native") is False else (False, True)):
             if calls_today() >= settings["limits"]["max_gemini_calls_per_day"]:
                 raise AIUnavailable("limite diário de chamadas atingido")
             wait = ai["seconds_between_calls"] - (time.monotonic() - _last_call[0])
@@ -114,10 +135,16 @@ def generate_json(prompt, schema, settings, session=None, sleep=time.sleep):
                     return obj, model
                 except (ValueError, AIError) as e:
                     errors.append(f"{model}: saída inválida ({str(e)[:90]})")
+                    storage.append_log("WARNING", "ai_client", f"{model} legacy={legacy}: saída inválida {str(e)[:120]}")
                     break
+            msg = _err_msg(r)
+            storage.append_log("WARNING", "ai_client", f"tentativa falhou: {model} legacy={legacy} HTTP {r.status_code} {msg}")
             if r.status_code == 400 and not legacy:
-                continue  # tenta o formato legado antes de desistir do modelo
-            errors.append(f"{model}: HTTP {r.status_code} {_err_msg(r)}")
+                _set_model_state(model, native=False)  # lembra: este modelo não aceita o formato nativo
+                continue
+            errors.append(f"{model}: HTTP {r.status_code} {msg}")
+            if _daily_quota_hit(r.status_code, msg):
+                _set_model_state(model, unavailable_date=_today())
             if r.status_code == 429:
                 sleep(30)
             break
