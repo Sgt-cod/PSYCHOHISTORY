@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "evaluation": {
+    "min_independent_domains": 2,
+    "wb_grace_days": 365,
+    "ai_grace_days": 30,
+    "max_ai_resolutions_per_run": 5,
+    "candidate_events": 12,
+    "min_scored_for_claims": 30
+  },
+  "scenarios": {
+    "min_days_between_runs": 28,
+    "years": [2030, 2040, 2050],
+    "n_sims": 5000,
+    "seed": 42,
+    "variables": ["economic_growth", "inflation", "interest_rates", "public_debt", "trade_openness",
+                  "ai_adoption", "automation_of_work", "energy_prices", "climate_stress", "migration_pressure",
+                  "population_aging", "geopolitical_tension", "institutional_trust", "social_polarization"],
+    "parameters_note": "Premissas CONDICIONAIS e ilustrativas para simulação. Não são estimativas nem previsões.",
+    "parameters": {
+      "continuity": {"gdp_growth_delta_pp": 0.0, "shock_pct": 0.0, "shock_year_offset": 3, "pop_growth_delta_pp": 0.0},
+      "acceleration": {"gdp_growth_delta_pp": 1.0, "shock_pct": 0.0, "shock_year_offset": 3, "pop_growth_delta_pp": 0.0},
+      "rupture": {"gdp_growth_delta_pp": -1.5, "shock_pct": -8.0, "shock_year_offset": 3, "pop_growth_delta_pp": -0.2}
+    },
+    "sensitivity_gdp_delta_pp": [-2, -1, 0, 1, 2]
+  }
+}
