@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:06:20+00:00",
+  "generated_at": "2026-12-03T02:10:52+00:00",
   "clusters": [
     {
       "id": "CLU-000ed652404eecc4",
@@ -26,12 +26,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -66,12 +66,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.55,
+      "relevance": 0.549,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -98,12 +98,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -134,12 +134,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -177,7 +177,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -213,7 +213,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -245,12 +245,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.385,
+      "relevance": 0.384,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -282,7 +282,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -311,12 +311,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -348,7 +348,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -386,7 +386,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -422,7 +422,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -451,12 +451,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -495,7 +495,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -531,7 +531,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -569,7 +569,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -601,7 +601,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -630,12 +630,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -666,12 +666,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -698,12 +698,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -739,7 +739,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -775,7 +775,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -811,7 +811,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -838,12 +838,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -879,7 +879,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -908,12 +908,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -949,7 +949,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -976,12 +976,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1010,12 +1010,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.49,
+      "relevance": 0.489,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1047,12 +1047,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.28,
+      "relevance": 0.279,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1090,7 +1090,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -1119,12 +1119,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1156,7 +1156,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1188,7 +1188,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1215,12 +1215,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1252,12 +1252,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.28,
+      "relevance": 0.279,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1295,7 +1295,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1327,7 +1327,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1363,7 +1363,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1395,7 +1395,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1426,12 +1426,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.28,
+      "relevance": 0.279,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1469,7 +1469,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1498,12 +1498,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1530,12 +1530,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1575,7 +1575,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1602,12 +1602,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1639,7 +1639,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1675,7 +1675,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1713,7 +1713,7 @@
         "impact": 1.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1747,12 +1747,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.565,
+      "relevance": 0.564,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1781,12 +1781,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1822,7 +1822,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1853,12 +1853,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1885,12 +1885,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1919,12 +1919,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1960,7 +1960,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1992,12 +1992,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.565,
+      "relevance": 0.564,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2026,12 +2026,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2067,7 +2067,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2094,12 +2094,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.49,
+      "relevance": 0.489,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2135,7 +2135,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2173,7 +2173,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2203,12 +2203,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.49,
+      "relevance": 0.489,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2237,12 +2237,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2278,7 +2278,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2314,7 +2314,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2343,12 +2343,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2382,12 +2382,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.335,
+      "relevance": 0.334,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2423,7 +2423,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2456,7 +2456,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2492,7 +2492,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2521,12 +2521,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2564,7 +2564,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2599,12 +2599,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2633,12 +2633,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.46,
+      "relevance": 0.459,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2667,12 +2667,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2699,12 +2699,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2740,7 +2740,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2769,12 +2769,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2812,7 +2812,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2853,7 +2853,7 @@
         "impact": 0.0,
         "breadth": 0.833,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2885,7 +2885,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2914,12 +2914,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2946,12 +2946,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2989,7 +2989,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3027,7 +3027,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3063,7 +3063,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3095,7 +3095,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3131,7 +3131,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3165,12 +3165,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3202,12 +3202,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.415,
+      "relevance": 0.414,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3243,7 +3243,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3274,12 +3274,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3308,12 +3308,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3342,12 +3342,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3384,7 +3384,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3411,12 +3411,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3443,12 +3443,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3477,12 +3477,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3513,12 +3513,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3556,7 +3556,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3589,12 +3589,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.41,
+      "relevance": 0.409,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3623,12 +3623,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3659,12 +3659,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3700,7 +3700,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3730,12 +3730,12 @@
       "last_collected": "2026-12-03T02:03:10+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.63,
+      "relevance": 0.629,
       "relevance_components": {
         "impact": 1.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -3762,12 +3762,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3799,7 +3799,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3831,12 +3831,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.415,
+      "relevance": 0.414,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3867,12 +3867,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3904,7 +3904,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3931,12 +3931,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.49,
+      "relevance": 0.489,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3963,12 +3963,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.34,
+      "relevance": 0.339,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3995,12 +3995,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4029,12 +4029,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4063,12 +4063,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4104,7 +4104,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4133,12 +4133,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.26,
+      "relevance": 0.259,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.93,
+        "novelty": 0.929,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4172,7 +4172,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4204,7 +4204,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4238,7 +4238,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4278,7 +4278,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.8
       }
@@ -4316,7 +4316,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4350,7 +4350,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4386,7 +4386,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4420,7 +4420,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4454,7 +4454,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4500,7 +4500,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -4537,7 +4537,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -4575,7 +4575,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4609,7 +4609,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4641,7 +4641,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4675,7 +4675,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4709,7 +4709,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4749,7 +4749,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4781,7 +4781,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4815,7 +4815,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4849,7 +4849,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4883,7 +4883,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4917,7 +4917,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4951,7 +4951,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4983,7 +4983,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5015,7 +5015,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5049,7 +5049,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5083,7 +5083,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5119,7 +5119,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -5153,7 +5153,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5187,7 +5187,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5221,7 +5221,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5257,7 +5257,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5296,7 +5296,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5334,7 +5334,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5368,7 +5368,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5402,7 +5402,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5436,7 +5436,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.935,
+        "novelty": 0.934,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5474,7 +5474,7 @@
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.943,
+        "novelty": 0.942,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5506,7 +5506,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5543,7 +5543,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5575,7 +5575,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5607,7 +5607,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5645,7 +5645,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5681,7 +5681,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5719,7 +5719,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -5759,7 +5759,7 @@
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5791,7 +5791,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5823,7 +5823,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5859,7 +5859,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5891,7 +5891,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5923,7 +5923,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5961,7 +5961,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -6002,7 +6002,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6038,7 +6038,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6076,7 +6076,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6112,7 +6112,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -6146,7 +6146,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6184,7 +6184,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -6218,7 +6218,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6252,7 +6252,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6292,7 +6292,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6326,7 +6326,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6360,7 +6360,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6394,7 +6394,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6430,7 +6430,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -6481,7 +6481,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -6515,7 +6515,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6528,32 +6528,34 @@
       "matched_keywords": [],
       "event_ids": [
         "EVT-22a8bd4efa402938",
-        "EVT-5b96a399ba64ac4a"
+        "EVT-5b96a399ba64ac4a",
+        "EVT-a7c0ed4b64aa4628"
       ],
       "domains": [
+        "financialpost.com",
         "northernnews.ca",
         "owensoundsuntimes.com"
       ],
-      "n_articles": 2,
-      "n_domains": 2,
+      "n_articles": 3,
+      "n_domains": 3,
       "countries_mentioned": [],
       "regions": [],
       "source_countries": [
         "Canada"
       ],
-      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_published": "2026-12-03T00:30:00+00:00",
       "first_collected": "2026-12-03T02:06:03+00:00",
-      "last_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.29,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
-        "coverage": 0.4
+        "coverage": 0.6
       }
     },
     {
@@ -6585,7 +6587,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6619,7 +6621,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6653,7 +6655,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6689,7 +6691,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -6725,7 +6727,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6759,7 +6761,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6793,7 +6795,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6829,7 +6831,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6863,7 +6865,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6897,7 +6899,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6931,7 +6933,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6965,7 +6967,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7001,7 +7003,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -7035,7 +7037,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7069,7 +7071,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7103,7 +7105,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7137,7 +7139,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7171,7 +7173,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7207,7 +7209,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7241,7 +7243,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7277,7 +7279,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7315,7 +7317,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7349,7 +7351,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7383,7 +7385,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7419,7 +7421,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -7457,7 +7459,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7493,7 +7495,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7529,7 +7531,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -7565,7 +7567,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7599,7 +7601,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7633,7 +7635,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7676,7 +7678,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -7710,7 +7712,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7744,7 +7746,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7778,7 +7780,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7812,7 +7814,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7846,7 +7848,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7880,7 +7882,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7914,7 +7916,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7948,7 +7950,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7982,7 +7984,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8016,7 +8018,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8050,7 +8052,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8084,7 +8086,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8118,7 +8120,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8152,7 +8154,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8186,7 +8188,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8220,7 +8222,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8258,7 +8260,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8292,7 +8294,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8326,7 +8328,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8360,7 +8362,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8394,7 +8396,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8402,35 +8404,45 @@
     {
       "id": "CLU-ef6988d979201a3a",
       "title": "Bernie Sanders Declares AI A National Emergency",
-      "category": "geopolitics",
+      "category": "society",
       "secondary_categories": [],
       "matched_keywords": [],
       "event_ids": [
-        "EVT-ef6988d979201a3a"
+        "EVT-ef6988d979201a3a",
+        "EVT-2dae065f53948539",
+        "EVT-54c2b65279f6d0e8",
+        "EVT-555857fb3a0d9c6b",
+        "EVT-a4f0516fa90839de",
+        "EVT-cba533a2b4aa7768"
       ],
       "domains": [
-        "newsradio910wltp.iheart.com"
+        "600wrec.iheart.com",
+        "943wsc.iheart.com",
+        "aol.com",
+        "knst.iheart.com",
+        "newsradio910wltp.iheart.com",
+        "wmmbam.iheart.com"
       ],
-      "n_articles": 1,
-      "n_domains": 1,
+      "n_articles": 6,
+      "n_domains": 6,
       "countries_mentioned": [],
       "regions": [],
       "source_countries": [
         "United States"
       ],
-      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_published": "2026-12-03T00:30:00+00:00",
       "first_collected": "2026-12-03T02:06:03+00:00",
-      "last_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.35,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
-        "coverage": 0.2
+        "coverage": 1.0
       }
     },
     {
@@ -8467,7 +8479,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8501,7 +8513,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8535,7 +8547,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8570,6 +8582,2588 @@
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 0.999,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-047f95dd04b7a078",
+      "title": "Hungary artists deserve more freedom – not just a repackaged version of the government rule over culture",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-047f95dd04b7a078"
+      ],
+      "domains": [
+        "monocle.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "HUN"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-09bbd670c7462437",
+      "title": "Mody Ndiaye : Africa Has to Make Child Rights Protection a Top Priority – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-09bbd670c7462437"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0be6756eb6087c13",
+      "title": "Outing of Habibi is Britain enduring disgrace | The Jewish Star",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0be6756eb6087c13"
+      ],
+      "domains": [
+        "thejewishstar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "GBR"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "source_countries": [
+        "Israel"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-10a8d5fefb4c797b",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-10a8d5fefb4c797b",
+        "EVT-7aefea64d03d0891"
+      ],
+      "domains": [
+        "abcnews.com",
+        "republicanherald.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-167e51da358f071c",
+      "title": "How can Asia climate adaptation solutions attract capital at scale ?",
+      "category": "environment",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "climate"
+      ],
+      "event_ids": [
+        "EVT-167e51da358f071c"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-17216c8526bab242",
+      "title": "Looney Anti - ICE Activists Pose As Hotel Management , Harass Guests With Fake Public Safety Advisory",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-17216c8526bab242"
+      ],
+      "domains": [
+        "redstate.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-17c1cdfcfa97253e",
+      "title": "Is it the food or how it processed ? The debate over ultraprocessed food",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-17c1cdfcfa97253e"
+      ],
+      "domains": [
+        "abcnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-17f1c0dc24606f06",
+      "title": "Warren Buffett Mastered And Outlived The Age Of Fundamental Investing",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-17f1c0dc24606f06"
+      ],
+      "domains": [
+        "zerohedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1bb60ffab9ecc4a0",
+      "title": "Trump admin . proposes new school lunch rules – NBC10 Philadelphia",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1bb60ffab9ecc4a0"
+      ],
+      "domains": [
+        "nbcphiladelphia.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1c797d97170b7f1a",
+      "title": "Singapore Gulf Bank and Blockchain . com Partner on 24 / 7 Settlement and Institutional Liquidity",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1c797d97170b7f1a",
+        "EVT-70356b1812d5f24d"
+      ],
+      "domains": [
+        "finanznachrichten.de",
+        "prnewswire.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Germany",
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-1eb3a6a4f29f16f6",
+      "title": "Supreme Court considers whether communities can ban AR - 15 - style weapons",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1eb3a6a4f29f16f6"
+      ],
+      "domains": [
+        "kasu.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1f09757a94db9496",
+      "title": "How Our Supreme Court Wisdom Failed Us , and How it Might Recover",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1f09757a94db9496"
+      ],
+      "domains": [
+        "dailykos.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1fcf615c8f807032",
+      "title": "Teachers to double as health ambassador for tobacco - free schools in West Singhbhum | Ranchi News",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1fcf615c8f807032"
+      ],
+      "domains": [
+        "timesofindia.indiatimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-20ab9d3b23e38a90",
+      "title": "Vance hails huge win for free speech after united kingdom veteran conviction overturned",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-20ab9d3b23e38a90",
+        "EVT-82930c91147695a9"
+      ],
+      "domains": [
+        "lynnnews.co.uk",
+        "stratford-herald.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-225e34c4b26f4f7c",
+      "title": "Prime Minister to meet Michelle ONeill and Emma Little - Pengelly about budget",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-225e34c4b26f4f7c",
+        "EVT-33974cc105dcffb4",
+        "EVT-60f514982b913d04",
+        "EVT-cb1462915bf623ba",
+        "EVT-e36324e1c5995ecd"
+      ],
+      "domains": [
+        "nwemail.co.uk",
+        "peeblesshirenews.com",
+        "romfordrecorder.co.uk",
+        "stratford-herald.com",
+        "thecomet.net"
+      ],
+      "n_articles": 5,
+      "n_domains": 5,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.35,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "CLU-236cc59a9bf3c691",
+      "title": "Lead azide detonation in Iowa shows no toxic plume , says independent research team",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-236cc59a9bf3c691",
+        "EVT-e301a2ea604eee1c",
+        "EVT-fdc3d28b5d19609c"
+      ],
+      "domains": [
+        "durangoherald.com",
+        "nbcphiladelphia.com",
+        "wxow.com"
+      ],
+      "n_articles": 3,
+      "n_domains": 3,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.6
+      }
+    },
+    {
+      "id": "CLU-264612455ac3b47e",
+      "title": "Dodge County sheriff pushes back on allegations of inhumane conditions at jail",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-264612455ac3b47e"
+      ],
+      "domains": [
+        "channel3000.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-28bb4d0164177ae1",
+      "title": "Pankaj Pandey takes charge as POWERGRID Director ( ops )",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-28bb4d0164177ae1"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2bec7a523479ac43",
+      "title": "LA County hate crimes",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2bec7a523479ac43"
+      ],
+      "domains": [
+        "laist.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2c672dfbd10c375c",
+      "title": "Report Identifies Water Resilience As $200bn Annual Growth Opportunity for Africa – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2c672dfbd10c375c"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2ec162d6b9784196",
+      "title": "Operation Toofan completes six months ; 16 , 433 cases registered , 17 , 778 arrested since launch",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2ec162d6b9784196"
+      ],
+      "domains": [
+        "thehindu.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2f31bf14a81d43da",
+      "title": "No Lead Contamination Found at Monitored Sites After Army Blast in Iowa , Independent Researchers Say",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2f31bf14a81d43da"
+      ],
+      "domains": [
+        "theepochtimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-30411dc13c10e4ff",
+      "title": "Interview : Dayan Jayatilleka Why I Changed My Politics",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-30411dc13c10e4ff"
+      ],
+      "domains": [
+        "slguardian.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Sri Lanka"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-37f5bad9e56f4916",
+      "title": "Internet casino Fee Tips : A whole Publication",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-37f5bad9e56f4916"
+      ],
+      "domains": [
+        "15rounds.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3801cbbf81c9fd1a",
+      "title": "Brad Lander is no rabbi . A real New York rabbi questions the new rep political divrei Torah | The Jewish Star",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3801cbbf81c9fd1a"
+      ],
+      "domains": [
+        "thejewishstar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Israel"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3caf7a119b88c42e",
+      "title": "Jews in the United States must rethink their political alliances | The Jewish Star",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3caf7a119b88c42e"
+      ],
+      "domains": [
+        "thejewishstar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "USA"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "source_countries": [
+        "Israel"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3f8d3b6c854f2aac",
+      "title": "How OPay is Strengthening Fight against Financial Fraud – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3f8d3b6c854f2aac"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-44bd2e82bd24eca9",
+      "title": "WTTC and ETC Explore the Future of European Tourism in Monaco",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-44bd2e82bd24eca9"
+      ],
+      "domains": [
+        "eturbonews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-44c7936bedbfb318",
+      "title": "New York schools named in nearly 2 , 000 child sex abuse claims",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-44c7936bedbfb318"
+      ],
+      "domains": [
+        "thesalemnewsonline.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-459b353d955b59bf",
+      "title": "iSpecimen Launches AI Agent to Identify Disease - Linked Proteins in Its Marketplace",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-459b353d955b59bf",
+        "EVT-a4c2449b4bc439b3"
+      ],
+      "domains": [
+        "northernnews.ca",
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-489ba012b75a661e",
+      "title": "SSCC , southeast Ohio campuses receive a share of $10 million for workforce development",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-489ba012b75a661e"
+      ],
+      "domains": [
+        "highlandcountypress.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5015e144068f7d41",
+      "title": "Pakistan Melting Lifeline – Sri Lanka Guardian",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5015e144068f7d41"
+      ],
+      "domains": [
+        "slguardian.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "PAK"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "Sri Lanka"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-55ab49a2092ddb3f",
+      "title": "Thousands of united kingdom families to be offered access to breathing space funds",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-55ab49a2092ddb3f",
+        "EVT-78bd82fd63245a9e"
+      ],
+      "domains": [
+        "cambridge-news.co.uk",
+        "grimsbytelegraph.co.uk"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-5728988ba6116b17",
+      "title": "Pope Leo says Israelis attacks on West Bank churches stem from racism , anti - Christian sentiment",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5728988ba6116b17"
+      ],
+      "domains": [
+        "ecumenicalnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-57d7628aa2a19a55",
+      "title": "COVID - 19 variant is driving up cases in the US What to know",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-57d7628aa2a19a55",
+        "EVT-e572024e6cab8c0b"
+      ],
+      "domains": [
+        "koco.com",
+        "ksbw.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-5aa05102bb652339",
+      "title": "SNAP debate",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5aa05102bb652339"
+      ],
+      "domains": [
+        "laist.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5add584f4e0daa82",
+      "title": "What the Media Didnt Tell You About Warren Buffett Politics",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5add584f4e0daa82"
+      ],
+      "domains": [
+        "nationalreview.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5c45a6ac77cf94c6",
+      "title": "Oxford word of the year reflects concern about flood of AI - generated content",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5c45a6ac77cf94c6"
+      ],
+      "domains": [
+        "hayspost.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-684bed7a1512eb76",
+      "title": "Flu hospitalisations almost double",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-684bed7a1512eb76"
+      ],
+      "domains": [
+        "gov.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6907ca5dd4488111",
+      "title": "B . C . orders hundreds of thousands of public sector workers back to office",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6907ca5dd4488111"
+      ],
+      "domains": [
+        "vancouversun.com:443"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6dbe426bce7ee42e",
+      "title": "Minnesota dads sue over religious ban on K - 12 education tax credits",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6dbe426bce7ee42e"
+      ],
+      "domains": [
+        "foxnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6ecbc3ebbd563ced",
+      "title": "Nampa 40 - Year - Old Range At Risk After Levy Fails",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6ecbc3ebbd563ced"
+      ],
+      "domains": [
+        "newsradio1310.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-70acc53cc9488eb5",
+      "title": "The 44 brand new flats for asylum seekers in Cotswolds town : Fury as migrants set to move into modern one - beds that could each cost taxpayers more than £1 , 000 - a - month in rent",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-70acc53cc9488eb5"
+      ],
+      "domains": [
+        "dailymail.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-72e0dba914a2b993",
+      "title": "Military confidence hits lowest level since 2018 amid Iran war doubts",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "military",
+        "war"
+      ],
+      "event_ids": [
+        "EVT-72e0dba914a2b993"
+      ],
+      "domains": [
+        "foxnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "IRN"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.47,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-76ca936bbe198f15",
+      "title": "Council members press Hunter College over Jew - hate | The Jewish Star",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-76ca936bbe198f15"
+      ],
+      "domains": [
+        "thejewishstar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Israel"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7a43b65e3ec318b2",
+      "title": "Program Coordinator at ACADES - Malawi24 Marketplace",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7a43b65e3ec318b2"
+      ],
+      "domains": [
+        "malawi24.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Malawi"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7fa3a8c810508e75",
+      "title": "How many Americans have died of measles ? CDC , states disagree on the toll – NBC10 Philadelphia",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7fa3a8c810508e75"
+      ],
+      "domains": [
+        "nbcphiladelphia.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-816cfce175e327b1",
+      "title": "Nigeria AI Conference Goes Continental – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-816cfce175e327b1"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "NGA"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-84186eb9a1d111f8",
+      "title": "Monclova approves rezoning Airport Highway land",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-84186eb9a1d111f8"
+      ],
+      "domains": [
+        "wtol.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-89d217caa3a01e24",
+      "title": "Field Officer , Research ( 5 Positions ) at GiveDirectly - Malawi24 Marketplace",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-89d217caa3a01e24"
+      ],
+      "domains": [
+        "malawi24.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Malawi"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-996a47e7c5975d73",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC10 Philadelphia",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-996a47e7c5975d73"
+      ],
+      "domains": [
+        "nbcphiladelphia.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-9cf8d604978ba829",
+      "title": "IMF Completes Seventh Review of Sri Lanka Bailout Program",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-9cf8d604978ba829"
+      ],
+      "domains": [
+        "miragenews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a19de1165eaa3d19",
+      "title": "Cabinet approves review of scam laws",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a19de1165eaa3d19"
+      ],
+      "domains": [
+        "fijisun.com.fj:443"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Fiji"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a8e9fb28f9fa3465",
+      "title": "City leader who first raised smoke shop concerns says recent takedown is a start",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a8e9fb28f9fa3465"
+      ],
+      "domains": [
+        "foxbaltimore.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ab93c0c92361e9bf",
+      "title": "AI companies will likely come under EU financial supervision , regulators say",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ab93c0c92361e9bf"
+      ],
+      "domains": [
+        "thestar.com.my"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Malaysia"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-afe97ef7e9aedca0",
+      "title": "Independent research team details contamination after Iowa blast",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-afe97ef7e9aedca0"
+      ],
+      "domains": [
+        "hayspost.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b05ecf03e22b3d12",
+      "title": "BSES vaccinates over 33 , 400 stray animals in New Delhi",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b05ecf03e22b3d12"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b8417aeed621d4f2",
+      "title": "Bougainville independence aspiration remains alive , says MP Tsiamalili Jnr",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b8417aeed621d4f2"
+      ],
+      "domains": [
+        "pina.com.fj"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Fiji"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c6c5f8f23534172a",
+      "title": "Young Democratic Socialists of America at UH to hold Flock - Off rally on Dec 3",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c6c5f8f23534172a"
+      ],
+      "domains": [
+        "thedailycougar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c8c8774f18a63a22",
+      "title": "Norway Is Introducing Gender Quotas at Universities . For Men",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c8c8774f18a63a22"
+      ],
+      "domains": [
+        "zmescience.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d755fd259f07b5a6",
+      "title": "ADB approves $150m for Sindh rural WASH",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d755fd259f07b5a6"
+      ],
+      "domains": [
+        "tribune.com.pk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Pakistan"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d762e186ee72fed3",
+      "title": "A Vote of No Confidence",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d762e186ee72fed3"
+      ],
+      "domains": [
+        "dailykos.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d8c4ee220821cc3e",
+      "title": "Faith and the Duty of Service – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d8c4ee220821cc3e"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-da2b3333fcbdac17",
+      "title": "Red dog Casino poker : Legislation , Method and Greatest Gambling enterprises",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-da2b3333fcbdac17"
+      ],
+      "domains": [
+        "15rounds.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-de165fbd9339b15e",
+      "title": "Universities in England face £1 . 4bn loss amid fall in foreign students , regulator says",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-de165fbd9339b15e"
+      ],
+      "domains": [
+        "aol.co.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-df51e84fb6e02492",
+      "title": "Vance Says Voters Are Impatient With Trump Agenda After Blaming Iran War",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-df51e84fb6e02492"
+      ],
+      "domains": [
+        "radaronline.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "IRN"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.47,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-e9018a9ed6068840",
+      "title": "Orange County Airport",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-e9018a9ed6068840"
+      ],
+      "domains": [
+        "laist.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-efcc354f79646177",
+      "title": "DFC , Vestergaard Sign $13m Financing Agreement for Mosquito Net Production – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-efcc354f79646177"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f20464062cead1da",
+      "title": "Rights dont hinge on electoral majority : CJI",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f20464062cead1da"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f3fbec780c58ee7e",
+      "title": "Immigration judge sues Trump admin for alleged firing over photo with activist Joan Baez",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f3fbec780c58ee7e",
+        "EVT-fa57e0dce8d4f5ef"
+      ],
+      "domains": [
+        "abc7amarillo.com",
+        "kcby.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-f42409a93e7dce8f",
+      "title": "COMMENT | The art of holding office without being noticed",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f42409a93e7dce8f"
+      ],
+      "domains": [
+        "malaysiakini.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Malaysia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f562caeee4be7403",
+      "title": "DELTA SOCIAL INVESTMENT PROGRAMME – THISDAYLIVE",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f562caeee4be7403"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f8c8f88507750456",
+      "title": "neuRealities Appoints Derrick Connell Chairman of Its Strategic Advisory Board , Adds Omar Ishrak , Dr . Richard S . Isaacs , and Dr . Ainsley MacLean",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f8c8f88507750456"
+      ],
+      "domains": [
+        "timesargus.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ffdb0210bb53df35",
+      "title": "Israel Political Fault Lines Are Becoming Its Governing Coalition – Sri Lanka Guardian",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ffdb0210bb53df35"
+      ],
+      "domains": [
+        "slguardian.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "ISR"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "Sri Lanka"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:10:21+00:00",
+      "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
         "reliability": 0.5,
         "novelty": 1.0,
         "trend_link": 0.0,

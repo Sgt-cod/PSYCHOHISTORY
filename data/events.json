@@ -4274,6 +4274,1494 @@
         "source_country": "United States",
         "language": "English"
       }
+    },
+    {
+      "id": "EVT-d8c4ee220821cc3e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Faith and the Duty of Service – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/faith-and-the-duty-of-service",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f20464062cead1da",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Rights dont hinge on electoral majority : CJI",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/law-justice/rights-dont-hinge-on-electoral-majority-cji",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-17c1cdfcfa97253e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Is it the food or how it processed ? The debate over ultraprocessed food",
+      "summary": "",
+      "source": "abcnews.com",
+      "domain": "abcnews.com",
+      "url": "https://abcnews.com/Health/wireStory/food-processed-debate-ultraprocessed-food-138615042",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cb1462915bf623ba",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prime Minister to meet Michelle ONeill and Emma Little - Pengelly about budget",
+      "summary": "",
+      "source": "stratford-herald.com",
+      "domain": "stratford-herald.com",
+      "url": "https://www.stratford-herald.com/national/prime-minister-to-meet-michelle-o-neill-and-emma-little-pengelly-about-budget-175070",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e36324e1c5995ecd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prime Minister to meet Michelle ONeill and Emma Little - Pengelly about budget",
+      "summary": "",
+      "source": "romfordrecorder.co.uk",
+      "domain": "romfordrecorder.co.uk",
+      "url": "https://www.romfordrecorder.co.uk/news/national/26784250.prime-minister-meet-michelle-oneill-emma-little-pengelly-budget",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-17f1c0dc24606f06",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Warren Buffett Mastered And Outlived The Age Of Fundamental Investing",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/warren-buffett-mastered-and-outlived-age-fundamental-investing",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fdc3d28b5d19609c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Iowa detonation shows no toxic lead plume : Independent test results – NBC10 Philadelphia",
+      "summary": "",
+      "source": "nbcphiladelphia.com",
+      "domain": "nbcphiladelphia.com",
+      "url": "https://www.nbcphiladelphia.com/news/national-international/iowa-lead-azide-detonation-independent-test-results/4506457",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c45a6ac77cf94c6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Oxford word of the year reflects concern about flood of AI - generated content",
+      "summary": "",
+      "source": "hayspost.com",
+      "domain": "hayspost.com",
+      "url": "https://hayspost.com/posts/c2d7d0b1-a947-4140-831d-607c09bcfe72",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-264612455ac3b47e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Dodge County sheriff pushes back on allegations of inhumane conditions at jail",
+      "summary": "",
+      "source": "channel3000.com",
+      "domain": "channel3000.com",
+      "url": "https://www.channel3000.com/news/dodge-county-sheriff-pushes-back-on-allegations-of-inhumane-conditions-at-jail/article_05a8f283-cab9-4c00-893d-ec101ec8bea1.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-55ab49a2092ddb3f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Thousands of united kingdom families to be offered access to breathing space funds",
+      "summary": "",
+      "source": "cambridge-news.co.uk",
+      "domain": "cambridge-news.co.uk",
+      "url": "https://www.cambridge-news.co.uk/news/cost-of-living/thousands-uk-families-offered-access-35001261",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1bb60ffab9ecc4a0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Trump admin . proposes new school lunch rules – NBC10 Philadelphia",
+      "summary": "",
+      "source": "nbcphiladelphia.com",
+      "domain": "nbcphiladelphia.com",
+      "url": "https://www.nbcphiladelphia.com/news/national-international/trump-administration-school-lunch-rules/4506421",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ec162d6b9784196",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Operation Toofan completes six months ; 16 , 433 cases registered , 17 , 778 arrested since launch",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/kerala/operation-toofan-completes-six-months-16433-cases-registered-17778-arrestedsince-launch/article71769665.ece",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f42409a93e7dce8f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "COMMENT | The art of holding office without being noticed",
+      "summary": "",
+      "source": "malaysiakini.com",
+      "domain": "malaysiakini.com",
+      "url": "https://www.malaysiakini.com/columns/890385-comment-the-art-of-holding-office-without-being-noticed",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7aefea64d03d0891",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "summary": "",
+      "source": "republicanherald.com",
+      "domain": "republicanherald.com",
+      "url": "https://www.republicanherald.com/2026/12/02/school-lunches",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70356b1812d5f24d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Singapore Gulf Bank and Blockchain . com Partner on 24 / 7 Settlement and Institutional Liquidity",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/singapore-gulf-bank-and-blockchaincom-partner-on-247-settlement-and-institutional-liquidity-302956085.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-489ba012b75a661e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SSCC , southeast Ohio campuses receive a share of $10 million for workforce development",
+      "summary": "",
+      "source": "highlandcountypress.com",
+      "domain": "highlandcountypress.com",
+      "url": "https://highlandcountypress.com/news/sscc-southeast-ohio-campuses-receive-share-10-million-workforce-development",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4c2449b4bc439b3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "iSpecimen Launches AI Agent to Identify Disease - Linked Proteins in Its Marketplace",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-afe97ef7e9aedca0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Independent research team details contamination after Iowa blast",
+      "summary": "",
+      "source": "hayspost.com",
+      "domain": "hayspost.com",
+      "url": "https://hayspost.com/posts/9be05259-09e6-4e10-9303-3fae6f7558a8",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-33974cc105dcffb4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prime Minister to meet Michelle ONeill and Emma Little - Pengelly about budget",
+      "summary": "",
+      "source": "peeblesshirenews.com",
+      "domain": "peeblesshirenews.com",
+      "url": "https://www.peeblesshirenews.com/news/national/26784250.prime-minister-meet-michelle-oneill-emma-little-pengelly-budget",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-efcc354f79646177",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "DFC , Vestergaard Sign $13m Financing Agreement for Mosquito Net Production – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/dfc-vestergaard-sign-13m-financing-agreement-for-mosquito-net-production",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1eb3a6a4f29f16f6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Supreme Court considers whether communities can ban AR - 15 - style weapons",
+      "summary": "",
+      "source": "kasu.org",
+      "domain": "kasu.org",
+      "url": "https://www.kasu.org/public-safety-social-justice/2026-12-02/supreme-court-considers-whether-communities-can-ban-ar-15-style-weapons",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7fa3a8c810508e75",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How many Americans have died of measles ? CDC , states disagree on the toll – NBC10 Philadelphia",
+      "summary": "",
+      "source": "nbcphiladelphia.com",
+      "domain": "nbcphiladelphia.com",
+      "url": "https://www.nbcphiladelphia.com/news/health/measles-death-toll-conflict-cdc-states/4506489",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-167e51da358f071c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How can Asia climate adaptation solutions attract capital at scale ?",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/opinion-features/how-can-asias-climate-adaptation-solutions-attract-capital-scale",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c6c5f8f23534172a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Young Democratic Socialists of America at UH to hold Flock - Off rally on Dec 3",
+      "summary": "",
+      "source": "thedailycougar.com",
+      "domain": "thedailycougar.com",
+      "url": "https://thedailycougar.com/2026/12/02/uh-ydsa-to-hold-flock-off-rally-on-dec-3",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6907ca5dd4488111",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "B . C . orders hundreds of thousands of public sector workers back to office",
+      "summary": "",
+      "source": "vancouversun.com",
+      "domain": "vancouversun.com:443",
+      "url": "https://vancouversun.com:443/news/b-c-orders-hundreds-of-thousands-of-public-sector-workers-back-to-office",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f562caeee4be7403",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "DELTA SOCIAL INVESTMENT PROGRAMME – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/deltas-social-investment-programme",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cba533a2b4aa7768",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bernie Sanders Declares AI A National Emergency | News Radio 94 . 3 WSC",
+      "summary": "",
+      "source": "943wsc.iheart.com",
+      "domain": "943wsc.iheart.com",
+      "url": "https://943wsc.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b05ecf03e22b3d12",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "BSES vaccinates over 33 , 400 stray animals in New Delhi",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/india/bses-vaccinates-over-33400-stray-animals-in-new-delhi",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-44bd2e82bd24eca9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "WTTC and ETC Explore the Future of European Tourism in Monaco",
+      "summary": "",
+      "source": "eturbonews.com",
+      "domain": "eturbonews.com",
+      "url": "https://eturbonews.com/wttc-etc-monaco-future-value-of-tourism-2026",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fcf615c8f807032",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Teachers to double as health ambassador for tobacco - free schools in West Singhbhum | Ranchi News",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/teachers-to-double-as-health-ambassadors-for-tobacco-free-schools-in-west-singhbhum/articleshow/136388072.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-047f95dd04b7a078",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Hungary artists deserve more freedom – not just a repackaged version of the government rule over culture",
+      "summary": "",
+      "source": "monocle.com",
+      "domain": "monocle.com",
+      "url": "https://monocle.com/affairs/peter-magyar-hungary-culture-funding-reform",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-684bed7a1512eb76",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Flu hospitalisations almost double",
+      "summary": "",
+      "source": "gov.uk",
+      "domain": "gov.uk",
+      "url": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-996a47e7c5975d73",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New stock trading restrictions for Congress show signs of life – NBC10 Philadelphia",
+      "summary": "",
+      "source": "nbcphiladelphia.com",
+      "domain": "nbcphiladelphia.com",
+      "url": "https://www.nbcphiladelphia.com/news/politics/new-stock-trading-restrictions-congress-president/4506514",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-816cfce175e327b1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Nigeria AI Conference Goes Continental – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/nigerias-ai-conference-goes-continental",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-82930c91147695a9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vance hails huge win for free speech after united kingdom veteran conviction overturned",
+      "summary": "",
+      "source": "lynnnews.co.uk",
+      "domain": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/vance-hails-huge-win-for-free-speech-after-uk-veteran-s-conviction-overturned-175072",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1c797d97170b7f1a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Singapore Gulf Bank and Blockchain . com Partner on 24 / 7 Settlement and Institutional Liquidity",
+      "summary": "",
+      "source": "finanznachrichten.de",
+      "domain": "finanznachrichten.de",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70290548-singapore-gulf-bank-and-blockchain-com-partner-on-24-7-settlement-and-institutional-liquidity-008.htm",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Germany",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60f514982b913d04",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prime Minister to meet Michelle ONeill and Emma Little - Pengelly about budget",
+      "summary": "",
+      "source": "thecomet.net",
+      "domain": "thecomet.net",
+      "url": "https://www.thecomet.net/news/national/26784250.prime-minister-meet-michelle-oneill-emma-little-pengelly-budget",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-57d7628aa2a19a55",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "COVID - 19 variant is driving up cases in the US What to know",
+      "summary": "",
+      "source": "ksbw.com",
+      "domain": "ksbw.com",
+      "url": "https://www.ksbw.com/article/a-new-covid-19-variant-is-driving-up-cases-in-us-heres-what-to-know/74591316",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2dae065f53948539",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bernie Sanders declares national emergency over AI , demands ban",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/bernie-sanders-declares-national-emergency-230625000.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-225e34c4b26f4f7c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prime Minister to meet Michelle ONeill and Emma Little - Pengelly about budget",
+      "summary": "",
+      "source": "nwemail.co.uk",
+      "domain": "nwemail.co.uk",
+      "url": "https://www.nwemail.co.uk/news/national/26784250.prime-minister-meet-michelle-oneill-emma-little-pengelly-budget",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-10a8d5fefb4c797b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "summary": "",
+      "source": "abcnews.com",
+      "domain": "abcnews.com",
+      "url": "https://abcnews.com/US/wireStory/trump-administration-proposes-new-school-lunch-rules-definition-138613583",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e301a2ea604eee1c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Lead azide detonation in Iowa shows no toxic plume , says independent research team",
+      "summary": "",
+      "source": "durangoherald.com",
+      "domain": "durangoherald.com",
+      "url": "https://www.durangoherald.com/articles/associated-press/lead-azide-detonation-in-iowa-shows-no-toxic-plume-says-independent-university-of-iowa-team",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28bb4d0164177ae1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pankaj Pandey takes charge as POWERGRID Director ( ops )",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/india/pankaj-pandey-takes-charge-as-powergrid-director-ops",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5728988ba6116b17",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pope Leo says Israelis attacks on West Bank churches stem from racism , anti - Christian sentiment",
+      "summary": "",
+      "source": "ecumenicalnews.com",
+      "domain": "ecumenicalnews.com",
+      "url": "https://www.ecumenicalnews.com/article/pope-leo-says-israelis-attacks-on-west-bank-churches-stem-from-racism-anti-christian-sentiment/61440.htm",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-44c7936bedbfb318",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New York schools named in nearly 2 , 000 child sex abuse claims",
+      "summary": "",
+      "source": "thesalemnewsonline.com",
+      "domain": "thesalemnewsonline.com",
+      "url": "https://thesalemnewsonline.com/syndicated/new-york-schools-named-in-nearly-2000-child-sex-abuse-claims",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-555857fb3a0d9c6b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bernie Sanders Declares AI A National Emergency",
+      "summary": "",
+      "source": "knst.iheart.com",
+      "domain": "knst.iheart.com",
+      "url": "https://knst.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2c672dfbd10c375c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Report Identifies Water Resilience As $200bn Annual Growth Opportunity for Africa – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/report-identifies-water-resilience-as-200bn-annual-growth-opportunity-for-africa",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f8d3b6c854f2aac",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How OPay is Strengthening Fight against Financial Fraud – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/how-opay-is-strengthening-fight-against-financial-fraud",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20ab9d3b23e38a90",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vance hails huge win for free speech after united kingdom veteran conviction overturned",
+      "summary": "",
+      "source": "stratford-herald.com",
+      "domain": "stratford-herald.com",
+      "url": "https://www.stratford-herald.com/national/vance-hails-huge-win-for-free-speech-after-uk-veteran-s-conviction-overturned-175072",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-09bbd670c7462437",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Mody Ndiaye : Africa Has to Make Child Rights Protection a Top Priority – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/mody-ndiaye-africa-has-to-make-child-rights-protection-a-top-priority",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a8e9fb28f9fa3465",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "City leader who first raised smoke shop concerns says recent takedown is a start",
+      "summary": "",
+      "source": "foxbaltimore.com",
+      "domain": "foxbaltimore.com",
+      "url": "https://foxbaltimore.com/news/local/baltimore-city-leader-smoke-shop-concerns-indictment-takedown-ivan-bates-antonio-glover-kelly-hayes-marijuana-ammunition-guns-cash-crime",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72e0dba914a2b993",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Military confidence hits lowest level since 2018 amid Iran war doubts",
+      "summary": "",
+      "source": "foxnews.com",
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/politics/americans-confidence-us-military-hits-record-low-amid-iran-war-survey-finds",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-459b353d955b59bf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "iSpecimen Launches AI Agent to Identify Disease - Linked Proteins in Its Marketplace",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/newsfile/ispecimen-launches-ai-agent-to-identify-disease-linked-proteins-in-its-marketplace",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6dbe426bce7ee42e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Minnesota dads sue over religious ban on K - 12 education tax credits",
+      "summary": "",
+      "source": "foxnews.com",
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/media/blue-state-accused-unconstitutional-religious-discrimination-k-12-education-tax-credit",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5aa05102bb652339",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SNAP debate",
+      "summary": "",
+      "source": "laist.com",
+      "domain": "laist.com",
+      "url": "https://laist.com/brief/news/politics/proposed-rule-cut-people-snap-benefits-history",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da2b3333fcbdac17",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Red dog Casino poker : Legislation , Method and Greatest Gambling enterprises",
+      "summary": "",
+      "source": "15rounds.com",
+      "domain": "15rounds.com",
+      "url": "https://www.15rounds.com/2026/12/02/red-dog-casino-poker-legislation-method-and-greatest-gambling-enterprises",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-89d217caa3a01e24",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Field Officer , Research ( 5 Positions ) at GiveDirectly - Malawi24 Marketplace",
+      "summary": "",
+      "source": "malawi24.com",
+      "domain": "malawi24.com",
+      "url": "https://malawi24.com/marketplace/listing/field-officer-research",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Malawi",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-78bd82fd63245a9e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Thousands of united kingdom families to be offered access to breathing space funds",
+      "summary": "",
+      "source": "grimsbytelegraph.co.uk",
+      "domain": "grimsbytelegraph.co.uk",
+      "url": "https://www.grimsbytelegraph.co.uk/news/cost-of-living/thousands-uk-families-offered-access-11264555",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3fbec780c58ee7e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Immigration judge sues Trump admin for alleged firing over photo with activist Joan Baez",
+      "summary": "",
+      "source": "kcby.com",
+      "domain": "kcby.com",
+      "url": "https://kcby.com/news/nation-world/immigration-judge-sues-trump-admin-for-alleged-firing-over-photo-with-activist-joan-baez-bernie-sanders-aoc-doj-whistleblower-rrt",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de165fbd9339b15e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Universities in England face £1 . 4bn loss amid fall in foreign students , regulator says",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/universities-england-face-1-4bn-000136000.html",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0be6756eb6087c13",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Outing of Habibi is Britain enduring disgrace | The Jewish Star",
+      "summary": "",
+      "source": "thejewishstar.com",
+      "domain": "thejewishstar.com",
+      "url": "http://www.thejewishstar.com/stories/outing-of-habibi-is-britains-enduring-disgrace,27216",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fa57e0dce8d4f5ef",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Immigration judge sues Trump admin for alleged firing over photo with activist Joan Baez",
+      "summary": "",
+      "source": "abc7amarillo.com",
+      "domain": "abc7amarillo.com",
+      "url": "https://abc7amarillo.com/news/nation-world/immigration-judge-sues-trump-admin-for-alleged-firing-over-photo-with-activist-joan-baez-bernie-sanders-aoc-doj-whistleblower-rrt",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-37f5bad9e56f4916",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Internet casino Fee Tips : A whole Publication",
+      "summary": "",
+      "source": "15rounds.com",
+      "domain": "15rounds.com",
+      "url": "https://www.15rounds.com/2026/12/02/internet-casino-fee-tips-a-whole-publication",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3801cbbf81c9fd1a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Brad Lander is no rabbi . A real New York rabbi questions the new rep political divrei Torah | The Jewish Star",
+      "summary": "",
+      "source": "thejewishstar.com",
+      "domain": "thejewishstar.com",
+      "url": "http://www.thejewishstar.com/stories/brad-lander-is-no-rabbi-a-real-new-york-rabbiquestions-the-new-reps-political-divrei-torah,27189",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8c8774f18a63a22",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Norway Is Introducing Gender Quotas at Universities . For Men",
+      "summary": "",
+      "source": "zmescience.com",
+      "domain": "zmescience.com",
+      "url": "https://www.zmescience.com/science/news-science/norway-is-introducing-gender-quotas-at-universities-for-men",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d762e186ee72fed3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A Vote of No Confidence",
+      "summary": "",
+      "source": "dailykos.com",
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/2/800135013/community/a-vot-of-no-confidence",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-236cc59a9bf3c691",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Lead azide detonation in Iowa shows no toxic plume , says independent research team",
+      "summary": "",
+      "source": "wxow.com",
+      "domain": "wxow.com",
+      "url": "https://www.wxow.com/news/top-stories/lead-azide-detonation-in-iowa-shows-no-toxic-plume-says-independent-research-team/article_97540206-a1c7-5a77-81a3-70db2c809e8b.html",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab93c0c92361e9bf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "AI companies will likely come under EU financial supervision , regulators say",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70acc53cc9488eb5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The 44 brand new flats for asylum seekers in Cotswolds town : Fury as migrants set to move into modern one - beds that could each cost taxpayers more than £1 , 000 - a - month in rent",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16335227/The-44-brand-new-flats-asylum-seekers-Cotswolds-town-Fury-migrants-set-modern-one-beds-cost-taxpayers-1-000-month-rent.html",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a7c0ed4b64aa4628",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vail Resorts Shares Why Bob Chapek is Not the Right Fit for Its Board",
+      "summary": "",
+      "source": "financialpost.com",
+      "domain": "financialpost.com",
+      "url": "https://financialpost.com/press-releases/pr-newswire/vail-resorts-shares-why-bob-chapek-is-not-the-right-fit-for-its-board",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3caf7a119b88c42e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Jews in the United States must rethink their political alliances | The Jewish Star",
+      "summary": "",
+      "source": "thejewishstar.com",
+      "domain": "thejewishstar.com",
+      "url": "http://www.thejewishstar.com/stories/jews-in-the-united-states-must-rethink-their-political-alliances,27258",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6ecbc3ebbd563ced",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Nampa 40 - Year - Old Range At Risk After Levy Fails",
+      "summary": "",
+      "source": "newsradio1310.com",
+      "domain": "newsradio1310.com",
+      "url": "https://newsradio1310.com/ixp/658/p/save-range-nampa",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5015e144068f7d41",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pakistan Melting Lifeline – Sri Lanka Guardian",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/pakistans-melting-lifeline",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-30411dc13c10e4ff",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Interview : Dayan Jayatilleka Why I Changed My Politics",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/interview-dayan-jayatilleka-why-i-changed-my-politics",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df51e84fb6e02492",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vance Says Voters Are Impatient With Trump Agenda After Blaming Iran War",
+      "summary": "",
+      "source": "radaronline.com",
+      "domain": "radaronline.com",
+      "url": "https://radaronline.com/p/jd-vance-voters-trumps-agenda-veep-backtracks-iran-war-gop-midterm-losses",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f8c8f88507750456",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "neuRealities Appoints Derrick Connell Chairman of Its Strategic Advisory Board , Adds Omar Ishrak , Dr . Richard S . Isaacs , and Dr . Ainsley MacLean",
+      "summary": "",
+      "source": "timesargus.com",
+      "domain": "timesargus.com",
+      "url": "https://www.timesargus.com/features/health/neurealities-appoints-derrick-connell-chairman-of-its-strategic-advisory-board-adds-omar-ishrak-dr-richard/article_28592e54-4281-554a-970a-a4e586cb0df9.html",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2f31bf14a81d43da",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "No Lead Contamination Found at Monitored Sites After Army Blast in Iowa , Independent Researchers Say",
+      "summary": "",
+      "source": "theepochtimes.com",
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/us/no-lead-contamination-found-at-monitored-sites-after-army-blast-in-iowa-independent-researchers-say-6132155",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e572024e6cab8c0b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "COVID - 19 variant is driving up cases in the US What to know",
+      "summary": "",
+      "source": "koco.com",
+      "domain": "koco.com",
+      "url": "https://www.koco.com/article/a-new-covid-19-variant-is-driving-up-cases-in-us-heres-what-to-know/74591316",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9cf8d604978ba829",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "IMF Completes Seventh Review of Sri Lanka Bailout Program",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/imf-completes-seventh-review-of-sri-lankas-1787597",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54c2b65279f6d0e8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bernie Sanders Declares AI A National Emergency",
+      "summary": "",
+      "source": "600wrec.iheart.com",
+      "domain": "600wrec.iheart.com",
+      "url": "https://600wrec.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ffdb0210bb53df35",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel Political Fault Lines Are Becoming Its Governing Coalition – Sri Lanka Guardian",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/israels-political-fault-lines-are-becoming-its-governing-coalition",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2bec7a523479ac43",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "LA County hate crimes",
+      "summary": "",
+      "source": "laist.com",
+      "domain": "laist.com",
+      "url": "https://laist.com/brief/news/criminal-justice/hate-crimes-in-la-county-decreased-2025-report",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f09757a94db9496",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Our Supreme Court Wisdom Failed Us , and How it Might Recover",
+      "summary": "",
+      "source": "dailykos.com",
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/2/800136856/community/how-our-supreme-courts-wisdom-failed-us-and-how-it-might-recover",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a19de1165eaa3d19",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cabinet approves review of scam laws",
+      "summary": "",
+      "source": "fijisun.com.fj",
+      "domain": "fijisun.com.fj:443",
+      "url": "https://fijisun.com.fj:443/news/nation/cabinet-approves-review-of-scam-laws",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Fiji",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4f0516fa90839de",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bernie Sanders Declares AI A National Emergency",
+      "summary": "",
+      "source": "wmmbam.iheart.com",
+      "domain": "wmmbam.iheart.com",
+      "url": "https://wmmbam.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-84186eb9a1d111f8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Monclova approves rezoning Airport Highway land",
+      "summary": "",
+      "source": "wtol.com",
+      "domain": "wtol.com",
+      "url": "https://www.wtol.com/article/money/business/monclova-airport-highway-land-rezone-approved/512-9b513fc4-591b-4415-ada3-b6f428799420",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a43b65e3ec318b2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Program Coordinator at ACADES - Malawi24 Marketplace",
+      "summary": "",
+      "source": "malawi24.com",
+      "domain": "malawi24.com",
+      "url": "https://malawi24.com/marketplace/listing/program-coordinator",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Malawi",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e9018a9ed6068840",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Orange County Airport",
+      "summary": "",
+      "source": "laist.com",
+      "domain": "laist.com",
+      "url": "https://laist.com/brief/news/politics/president-trump-vows-to-block-john-wayne-airport-name-change",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b8417aeed621d4f2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bougainville independence aspiration remains alive , says MP Tsiamalili Jnr",
+      "summary": "",
+      "source": "pina.com.fj",
+      "domain": "pina.com.fj",
+      "url": "https://pina.com.fj/2026/12/03/bougainville-independence-aspiration-remains-alive-says-mp-tsiamalili-jnr",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Fiji",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5add584f4e0daa82",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "What the Media Didnt Tell You About Warren Buffett Politics",
+      "summary": "",
+      "source": "nationalreview.com",
+      "domain": "nationalreview.com",
+      "url": "https://www.nationalreview.com/corner/what-the-media-didn-t-tell-you-about-warren-buffett-s-politics",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76ca936bbe198f15",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Council members press Hunter College over Jew - hate | The Jewish Star",
+      "summary": "",
+      "source": "thejewishstar.com",
+      "domain": "thejewishstar.com",
+      "url": "http://www.thejewishstar.com/stories/council-members-press-hunter-college-over-jew-hate,27191",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-17216c8526bab242",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Looney Anti - ICE Activists Pose As Hotel Management , Harass Guests With Fake Public Safety Advisory",
+      "summary": "",
+      "source": "redstate.com",
+      "domain": "redstate.com",
+      "url": "https://redstate.com/beckynoble/2026/12/02/looney-anti-ice-activists-pose-as-hotel-management-and-harass-guests-with-public-safety-advisory-n2210047",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d755fd259f07b5a6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "ADB approves $150m for Sindh rural WASH",
+      "summary": "",
+      "source": "tribune.com.pk",
+      "domain": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2643589/adb-approves-150m-for-sindh-rural-wash",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:10:21+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
     }
   ]
 }
