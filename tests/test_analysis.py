@@ -109,3 +109,18 @@ def test_degraded_without_key_then_replaced_when_ai_returns(data_dir, monkeypatc
     analyzer.run(PostSession([gem(ANALYSIS)]), sleep=lambda x: None, now=NOW)
     docs = storage.load("analyses.json")["analyses"]
     assert len(docs) == 6 and sum(a["status"] == "ok" for a in docs) == 1
+
+
+def test_native_400_is_remembered_and_daily_quota_skips_model(data_dir, key):
+    st = storage.load_config("settings.json")
+    s = PostSession([Resp(400, {"error": {"message": "bad"}}), gem({"a": 1}), gem({"a": 2})])
+    ai_client.generate_json("p", {"type": "object"}, st, s, sleep=lambda x: None)
+    n = len(s.calls)
+    ai_client.generate_json("p", {"type": "object"}, st, s, sleep=lambda x: None)
+    assert len(s.calls) == n + 1 and "responseMimeType" in s.calls[-1]["json"]["generationConfig"]   # direto no legado
+    s2 = PostSession([Resp(429, {"error": {"message": "Quota exceeded: GenerateRequestsPerDay"}}), gem({"a": 1})])
+    _, model = ai_client.generate_json("p", {"type": "object"}, st, s2, sleep=lambda x: None)
+    assert model == "gemini-3.1-flash-lite"
+    s3 = PostSession([gem({"a": 1})])
+    ai_client.generate_json("p", {"type": "object"}, st, s3, sleep=lambda x: None)
+    assert "gemini-3.5-flash" not in s3.calls[0]["url"]            # pulado no resto do dia
