@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:04:37+00:00",
+  "generated_at": "2026-12-03T02:06:20+00:00",
   "clusters": [
     {
       "id": "CLU-000ed652404eecc4",
@@ -5506,7 +5506,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5543,7 +5543,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5575,7 +5575,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5607,7 +5607,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5645,7 +5645,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5681,7 +5681,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5693,29 +5693,35 @@
       "secondary_categories": [],
       "matched_keywords": [],
       "event_ids": [
-        "EVT-60b976f4f2e81f71"
+        "EVT-60b976f4f2e81f71",
+        "EVT-7eb7f9fb39a1e16e",
+        "EVT-8032049ee778890a"
       ],
       "domains": [
-        "aljazeera.com"
+        "aljazeera.com",
+        "foxbaltimore.com",
+        "foxreno.com"
       ],
-      "n_articles": 1,
-      "n_domains": 1,
+      "n_articles": 3,
+      "n_domains": 3,
       "countries_mentioned": [],
       "regions": [],
-      "source_countries": [],
-      "first_published": "2026-12-03T01:45:39+00:00",
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
       "first_collected": "2026-12-03T02:03:10+00:00",
-      "last_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.31,
+      "relevance": 0.35,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
-        "coverage": 0.2
+        "coverage": 0.6
       }
     },
     {
@@ -5753,7 +5759,7 @@
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5785,7 +5791,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5817,7 +5823,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5853,7 +5859,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5885,7 +5891,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5917,6 +5923,2654 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.7,
+        "novelty": 0.999,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0199aa8c772b7be9",
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban | The Interior News",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0199aa8c772b7be9",
+        "EVT-1aeb1091bcfa0a65",
+        "EVT-b16d9a0d2c1038b2"
+      ],
+      "domains": [
+        "interior-news.com",
+        "mapleridgenews.com",
+        "peacearchnews.com"
+      ],
+      "n_articles": 3,
+      "n_domains": 3,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.6
+      }
+    },
+    {
+      "id": "CLU-0368dd5a7cb2f630",
+      "title": "Rubio warns of Russia - Ukraine war spillover with unimaginable dangers",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-0368dd5a7cb2f630"
+      ],
+      "domains": [
+        "thedickinsonpress.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "RUS",
+        "UKR"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.495,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.5,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-04a273beb3ed8185",
+      "title": "Oil flows continue despite West Asia tensions",
+      "category": "environment",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "oil"
+      ],
+      "event_ids": [
+        "EVT-04a273beb3ed8185"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-04d20e6c5a31ccda",
+      "title": "Exceptional bravery : Afghanistan hero gets top honour",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-04d20e6c5a31ccda"
+      ],
+      "domains": [
+        "blayneychronicle.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "AFG"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-05bc4055584a3fa7",
+      "title": "Why the case against the accused mastermind of the united states S . Cole attack is so complex",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-05bc4055584a3fa7",
+        "EVT-221b831eaaf1dd42"
+      ],
+      "domains": [
+        "kasu.org",
+        "ypradio.org"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-093df98b4a22c89e",
+      "title": "Best Cyber Week Laptop Deal of the Day : Slash $800 Off This Asus Gaming Rig",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-093df98b4a22c89e"
+      ],
+      "domains": [
+        "pcmag.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0b1ca6331a73d1e9",
+      "title": "Jensen Huang appears in Washington",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0b1ca6331a73d1e9",
+        "EVT-35854b55ef3186e3",
+        "EVT-9b473b3520081ac2"
+      ],
+      "domains": [
+        "brisbanetimes.com.au",
+        "smh.com.au",
+        "theage.com.au"
+      ],
+      "n_articles": 3,
+      "n_domains": 3,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.6
+      }
+    },
+    {
+      "id": "CLU-0e1e9527b0c9cd57",
+      "title": "THE PARADOX OF WIKE FCT – THISDAYLIVE",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0e1e9527b0c9cd57"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0f09636eb7bf10d7",
+      "title": "The Last Dance of Daddy Subsidy – THISDAYLIVE",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0f09636eb7bf10d7"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0f1715fe08995811",
+      "title": "Trump authorizes US military aid to Syria",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "military"
+      ],
+      "event_ids": [
+        "EVT-0f1715fe08995811"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "SYR"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "Philippines"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-115d1915b4cc7838",
+      "title": "Hospitals , schools and power plants to be banned from paying hacker ransoms",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-115d1915b4cc7838"
+      ],
+      "domains": [
+        "bbc.co.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.75,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-14e19dadacf385a4",
+      "title": "Israeli Settlers Attack Palestinian Churches In The Occupied West Bank !",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-14e19dadacf385a4"
+      ],
+      "domains": [
+        "wrp.org.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-15c08a45b294d71e",
+      "title": "Prince Harry and Meghan are denied special police protection",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-15c08a45b294d71e"
+      ],
+      "domains": [
+        "aol.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-18e46c5b9075b193",
+      "title": "Supreme Court Weighs Whether AR - 15 Bans Violate Second Amendment",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-18e46c5b9075b193",
+        "EVT-7ab30e9d26bddf27"
+      ],
+      "domains": [
+        "pressherald.com",
+        "wandtv.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-1dc77df75d49d164",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1dc77df75d49d164",
+        "EVT-23fb95bfde8dbd25",
+        "EVT-67b36591d2afe74d",
+        "EVT-764ec3a654dac423",
+        "EVT-8751d2d916310dc5",
+        "EVT-92efc884c044fbc0",
+        "EVT-9ffcace4404695cc",
+        "EVT-d2b8197d6df4720c",
+        "EVT-dd8f9d53ff2332e3"
+      ],
+      "domains": [
+        "abc7news.com",
+        "channel3000.com",
+        "cravenherald.co.uk",
+        "durangoherald.com",
+        "echo-news.co.uk",
+        "edp24.co.uk",
+        "newsandstar.co.uk",
+        "northsomersettimes.co.uk",
+        "nwemail.co.uk"
+      ],
+      "n_articles": 9,
+      "n_domains": 9,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.35,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "CLU-1f94b0b5fdcfc5e0",
+      "title": "Duke of Sussex denied taxpayer - funded police protection",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1f94b0b5fdcfc5e0"
+      ],
+      "domains": [
+        "lynnnews.co.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-22a8bd4efa402938",
+      "title": "Vail Resorts Shares Why Bob Chapek is Not the Right Fit for Its Board",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-22a8bd4efa402938",
+        "EVT-5b96a399ba64ac4a"
+      ],
+      "domains": [
+        "northernnews.ca",
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-24c3d1cb5fcd6f41",
+      "title": "The Hindu Morning Digest : December 3 , 2026",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-24c3d1cb5fcd6f41"
+      ],
+      "domains": [
+        "thehindu.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-26a73250dacb9998",
+      "title": "NATO Foreign Ministers Divided on Russian Hybrid Attacks",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-26a73250dacb9998"
+      ],
+      "domains": [
+        "foreignpolicy.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-28e8160329518368",
+      "title": "Hindi kami bayaran : EJK victim relatives say grief is real",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-28e8160329518368"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Philippines"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-36a137fd04f097c0",
+      "title": "El - Sayed And VP Vance Meet In Washington | NewsRadio 910 WLTP",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-36a137fd04f097c0",
+        "EVT-dc8aaf4625f1e0c5"
+      ],
+      "domains": [
+        "knst.iheart.com",
+        "newsradio910wltp.iheart.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-400617c9f425069a",
+      "title": "Anti - corruption groups set nationwide protest on Dec . 9",
+      "category": "society",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "protest"
+      ],
+      "event_ids": [
+        "EVT-400617c9f425069a"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Philippines"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-45b7a8b653da0443",
+      "title": "Career DOJ prosecutor backed closing Tom Homan file",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-45b7a8b653da0443"
+      ],
+      "domains": [
+        "washingtonexaminer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-4c53d42bc4dc3f9d",
+      "title": "Electoral majority doesnt mean Govt can take decisions without restraint : Justice Nagarathna",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4c53d42bc4dc3f9d"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-517aae1986914012",
+      "title": "US emergency oil stockpile plunges to lows not seen since 1982",
+      "category": "environment",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "oil"
+      ],
+      "event_ids": [
+        "EVT-517aae1986914012"
+      ],
+      "domains": [
+        "wtxl.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-545041a4ba69e540",
+      "title": "Call of Duty Endowment Uses AI to Cut Veteran Job Costs",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-545041a4ba69e540"
+      ],
+      "domains": [
+        "latimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-57fafb1416e0f051",
+      "title": "Gayle Benson starts Month of Giving with visit to Keesler Air Force Base",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-57fafb1416e0f051"
+      ],
+      "domains": [
+        "wlox.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5dfc63c32bd79fff",
+      "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5dfc63c32bd79fff"
+      ],
+      "domains": [
+        "northernnews.ca"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6086f09f5784313a",
+      "title": "Chicken Shop Date Turned Down Joe Biden and Kamala Harris",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6086f09f5784313a"
+      ],
+      "domains": [
+        "variety.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-61fee2d1ec9a6ca2",
+      "title": "Emma DArcy to star alongside Zendaya in upcoming A24 sci - fi film – 98KUPD – Arizona Rock Station",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-61fee2d1ec9a6ca2",
+        "EVT-cd7066699a8ddd80"
+      ],
+      "domains": [
+        "98kupd.com",
+        "wrmf.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-633621ece99a51a2",
+      "title": "Israeli opposition leader close to forming Govt",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-633621ece99a51a2"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-65bbae0e138b61ea",
+      "title": "Welch office halts $450K Illinois House workplace culture review",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-65bbae0e138b61ea"
+      ],
+      "domains": [
+        "dailyherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-694c7c89ef1d4ac2",
+      "title": "Torrance City Council OKs $350 , 000 digital sign for municipal airport",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-694c7c89ef1d4ac2"
+      ],
+      "domains": [
+        "dailybreeze.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6a030ced9d97ab48",
+      "title": "El Paso Comedian Anthony Austin Brown Scores Big on Kill Tony",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6a030ced9d97ab48"
+      ],
+      "domains": [
+        "1063thebuzz.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6f503acd46356de1",
+      "title": "Platypus and Hype DC owner Accent Group reports $2 . 6m loss for NZ business as takeover fight continues",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6f503acd46356de1"
+      ],
+      "domains": [
+        "nzherald.co.nz"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "New Zealand"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6fb7fb69a00a968b",
+      "title": "Push to reopen Central West rail lines ahead of NSW election | Blayney Chronicle",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "election"
+      ],
+      "event_ids": [
+        "EVT-6fb7fb69a00a968b"
+      ],
+      "domains": [
+        "blayneychronicle.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-73850d02a2d822c7",
+      "title": "Court rules Fort Hood shooter execution can continue",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-73850d02a2d822c7"
+      ],
+      "domains": [
+        "wandtv.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-75dddb02f780e645",
+      "title": "Ressa : Media exposed dehumanization of Duterte drug war victims",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-75dddb02f780e645"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Philippines"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.42,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7a0a5ba992440dbc",
+      "title": "Iran economy is on the brink as Operation Economic Outcast hits 100 - day mark , Treasury says",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7a0a5ba992440dbc"
+      ],
+      "domains": [
+        "nypost.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "IRN"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7bc9673a73cfc8ea",
+      "title": "New CRiver MAN chairman pledges local products promotion",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7bc9673a73cfc8ea"
+      ],
+      "domains": [
+        "punchng.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-8348b1d031701913",
+      "title": "B . C . NDP reveals critic portfolio , leadership team | The Interior News",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-8348b1d031701913"
+      ],
+      "domains": [
+        "interior-news.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-837328ca79870391",
+      "title": "Family trust tax changes 2028 : what retirees need to know | St George & Sutherland Shire Leader",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-837328ca79870391",
+        "EVT-e27f81de096ce218"
+      ],
+      "domains": [
+        "goulburnpost.com.au",
+        "theleader.com.au"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-83e969b73a4d2708",
+      "title": "Blast kills three schoolchildren , injures 10 in northwest Pakistan",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-83e969b73a4d2708"
+      ],
+      "domains": [
+        "dailypioneer.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "PAK"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-86a4a49537b5c180",
+      "title": "Despite Familie Opposition , Tel Aviv to Remove Grassroots October 7 and War Memorial at Dizengoff Square",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-86a4a49537b5c180"
+      ],
+      "domains": [
+        "haaretz.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Israel"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.42,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-8cb807d35f277596",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-8cb807d35f277596",
+        "EVT-e1e6d1fa8fc2870e"
+      ],
+      "domains": [
+        "720thevoice.iheart.com",
+        "newsradio910wltp.iheart.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-90469e856f8e31c4",
+      "title": "Florence County Sheriff Office to replace aging helicopter",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "aging"
+      ],
+      "event_ids": [
+        "EVT-90469e856f8e31c4"
+      ],
+      "domains": [
+        "wmbfnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-96baa5b579d71acd",
+      "title": "2027 housing forecast released : Here what to expect next year",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-96baa5b579d71acd"
+      ],
+      "domains": [
+        "foxla.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-989ed0b948e6e429",
+      "title": "Mayor Brandon Johnson campaign questions CFL endorsement",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-989ed0b948e6e429"
+      ],
+      "domains": [
+        "dailyherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-9c65436c9582039d",
+      "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-9c65436c9582039d",
+        "EVT-bc8467f771dbf6c2",
+        "EVT-bcae6e7855079183",
+        "EVT-d72c5acc9ed46ca7",
+        "EVT-e008f9b69e089dcf"
+      ],
+      "domains": [
+        "dailyherald.com",
+        "nypost.com",
+        "republicanherald.com",
+        "thedailyreview.com",
+        "therecord.com"
+      ],
+      "n_articles": 5,
+      "n_domains": 5,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada",
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.35,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "CLU-a0b9c30671c4d37f",
+      "title": "2027 GENERAL ELECTIONS AND SECURITY – THISDAYLIVE",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a0b9c30671c4d37f"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a1441f5514bcb5fc",
+      "title": "Taylor Sheridan Most Popular Yellowstone Spin - Off Officially Set for Massive Hiatus",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a1441f5514bcb5fc"
+      ],
+      "domains": [
+        "collider.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a6be50cee91f1b51",
+      "title": "Decision on new provinces must be taken in parliament , says Sanaullah",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a6be50cee91f1b51"
+      ],
+      "domains": [
+        "samaa.tv"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Pakistan"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ab69e1a1f7e5a651",
+      "title": "How Democrat red - state senators will navigate abortion politics",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ab69e1a1f7e5a651"
+      ],
+      "domains": [
+        "aol.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-abc3b9f77c199e79",
+      "title": "What to stream : Blade Runner 2099 and Sweetpea season two | St George & Sutherland Shire Leader",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-abc3b9f77c199e79"
+      ],
+      "domains": [
+        "theleader.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b74e0c68560ddd30",
+      "title": "Theyve Lost Their Minds : Rowling , Veterans Erupt Over WaPo Ode To Afghan Boys In Eyeliner",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b74e0c68560ddd30"
+      ],
+      "domains": [
+        "zerohedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-bd1a19cf86f2fa2b",
+      "title": "Fort Hood shooter execution can proceed , judges rule as government wins appeal",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-bd1a19cf86f2fa2b"
+      ],
+      "domains": [
+        "wtxl.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-beef66e21ba3945f",
+      "title": "Ohio county discovers results from over 2 , 500 ballots that went uncounted , flipping legislative seat",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-beef66e21ba3945f"
+      ],
+      "domains": [
+        "abcnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-bf3e89838aff78ea",
+      "title": "German car industry collapsing as EU economic powerhouse plunges into crisis",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-bf3e89838aff78ea"
+      ],
+      "domains": [
+        "wrp.org.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.42,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-bfba6485bcad8faa",
+      "title": "Column : Day One of the MLB owners lockout",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-bfba6485bcad8faa"
+      ],
+      "domains": [
+        "dailyherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c4e4b8d82bd92038",
+      "title": "Queensland parliament updates : IR debate to dominate last day of year",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c4e4b8d82bd92038"
+      ],
+      "domains": [
+        "brisbanetimes.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c8db15babd317415",
+      "title": "Greens outline priorities for new era as opposition",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c8db15babd317415"
+      ],
+      "domains": [
+        "goulburnpost.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-cf327efd8c82a2c4",
+      "title": "Trump Russian Diesel Deal Is Dead As Last Tanker Turns Away From NY Coastline",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-cf327efd8c82a2c4"
+      ],
+      "domains": [
+        "zerohedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d330db04eced9819",
+      "title": "Robert Downey Jr . to receive star on the Hollywood Walk of Fame",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d330db04eced9819"
+      ],
+      "domains": [
+        "abc7news.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d36bf67bd514af47",
+      "title": "Listen : Gun Lawyer Corrects Sotomayor Twice In 60 Seconds As Conservative Justices Circle AR - 15 Bans",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d36bf67bd514af47"
+      ],
+      "domains": [
+        "zerohedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d39d00a7b8c8ea8e",
+      "title": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d39d00a7b8c8ea8e"
+      ],
+      "domains": [
+        "funkytaurusmedia.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Germany"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d8bc3ac967286e2f",
+      "title": "New S5 - class subs a tech leap for India : Navy chief",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d8bc3ac967286e2f"
+      ],
+      "domains": [
+        "hindustantimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "IND"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-de3756d177f41ff7",
+      "title": "No justice for government officials ?",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-de3756d177f41ff7"
+      ],
+      "domains": [
+        "durangoherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-e398155318e233b7",
+      "title": "Kim Kardashian purchases documentry tickets so fans can attend for free",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-e398155318e233b7"
+      ],
+      "domains": [
+        "pagesix.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-e6cbe9b62a22919a",
+      "title": "What does repealing SOGI mean for B . C . schools ?",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-e6cbe9b62a22919a"
+      ],
+      "domains": [
+        "vancouversun.com:443"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-eed38b341afca5b4",
+      "title": "SOGI deletion a big win for Surrey North Conservative MLA",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-eed38b341afca5b4"
+      ],
+      "domains": [
+        "vancouversun.com:443"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ef6988d979201a3a",
+      "title": "Bernie Sanders Declares AI A National Emergency",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ef6988d979201a3a"
+      ],
+      "domains": [
+        "newsradio910wltp.iheart.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f5f4408d96f55ea7",
+      "title": "The challenges of keeping a car in Gaza as Israel bombardment of region continues",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f5f4408d96f55ea7"
+      ],
+      "domains": [
+        "wglt.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "ISR",
+        "PSE"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.345,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.5,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fab07882794ce4ec",
+      "title": "Kingdom Kare nonprofit could get $350K from Congress while facing federal tax liens",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-fab07882794ce4ec"
+      ],
+      "domains": [
+        "foxbaltimore.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fb1eab912137cb5d",
+      "title": "From Maoist shadows to 100 % voter inclusion : Lakhaidih finds its place on electoral map",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-fb1eab912137cb5d"
+      ],
+      "domains": [
+        "timesofindia.indiatimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fd95a0f8f37980eb",
+      "title": "Former Speaker , Dogara , Names Winning Horse Jagaban After Tinubu , Mobilises Support for President Re - election – THISDAYLIVE",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "election"
+      ],
+      "event_ids": [
+        "EVT-fd95a0f8f37980eb"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:06:03+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
         "novelty": 1.0,
         "trend_link": 0.0,
         "coverage": 0.2
@@ -5924,6 +8578,30 @@
     }
   ],
   "relations": [
+    {
+      "a": "CLU-d3984db2912feeda",
+      "b": "CLU-0368dd5a7cb2f630",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "RUS",
+        "UKR"
+      ],
+      "shared_keywords": [
+        "war"
+      ],
+      "weight": 3
+    },
+    {
+      "a": "CLU-5e802bbd14163494",
+      "b": "CLU-f5f4408d96f55ea7",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "ISR",
+        "PSE"
+      ],
+      "shared_keywords": [],
+      "weight": 2
+    },
     {
       "a": "CLU-6344dbaa9914614d",
       "b": "CLU-27f60c9ec8c49bb5",
@@ -5948,6 +8626,28 @@
     },
     {
       "a": "CLU-d3984db2912feeda",
+      "b": "CLU-c1a4011c5ee1a750",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "RUS",
+        "UKR"
+      ],
+      "shared_keywords": [],
+      "weight": 2
+    },
+    {
+      "a": "CLU-0368dd5a7cb2f630",
+      "b": "CLU-cf226e5c85589f32",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "RUS",
+        "UKR"
+      ],
+      "shared_keywords": [],
+      "weight": 2
+    },
+    {
+      "a": "CLU-0368dd5a7cb2f630",
       "b": "CLU-c1a4011c5ee1a750",
       "kind": "co-occurrence",
       "shared_countries": [

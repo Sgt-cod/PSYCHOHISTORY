@@ -2674,6 +2674,1606 @@
       "published_at": "2026-12-02T21:54:19+00:00",
       "collected_at": "2026-12-03T02:03:10+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-d39d00a7b8c8ea8e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "summary": "",
+      "source": "funkytaurusmedia.com",
+      "domain": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=gagf5seiuh134igg0jrp1udge6",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Germany",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-545041a4ba69e540",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Call of Duty Endowment Uses AI to Cut Veteran Job Costs",
+      "summary": "",
+      "source": "latimes.com",
+      "domain": "latimes.com",
+      "url": "https://www.latimes.com/b2b/innovators-unplugged/story/call-of-duty-endowment-ai-veteran-job-placement",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5b96a399ba64ac4a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Vail Resorts Shares Why Bob Chapek is Not the Right Fit for Its Board",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/pr-newswire/vail-resorts-shares-why-bob-chapek-is-not-the-right-fit-for-its-board",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-96baa5b579d71acd",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2027 housing forecast released : Here what to expect next year",
+      "summary": "",
+      "source": "foxla.com",
+      "domain": "foxla.com",
+      "url": "https://www.foxla.com/news/2027-housing-forecast-what-expect-next-year",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0b9c30671c4d37f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2027 GENERAL ELECTIONS AND SECURITY – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/2027-general-elections-and-security",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eed38b341afca5b4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "SOGI deletion a big win for Surrey North Conservative MLA",
+      "summary": "",
+      "source": "vancouversun.com",
+      "domain": "vancouversun.com:443",
+      "url": "https://vancouversun.com:443/opinion/columnists-vaughn-palmer-sogi-deletion-a-big-win-for-surrey-north-conservative-mla",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1441f5514bcb5fc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Taylor Sheridan Most Popular Yellowstone Spin - Off Officially Set for Massive Hiatus",
+      "summary": "",
+      "source": "collider.com",
+      "domain": "collider.com",
+      "url": "https://collider.com/taylor-sheridan-marshals-season-2-hiatus",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-14e19dadacf385a4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israeli Settlers Attack Palestinian Churches In The Occupied West Bank !",
+      "summary": "",
+      "source": "wrp.org.uk",
+      "domain": "wrp.org.uk",
+      "url": "https://wrp.org.uk/news/israeli-settlers-attack-palestinian-churches-in-the-occupied-west-bank",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6f503acd46356de1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Platypus and Hype DC owner Accent Group reports $2 . 6m loss for NZ business as takeover fight continues",
+      "summary": "",
+      "source": "nzherald.co.nz",
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/business/platypus-and-hype-dc-owner-accent-group-reports-26m-loss-for-nz-business-as-takeover-fight-continues/premium/PSC44TSXDZBJXLSVHWYPCVWCEU",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-abc3b9f77c199e79",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What to stream : Blade Runner 2099 and Sweetpea season two | St George & Sutherland Shire Leader",
+      "summary": "",
+      "source": "theleader.com.au",
+      "domain": "theleader.com.au",
+      "url": "https://www.theleader.com.au/story/9401936/what-to-stream-blade-runner-2099-and-sweetpea-season-two",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8348b1d031701913",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "B . C . NDP reveals critic portfolio , leadership team | The Interior News",
+      "summary": "",
+      "source": "interior-news.com",
+      "domain": "interior-news.com",
+      "url": "https://interior-news.com/2026/12/02/b-c-ndp-reveals-critic-portfolio-leadership-team",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-75dddb02f780e645",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ressa : Media exposed dehumanization of Duterte drug war victims",
+      "summary": "",
+      "source": "rappler.com",
+      "domain": "rappler.com",
+      "url": "https://www.rappler.com/philippines/maria-ressa-media-exposed-dehumanization-duterte-drug-war-victims-icc",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61fee2d1ec9a6ca2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Emma DArcy to star alongside Zendaya in upcoming A24 sci - fi film – 98KUPD – Arizona Rock Station",
+      "summary": "",
+      "source": "98kupd.com",
+      "domain": "98kupd.com",
+      "url": "https://98kupd.com/emma-darcy-to-star-alongside-zendaya-in-upcoming-a24-sci-fi-film",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-517aae1986914012",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US emergency oil stockpile plunges to lows not seen since 1982",
+      "summary": "",
+      "source": "wtxl.com",
+      "domain": "wtxl.com",
+      "url": "https://www.wtxl.com/us-news/us-emergency-oil-stockpile-plunges-to-lows-not-seen-since-1982",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6be50cee91f1b51",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Decision on new provinces must be taken in parliament , says Sanaullah",
+      "summary": "",
+      "source": "samaa.tv",
+      "domain": "samaa.tv",
+      "url": "https://www.samaa.tv/2087361449-decision-on-new-provinces-must-be-taken-in-parliament-says-sanaullah-pakistan-news",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bcae6e7855079183",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump calls Schumer to congratulate him on being re - elected Senate Democratic leader",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/02/us-news/trump-calls-schumer-to-congratulate-him-on-being-re-elected-senate-democratic-leader",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc8467f771dbf6c2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+      "summary": "",
+      "source": "republicanherald.com",
+      "domain": "republicanherald.com",
+      "url": "https://www.republicanherald.com/2026/12/02/trump-schumer",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d36bf67bd514af47",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Listen : Gun Lawyer Corrects Sotomayor Twice In 60 Seconds As Conservative Justices Circle AR - 15 Bans",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/political/listen-gun-lawyer-corrects-sotomayor-twice-60-seconds-conservative-justices-circle-ar-15",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-83e969b73a4d2708",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Blast kills three schoolchildren , injures 10 in northwest Pakistan",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/world/blast-kills-three-schoolchildren-injures-10-in-northwest-pakistan",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0e1e9527b0c9cd57",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "THE PARADOX OF WIKE FCT – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/the-paradox-of-wikes-fct",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-764ec3a654dac423",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "abc7news.com",
+      "domain": "abc7news.com",
+      "url": "https://abc7news.com/story/fort-hood-gunman-nidal-hasans-execution-firing-squad-can-proceed-us-appeals-court-rules/20111609",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d72c5acc9ed46ca7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+      "summary": "",
+      "source": "dailyherald.com",
+      "domain": "dailyherald.com",
+      "url": "https://www.dailyherald.com/2026/12/02/trump-schumer",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-093df98b4a22c89e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Best Cyber Week Laptop Deal of the Day : Slash $800 Off This Asus Gaming Rig",
+      "summary": "",
+      "source": "pcmag.com",
+      "domain": "pcmag.com",
+      "url": "https://www.pcmag.com/news/cyber-week-laptop-deal-of-the-day-slash-800-off-asus-gaming-rig-dec-2",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-221b831eaaf1dd42",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Why the case against the accused mastermind of the united states S . Cole attack is so complex",
+      "summary": "",
+      "source": "ypradio.org",
+      "domain": "ypradio.org",
+      "url": "https://www.ypradio.org/2026-12-02/why-the-case-against-the-accused-mastermind-of-the-u-s-s-cole-attack-is-so-complex",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8db15babd317415",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Greens outline priorities for new era as opposition",
+      "summary": "",
+      "source": "goulburnpost.com.au",
+      "domain": "goulburnpost.com.au",
+      "url": "https://www.goulburnpost.com.au/story/9402368/greens-outline-priorities-for-new-era-as-opposition",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0f09636eb7bf10d7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The Last Dance of Daddy Subsidy – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/the-last-dance-of-daddy-subsidy",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c4e4b8d82bd92038",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Queensland parliament updates : IR debate to dominate last day of year",
+      "summary": "",
+      "source": "brisbanetimes.com.au",
+      "domain": "brisbanetimes.com.au",
+      "url": "https://www.brisbanetimes.com.au/politics/queensland/queensland-parliament-updates-ir-debate-to-dominate-last-day-of-year-20261203-p61ik1.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-15c08a45b294d71e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Prince Harry and Meghan are denied special police protection",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/prince-harry-meghan-denied-special-003248000.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-05bc4055584a3fa7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Why the case against the accused mastermind of the united states S . Cole attack is so complex",
+      "summary": "",
+      "source": "kasu.org",
+      "domain": "kasu.org",
+      "url": "https://www.kasu.org/2026-12-02/why-the-case-against-the-accused-mastermind-of-the-u-s-s-cole-attack-is-so-complex",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bd1a19cf86f2fa2b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood shooter execution can proceed , judges rule as government wins appeal",
+      "summary": "",
+      "source": "wtxl.com",
+      "domain": "wtxl.com",
+      "url": "https://www.wtxl.com/us-news/fort-hood-shooter-nidal-hasans-execution-can-proceed-judges-rule-as-government-wins-appeal",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f5f4408d96f55ea7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The challenges of keeping a car in Gaza as Israel bombardment of region continues",
+      "summary": "",
+      "source": "wglt.org",
+      "domain": "wglt.org",
+      "url": "https://www.wglt.org/2026-12-02/the-challenges-of-keeping-a-car-in-gaza-as-israels-bombardment-of-region-continues",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-837328ca79870391",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Family trust tax changes 2028 : what retirees need to know | St George & Sutherland Shire Leader",
+      "summary": "",
+      "source": "theleader.com.au",
+      "domain": "theleader.com.au",
+      "url": "https://www.theleader.com.au/story/9402463/family-trust-tax-changes-2028-what-retirees-need-to-know",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0f1715fe08995811",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump authorizes US military aid to Syria",
+      "summary": "",
+      "source": "manilatimes.net",
+      "domain": "manilatimes.net",
+      "url": "https://www.manilatimes.net/2026/12/03/world/trump-authorizes-us-military-aid-to-syria/2482474",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd7066699a8ddd80",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Emma DArcy to star alongside Zendaya in upcoming A24 sci - fi film – 97 . 9 WRMF",
+      "summary": "",
+      "source": "wrmf.com",
+      "domain": "wrmf.com",
+      "url": "https://www.wrmf.com/emma-darcy-to-star-alongside-zendaya-in-upcoming-a24-sci-fi-film",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bfba6485bcad8faa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Column : Day One of the MLB owners lockout",
+      "summary": "",
+      "source": "dailyherald.com",
+      "domain": "dailyherald.com",
+      "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0199aa8c772b7be9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban | The Interior News",
+      "summary": "",
+      "source": "interior-news.com",
+      "domain": "interior-news.com",
+      "url": "https://interior-news.com/2026/12/02/first-nations-warn-carney-government-to-stay-the-course-on-open-net-fish-farm-ban",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e1e6d1fa8fc2870e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+      "summary": "",
+      "source": "720thevoice.iheart.com",
+      "domain": "720thevoice.iheart.com",
+      "url": "https://720thevoice.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28e8160329518368",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Hindi kami bayaran : EJK victim relatives say grief is real",
+      "summary": "",
+      "source": "rappler.com",
+      "domain": "rappler.com",
+      "url": "https://www.rappler.com/philippines/ejk-victims-relatives-say-not-paid-grief-real",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d2b8197d6df4720c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "cravenherald.co.uk",
+      "domain": "cravenherald.co.uk",
+      "url": "https://www.cravenherald.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e398155318e233b7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Kim Kardashian purchases documentry tickets so fans can attend for free",
+      "summary": "",
+      "source": "pagesix.com",
+      "domain": "pagesix.com",
+      "url": "https://pagesix.com/2026/12/02/celebrity-news/kim-kardashian-purchases-documentry-tickets-so-fans-can-attend-for-free",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-115d1915b4cc7838",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Hospitals , schools and power plants to be banned from paying hacker ransoms",
+      "summary": "",
+      "source": "bbc.co.uk",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-633621ece99a51a2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israeli opposition leader close to forming Govt",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/world/israeli-opposition-leader-close-to-forming-govt",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ffcace4404695cc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules | News",
+      "summary": "",
+      "source": "channel3000.com",
+      "domain": "channel3000.com",
+      "url": "https://www.channel3000.com/news/fort-hood-gunman-nidal-hasan-s-execution-by-firing-squad-can-proceed-us-appeals-court/article_5c4c656a-0867-50be-ac09-a7fdad4237c1.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-989ed0b948e6e429",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Mayor Brandon Johnson campaign questions CFL endorsement",
+      "summary": "",
+      "source": "dailyherald.com",
+      "domain": "dailyherald.com",
+      "url": "https://www.dailyherald.com/2026/12/02/cfl-endorsement",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd95a0f8f37980eb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Former Speaker , Dogara , Names Winning Horse Jagaban After Tinubu , Mobilises Support for President Re - election – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/former-speaker-dogara-names-winning-horse-jagaban-after-tinubu-mobilises-support-for-presidents-re-election",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6fb7fb69a00a968b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Push to reopen Central West rail lines ahead of NSW election | Blayney Chronicle",
+      "summary": "",
+      "source": "blayneychronicle.com.au",
+      "domain": "blayneychronicle.com.au",
+      "url": "https://www.blayneychronicle.com.au/story/9401019/push-to-reopen-central-west-rail-lines-ahead-of-nsw-election",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6086f09f5784313a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Chicken Shop Date Turned Down Joe Biden and Kamala Harris",
+      "summary": "",
+      "source": "variety.com",
+      "domain": "variety.com",
+      "url": "https://variety.com/2026/tv/news/chicken-shop-date-turned-down-joe-biden-kamala-harris-1236963298",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de3756d177f41ff7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "No justice for government officials ?",
+      "summary": "",
+      "source": "durangoherald.com",
+      "domain": "durangoherald.com",
+      "url": "https://www.durangoherald.com/articles/opinion/no-justice-for-government-officials",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fab07882794ce4ec",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Kingdom Kare nonprofit could get $350K from Congress while facing federal tax liens",
+      "summary": "",
+      "source": "foxbaltimore.com",
+      "domain": "foxbaltimore.com",
+      "url": "https://foxbaltimore.com/spotlight-on-maryland/kingdom-kare-nonprofit-could-get-350k-from-congress-while-facing-federal-tax-liens",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-45b7a8b653da0443",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Career DOJ prosecutor backed closing Tom Homan file",
+      "summary": "",
+      "source": "washingtonexaminer.com",
+      "domain": "washingtonexaminer.com",
+      "url": "https://www.washingtonexaminer.com/news/justice/4820447/career-prosecutor-backed-closing-homan-file-after-biden-era-referral",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e27f81de096ce218",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Family trust tax changes 2028 : what retirees need to know | Goulburn Post",
+      "summary": "",
+      "source": "goulburnpost.com.au",
+      "domain": "goulburnpost.com.au",
+      "url": "https://www.goulburnpost.com.au/story/9402463/family-trust-tax-changes-2028-what-retirees-need-to-know",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-57fafb1416e0f051",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Gayle Benson starts Month of Giving with visit to Keesler Air Force Base",
+      "summary": "",
+      "source": "wlox.com",
+      "domain": "wlox.com",
+      "url": "https://www.wlox.com/2026/12/02/gayle-benson-starts-month-giving-with-visit-keesler-air-force-base",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8751d2d916310dc5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman Nidal Hasan execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "durangoherald.com",
+      "domain": "durangoherald.com",
+      "url": "https://www.durangoherald.com/articles/associated-press/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-by-firing-squad-to-proceed-revers",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e008f9b69e089dcf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+      "summary": "",
+      "source": "therecord.com",
+      "domain": "therecord.com",
+      "url": "https://www.therecord.com/news/world/united-states/trump-calls-sen-chuck-schumer-to-congratulate-him-on-his-reelection-as-democratic-leader/article_c3c5cb45-0178-5b2c-bd9d-b6aa56700524.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90469e856f8e31c4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Florence County Sheriff Office to replace aging helicopter",
+      "summary": "",
+      "source": "wmbfnews.com",
+      "domain": "wmbfnews.com",
+      "url": "https://www.wmbfnews.com/2026/12/03/florence-county-sheriffs-office-replace-aging-helicopter",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a0a5ba992440dbc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Iran economy is on the brink as Operation Economic Outcast hits 100 - day mark , Treasury says",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/02/world-news/irans-economy-is-on-the-brink-as-operation-economic-outcast-hits-100-day-mark-treasury-says",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dd8f9d53ff2332e3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "newsandstar.co.uk",
+      "domain": "newsandstar.co.uk",
+      "url": "https://www.newsandstar.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22a8bd4efa402938",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Vail Resorts Shares Why Bob Chapek is Not the Right Fit for Its Board",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/pr-newswire/vail-resorts-shares-why-bob-chapek-is-not-the-right-fit-for-its-board",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef6988d979201a3a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bernie Sanders Declares AI A National Emergency",
+      "summary": "",
+      "source": "newsradio910wltp.iheart.com",
+      "domain": "newsradio910wltp.iheart.com",
+      "url": "https://newsradio910wltp.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-67b36591d2afe74d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "edp24.co.uk",
+      "domain": "edp24.co.uk",
+      "url": "https://www.edp24.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-86a4a49537b5c180",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Despite Familie Opposition , Tel Aviv to Remove Grassroots October 7 and War Memorial at Dizengoff Square",
+      "summary": "",
+      "source": "haaretz.com",
+      "domain": "haaretz.com",
+      "url": "https://www.haaretz.com/israel-news/2026-12-03/ty-article/.premium/tel-aviv-to-clear-oct-7-memorial-despite-bereaved-families-objections/000001a2-371e-d82c-a7ab-fffed9270000",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d8bc3ac967286e2f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "New S5 - class subs a tech leap for India : Navy chief",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/new-s5-class-subs-a-tech-leap-for-india-navy-chief-101796259630192.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-35854b55ef3186e3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jensen Huang appears in Washington",
+      "summary": "",
+      "source": "theage.com.au",
+      "domain": "theage.com.au",
+      "url": "https://www.theage.com.au/technology/i-don-t-recall-the-blowtorch-is-on-trump-s-forgetful-billionaire-mate-20261203-p61jf0.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0b1ca6331a73d1e9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jensen Huang appears in Washington",
+      "summary": "",
+      "source": "brisbanetimes.com.au",
+      "domain": "brisbanetimes.com.au",
+      "url": "https://www.brisbanetimes.com.au/technology/i-don-t-recall-the-blowtorch-is-on-trump-s-forgetful-billionaire-mate-20261203-p61jf0.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4c53d42bc4dc3f9d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Electoral majority doesnt mean Govt can take decisions without restraint : Justice Nagarathna",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/law-justice/electoral-majority-doesnt-mean-govt-can-take-decisions-without-restraint-justice-nagarathna",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-18e46c5b9075b193",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Supreme Court Weighs Whether AR - 15 Bans Violate Second Amendment",
+      "summary": "",
+      "source": "wandtv.com",
+      "domain": "wandtv.com",
+      "url": "https://www.wandtv.com/2026/12/02/dozen-states-could-be-affected-by-this-supreme-court-gun-case",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-694c7c89ef1d4ac2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Torrance City Council OKs $350 , 000 digital sign for municipal airport",
+      "summary": "",
+      "source": "dailybreeze.com",
+      "domain": "dailybreeze.com",
+      "url": "https://www.dailybreeze.com/2026/12/02/torrance-city-council-oks-350000-digital-sign-for-municipal-airport",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-24c3d1cb5fcd6f41",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The Hindu Morning Digest : December 3 , 2026",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-3-2026/article71770620.ece",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73850d02a2d822c7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Court rules Fort Hood shooter execution can continue",
+      "summary": "",
+      "source": "wandtv.com",
+      "domain": "wandtv.com",
+      "url": "https://www.wandtv.com/2026/12/02/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-26a73250dacb9998",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "NATO Foreign Ministers Divided on Russian Hybrid Attacks",
+      "summary": "",
+      "source": "foreignpolicy.com",
+      "domain": "foreignpolicy.com",
+      "url": "https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc8aaf4625f1e0c5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "El - Sayed And VP Vance Meet In Washington",
+      "summary": "",
+      "source": "knst.iheart.com",
+      "domain": "knst.iheart.com",
+      "url": "https://knst.iheart.com/content/2026-12-02-el-sayed-and-vp-vance-meet-in-washington",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b16d9a0d2c1038b2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban",
+      "summary": "",
+      "source": "mapleridgenews.com",
+      "domain": "mapleridgenews.com",
+      "url": "https://mapleridgenews.com/2026/12/02/first-nations-warn-carney-government-to-stay-the-course-on-open-net-fish-farm-ban",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-04a273beb3ed8185",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Oil flows continue despite West Asia tensions",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/world/oil-flows-continue-despite-west-asia-tensions",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-beef66e21ba3945f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ohio county discovers results from over 2 , 500 ballots that went uncounted , flipping legislative seat",
+      "summary": "",
+      "source": "abcnews.com",
+      "domain": "abcnews.com",
+      "url": "https://abcnews.com/US/wireStory/ohio-county-discovers-results-2500-ballots-uncounted-flipping-138615661",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a030ced9d97ab48",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "El Paso Comedian Anthony Austin Brown Scores Big on Kill Tony",
+      "summary": "",
+      "source": "1063thebuzz.com",
+      "domain": "1063thebuzz.com",
+      "url": "https://1063thebuzz.com/ixp/63/p/el-paso-comedian-on-kill-tony",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e6cbe9b62a22919a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What does repealing SOGI mean for B . C . schools ?",
+      "summary": "",
+      "source": "vancouversun.com",
+      "domain": "vancouversun.com:443",
+      "url": "https://vancouversun.com:443/news/local-news/what-does-repealing-sogi-123-mean-for-b-c-schools",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-400617c9f425069a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Anti - corruption groups set nationwide protest on Dec . 9",
+      "summary": "",
+      "source": "manilatimes.net",
+      "domain": "manilatimes.net",
+      "url": "https://www.manilatimes.net/2026/12/03/news/anti-corruption-groups-set-nationwide-protest-on-dec-9/2482594",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8032049ee778890a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
+      "summary": "",
+      "source": "foxreno.com",
+      "domain": "foxreno.com",
+      "url": "https://foxreno.com/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-92efc884c044fbc0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "nwemail.co.uk",
+      "domain": "nwemail.co.uk",
+      "url": "https://www.nwemail.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf3e89838aff78ea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "German car industry collapsing as EU economic powerhouse plunges into crisis",
+      "summary": "",
+      "source": "wrp.org.uk",
+      "domain": "wrp.org.uk",
+      "url": "https://wrp.org.uk/editorials/german-car-industry-collapsing-as-eu-economic-powerhouse-plunges-into-crisis",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d330db04eced9819",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Robert Downey Jr . to receive star on the Hollywood Walk of Fame",
+      "summary": "",
+      "source": "abc7news.com",
+      "domain": "abc7news.com",
+      "url": "https://abc7news.com/post/robert-downey-jr-receive-star-hollywood-walk-fame-ahead-avengers-doomsday-release/20111685",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65bbae0e138b61ea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Welch office halts $450K Illinois House workplace culture review",
+      "summary": "",
+      "source": "dailyherald.com",
+      "domain": "dailyherald.com",
+      "url": "https://www.dailyherald.com/2026/12/02/illinois-speaker-prinz-firm-suspended",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb1eab912137cb5d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "From Maoist shadows to 100 % voter inclusion : Lakhaidih finds its place on electoral map",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/from-maoist-shadows-to-100-voter-inclusion-lakhaidih-finds-its-place-on-electoral-map/articleshow/136387697.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-36a137fd04f097c0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "El - Sayed And VP Vance Meet In Washington | NewsRadio 910 WLTP",
+      "summary": "",
+      "source": "newsradio910wltp.iheart.com",
+      "domain": "newsradio910wltp.iheart.com",
+      "url": "https://newsradio910wltp.iheart.com/content/2026-12-02-el-sayed-and-vp-vance-meet-in-washington",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-04d20e6c5a31ccda",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Exceptional bravery : Afghanistan hero gets top honour",
+      "summary": "",
+      "source": "blayneychronicle.com.au",
+      "domain": "blayneychronicle.com.au",
+      "url": "https://www.blayneychronicle.com.au/story/9402452/exceptional-bravery-afghanistan-hero-gets-top-honour",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-23fb95bfde8dbd25",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "echo-news.co.uk",
+      "domain": "echo-news.co.uk",
+      "url": "https://www.echo-news.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8cb807d35f277596",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution",
+      "summary": "",
+      "source": "newsradio910wltp.iheart.com",
+      "domain": "newsradio910wltp.iheart.com",
+      "url": "https://newsradio910wltp.iheart.com/content/2026-12-02-appeals-court-rules-on-fort-hood-terrorist-nidal-hasans-stay-of-execution",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1aeb1091bcfa0a65",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "First Nations warn Carney government to stay the course on open - net fish farm ban",
+      "summary": "",
+      "source": "peacearchnews.com",
+      "domain": "peacearchnews.com",
+      "url": "https://peacearchnews.com/2026/12/02/first-nations-warn-carney-government-to-stay-the-course-on-open-net-fish-farm-ban",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab69e1a1f7e5a651",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "How Democrat red - state senators will navigate abortion politics",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/democrats-red-state-senators-navigate-230243000.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1dc77df75d49d164",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fort Hood gunman execution by firing squad can proceed , US appeals court rules",
+      "summary": "",
+      "source": "northsomersettimes.co.uk",
+      "domain": "northsomersettimes.co.uk",
+      "url": "https://www.northsomersettimes.co.uk/news/national/26784330.fort-hood-gunmans-execution-firing-squad-can-proceed-us-appeals-court-rules",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b74e0c68560ddd30",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Theyve Lost Their Minds : Rowling , Veterans Erupt Over WaPo Ode To Afghan Boys In Eyeliner",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/theyve-lost-their-minds-rowling-veterans-erupt-over-wapos-ode-afghan-boys-eyeliner",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7bc9673a73cfc8ea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "New CRiver MAN chairman pledges local products promotion",
+      "summary": "",
+      "source": "punchng.com",
+      "domain": "punchng.com",
+      "url": "https://punchng.com/new-criver-man-chairman-pledges-promotion-of-locally-made-products",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0368dd5a7cb2f630",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Rubio warns of Russia - Ukraine war spillover with unimaginable dangers",
+      "summary": "",
+      "source": "thedickinsonpress.com",
+      "domain": "thedickinsonpress.com",
+      "url": "https://www.thedickinsonpress.com/news/national/rubio-warns-of-russia-ukraine-war-spillover-with-unimaginable-dangers",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7eb7f9fb39a1e16e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "FORT HOOD SHOOTER : Appeals court clears way for Nidal Hasan execution by firing squad",
+      "summary": "",
+      "source": "foxbaltimore.com",
+      "domain": "foxbaltimore.com",
+      "url": "https://foxbaltimore.com/news/nation-world/fort-hood-shooter-appeals-court-clears-way-for-nidal-hasans-execution-by-firing-squad-death-penalty-united-states-army-military-pete-hegseth-president-donald-trump",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ab30e9d26bddf27",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+      "summary": "",
+      "source": "pressherald.com",
+      "domain": "pressherald.com",
+      "url": "https://www.pressherald.com/2026/12/02/supreme-court-seems-split-on-whether-assault-weapons-bans-violate-the-second-amendment",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9b473b3520081ac2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jensen Huang appears in Washington",
+      "summary": "",
+      "source": "smh.com.au",
+      "domain": "smh.com.au",
+      "url": "https://www.smh.com.au/technology/i-don-t-recall-the-blowtorch-is-on-trump-s-forgetful-billionaire-mate-20261203-p61jf0.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5dfc63c32bd79fff",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/globe-newswire/descartes-announces-fiscal-2027-third-quarter-financial-results",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9c65436c9582039d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
+      "summary": "",
+      "source": "thedailyreview.com",
+      "domain": "thedailyreview.com",
+      "url": "https://www.thedailyreview.com/ap/washington/trump-calls-sen-chuck-schumer-to-congratulate-him-on-his-reelection-as-democratic-leader/article_5d61922f-4caf-5e76-a422-1bc61b0cb2c2.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f94b0b5fdcfc5e0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Duke of Sussex denied taxpayer - funded police protection",
+      "summary": "",
+      "source": "lynnnews.co.uk",
+      "domain": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/duke-of-sussex-denied-taxpayer-funded-police-protection-175071",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf327efd8c82a2c4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump Russian Diesel Deal Is Dead As Last Tanker Turns Away From NY Coastline",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/energy/trumps-russian-diesel-deal-dead-last-tanker-turns-away-ny-coastline",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:06:03+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
     }
   ]
 }
