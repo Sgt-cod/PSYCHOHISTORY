@@ -240,6 +240,114 @@
         "p_base": 0.8182
       },
       "baseline_probability": 0.8182
+    },
+    {
+      "id": "FC-20261203-b13cce",
+      "type": "ai_analysis",
+      "created_at": "2026-12-03T09:49:09+00:00",
+      "description": "O PIB global manterá uma taxa de crescimento anual próxima a 2,9% (+/- 0,2%) até o final de 2027.",
+      "category": "economy",
+      "probability": 0.62,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-03",
+      "resolution_criteria": "Relatório anual do FMI ou Banco Mundial confirmando o crescimento do PIB global entre 2,7% e 3,1% para o ano de 2027.",
+      "indicators": [
+        "Taxa de crescimento do PIB global",
+        "Inflação global",
+        "Taxas de juros dos bancos centrais"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-b3393ebcc0c24bf8",
+          "title": "Maritime trade stagnates amid geopolitical uncertainty",
+          "relevance": 0.339
+        }
+      ],
+      "sources": [
+        {
+          "title": "Maritime trade stagnates amid geopolitical uncertainty",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "Estabilização das tensões geopolíticas atuais.",
+        "Ausência de novos choques sistêmicos no comércio marítimo."
+      ],
+      "invalidating_factors": [
+        "Escalada de conflitos regionais para escala global.",
+        "Recessão severa em uma das três maiores economias mundiais."
+      ],
+      "alternative_scenarios": [
+        "Crescimento abaixo de 2,5% devido a crises de dívida.",
+        "Crescimento acima de 3,2% por recuperação tecnológica acelerada."
+      ],
+      "method": "ai_analysis v1 (gemini-3.1-flash-lite); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "resolution_source": "FMI (World Economic Outlook)"
+    },
+    {
+      "id": "FC-20261203-559a3d",
+      "type": "ai_analysis",
+      "created_at": "2026-12-03T09:49:09+00:00",
+      "description": "Pelo menos um novo tratado ou protocolo internacional de controle de armas será formalmente suspenso ou denunciado por uma das potências nucleares.",
+      "category": "geopolitics",
+      "probability": 0.42,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-01",
+      "resolution_criteria": "Comunicado oficial de governo ou órgão internacional (ONU/AIEA) confirmando a saída ou suspensão de um tratado de não proliferação ou controle de armas.",
+      "indicators": [
+        "Retórica diplomática sobre tratados nucleares",
+        "Testes de armamentos",
+        "Declarações de ministérios de defesa"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-5df74efe346be382",
+          "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+          "relevance": 0.689
+        },
+        {
+          "cluster_id": "CLU-459dd6572f840c52",
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "relevance": 0.509
+        }
+      ],
+      "sources": [
+        {
+          "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Aumento da militarização do espaço e tensões regionais continuam.",
+        "Fragilização contínua dos mecanismos de controle de armas."
+      ],
+      "invalidating_factors": [
+        "Início de negociações diplomáticas de alto nível para novos tratados.",
+        "Redução da retórica belicista entre potências."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status quo sem novas denúncias de tratados.",
+        "Assinatura de um novo acordo de cooperação de segurança."
+      ],
+      "method": "ai_analysis v1 (gemini-3.1-flash-lite); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.4,
+      "resolution_source": "ONU / Agência Internacional de Energia Atômica"
     }
   ]
 }

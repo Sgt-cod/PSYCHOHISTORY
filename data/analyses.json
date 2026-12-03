@@ -375,59 +375,94 @@
     {
       "id": "AN-2026-12-03-society",
       "date": "2026-12-03",
-      "created_at": "2026-12-03T03:16:34+00:00",
+      "created_at": "2026-12-03T09:48:20+00:00",
       "dimension": "society",
-      "status": "degraded",
-      "model": null,
-      "degraded_reason": "limite diário de chamadas atingido",
-      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise da dimensão social e institucional revela um cenário global marcado por crises humanitárias severas, conflitos armados e erosão da proteção civil. Instituições internacionais, como a ONU, reportam riscos crescentes de atrocidades, insegurança alimentar e violações de direitos humanos em diversas regiões. A estabilidade social é ameaçada por crises de infraestrutura básica (água), violência contra populações vulneráveis e a perda de status de eliminação de doenças evitáveis em nações desenvolvidas e em desenvolvimento.",
       "relevant_events": [
         {
           "cluster_id": "CLU-6344dbaa9914614d",
-          "why_relevant": "maior relevância calculada (sem IA)"
-        },
-        {
-          "cluster_id": "CLU-2916a266f0dc1a6a",
-          "why_relevant": "maior relevância calculada (sem IA)"
+          "why_relevant": "Destaca a crise humanitária e o risco de fome no Chifre da África, exigindo intervenção institucional."
         },
         {
           "cluster_id": "CLU-60044e7b0961ff13",
-          "why_relevant": "maior relevância calculada (sem IA)"
+          "why_relevant": "Aponta para a desestabilização da propriedade e segurança jurídica em regiões ocupadas na Ucrânia."
         },
         {
-          "cluster_id": "CLU-647dcfd475591887",
-          "why_relevant": "maior relevância calculada (sem IA)"
+          "cluster_id": "CLU-b33ea9f735a097cb",
+          "why_relevant": "Indica retrocesso em indicadores de saúde pública com a perda do status de eliminação do sarampo em múltiplos países."
         },
         {
-          "cluster_id": "CLU-eadbefcc7e08d951",
-          "why_relevant": "maior relevância calculada (sem IA)"
+          "cluster_id": "CLU-e4574735bfb7b096",
+          "why_relevant": "Enfatiza a pressão por responsabilização institucional em casos de crimes contra a humanidade no Líbano."
+        },
+        {
+          "cluster_id": "CLU-4af3665b117e1d14",
+          "why_relevant": "Sublinha a importância da busca por desaparecidos para a estabilidade social e paz na Síria."
+        },
+        {
+          "cluster_id": "CLU-89032c5467f97619",
+          "why_relevant": "Alerta para o risco crescente de crimes de atrocidade contra populações civis."
+        },
+        {
+          "cluster_id": "CLU-ac0c09cda11ee010",
+          "why_relevant": "Evidencia a vulnerabilidade extrema de crianças em contextos de violência crescente em Myanmar."
+        },
+        {
+          "cluster_id": "CLU-ef6988d979201a3a",
+          "why_relevant": "Reflete a preocupação institucional emergente sobre o impacto social e a governança da inteligência artificial."
         }
       ],
-      "emerging_trends": [],
-      "stability_factors": [],
-      "instability_factors": [],
-      "possible_consequences": [],
-      "cross_dimension_links": [],
-      "uncertainties": [
-        "Análise interpretativa indisponível nesta execução."
+      "emerging_trends": [
+        "Aumento da vulnerabilidade de populações civis em zonas de conflito prolongado.",
+        "Retrocesso em indicadores globais de saúde pública anteriormente consolidados.",
+        "Pressão crescente sobre instituições internacionais para garantir a responsabilização por crimes de guerra.",
+        "Emergência de novas preocupações regulatórias e sociais em torno da inteligência artificial."
       ],
-      "insufficient_evidence": true,
+      "stability_factors": [
+        "Atuação de centros de apoio a vítimas de violência (ex: Samarkand).",
+        "Iniciativas locais de agricultura sustentável como forma de resiliência comunitária.",
+        "Presença de forças de paz para proteção de civis em áreas de conflito (ex: RDC)."
+      ],
+      "instability_factors": [
+        "Insegurança alimentar severa e crises de acesso a recursos básicos como água.",
+        "Conflitos armados que visam ou impactam diretamente a infraestrutura civil e humanitária.",
+        "Deslocamento forçado e desaparecimento de cidadãos.",
+        "Erosão da confiança em normas de saúde pública."
+      ],
+      "possible_consequences": [
+        "Aumento dos fluxos migratórios devido à fome e insegurança.",
+        "Deslegitimação de instituições internacionais caso a responsabilização por crimes de guerra falhe.",
+        "Aumento da polarização social decorrente de crises econômicas e de recursos.",
+        "Instabilidade política prolongada em regiões com alto número de desaparecidos."
+      ],
+      "cross_dimension_links": [
+        "A crise de recursos hídricos (dimensão ambiental/infraestrutura) impacta diretamente a estabilidade social.",
+        "A instabilidade política (dimensão geopolítica) é o principal motor das crises humanitárias observadas."
+      ],
+      "uncertainties": [
+        "A extensão real do impacto da IA na estrutura social ainda é especulativa.",
+        "A eficácia das intervenções institucionais em zonas de conflito ativo permanece limitada.",
+        "Dados sobre a situação interna de países em conflito podem estar incompletos ou enviesados."
+      ],
+      "insufficient_evidence": false,
       "input_cluster_ids": [
-        "CLU-6344dbaa9914614d",
-        "CLU-2916a266f0dc1a6a",
-        "CLU-60044e7b0961ff13",
-        "CLU-647dcfd475591887",
-        "CLU-eadbefcc7e08d951",
-        "CLU-b33ea9f735a097cb",
-        "CLU-e4574735bfb7b096",
+        "CLU-225e34c4b26f4f7c",
         "CLU-271723a138c7a687",
+        "CLU-2916a266f0dc1a6a",
         "CLU-4af3665b117e1d14",
+        "CLU-60044e7b0961ff13",
         "CLU-62f1af17ce05dbeb",
+        "CLU-6344dbaa9914614d",
+        "CLU-647dcfd475591887",
         "CLU-878e919a63057692",
         "CLU-89032c5467f97619",
         "CLU-ac0c09cda11ee010",
-        "CLU-ef6988d979201a3a",
-        "CLU-225e34c4b26f4f7c"
+        "CLU-b33ea9f735a097cb",
+        "CLU-e4574735bfb7b096",
+        "CLU-eadbefcc7e08d951",
+        "CLU-ef6988d979201a3a"
       ],
       "dropped_event_ids": []
     }
