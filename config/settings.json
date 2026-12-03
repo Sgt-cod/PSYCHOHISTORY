@@ -6,16 +6,23 @@
   "limits": {
     "max_news_per_run": 250,
     "max_gemini_calls_per_day": 20,
-    "max_tokens_per_analysis": 6000,
+    "max_tokens_per_analysis": 8000,
     "max_events_in_ai_context": 80,
     "max_history_days_processed": 90,
     "backup_every_days": 7
   },
   "ai": {
     "provider": "gemini",
-    "model": "gemini-2.5-flash",
+    "models": [
+      "gemini-3.5-flash",
+      "gemini-3.1-flash-lite"
+    ],
     "api_key_env": "GEMINI_API_KEY",
-    "degraded_mode_without_ai": true
+    "seconds_between_calls": 15,
+    "max_output_tokens": 8000,
+    "temperature": 0.2,
+    "degraded_mode_without_ai": true,
+    "note": "Modelos conforme docs.ai.google.dev (structured output). Se um modelo falhar, tenta o próximo. Troque os nomes aqui se o Google os renomear."
   },
   "forecast_horizons_days": [
     30,
@@ -42,12 +49,56 @@
   "gdelt": {
     "dimensions_per_run": 1,
     "slot_hours": 4,
-    "timespan": "12h",
+    "timespan": "24h",
     "max_records_per_run": 100,
     "retry_waits": [
       60
     ],
     "indicators_every_n_slots": 6,
     "note": "GDELT limita IPs compartilhados do GitHub (HTTP 429). Por isso cada execução consulta apenas 1 dimensão, em rodízio."
+  },
+  "analysis": {
+    "clusters_per_dimension": 15,
+    "cluster_window_days": 7
+  },
+  "forecasting": {
+    "max_new_ai_forecasts_per_run": 3,
+    "ai_horizons_days": [
+      30,
+      90,
+      180,
+      365
+    ],
+    "ai_shrinkage": 0.2,
+    "min_probability": 0.03,
+    "max_probability": 0.97,
+    "revision_min_delta": 0.05,
+    "duplicate_similarity": 0.6,
+    "min_points_indicator": 12,
+    "trend_window": 10,
+    "trend_weight": 0.6,
+    "indicator_targets": [
+      {
+        "indicator": "NY.GDP.MKTP.KD.ZG",
+        "countries": [
+          "WLD"
+        ],
+        "category": "economy"
+      },
+      {
+        "indicator": "FP.CPI.TOTL.ZG",
+        "countries": [
+          "WLD"
+        ],
+        "category": "economy"
+      },
+      {
+        "indicator": "SL.UEM.TOTL.ZS",
+        "countries": [
+          "WLD"
+        ],
+        "category": "economy"
+      }
+    ]
   }
 }
