@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:10:52+00:00",
+  "generated_at": "2026-12-03T02:16:28+00:00",
   "clusters": [
     {
       "id": "CLU-000ed652404eecc4",
@@ -31,7 +31,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -71,7 +71,7 @@
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -103,7 +103,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -139,7 +139,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -177,7 +177,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -213,7 +213,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -250,7 +250,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -282,7 +282,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -316,7 +316,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -348,7 +348,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -386,7 +386,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -422,7 +422,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -456,7 +456,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -495,7 +495,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -531,7 +531,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -569,7 +569,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -601,7 +601,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -635,7 +635,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -671,7 +671,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -703,7 +703,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -739,7 +739,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -775,7 +775,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -811,7 +811,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -843,7 +843,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -879,7 +879,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -913,7 +913,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -949,7 +949,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -981,7 +981,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1015,7 +1015,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1052,7 +1052,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1090,7 +1090,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -1124,7 +1124,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1156,7 +1156,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1188,7 +1188,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1220,7 +1220,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1257,7 +1257,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1295,7 +1295,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1327,7 +1327,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1363,7 +1363,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1395,7 +1395,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1431,7 +1431,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1469,7 +1469,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1503,7 +1503,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1535,7 +1535,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1575,7 +1575,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1607,7 +1607,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1639,7 +1639,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1675,7 +1675,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1713,7 +1713,7 @@
         "impact": 1.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1752,7 +1752,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1786,7 +1786,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1822,7 +1822,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1858,7 +1858,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1890,7 +1890,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1924,7 +1924,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1960,7 +1960,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1997,7 +1997,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2031,7 +2031,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2067,7 +2067,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2099,7 +2099,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2135,7 +2135,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2173,7 +2173,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2208,7 +2208,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2242,7 +2242,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2278,7 +2278,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2314,7 +2314,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2348,7 +2348,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2387,7 +2387,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2423,7 +2423,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2456,7 +2456,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2492,7 +2492,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2526,7 +2526,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2564,7 +2564,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2604,7 +2604,7 @@
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2638,7 +2638,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2672,7 +2672,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2704,7 +2704,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2740,7 +2740,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2774,7 +2774,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2812,7 +2812,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2853,7 +2853,7 @@
         "impact": 0.0,
         "breadth": 0.833,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2885,7 +2885,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2919,7 +2919,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2951,7 +2951,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2989,7 +2989,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3027,7 +3027,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3063,7 +3063,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3095,7 +3095,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3131,7 +3131,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3170,7 +3170,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3207,7 +3207,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3243,7 +3243,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3279,7 +3279,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3313,7 +3313,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3347,7 +3347,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3384,7 +3384,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3416,7 +3416,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3448,7 +3448,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3482,7 +3482,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3518,7 +3518,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3556,7 +3556,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3594,7 +3594,7 @@
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3628,7 +3628,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3664,7 +3664,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3700,7 +3700,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3735,7 +3735,7 @@
         "impact": 1.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -3767,7 +3767,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3799,7 +3799,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3836,7 +3836,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3872,7 +3872,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3904,7 +3904,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3936,7 +3936,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3968,7 +3968,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4000,7 +4000,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4034,7 +4034,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4068,7 +4068,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4104,7 +4104,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4138,7 +4138,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.929,
+        "novelty": 0.927,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4172,7 +4172,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4204,7 +4204,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4238,7 +4238,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4278,7 +4278,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.8
       }
@@ -4316,7 +4316,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4350,7 +4350,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4386,7 +4386,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4420,7 +4420,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4454,7 +4454,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4500,7 +4500,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -4537,7 +4537,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -4575,7 +4575,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4609,7 +4609,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4641,7 +4641,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4675,7 +4675,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4709,7 +4709,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4749,7 +4749,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4781,7 +4781,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4815,7 +4815,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4849,7 +4849,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4883,7 +4883,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4917,7 +4917,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4951,7 +4951,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4983,7 +4983,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5015,7 +5015,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5049,7 +5049,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5083,7 +5083,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5119,7 +5119,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -5153,7 +5153,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5187,7 +5187,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5221,7 +5221,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5257,7 +5257,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5296,7 +5296,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5334,7 +5334,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5368,7 +5368,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5402,7 +5402,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5436,7 +5436,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.934,
+        "novelty": 0.933,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5474,7 +5474,7 @@
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.942,
+        "novelty": 0.941,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5506,7 +5506,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5543,7 +5543,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5575,7 +5575,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5607,7 +5607,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5640,12 +5640,12 @@
       "last_collected": "2026-12-03T02:03:10+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.51,
+      "relevance": 0.509,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5676,12 +5676,12 @@
       "last_collected": "2026-12-03T02:03:10+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.51,
+      "relevance": 0.509,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5719,7 +5719,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -5759,7 +5759,7 @@
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5791,7 +5791,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5823,7 +5823,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5854,12 +5854,12 @@
       "last_collected": "2026-12-03T02:03:10+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.36,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5891,7 +5891,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5923,7 +5923,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.998,
+        "novelty": 0.997,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5961,7 +5961,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -6002,7 +6002,7 @@
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6038,7 +6038,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6076,7 +6076,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6112,7 +6112,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -6146,7 +6146,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6184,7 +6184,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -6218,7 +6218,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6252,7 +6252,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6292,7 +6292,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6326,7 +6326,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6360,7 +6360,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6394,7 +6394,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6430,7 +6430,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -6481,7 +6481,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -6515,7 +6515,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6553,7 +6553,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -6587,7 +6587,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6621,7 +6621,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6655,7 +6655,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6691,7 +6691,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -6727,7 +6727,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6761,7 +6761,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6795,7 +6795,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6831,7 +6831,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6865,7 +6865,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6899,7 +6899,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -6911,13 +6911,15 @@
       "secondary_categories": [],
       "matched_keywords": [],
       "event_ids": [
-        "EVT-5dfc63c32bd79fff"
+        "EVT-5dfc63c32bd79fff",
+        "EVT-6620d9347cdf597e"
       ],
       "domains": [
-        "northernnews.ca"
+        "northernnews.ca",
+        "owensoundsuntimes.com"
       ],
-      "n_articles": 1,
-      "n_domains": 1,
+      "n_articles": 2,
+      "n_domains": 2,
       "countries_mentioned": [],
       "regions": [],
       "source_countries": [
@@ -6925,17 +6927,17 @@
       ],
       "first_published": "2026-12-03T01:30:00+00:00",
       "first_collected": "2026-12-03T02:06:03+00:00",
-      "last_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.29,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
-        "coverage": 0.2
+        "coverage": 0.4
       }
     },
     {
@@ -6967,7 +6969,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7003,7 +7005,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -7037,7 +7039,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7071,7 +7073,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7105,7 +7107,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7139,7 +7141,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7173,7 +7175,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7209,7 +7211,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7243,7 +7245,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7279,7 +7281,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7317,7 +7319,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7351,7 +7353,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7359,35 +7361,41 @@
     {
       "id": "CLU-8348b1d031701913",
       "title": "B . C . NDP reveals critic portfolio , leadership team | The Interior News",
-      "category": "geopolitics",
+      "category": "economy",
       "secondary_categories": [],
       "matched_keywords": [],
       "event_ids": [
-        "EVT-8348b1d031701913"
+        "EVT-8348b1d031701913",
+        "EVT-261cf9289535ead3",
+        "EVT-3489f9b5a9dad375",
+        "EVT-aa4bd41a3fcf21fe"
       ],
       "domains": [
-        "interior-news.com"
+        "interior-news.com",
+        "mapleridgenews.com",
+        "peacearchnews.com",
+        "quesnelobserver.com"
       ],
-      "n_articles": 1,
-      "n_domains": 1,
+      "n_articles": 4,
+      "n_domains": 4,
       "countries_mentioned": [],
       "regions": [],
       "source_countries": [
         "Canada"
       ],
-      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_published": "2026-12-03T00:30:00+00:00",
       "first_collected": "2026-12-03T02:06:03+00:00",
-      "last_collected": "2026-12-03T02:06:03+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.27,
+      "relevance": 0.33,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
-        "coverage": 0.2
+        "coverage": 0.8
       }
     },
     {
@@ -7421,7 +7429,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -7459,7 +7467,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7495,7 +7503,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7531,7 +7539,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -7567,7 +7575,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7601,7 +7609,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7635,7 +7643,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7678,7 +7686,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -7712,7 +7720,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7746,7 +7754,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7780,7 +7788,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7814,7 +7822,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7848,7 +7856,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7882,7 +7890,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7916,7 +7924,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7950,7 +7958,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -7984,7 +7992,7 @@
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8018,7 +8026,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8052,7 +8060,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8086,7 +8094,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8120,7 +8128,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8154,7 +8162,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8188,7 +8196,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8222,7 +8230,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8260,7 +8268,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8294,7 +8302,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8328,7 +8336,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8362,7 +8370,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8396,7 +8404,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8440,7 +8448,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -8479,7 +8487,7 @@
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8513,7 +8521,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8547,7 +8555,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8583,7 +8591,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.999,
+        "novelty": 0.998,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8621,7 +8629,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8655,7 +8663,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8693,7 +8701,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8729,7 +8737,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -8765,7 +8773,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8799,7 +8807,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8833,7 +8841,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8867,7 +8875,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8901,7 +8909,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -8938,7 +8946,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -8972,7 +8980,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9006,7 +9014,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9040,7 +9048,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9076,7 +9084,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -9118,7 +9126,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -9156,7 +9164,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -9190,7 +9198,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9224,7 +9232,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9258,7 +9266,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9292,7 +9300,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9326,7 +9334,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9360,7 +9368,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9394,7 +9402,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9428,7 +9436,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9462,7 +9470,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9500,7 +9508,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9534,7 +9542,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9568,7 +9576,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9602,7 +9610,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9638,7 +9646,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -9672,7 +9680,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9710,7 +9718,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9746,7 +9754,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -9780,7 +9788,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9816,7 +9824,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -9850,7 +9858,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9884,7 +9892,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9918,7 +9926,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9952,7 +9960,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -9986,7 +9994,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10020,7 +10028,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10054,7 +10062,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10088,7 +10096,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10129,7 +10137,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10163,7 +10171,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10197,7 +10205,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10231,7 +10239,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10269,7 +10277,7 @@
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10303,7 +10311,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10337,7 +10345,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10371,7 +10379,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10405,7 +10413,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10439,7 +10447,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10473,7 +10481,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10507,7 +10515,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10541,7 +10549,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10575,7 +10583,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10609,7 +10617,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10643,7 +10651,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10677,7 +10685,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10711,7 +10719,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10745,7 +10753,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10779,7 +10787,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10813,7 +10821,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10847,7 +10855,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10887,7 +10895,7 @@
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10921,7 +10929,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10955,7 +10963,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -10989,7 +10997,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -11025,7 +11033,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -11059,7 +11067,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -11093,7 +11101,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -11127,7 +11135,7 @@
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 1.0,
+        "novelty": 0.999,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -11158,6 +11166,2316 @@
       "first_published": "2026-12-03T00:30:00+00:00",
       "first_collected": "2026-12-03T02:10:21+00:00",
       "last_collected": "2026-12-03T02:10:21+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 0.999,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-01ac985a9e5924a4",
+      "title": "Small borrowers pay higher interest on bank loans : RBI Data",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-01ac985a9e5924a4"
+      ],
+      "domains": [
+        "economictimes.indiatimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0392359485646029",
+      "title": "TransLink expects to spend $2 . 8B in 2027",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0392359485646029"
+      ],
+      "domains": [
+        "peacearchnews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-03b8e4c114499aea",
+      "title": "Jet Quinnen Williams trade remains a win despite stardom in Dallas",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "trade"
+      ],
+      "event_ids": [
+        "EVT-03b8e4c114499aea"
+      ],
+      "domains": [
+        "thejetpress.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0870d65db8c2c4fc",
+      "title": "What next after the AI - led sell - off ?",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0870d65db8c2c4fc"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0d74f1a859e2fa68",
+      "title": "What we know about slain Barnegat Twp . Police Officer Evan Sands – NBC10 Philadelphia",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0d74f1a859e2fa68"
+      ],
+      "domains": [
+        "nbcphiladelphia.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0fd491ddb5d6f76f",
+      "title": "Oando Shops for N203 . 8bn via Rghts Issue at N50 Per Share – THISDAYLIVE",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0fd491ddb5d6f76f"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-12767f0db5ab3338",
+      "title": "The Cavaliers Are a Disaster . What Happens Now ?",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-12767f0db5ab3338"
+      ],
+      "domains": [
+        "si.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-17394f5a4ec848e9",
+      "title": "Land transfer would allow city to build parking garage on Valley Ave .",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-17394f5a4ec848e9"
+      ],
+      "domains": [
+        "winchesterstar.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1d8c03706187ee23",
+      "title": "Nvidia Jensen Huang feted at GTC while top company lawyer gets probed",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1d8c03706187ee23"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-1e71b7f264392b3f",
+      "title": "Changes could be on the way for how banks advertise home loan rates - with Westpac no longer advertising special home loan rates - 03 - Dec - 2026",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-1e71b7f264392b3f"
+      ],
+      "domains": [
+        "home.nzcity.co.nz"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "New Zealand"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-209c8cf404f504ce",
+      "title": "Floods , earthquakes , and a chef shortage are Divine warnings",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-209c8cf404f504ce"
+      ],
+      "domains": [
+        "nypost.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-22922959e3df36ec",
+      "title": "Gold prices latest update : Dec 2 , 2026",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-22922959e3df36ec"
+      ],
+      "domains": [
+        "samaa.tv"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Pakistan"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-24bff8b9e8fbeb76",
+      "title": "Bitcoin Struggles at $60 , 000 as Risk Rebound Bypasses Crypto",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-24bff8b9e8fbeb76"
+      ],
+      "domains": [
+        "livemint.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-255bbb6d0e4e51d5",
+      "title": "Brunswick Closes Final Tranche of Private Placement for Total Gross Proceeds of $19 , 969 , 810",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-255bbb6d0e4e51d5",
+        "EVT-7c5830af56cb2aad"
+      ],
+      "domains": [
+        "northernnews.ca",
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-27c7b1ac0f788945",
+      "title": "Bulgarian and Romanian Presidents Call for Unified EU Positions - Novinite . com",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-27c7b1ac0f788945"
+      ],
+      "domains": [
+        "novinite.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Bulgaria"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2a4c3a1c4dc54e5c",
+      "title": "Lessons in Chemistry Author New Novel Is Officially a New York Times Bestseller",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2a4c3a1c4dc54e5c"
+      ],
+      "domains": [
+        "collider.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2ba084efe4da47dd",
+      "title": "South Korea proposes blocked - view ticket disclosures & new online - sale information for safety gear & food",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-2ba084efe4da47dd"
+      ],
+      "domains": [
+        "world.medianama.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "KOR"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-2e58021b02f9c1dd",
+      "title": "Global Market Today : Asian stocks post modest gains , oil advances",
+      "category": "environment",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "oil"
+      ],
+      "event_ids": [
+        "EVT-2e58021b02f9c1dd"
+      ],
+      "domains": [
+        "economictimes.indiatimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3172368f3672a2d3",
+      "title": "PharmaCorp Enters Into Definitive Agreement to Acquire a PharmaChoice Canada - Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3172368f3672a2d3",
+        "EVT-82c7dde9db0b7578",
+        "EVT-92273e569ec035e4"
+      ],
+      "domains": [
+        "financialpost.com",
+        "northernnews.ca",
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 3,
+      "n_domains": 3,
+      "countries_mentioned": [
+        "CAN"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.36,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.6
+      }
+    },
+    {
+      "id": "CLU-36e5f0cd9f2e2326",
+      "title": "The disinformation arbiters behind that NBC ad - Israel & Jewish News",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-36e5f0cd9f2e2326"
+      ],
+      "domains": [
+        "jns.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "ISR"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [
+        "Israel"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3f7d141c209a5634",
+      "title": "PVAC , LFZ Sign MoU to Advance Local Manufacturing of Health Products – THISDAYLIVE",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3f7d141c209a5634"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3f8e61f538eba28b",
+      "title": "New IRS tax change could lead to millions paying less … and donating more",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3f8e61f538eba28b"
+      ],
+      "domains": [
+        "foxla.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-41a3c69067f455b5",
+      "title": "More Americans sought debt help as holiday shoppers set records",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "debt"
+      ],
+      "event_ids": [
+        "EVT-41a3c69067f455b5",
+        "EVT-80d1daff830ff32b",
+        "EVT-e757b049e47ce5ca",
+        "EVT-fa95e2557429d94f"
+      ],
+      "domains": [
+        "fox4beaumont.com",
+        "foxbaltimore.com",
+        "foxreno.com",
+        "siouxlandnews.com"
+      ],
+      "n_articles": 4,
+      "n_domains": 4,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.33,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.8
+      }
+    },
+    {
+      "id": "CLU-48db82586da1a5c9",
+      "title": "Budget cuts and closures ? NYC public schools face an uncertain future in Mamdani era as enrollment plunges",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-48db82586da1a5c9"
+      ],
+      "domains": [
+        "amny.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-4a2ab713f53883cc",
+      "title": "Experts Urge Congress to Hold AI Agent Operators Liable",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4a2ab713f53883cc"
+      ],
+      "domains": [
+        "bankinfosecurity.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-4e11ff442d6aad1f",
+      "title": "Experts : Infrastructure Gap , Inadequate Capital Investment Threatens Economic Growth – THISDAYLIVE",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4e11ff442d6aad1f"
+      ],
+      "domains": [
+        "thisdaylive.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Nigeria"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-4e58a749cd16f7fa",
+      "title": "Gold climbs as soft US jobs data offers relief before payrolls",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-4e58a749cd16f7fa"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5877258d807b7863",
+      "title": "Renown proposes seven - story cancer tower in Reno as city seeks parking analysis",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5877258d807b7863"
+      ],
+      "domains": [
+        "foxreno.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5c4ff66238fcca2a",
+      "title": "Indiana Gov . Mike Braun watching closely as Illinois may address Chicago Bears stadium",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5c4ff66238fcca2a"
+      ],
+      "domains": [
+        "dailyherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5ed0a75f80f35800",
+      "title": "AI and Intellectual Property Risks Retailers Should Watch in 2027",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5ed0a75f80f35800"
+      ],
+      "domains": [
+        "natlawreview.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-656abf1d06ddcd80",
+      "title": "Punching Above Their Weight : What the Region and World Can Learn from the Republic of China ( Taiwan )",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-656abf1d06ddcd80"
+      ],
+      "domains": [
+        "zizonline.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "CHN",
+        "TWN"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.345,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.5,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-686d3a1bc583be8b",
+      "title": "US says it bombing drug boats . It wrong .",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-686d3a1bc583be8b"
+      ],
+      "domains": [
+        "dailykos.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-70513b5794e11bf5",
+      "title": "Rob Shaw : B . C . government transition costs taxpayers $17 . 3M in severance",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-70513b5794e11bf5"
+      ],
+      "domains": [
+        "cheknews.ca"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-743cb94351070ea5",
+      "title": "Australian Cherries Bring Freshness and Natural Goodness to Singapore Festive Season – LiveNews . co . nz",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-743cb94351070ea5"
+      ],
+      "domains": [
+        "livenews.co.nz"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "New Zealand"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7af14ccbfa2dd6fc",
+      "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7af14ccbfa2dd6fc",
+        "EVT-f372a79dc931b1db"
+      ],
+      "domains": [
+        "economictimes.indiatimes.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "CHN"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7d31fb80a8efe1e2",
+      "title": "Snowflake raises outlook as AI products drive growth",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7d31fb80a8efe1e2"
+      ],
+      "domains": [
+        "itbrief.co.nz"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "New Zealand"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-7f2484f3630ccaa7",
+      "title": "Signet Jewelers Blames Mortgage - Rate Spike For Bridal Slump , But UBS Isnt Engaged",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-7f2484f3630ccaa7"
+      ],
+      "domains": [
+        "zerohedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-890a82b29cb4e372",
+      "title": "Rising Cost of New Year Soup Highlights Japan Inflation Woes",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "inflation"
+      ],
+      "event_ids": [
+        "EVT-890a82b29cb4e372"
+      ],
+      "domains": [
+        "newsonjapan.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "JPN"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "Japan"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-8acb879a496d97ea",
+      "title": "Grey County new warden is Scott Greig",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-8acb879a496d97ea"
+      ],
+      "domains": [
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-920d76da337eef95",
+      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-920d76da337eef95",
+        "EVT-cda9c78710d20c80"
+      ],
+      "domains": [
+        "northernnews.ca",
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-95b22d02716e2e42",
+      "title": "Things To Do in Charlotte This Weekend : Dec . 4 - 6",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-95b22d02716e2e42"
+      ],
+      "domains": [
+        "v1019.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-97f93d52d2b3a301",
+      "title": "City of Boulder announces new executive director of the Small Business Development Center ( SBDC ) serving Boulder County",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-97f93d52d2b3a301"
+      ],
+      "domains": [
+        "yellowscene.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a79a6e57b2db5de1",
+      "title": "Falling diesel prices add up to small break for Western Canadian truckers",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a79a6e57b2db5de1"
+      ],
+      "domains": [
+        "vancouversun.com:443"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ab6f1019f150d908",
+      "title": "Fujitsu launches AI framework to build digital twins",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ab6f1019f150d908"
+      ],
+      "domains": [
+        "itbrief.co.nz"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "New Zealand"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b104cc36d3105c4a",
+      "title": "First Pakistan - Russia rail cargo shipment expected in January : PM Shehbaz",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b104cc36d3105c4a"
+      ],
+      "domains": [
+        "samaa.tv"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "PAK",
+        "RUS"
+      ],
+      "regions": [
+        "Asia",
+        "Europe"
+      ],
+      "source_countries": [
+        "Pakistan"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.37,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.667,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b2736e81e0b978ec",
+      "title": "90 years since Madrid told fascism No pasarán - Workers Revolutionary Party",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b2736e81e0b978ec"
+      ],
+      "domains": [
+        "wrp.org.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United Kingdom"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b3d294b89864fffd",
+      "title": "Accessible and responsible travel",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b3d294b89864fffd"
+      ],
+      "domains": [
+        "eturbonews.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b7ea8eb08f9b1ebf",
+      "title": "White House Tells Senate GOP It Now Or Never To Confirm Trump Nominees Before Democrats Take Over",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b7ea8eb08f9b1ebf"
+      ],
+      "domains": [
+        "zerohedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b86e04278647c668",
+      "title": "Physical AI Takes Center Stage at Osaka Robot Exhibition",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b86e04278647c668"
+      ],
+      "domains": [
+        "newsonjapan.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Japan"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-b87e4a312872d637",
+      "title": "Cowboys CB Joey Porter Jr . Suggests Plan to Slow Seahawks Star Jaxon Smith - Njigba",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-b87e4a312872d637"
+      ],
+      "domains": [
+        "si.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c22280bb691f7e88",
+      "title": "COD , Openlands launch apprenticeship program in ecological restoration",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c22280bb691f7e88"
+      ],
+      "domains": [
+        "dailyherald.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-c310ebb9b027e74e",
+      "title": "Sri Lanka current account deficit widens as import costs surge – Sri Lanka Guardian",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-c310ebb9b027e74e"
+      ],
+      "domains": [
+        "slguardian.org"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Sri Lanka"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-cf70203813b7cae6",
+      "title": "City Council sets Thursday vote to ban fastest legal e - bikes , establish trade - in program for them",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "trade"
+      ],
+      "event_ids": [
+        "EVT-cf70203813b7cae6"
+      ],
+      "domains": [
+        "amny.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d2c2c0ee41071979",
+      "title": "A great review of the team . Where they are in the process 20 games in Yahoo Sports",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d2c2c0ee41071979"
+      ],
+      "domains": [
+        "blazersedge.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d604b793e0cba724",
+      "title": "Ontario gas prices to jump Thursday and Friday : GTA forecast",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d604b793e0cba724"
+      ],
+      "domains": [
+        "insidehalton.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d76518e712fbf847",
+      "title": "US faces likely population loss for first time in nation history",
+      "category": "demography",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "population"
+      ],
+      "event_ids": [
+        "EVT-d76518e712fbf847"
+      ],
+      "domains": [
+        "laist.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-d9c9bddead0d62e6",
+      "title": "A 2010 Corunna High grad pens children book on the skilled trades",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-d9c9bddead0d62e6"
+      ],
+      "domains": [
+        "abc12.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-e0198958a1153ef2",
+      "title": "What behind the wait for Jensen Huang testimony transcript",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-e0198958a1153ef2"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-e21441af5504607a",
+      "title": "Mid - cap stocks : These mid - caps have strong buy & buy recos and upside potential of over 25 %, according to analysts",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-e21441af5504607a"
+      ],
+      "domains": [
+        "economictimes.indiatimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-eb001774a76da312",
+      "title": "Civeo Corporation Increases Revolving Credit Facility Capacity by $52 . 5 Million to $337 . 5 Million",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-eb001774a76da312",
+        "EVT-f321516784bbf822"
+      ],
+      "domains": [
+        "northernnews.ca",
+        "owensoundsuntimes.com"
+      ],
+      "n_articles": 2,
+      "n_domains": 2,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.29,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.4
+      }
+    },
+    {
+      "id": "CLU-ec598c0ed3ceae12",
+      "title": "FarMart raises $35 million months after turning Ebitda profitable",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ec598c0ed3ceae12"
+      ],
+      "domains": [
+        "business-standard.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f0ada30a88a1fa27",
+      "title": "Emilia Wickstead : Why everyone from the Princess of Wales to Emma Stone wants to wear her dresses",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f0ada30a88a1fa27"
+      ],
+      "domains": [
+        "watoday.com.au"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Australia"
+      ],
+      "first_published": "2026-12-03T00:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-f7f4025f7c962949",
+      "title": "Jets Bye Week : Five Games Left to Build on Two Straight Wins",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-f7f4025f7c962949"
+      ],
+      "domains": [
+        "jetnation.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "United States"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fab55610e8e7a4b1",
+      "title": "Matvei Michkov : The Flyers were ready to trade him , but …",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "trade"
+      ],
+      "event_ids": [
+        "EVT-fab55610e8e7a4b1"
+      ],
+      "domains": [
+        "dose.ca"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "Canada"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-fe4198fc994f2938",
+      "title": "Can Encube Ethicals IPO deliver long - term growth for high - risk investors ?",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-fe4198fc994f2938"
+      ],
+      "domains": [
+        "economictimes.indiatimes.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [
+        "India"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.27,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.5,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-ff211932b3d381a4",
+      "title": "Jensen Huang says Nvidia chips were diverted to China , reversing denials",
+      "category": "economy",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-ff211932b3d381a4"
+      ],
+      "domains": [
+        "businesstimes.com.sg"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "CHN"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "source_countries": [
+        "Singapore"
+      ],
+      "first_published": "2026-12-03T01:30:00+00:00",
+      "first_collected": "2026-12-03T02:16:13+00:00",
+      "last_collected": "2026-12-03T02:16:13+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
       "relevance": 0.32,

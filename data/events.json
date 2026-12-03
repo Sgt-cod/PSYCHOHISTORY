@@ -5762,6 +5762,1270 @@
         "source_country": "Pakistan",
         "language": "English"
       }
+    },
+    {
+      "id": "EVT-0392359485646029",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "TransLink expects to spend $2 . 8B in 2027",
+      "summary": "",
+      "source": "peacearchnews.com",
+      "domain": "peacearchnews.com",
+      "url": "https://peacearchnews.com/2026/12/02/translink-expects-to-spend-2-8b-in-2027",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7c5830af56cb2aad",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Brunswick Closes Final Tranche of Private Placement for Total Gross Proceeds of $19 , 969 , 810",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/globe-newswire/brunswick-closes-final-tranche-of-private-placement-for-total-gross-proceeds-of-19969810",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cda9c78710d20c80",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/business-wire/ventas-prices-cdn400-million-of-4-60-senior-notes-due-2032",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e58021b02f9c1dd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Global Market Today : Asian stocks post modest gains , oil advances",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f7d141c209a5634",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PVAC , LFZ Sign MoU to Advance Local Manufacturing of Health Products – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/pvac-lfz-sign-mou-to-advance-local-manufacturing-of-health-products",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1e71b7f264392b3f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Changes could be on the way for how banks advertise home loan rates - with Westpac no longer advertising special home loan rates - 03 - Dec - 2026",
+      "summary": "",
+      "source": "home.nzcity.co.nz",
+      "domain": "home.nzcity.co.nz",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459166",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b86e04278647c668",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Physical AI Takes Center Stage at Osaka Robot Exhibition",
+      "summary": "",
+      "source": "newsonjapan.com",
+      "domain": "newsonjapan.com",
+      "url": "https://newsonjapan.com/article/151621.php",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Japan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5877258d807b7863",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Renown proposes seven - story cancer tower in Reno as city seeks parking analysis",
+      "summary": "",
+      "source": "foxreno.com",
+      "domain": "foxreno.com",
+      "url": "https://foxreno.com/news/local/renown-proposes-seven-story-cancer-tower-in-reno-as-city-seeks-parking-analysis",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2a4c3a1c4dc54e5c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Lessons in Chemistry Author New Novel Is Officially a New York Times Bestseller",
+      "summary": "",
+      "source": "collider.com",
+      "domain": "collider.com",
+      "url": "https://collider.com/bonnie-garmus-peck-and-peck-new-york-times-best-seller",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-48db82586da1a5c9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Budget cuts and closures ? NYC public schools face an uncertain future in Mamdani era as enrollment plunges",
+      "summary": "",
+      "source": "amny.com",
+      "domain": "amny.com",
+      "url": "https://www.amny.com/politics/budget-cuts-school-closures-mamdani-nyc",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1d8c03706187ee23",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nvidia Jensen Huang feted at GTC while top company lawyer gets probed",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/nvidias-jensen-huang-feted-gtc-while-top-company-lawyer-gets-probed",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-01ac985a9e5924a4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Small borrowers pay higher interest on bank loans : RBI Data",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/small-borrowers-pay-higher-interest-on-bank-loans-rbi-data/articleshow/136389650.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec598c0ed3ceae12",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "FarMart raises $35 million months after turning Ebitda profitable",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/companies/start-ups/farmart-raises-35-million-months-after-turning-ebitda-profitable-126120200810_1.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fa95e2557429d94f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "More Americans sought debt help as holiday shoppers set records",
+      "summary": "",
+      "source": "fox4beaumont.com",
+      "domain": "fox4beaumont.com",
+      "url": "https://fox4beaumont.com/news/nation-world/more-americans-sought-debt-help-as-holiday-shoppers-set-records",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7d31fb80a8efe1e2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Snowflake raises outlook as AI products drive growth",
+      "summary": "",
+      "source": "itbrief.co.nz",
+      "domain": "itbrief.co.nz",
+      "url": "https://itbrief.co.nz/story/snowflake-raises-outlook-as-ai-products-drive-growth",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb001774a76da312",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Civeo Corporation Increases Revolving Credit Facility Capacity by $52 . 5 Million to $337 . 5 Million",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/business-wire/civeo-corporation-increases-revolving-credit-facility-capacity-by-52-5-million-to-337-5-million",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c22280bb691f7e88",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "COD , Openlands launch apprenticeship program in ecological restoration",
+      "summary": "",
+      "source": "dailyherald.com",
+      "domain": "dailyherald.com",
+      "url": "https://www.dailyherald.com/2026/12/02/cod-nations-first-apprenticeship-program-ecological-restoration",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fe4198fc994f2938",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Can Encube Ethicals IPO deliver long - term growth for high - risk investors ?",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-encube-ethicals-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136396261.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-920d76da337eef95",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ventas Prices Cdn$400 Million of 4 . 60 % Senior Notes Due 2032",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/ventas-prices-cdn400-million-of-4-60-senior-notes-due-2032",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b104cc36d3105c4a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "First Pakistan - Russia rail cargo shipment expected in January : PM Shehbaz",
+      "summary": "",
+      "source": "samaa.tv",
+      "domain": "samaa.tv",
+      "url": "https://www.samaa.tv/2087361447-first-pakistan-russia-rail-cargo-shipment-expected-in-january-pm-shehbaz-pakistan-news",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3172368f3672a2d3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PharmaCorp Enters Into Definitive Agreement to Acquire a PharmaChoice Canada - Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/globe-newswire/pharmacorp-enters-into-definitive-agreement-to-acquire-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f8e61f538eba28b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "New IRS tax change could lead to millions paying less … and donating more",
+      "summary": "",
+      "source": "foxla.com",
+      "domain": "foxla.com",
+      "url": "https://www.foxla.com/news/ew-irs-tax-change-could-lead-millions-paying-less-donating-more",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ff211932b3d381a4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Jensen Huang says Nvidia chips were diverted to China , reversing denials",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/international/global/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7af14ccbfa2dd6fc",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0d74f1a859e2fa68",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "What we know about slain Barnegat Twp . Police Officer Evan Sands – NBC10 Philadelphia",
+      "summary": "",
+      "source": "nbcphiladelphia.com",
+      "domain": "nbcphiladelphia.com",
+      "url": "https://www.nbcphiladelphia.com/news/local/what-we-know-about-slain-barnegat-township-police-officer-evan-sands/4506410",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f372a79dc931b1db",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136389379.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d9c9bddead0d62e6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "A 2010 Corunna High grad pens children book on the skilled trades",
+      "summary": "",
+      "source": "abc12.com",
+      "domain": "abc12.com",
+      "url": "https://www.abc12.com/news/local/a-2010-corunna-high-grad-pens-childrens-book-on-the-skilled-trades/article_5d0ee7a5-f264-4ef6-ab6c-9ca5d14de5ce.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ba084efe4da47dd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "South Korea proposes blocked - view ticket disclosures & new online - sale information for safety gear & food",
+      "summary": "",
+      "source": "world.medianama.com",
+      "domain": "world.medianama.com",
+      "url": "https://world.medianama.com/south-korea-proposes-blocked-view-ticket-disclosures-new-online-sale-information-for-safety-gear-food",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-656abf1d06ddcd80",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Punching Above Their Weight : What the Region and World Can Learn from the Republic of China ( Taiwan )",
+      "summary": "",
+      "source": "zizonline.com",
+      "domain": "zizonline.com",
+      "url": "https://zizonline.com/punching-above-their-weight-what-the-region-and-world-can-learn-from-the-republic-of-china-taiwan",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22922959e3df36ec",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Gold prices latest update : Dec 2 , 2026",
+      "summary": "",
+      "source": "samaa.tv",
+      "domain": "samaa.tv",
+      "url": "https://www.samaa.tv/2087361390-gold-subdued-as-investors-await-us-jobs-data",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0870d65db8c2c4fc",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "What next after the AI - led sell - off ?",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/opinion-features/what-next-after-ai-led-sell",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-255bbb6d0e4e51d5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Brunswick Closes Final Tranche of Private Placement for Total Gross Proceeds of $19 , 969 , 810",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/globe-newswire/brunswick-closes-final-tranche-of-private-placement-for-total-gross-proceeds-of-19969810",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7f2484f3630ccaa7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Signet Jewelers Blames Mortgage - Rate Spike For Bridal Slump , But UBS Isnt Engaged",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/signet-jewelers-says-mortgage-rate-shock-coincided-soft-wedding-ring-demand",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f7f4025f7c962949",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Jets Bye Week : Five Games Left to Build on Two Straight Wins",
+      "summary": "",
+      "source": "jetnation.com",
+      "domain": "jetnation.com",
+      "url": "https://www.jetnation.com/2026/12/02/jets-bye-week-remaining-schedule-2026",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c4ff66238fcca2a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Indiana Gov . Mike Braun watching closely as Illinois may address Chicago Bears stadium",
+      "summary": "",
+      "source": "dailyherald.com",
+      "domain": "dailyherald.com",
+      "url": "https://www.dailyherald.com/2026/12/02/indiana-gov-mike-braun-watching-closely-as-illinois-may-address-chicago-bears-stadium",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-209c8cf404f504ce",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Floods , earthquakes , and a chef shortage are Divine warnings",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/02/opinion/floods-earthquakes-and-a-chef-shortage-are-divine-warnings",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-17394f5a4ec848e9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Land transfer would allow city to build parking garage on Valley Ave .",
+      "summary": "",
+      "source": "winchesterstar.com",
+      "domain": "winchesterstar.com",
+      "url": "https://www.winchesterstar.com/winchester_star/land-transfer-would-allow-city-to-build-parking-garage-on-valley-ave/article_9eb8a160-524c-5643-932a-521c8a25e2c3.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6620d9347cdf597e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Descartes Announces Fiscal 2027 Third Quarter Financial Results",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/globe-newswire/descartes-announces-fiscal-2027-third-quarter-financial-results",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8acb879a496d97ea",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Grey County new warden is Scott Greig",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/news/grey-countys-new-warden-is-scott-greig",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-80d1daff830ff32b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "More Americans sought debt help as holiday shoppers set records",
+      "summary": "",
+      "source": "siouxlandnews.com",
+      "domain": "siouxlandnews.com",
+      "url": "https://siouxlandnews.com/news/nation-world/more-americans-sought-debt-help-as-holiday-shoppers-set-records",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fab55610e8e7a4b1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Matvei Michkov : The Flyers were ready to trade him , but …",
+      "summary": "",
+      "source": "dose.ca",
+      "domain": "dose.ca",
+      "url": "https://dose.ca/2026/12/02/matvei-michkov-the-flyers-were-ready-to-trade-him-but",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-97f93d52d2b3a301",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "City of Boulder announces new executive director of the Small Business Development Center ( SBDC ) serving Boulder County",
+      "summary": "",
+      "source": "yellowscene.com",
+      "domain": "yellowscene.com",
+      "url": "https://yellowscene.com/2026/12/02/city-of-boulder-announces-new-executive-director-of-the-small-business-development-center-sbdc-serving-boulder-county",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-890a82b29cb4e372",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rising Cost of New Year Soup Highlights Japan Inflation Woes",
+      "summary": "",
+      "source": "newsonjapan.com",
+      "domain": "newsonjapan.com",
+      "url": "https://newsonjapan.com/article/151620.php",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Japan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a79a6e57b2db5de1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Falling diesel prices add up to small break for Western Canadian truckers",
+      "summary": "",
+      "source": "vancouversun.com",
+      "domain": "vancouversun.com:443",
+      "url": "https://vancouversun.com:443/business/diesel-prices-have-fallen-from-precipitous-heights-has-that-brought-any-relief",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b87e4a312872d637",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Cowboys CB Joey Porter Jr . Suggests Plan to Slow Seahawks Star Jaxon Smith - Njigba",
+      "summary": "",
+      "source": "si.com",
+      "domain": "si.com",
+      "url": "https://www.si.com/nfl/cowboys/onsi/cowboys-cb-joey-porter-jr-suggests-plan-to-slow-seahawks-star-jaxon-smith-njigba",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7ea8eb08f9b1ebf",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "White House Tells Senate GOP It Now Or Never To Confirm Trump Nominees Before Democrats Take Over",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/political/white-house-tells-senate-gop-its-now-or-never-confirm-trump-nominees-democrats-take-over",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e58a749cd16f7fa",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Gold climbs as soft US jobs data offers relief before payrolls",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-climbs-soft-us-jobs-data-offers-relief-payrolls",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aa4bd41a3fcf21fe",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "B . C . NDP reveals critic portfolio , leadership team",
+      "summary": "",
+      "source": "peacearchnews.com",
+      "domain": "peacearchnews.com",
+      "url": "https://peacearchnews.com/2026/12/02/b-c-ndp-reveals-critic-portfolio-leadership-team",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e757b049e47ce5ca",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "More Americans sought debt help as holiday shoppers set records",
+      "summary": "",
+      "source": "foxbaltimore.com",
+      "domain": "foxbaltimore.com",
+      "url": "https://foxbaltimore.com/news/nation-world/more-americans-sought-debt-help-as-holiday-shoppers-set-records",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b2736e81e0b978ec",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "90 years since Madrid told fascism No pasarán - Workers Revolutionary Party",
+      "summary": "",
+      "source": "wrp.org.uk",
+      "domain": "wrp.org.uk",
+      "url": "https://wrp.org.uk/features/90-years-since-madrid-told-fascism-no-pasaran",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f321516784bbf822",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Civeo Corporation Increases Revolving Credit Facility Capacity by $52 . 5 Million to $337 . 5 Million",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/civeo-corporation-increases-revolving-credit-facility-capacity-by-52-5-million-to-337-5-million",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-92273e569ec035e4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PharmaCorp Enters Into Definitive Agreement to Acquire a PharmaChoice Canada - Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/globe-newswire/pharmacorp-enters-into-definitive-agreement-to-acquire-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-41a3c69067f455b5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "More Americans sought debt help as holiday shoppers set records",
+      "summary": "",
+      "source": "foxreno.com",
+      "domain": "foxreno.com",
+      "url": "https://foxreno.com/news/nation-world/more-americans-sought-debt-help-as-holiday-shoppers-set-records",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-12767f0db5ab3338",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Cavaliers Are a Disaster . What Happens Now ?",
+      "summary": "",
+      "source": "si.com",
+      "domain": "si.com",
+      "url": "https://www.si.com/nba/cavaliers/the-cavaliers-are-disaster-what-happens-now",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-743cb94351070ea5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Australian Cherries Bring Freshness and Natural Goodness to Singapore Festive Season – LiveNews . co . nz",
+      "summary": "",
+      "source": "livenews.co.nz",
+      "domain": "livenews.co.nz",
+      "url": "https://livenews.co.nz/2026/12/03/australian-cherries-bring-freshness-and-natural-goodness-to-singapores-festive-season",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab6f1019f150d908",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fujitsu launches AI framework to build digital twins",
+      "summary": "",
+      "source": "itbrief.co.nz",
+      "domain": "itbrief.co.nz",
+      "url": "https://itbrief.co.nz/story/fujitsu-launches-ai-framework-to-build-digital-twins",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf70203813b7cae6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "City Council sets Thursday vote to ban fastest legal e - bikes , establish trade - in program for them",
+      "summary": "",
+      "source": "amny.com",
+      "domain": "amny.com",
+      "url": "https://www.amny.com/nyc-transit/city-council-sets-ban-fastest-e-bikes",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e11ff442d6aad1f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Experts : Infrastructure Gap , Inadequate Capital Investment Threatens Economic Growth – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/experts-infrastructure-gap-inadequate-capital-investment-threatens-economic-growth",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e21441af5504607a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Mid - cap stocks : These mid - caps have strong buy & buy recos and upside potential of over 25 %, according to analysts",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/these-mid-caps-have-strong-buy-buy-recos-and-upside-potential-of-over-25-according-to-analysts/articleshow/136396074.cms",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-95b22d02716e2e42",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Things To Do in Charlotte This Weekend : Dec . 4 - 6",
+      "summary": "",
+      "source": "v1019.com",
+      "domain": "v1019.com",
+      "url": "https://v1019.com/2026/12/02/things-to-do-in-charlotte-this-weekend-dec-4-6",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b3d294b89864fffd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Accessible and responsible travel",
+      "summary": "",
+      "source": "eturbonews.com",
+      "domain": "eturbonews.com",
+      "url": "https://eturbonews.com/accessible-and-responsible-travel",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e0198958a1153ef2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "What behind the wait for Jensen Huang testimony transcript",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/international/whats-behind-wait-jensen-huangs-testimony-transcript",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d604b793e0cba724",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ontario gas prices to jump Thursday and Friday : GTA forecast",
+      "summary": "",
+      "source": "insidehalton.com",
+      "domain": "insidehalton.com",
+      "url": "https://www.insidehalton.com/news/ontario-gas-price-prediction-for-dec-3-4/article_01144746-a525-5029-aaa4-188636b176ed.html",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3489f9b5a9dad375",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "B . C . NDP reveals critic portfolio , leadership team",
+      "summary": "",
+      "source": "mapleridgenews.com",
+      "domain": "mapleridgenews.com",
+      "url": "https://mapleridgenews.com/2026/12/02/b-c-ndp-reveals-critic-portfolio-leadership-team",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0fd491ddb5d6f76f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Oando Shops for N203 . 8bn via Rghts Issue at N50 Per Share – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/03/oando-shops-for-n203-8bn-via-rghts-issue-at-n50-per-share",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c310ebb9b027e74e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Sri Lanka current account deficit widens as import costs surge – Sri Lanka Guardian",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/sri-lankas-current-account-deficit-widens-as-import-costs-surge",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27c7b1ac0f788945",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Bulgarian and Romanian Presidents Call for Unified EU Positions - Novinite . com",
+      "summary": "",
+      "source": "novinite.com",
+      "domain": "novinite.com",
+      "url": "https://www.novinite.com/view_news.php?id=241902",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Bulgaria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0ada30a88a1fa27",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Emilia Wickstead : Why everyone from the Princess of Wales to Emma Stone wants to wear her dresses",
+      "summary": "",
+      "source": "watoday.com.au",
+      "domain": "watoday.com.au",
+      "url": "https://www.watoday.com.au/national/she-pretended-to-be-her-own-assistant-to-pitch-her-designs-to-vogue-now-she-s-a-favourite-of-the-princess-of-wales-20261202-p61f52.html",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5ed0a75f80f35800",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "AI and Intellectual Property Risks Retailers Should Watch in 2027",
+      "summary": "",
+      "source": "natlawreview.com",
+      "domain": "natlawreview.com",
+      "url": "https://natlawreview.com/article/ai-and-ip-law-2027-what-retailers-need-know",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-36e5f0cd9f2e2326",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The disinformation arbiters behind that NBC ad - Israel & Jewish News",
+      "summary": "",
+      "source": "jns.org",
+      "domain": "jns.org",
+      "url": "https://www.jns.org/opinion/gregg-roman/the-disinformation-arbiters-behind-that-nbc-ad",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-24bff8b9e8fbeb76",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Bitcoin Struggles at $60 , 000 as Risk Rebound Bypasses Crypto",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/market/bitcoin-struggles-at-60-000-as-risk-rebound-bypasses-crypto-11796249307093.html",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d2c2c0ee41071979",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "A great review of the team . Where they are in the process 20 games in Yahoo Sports",
+      "summary": "",
+      "source": "blazersedge.com",
+      "domain": "blazersedge.com",
+      "url": "https://www.blazersedge.com/post/NroV7bgd6i9I",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d76518e712fbf847",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US faces likely population loss for first time in nation history",
+      "summary": "",
+      "source": "laist.com",
+      "domain": "laist.com",
+      "url": "https://laist.com/news/politics/us-faces-likely-population-loss-for-first-time-history",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4a2ab713f53883cc",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Experts Urge Congress to Hold AI Agent Operators Liable",
+      "summary": "",
+      "source": "bankinfosecurity.com",
+      "domain": "bankinfosecurity.com",
+      "url": "https://www.bankinfosecurity.com/experts-urge-congress-to-hold-ai-agent-operators-liable-a-33582",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-03b8e4c114499aea",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Jet Quinnen Williams trade remains a win despite stardom in Dallas",
+      "summary": "",
+      "source": "thejetpress.com",
+      "domain": "thejetpress.com",
+      "url": "https://thejetpress.com/jets-quinnen-williams-trade-remains-win-despite-stardom-dallas-01m8vn2g8akb",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-261cf9289535ead3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "B . C . NDP reveals critic portfolio , leadership team | Quesnel Cariboo Observer",
+      "summary": "",
+      "source": "quesnelobserver.com",
+      "domain": "quesnelobserver.com",
+      "url": "https://quesnelobserver.com/2026/12/02/b-c-ndp-reveals-critic-portfolio-leadership-team",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-686d3a1bc583be8b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US says it bombing drug boats . It wrong .",
+      "summary": "",
+      "source": "dailykos.com",
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/2/800136811/justice/us-says-its-bombing-drug-boats-its-wrong",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70513b5794e11bf5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rob Shaw : B . C . government transition costs taxpayers $17 . 3M in severance",
+      "summary": "",
+      "source": "cheknews.ca",
+      "domain": "cheknews.ca",
+      "url": "https://cheknews.ca/rob-shaw-b-c-government-transition-costs-taxpayers-17-3m-in-severance-1366302",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-82c7dde9db0b7578",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PharmaCorp Enters Into Definitive Agreement to Acquire a PharmaChoice Canada - Bannered Pharmacy in Western Canada and Provides Acquisition Pipeline Update",
+      "summary": "",
+      "source": "financialpost.com",
+      "domain": "financialpost.com",
+      "url": "https://financialpost.com/press-releases/globe-newswire/pharmacorp-enters-into-definitive-agreement-to-acquire-a-pharmachoice-canada-bannered-pharmacy-in-western-canada-and-provides-acquisition-pipeline-update",
+      "published_at": "2026-12-03T00:30:00+00:00",
+      "collected_at": "2026-12-03T02:16:13+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
     }
   ]
 }
