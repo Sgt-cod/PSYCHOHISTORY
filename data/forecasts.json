@@ -1,1 +1,245 @@
-{"schema_version":1,"forecasts":[]}
+{
+  "schema_version": 1,
+  "forecasts": [
+    {
+      "id": "FC-20261203-a61987",
+      "type": "indicator_model",
+      "created_at": "2026-12-03T03:27:27+00:00",
+      "description": "Crescimento do PIB (% anual) (WLD): o valor de 2026 será menor que o de 2025 (2.92127318539153).",
+      "category": "economy",
+      "probability": 0.51,
+      "horizon_days": 392,
+      "horizon_label": "392 dias",
+      "verification_date": "2027-12-31",
+      "resolution_criteria": "SIM se o valor do indicador NY.GDP.MKTP.KD.ZG para WLD no ano 2026, publicado pela API do World Bank até 2027-12-31, for estritamente menor que 2.92127318539153 (valor do ano 2025 registrado na criação). NÃO se for maior ou igual. Inconclusivo se o valor não estiver publicado.",
+      "indicators": [
+        "NY.GDP.MKTP.KD.ZG"
+      ],
+      "evidence": [
+        {
+          "type": "indicator_series",
+          "indicator": "NY.GDP.MKTP.KD.ZG",
+          "country": "WLD",
+          "points": [
+            {
+              "date": "2021",
+              "value": 6.48508887596732
+            },
+            {
+              "date": "2022",
+              "value": 3.44001097265658
+            },
+            {
+              "date": "2023",
+              "value": 2.85938493335971
+            },
+            {
+              "date": "2024",
+              "value": 2.90001340156711
+            },
+            {
+              "date": "2025",
+              "value": 2.92127318539153
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "World Bank API",
+          "url": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json"
+        }
+      ],
+      "assumptions": [
+        "Tendência linear local na janela usada",
+        "Resíduos independentes e aproximadamente simétricos",
+        "Série anual com espaçamento regular",
+        "Sem quebra estrutural não observada nos dados"
+      ],
+      "invalidating_factors": [
+        "Choque macroeconômico ou geopolítico relevante",
+        "Revisão de dados ou de metodologia pelo World Bank",
+        "Quebra estrutural na série"
+      ],
+      "alternative_scenarios": [
+        "Valor de 2026 maior ou igual ao de 2025 (probabilidade complementar ≈ 0.49)"
+      ],
+      "method": "indicator_model v1: regressão linear (janela 10) + Monte Carlo (bootstrap de resíduos) + taxa histórica; combinação ponderada (peso da tendência 0.6)",
+      "data_quality": "low",
+      "analysis_confidence": "low",
+      "status": "active",
+      "reference": {
+        "indicator": "NY.GDP.MKTP.KD.ZG",
+        "country": "WLD",
+        "year": 2025,
+        "value": 2.92127318539153
+      },
+      "p_components": {
+        "p_trend": 0.4864,
+        "p_mc": 0.0998,
+        "p_base": 0.5455
+      },
+      "baseline_probability": 0.5455
+    },
+    {
+      "id": "FC-20261203-697ef0",
+      "type": "indicator_model",
+      "created_at": "2026-12-03T03:27:27+00:00",
+      "description": "Inflação, preços ao consumidor (% anual) (WLD): o valor de 2026 será menor que o de 2025 (3.04141321556539).",
+      "category": "economy",
+      "probability": 0.2849,
+      "horizon_days": 392,
+      "horizon_label": "392 dias",
+      "verification_date": "2027-12-31",
+      "resolution_criteria": "SIM se o valor do indicador FP.CPI.TOTL.ZG para WLD no ano 2026, publicado pela API do World Bank até 2027-12-31, for estritamente menor que 3.04141321556539 (valor do ano 2025 registrado na criação). NÃO se for maior ou igual. Inconclusivo se o valor não estiver publicado.",
+      "indicators": [
+        "FP.CPI.TOTL.ZG"
+      ],
+      "evidence": [
+        {
+          "type": "indicator_series",
+          "indicator": "FP.CPI.TOTL.ZG",
+          "country": "WLD",
+          "points": [
+            {
+              "date": "2021",
+              "value": 3.4676759410803
+            },
+            {
+              "date": "2022",
+              "value": 8.00279982052121
+            },
+            {
+              "date": "2023",
+              "value": 5.73316283034957
+            },
+            {
+              "date": "2024",
+              "value": 3.01447576977999
+            },
+            {
+              "date": "2025",
+              "value": 3.04141321556539
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "World Bank API",
+          "url": "https://api.worldbank.org/v2/country/WLD/indicator/FP.CPI.TOTL.ZG?format=json"
+        }
+      ],
+      "assumptions": [
+        "Tendência linear local na janela usada",
+        "Resíduos independentes e aproximadamente simétricos",
+        "Série anual com espaçamento regular",
+        "Sem quebra estrutural não observada nos dados"
+      ],
+      "invalidating_factors": [
+        "Choque macroeconômico ou geopolítico relevante",
+        "Revisão de dados ou de metodologia pelo World Bank",
+        "Quebra estrutural na série"
+      ],
+      "alternative_scenarios": [
+        "Valor de 2026 maior ou igual ao de 2025 (probabilidade complementar ≈ 0.72)"
+      ],
+      "method": "indicator_model v1: regressão linear (janela 10) + Monte Carlo (bootstrap de resíduos) + taxa histórica; combinação ponderada (peso da tendência 0.6)",
+      "data_quality": "low",
+      "analysis_confidence": "low",
+      "status": "active",
+      "reference": {
+        "indicator": "FP.CPI.TOTL.ZG",
+        "country": "WLD",
+        "year": 2025,
+        "value": 3.04141321556539
+      },
+      "p_components": {
+        "p_trend": 0.1718,
+        "p_mc": 0.0,
+        "p_base": 0.4545
+      },
+      "baseline_probability": 0.4545
+    },
+    {
+      "id": "FC-20261203-942028",
+      "type": "indicator_model",
+      "created_at": "2026-12-03T03:27:27+00:00",
+      "description": "Desemprego (% da força de trabalho) (WLD): o valor de 2026 será menor que o de 2025 (4.7913330740211).",
+      "category": "economy",
+      "probability": 0.6503,
+      "horizon_days": 392,
+      "horizon_label": "392 dias",
+      "verification_date": "2027-12-31",
+      "resolution_criteria": "SIM se o valor do indicador SL.UEM.TOTL.ZS para WLD no ano 2026, publicado pela API do World Bank até 2027-12-31, for estritamente menor que 4.7913330740211 (valor do ano 2025 registrado na criação). NÃO se for maior ou igual. Inconclusivo se o valor não estiver publicado.",
+      "indicators": [
+        "SL.UEM.TOTL.ZS"
+      ],
+      "evidence": [
+        {
+          "type": "indicator_series",
+          "indicator": "SL.UEM.TOTL.ZS",
+          "country": "WLD",
+          "points": [
+            {
+              "date": "2021",
+              "value": 6.04556088000376
+            },
+            {
+              "date": "2022",
+              "value": 5.23462796913747
+            },
+            {
+              "date": "2023",
+              "value": 4.84991713588619
+            },
+            {
+              "date": "2024",
+              "value": 4.80627976615483
+            },
+            {
+              "date": "2025",
+              "value": 4.7913330740211
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "World Bank API",
+          "url": "https://api.worldbank.org/v2/country/WLD/indicator/SL.UEM.TOTL.ZS?format=json"
+        }
+      ],
+      "assumptions": [
+        "Tendência linear local na janela usada",
+        "Resíduos independentes e aproximadamente simétricos",
+        "Série anual com espaçamento regular",
+        "Sem quebra estrutural não observada nos dados"
+      ],
+      "invalidating_factors": [
+        "Choque macroeconômico ou geopolítico relevante",
+        "Revisão de dados ou de metodologia pelo World Bank",
+        "Quebra estrutural na série"
+      ],
+      "alternative_scenarios": [
+        "Valor de 2026 maior ou igual ao de 2025 (probabilidade complementar ≈ 0.35)"
+      ],
+      "method": "indicator_model v1: regressão linear (janela 10) + Monte Carlo (bootstrap de resíduos) + taxa histórica; combinação ponderada (peso da tendência 0.6)",
+      "data_quality": "low",
+      "analysis_confidence": "low",
+      "status": "active",
+      "reference": {
+        "indicator": "SL.UEM.TOTL.ZS",
+        "country": "WLD",
+        "year": 2025,
+        "value": 4.7913330740211
+      },
+      "p_components": {
+        "p_trend": 0.5383,
+        "p_mc": 0.7976,
+        "p_base": 0.8182
+      },
+      "baseline_probability": 0.8182
+    }
+  ]
+}

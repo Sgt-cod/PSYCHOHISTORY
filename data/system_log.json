@@ -272,6 +272,35 @@
         "duplicates_merged": 75,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-03T03:27:27+00:00",
+      "level": "WARNING",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 5,
+        "degraded": 1,
+        "skipped": 0
+      }
+    },
+    {
+      "time": "2026-12-03T03:27:27+00:00",
+      "level": "WARNING",
+      "module": "forecaster",
+      "message": "rodada de IA falhou: limite diário de chamadas atingido",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-03T03:27:27+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 3,
+        "indicator_revised": 0,
+        "ai_round": "failed"
+      }
     }
   ]
 }

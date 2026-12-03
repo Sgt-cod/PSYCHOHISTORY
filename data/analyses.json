@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "analyses": [
+    {
+      "id": "AN-2026-12-03-economy",
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T03:16:34+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A economia global apresenta projeções de estabilização do crescimento do PIB em torno de 2,9% ao ano em 2024 e 2025, com a inflação recuando para aproximadamente 3,0% e o desemprego mantendo-se próximo de 4,8%. Contudo, o ambiente econômico enfrenta fricções pontuais, incluindo a estagnação do comércio marítimo global por incertezas geopolíticas (CLU-b3393ebcc0c24bf8), desafios no cumprimento de restrições de exportação tecnológica (CLU-7af14ccbfa2dd6fc, CLU-ff211932b3d381a4), pressões de endividamento dos consumidores nos EUA (CLU-41a3c69067f455b5) e altos custos de crédito para pequenos tomadores na Índia (CLU-01ac985a9e5924a4).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-b3393ebcc0c24bf8",
+          "why_relevant": "Relata a estagnação do comércio marítimo global motivada por incertezas geopolíticas."
+        },
+        {
+          "cluster_id": "CLU-7af14ccbfa2dd6fc",
+          "why_relevant": "Aborda admissões sobre o desvio e contrabando de chips de inteligência artificial da Nvidia para a China."
+        },
+        {
+          "cluster_id": "CLU-ff211932b3d381a4",
+          "why_relevant": "Confirma o redirecionamento de chips de tecnologia restrita para o mercado chinês."
+        },
+        {
+          "cluster_id": "CLU-41a3c69067f455b5",
+          "why_relevant": "Mostra aumento na busca por auxílio financeiro por dívidas nos EUA em período de vendas recordes de fim de ano."
+        },
+        {
+          "cluster_id": "CLU-01ac985a9e5924a4",
+          "why_relevant": "Evidencia que pequenos tomadores de empréstimos enfrentam taxas de juros mais elevadas no sistema bancário da Índia."
+        },
+        {
+          "cluster_id": "CLU-890a82b29cb4e372",
+          "why_relevant": "Ilustra o impacto contínuo da inflação nos custos do consumidor no Japão."
+        },
+        {
+          "cluster_id": "CLU-b104cc36d3105c4a",
+          "why_relevant": "Registra esforços de integração logística bilateral por meio de embarque ferroviário de carga entre Paquistão e Rússia."
+        },
+        {
+          "cluster_id": "CLU-920d76da337eef95",
+          "why_relevant": "Reflete atividade de captação de recursos no mercado privado de renda fixa por corporações."
+        }
+      ],
+      "emerging_trends": [
+        "Estabilização das taxas globais de crescimento do PIB e controle da inflação em patamares próximos a 3,0%.",
+        "Tentativas de burlar restrições de exportação em cadeias globais de suprimento de alta tecnologia (CLU-7af14ccbfa2dd6fc).",
+        "Crescimento do endividamento de consumidores mesmo durante períodos de alto consumo (CLU-41a3c69067f455b5).",
+        "Desenvolvimento de rotas comerciais bilaterais terrestres diante de entraves no comércio marítimo (CLU-b104cc36d3105c4a, CLU-b3393ebcc0c24bf8)."
+      ],
+      "stability_factors": [
+        "Crescimento estável do PIB global estimado em 2,90% em 2024 e 2,92% em 2025.",
+        "Taxa de desemprego global contida em cerca de 4,8% para 2024-2025.",
+        "Trajetória de desaceleração da inflação global em comparação com os picos de 2022 (8,0%)."
+      ],
+      "instability_factors": [
+        "Estagnação nas rotas de comércio marítimo global decorrente de tensões e incertezas geopolíticas (CLU-b3393ebcc0c24bf8).",
+        "Elevado custo do crédito bancário para pequenos tomadores em economias emergentes (CLU-01ac985a9e5924a4).",
+        "Pressões inflacionárias sobre itens de consumo essencial em economias avançadas como o Japão (CLU-890a82b29cb4e372).",
+        "Aumento da fragilidade financeira das famílias devido ao endividamento elevado (CLU-41a3c69067f455b5)."
+      ],
+      "possible_consequences": [
+        "Aumento da inadimplência e inadimplência do consumidor em cenários de alta taxa de juros e endividamento acumulado (CLU-41a3c69067f455b5).",
+        "Endurecimento de fiscalizações regulatórias sobre exportações de semicondutores e bens de dupla utilização (CLU-7af14ccbfa2dd6fc).",
+        "Reorganização das rotas logísticas globais em favor de corredores ferroviários regionais (CLU-b104cc36d3105c4a)."
+      ],
+      "cross_dimension_links": [
+        "Interseção com a dimensão Geopolítica, vista na estagnação do comércio marítimo global por incertezas geopolíticas (CLU-b3393ebcc0c24bf8).",
+        "Interseção com Tecnologia e Defesa, manifestada nas restrições comerciais e desvio de chips avançados de inteligência artificial (CLU-7af14ccbfa2dd6fc)."
+      ],
+      "uncertainties": [
+        "A magnitude real e o impacto econômico do desvio ilegítimo de chips para o mercado chinês (CLU-7af14ccbfa2dd6fc).",
+        "A duração da estagnação do comércio marítimo e seus eventuais desdobramentos sobre os custos de frete (CLU-b3393ebcc0c24bf8).",
+        "A capacidade de suporte financeiro das famílias endividadas frente ao custo do crédito nos EUA e em outras regiões (CLU-41a3c69067f455b5)."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-01ac985a9e5924a4",
+        "CLU-255bbb6d0e4e51d5",
+        "CLU-2ba084efe4da47dd",
+        "CLU-3172368f3672a2d3",
+        "CLU-36e5f0cd9f2e2326",
+        "CLU-41a3c69067f455b5",
+        "CLU-656abf1d06ddcd80",
+        "CLU-7af14ccbfa2dd6fc",
+        "CLU-8348b1d031701913",
+        "CLU-890a82b29cb4e372",
+        "CLU-920d76da337eef95",
+        "CLU-b104cc36d3105c4a",
+        "CLU-b3393ebcc0c24bf8",
+        "CLU-eb001774a76da312",
+        "CLU-ff211932b3d381a4"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-03-geopolitics",
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T03:16:34+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise geopolítica atual revela um cenário de alta volatilidade, marcado por conflitos regionais persistentes (Iêmen, Sudão, Ucrânia, Gaza) e preocupações crescentes com a escalada global. A segurança internacional enfrenta desafios significativos, incluindo a militarização do espaço, riscos de proliferação de conflitos e a fragilidade de acordos de não proliferação nuclear.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-5df74efe346be382",
+          "why_relevant": "Destaca a crise humanitária e o conflito contínuo no Iêmen sob monitoramento do Conselho de Segurança da ONU."
+        },
+        {
+          "cluster_id": "CLU-5e802bbd14163494",
+          "why_relevant": "Indica uma mudança significativa na gestão do conflito em Gaza com a autorização de tropas estrangeiras."
+        },
+        {
+          "cluster_id": "CLU-681661c01deb7634",
+          "why_relevant": "Reflete preocupações políticas sobre a expansão do conflito na Ucrânia e o possível envolvimento da OTAN."
+        },
+        {
+          "cluster_id": "CLU-008b062e3b37c870",
+          "why_relevant": "Aponta para a crescente militarização do espaço sideral por potências globais (EUA, China, Rússia)."
+        },
+        {
+          "cluster_id": "CLU-27f60c9ec8c49bb5",
+          "why_relevant": "Alerta para riscos de fome em larga escala no Sudão e Somália, exacerbando a instabilidade regional."
+        },
+        {
+          "cluster_id": "CLU-459dd6572f840c52",
+          "why_relevant": "Demonstra a extensão do conflito regional envolvendo o Irã e atores não estatais (Houthis) com impacto direto em capitais regionais."
+        },
+        {
+          "cluster_id": "CLU-32c219dd5943c6c9",
+          "why_relevant": "Evidencia a fragilidade dos regimes de controle de armas nucleares em um contexto de riscos crescentes."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da militarização do espaço sideral como novo domínio de disputa entre potências.",
+        "Risco de transbordamento de conflitos regionais para escalas globais.",
+        "Fragilização dos mecanismos internacionais de controle de armas nucleares.",
+        "Aumento da dependência de intervenções internacionais (tropas estrangeiras) em zonas de conflito."
+      ],
+      "stability_factors": [
+        "Atuação contínua do Conselho de Segurança da ONU no monitoramento de crises.",
+        "Existência de tratados internacionais de não proliferação, apesar dos desafios de revisão."
+      ],
+      "instability_factors": [
+        "Conflitos armados ativos em múltiplas regiões (Ucrânia, Iêmen, Sudão, Gaza).",
+        "Ações de atores não estatais com capacidade de ataque transfronteiriço.",
+        "Retórica política sobre a expansão de guerras existentes.",
+        "Crises humanitárias severas que desestabilizam governos locais."
+      ],
+      "possible_consequences": [
+        "Possível escalada do conflito na Ucrânia envolvendo membros da OTAN.",
+        "Aumento da instabilidade no Oriente Médio devido a ataques de milícias regionais.",
+        "Corrida armamentista espacial entre China, Rússia e EUA.",
+        "Deslocamentos populacionais em massa decorrentes de fome e guerra."
+      ],
+      "cross_dimension_links": [
+        "Impacto da instabilidade geopolítica na segurança alimentar (fome no Sudão/Somália).",
+        "Relação entre desenvolvimento tecnológico (armas espaciais) e segurança estratégica global.",
+        "Impacto de conflitos armados na saúde pública (crise de amianto na Ucrânia)."
+      ],
+      "uncertainties": [
+        "A extensão real do risco de transbordamento do conflito na Ucrânia.",
+        "A eficácia da presença de tropas estrangeiras em Gaza para a estabilização da região.",
+        "O impacto político de longo prazo das acusações de corrupção em lideranças regionais (ex: Paraguai)."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-008b062e3b37c870",
+        "CLU-0368dd5a7cb2f630",
+        "CLU-16aa7a185ff55a39",
+        "CLU-27f60c9ec8c49bb5",
+        "CLU-32c219dd5943c6c9",
+        "CLU-459dd6572f840c52",
+        "CLU-5a4d734a0b512e16",
+        "CLU-5df74efe346be382",
+        "CLU-5e802bbd14163494",
+        "CLU-681661c01deb7634",
+        "CLU-92234755baf1c94e",
+        "CLU-98eb95bdc5a38e76",
+        "CLU-c62347ff0ec8cd7e",
+        "CLU-d3984db2912feeda",
+        "CLU-de5ae44e2c923338"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-03-technology",
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T03:16:34+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "Relatórios da ONU indicam que ferramentas digitais estão sendo utilizadas para facilitar o tráfico humano, marcando uma nova era de exploração mediada por tecnologia.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-131dd211012e0712",
+          "why_relevant": "Evidencia o uso malicioso de ferramentas digitais para atividades criminosas transnacionais, especificamente o tráfico humano."
+        }
+      ],
+      "emerging_trends": [
+        "Digitalização de redes criminosas para exploração humana."
+      ],
+      "stability_factors": [],
+      "instability_factors": [
+        "Uso de ferramentas digitais para contornar mecanismos de proteção e facilitar o tráfico humano."
+      ],
+      "possible_consequences": [
+        "Aumento da dificuldade de rastreamento e repressão ao tráfico humano por autoridades.",
+        "Necessidade de novas regulamentações globais para plataformas digitais."
+      ],
+      "cross_dimension_links": [
+        "Dimensão de Segurança Pública e Direitos Humanos."
+      ],
+      "uncertainties": [
+        "Falta de detalhes técnicos sobre quais ferramentas digitais específicas estão sendo exploradas.",
+        "Ausência de dados sobre a escala geográfica ou o volume de casos atribuídos a essas ferramentas."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-131dd211012e0712"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-03-demography",
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T03:16:34+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise demográfica global indica um crescimento populacional contínuo, embora com desacelerações significativas em economias desenvolvidas como EUA e Reino Unido, e declínio populacional na China. Paralelamente, observam-se crises humanitárias severas que impulsionam deslocamentos forçados e riscos migratórios, conforme evidenciado por eventos no Haiti e no Oeste Africano.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-614b564ebd1cc368",
+          "why_relevant": "Reporta um recorde de 1,5 milhão de pessoas deslocadas no Haiti, destacando crises migratórias internas e externas."
+        },
+        {
+          "cluster_id": "CLU-bc47b9daa5ce05ba",
+          "why_relevant": "Evidencia os riscos fatais associados a fluxos migratórios irregulares no Oeste Africano."
+        },
+        {
+          "cluster_id": "CLU-d76518e712fbf847",
+          "why_relevant": "Aponta para a possibilidade de perda populacional nos EUA, alinhando-se com os alertas de queda na taxa de crescimento."
+        },
+        {
+          "cluster_id": "CLU-3d3f93eaac08a638",
+          "why_relevant": "Conecta políticas de restrição migratória a potenciais impactos fiscais e orçamentários nacionais."
+        }
+      ],
+      "emerging_trends": [
+        "Desaceleração do crescimento populacional em nações desenvolvidas (EUA, Reino Unido).",
+        "Declínio populacional absoluto na China.",
+        "Aumento de deslocamentos forçados devido a instabilidades regionais e crises humanitárias."
+      ],
+      "stability_factors": [
+        "Crescimento populacional global ainda positivo, mantendo a base demográfica mundial em expansão."
+      ],
+      "instability_factors": [
+        "Crises humanitárias gerando grandes fluxos de deslocados (Haiti).",
+        "Riscos de mortalidade em rotas migratórias (Oeste Africano).",
+        "Pressão sobre orçamentos nacionais devido a incertezas nas políticas migratórias."
+      ],
+      "possible_consequences": [
+        "Aumento da pressão sobre sistemas de bem-estar social em países com declínio demográfico.",
+        "Necessidade de ajustes em políticas públicas para lidar com o envelhecimento ou redução populacional.",
+        "Potencial aumento de tensões sociais e políticas em torno de debates sobre imigração."
+      ],
+      "cross_dimension_links": [
+        "Impacto das mudanças demográficas na dimensão econômica (orçamentos nacionais e força de trabalho).",
+        "Relação entre instabilidade política/conflitos e fluxos migratórios forçados."
+      ],
+      "uncertainties": [
+        "A extensão do impacto das políticas migratórias nos orçamentos nacionais não está quantificada.",
+        "A duração e a escala dos deslocamentos no Haiti e Oeste Africano podem variar conforme a evolução dos conflitos.",
+        "Os dados de crescimento populacional para 2025 são projeções e podem sofrer variações."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-081625c3b26ba70a",
+        "CLU-1bd69b622458b346",
+        "CLU-1cd21d16f7b4521d",
+        "CLU-22409e5cf93fe895",
+        "CLU-24331756ddfb4476",
+        "CLU-3d3f93eaac08a638",
+        "CLU-3ee486602b2f9ecf",
+        "CLU-4486dfe7d86a6459",
+        "CLU-614b564ebd1cc368",
+        "CLU-90469e856f8e31c4",
+        "CLU-a9ad70f7f183f152",
+        "CLU-aa460c0561d17f8f",
+        "CLU-bc47b9daa5ce05ba",
+        "CLU-d76518e712fbf847",
+        "CLU-ea03c35919001908"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-03-environment",
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T03:16:34+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise da dimensão de meio ambiente, energia e recursos naturais revela tensões geopolíticas e ambientais distintas. Destacam-se disputas sobre exploração de recursos em zonas marítimas contestadas, preocupações com sinais climáticos em ecossistemas críticos e pressões econômicas sobre a infraestrutura energética. A escassez de dados integrados limita uma visão sistêmica, mas aponta para uma intersecção crescente entre segurança energética, soberania territorial e mudanças climáticas.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-0717633d8f4b62a5",
+          "why_relevant": "Envolve a exploração de recursos naturais (petróleo) em uma área de disputa de soberania territorial."
+        },
+        {
+          "cluster_id": "CLU-642a10ae7ad0ed7b",
+          "why_relevant": "Indica a utilização de ecossistemas hídricos como indicadores críticos de mudanças climáticas globais."
+        },
+        {
+          "cluster_id": "CLU-54ade3b4599ca0a8",
+          "why_relevant": "Reflete esforços de regulação e sanções sobre o comércio internacional de energia (petróleo) no contexto de conflitos geopolíticos."
+        },
+        {
+          "cluster_id": "CLU-a34a4e8eb0792dbb",
+          "why_relevant": "Demonstra o impacto direto da volatilidade de preços de combustíveis na disponibilidade de infraestrutura energética local."
+        },
+        {
+          "cluster_id": "CLU-43c118834411fb53",
+          "why_relevant": "Conecta a oscilação dos preços do petróleo bruto com a instabilidade nos mercados financeiros globais."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da pressão geopolítica sobre a exploração de recursos naturais em zonas marítimas contestadas.",
+        "Utilização de dados ambientais de ecossistemas profundos para monitoramento de mudanças climáticas.",
+        "Vulnerabilidade da infraestrutura de distribuição de energia a flutuações de preços globais."
+      ],
+      "stability_factors": [
+        "Existência de mecanismos institucionais e tribunais internacionais para arbitrar disputas sobre recursos naturais."
+      ],
+      "instability_factors": [
+        "Conflitos geopolíticos que afetam o fluxo e a regulação do comércio de energia.",
+        "Volatilidade dos preços de commodities energéticas impactando a economia real.",
+        "Sinais climáticos adversos em recursos hídricos críticos."
+      ],
+      "possible_consequences": [
+        "Aumento de tensões diplomáticas em regiões com potencial de exploração de recursos naturais.",
+        "Possível escassez localizada de combustíveis devido a pressões de custos operacionais.",
+        "Maior escrutínio internacional sobre rotas de transporte de energia para contornar sanções."
+      ],
+      "cross_dimension_links": [
+        "A instabilidade energética afeta diretamente a dimensão econômica e os mercados financeiros (CLU-43c118834411fb53).",
+        "Disputas territoriais sobre recursos naturais impactam a estabilidade política e diplomática (CLU-0717633d8f4b62a5)."
+      ],
+      "uncertainties": [
+        "A extensão real do impacto das sanções sobre a 'frota sombra' de petróleo não está quantificada.",
+        "A relação causal entre os sinais climáticos do lago e políticas públicas específicas permanece incerta.",
+        "Falta de dados sobre a sustentabilidade a longo prazo das práticas de exploração mencionadas."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0717633d8f4b62a5",
+        "CLU-1a7462d82618519e",
+        "CLU-35e028a6d1007f84",
+        "CLU-3adcfbc42fd0203b",
+        "CLU-43c118834411fb53",
+        "CLU-467ddf3f90988349",
+        "CLU-4f22bc83d3b27017",
+        "CLU-54ade3b4599ca0a8",
+        "CLU-642a10ae7ad0ed7b",
+        "CLU-852853a993dcc6da",
+        "CLU-926083b288ca4660",
+        "CLU-9f82181d2c44dc4c",
+        "CLU-a34a4e8eb0792dbb",
+        "CLU-a8cadf8093a81dab",
+        "CLU-b3393ebcc0c24bf8"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-03-society",
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T03:16:34+00:00",
+      "dimension": "society",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "limite diário de chamadas atingido",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-6344dbaa9914614d",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-2916a266f0dc1a6a",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-60044e7b0961ff13",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-647dcfd475591887",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-eadbefcc7e08d951",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-6344dbaa9914614d",
+        "CLU-2916a266f0dc1a6a",
+        "CLU-60044e7b0961ff13",
+        "CLU-647dcfd475591887",
+        "CLU-eadbefcc7e08d951",
+        "CLU-b33ea9f735a097cb",
+        "CLU-e4574735bfb7b096",
+        "CLU-271723a138c7a687",
+        "CLU-4af3665b117e1d14",
+        "CLU-62f1af17ce05dbeb",
+        "CLU-878e919a63057692",
+        "CLU-89032c5467f97619",
+        "CLU-ac0c09cda11ee010",
+        "CLU-ef6988d979201a3a",
+        "CLU-225e34c4b26f4f7c"
+      ],
+      "dropped_event_ids": []
+    }
+  ]
+}
