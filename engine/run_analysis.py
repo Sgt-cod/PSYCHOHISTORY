@@ -16,8 +16,8 @@ def main(argv):
     try:
         fc = storage.load("forecasts.json")["forecasts"]
         state = storage.load("world_state.json")
-        state["active_forecasts"] = sum(f["status"] == "active" for f in fc)
-        state["closed_forecasts"] = sum(f["status"] != "active" for f in fc)
+        state["active_forecasts"] = sum(f["status"] in ("active", "awaiting_evidence", "pending_review") for f in fc)
+        state["closed_forecasts"] = sum(f["status"] in ("resolved", "inconclusive") for f in fc)
         state["last_analysis"] = storage.now_iso()
         storage.save("world_state.json", state)
     except Exception as e:
