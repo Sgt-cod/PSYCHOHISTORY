@@ -158,6 +158,39 @@
         "duplicates_merged": 16,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-03T02:04:37+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124740,
+        "collected": 85,
+        "new_events": 15,
+        "sources_ok": 51,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "gdelt:economy",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28gdp+OR+inflation+OR+trade+OR+unemployment+OR+%22interest+rates%22+OR+debt+OR+recession%29+sourcelang%3"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-03T02:04:37+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 187,
+        "clusters": 169,
+        "new_or_rebuilt": 169,
+        "duplicates_merged": 18,
+        "indicator_alerts": 3
+      }
     }
   ]
 }

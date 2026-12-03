@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:46:25+00:00",
+  "generated_at": "2026-12-03T02:04:37+00:00",
   "clusters": [
     {
       "id": "CLU-000ed652404eecc4",
@@ -26,12 +26,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -66,12 +66,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.558,
+      "relevance": 0.55,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.667,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -98,12 +98,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -134,12 +134,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -172,12 +172,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -208,12 +208,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -245,12 +245,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.393,
+      "relevance": 0.385,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -277,12 +277,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -311,12 +311,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -343,12 +343,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -381,12 +381,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -417,12 +417,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -451,12 +451,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -490,12 +490,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.533,
+      "relevance": 0.524,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -526,12 +526,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -564,12 +564,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -596,12 +596,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -630,12 +630,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -666,12 +666,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -698,12 +698,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -734,12 +734,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -770,12 +770,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -806,12 +806,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.548,
+      "relevance": 0.539,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -838,12 +838,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -874,12 +874,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -908,12 +908,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -944,12 +944,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -976,12 +976,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1010,12 +1010,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.498,
+      "relevance": 0.49,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1047,12 +1047,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.288,
+      "relevance": 0.28,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1085,12 +1085,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.6
       }
@@ -1119,12 +1119,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1151,12 +1151,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1183,12 +1183,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1215,12 +1215,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1252,12 +1252,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.288,
+      "relevance": 0.28,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1290,12 +1290,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1322,12 +1322,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1358,12 +1358,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1390,12 +1390,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1426,12 +1426,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.288,
+      "relevance": 0.28,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -1464,12 +1464,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1498,12 +1498,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1530,12 +1530,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1570,12 +1570,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1602,12 +1602,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1634,12 +1634,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1670,12 +1670,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1708,12 +1708,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.698,
+      "relevance": 0.689,
       "relevance_components": {
         "impact": 1.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1747,12 +1747,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.573,
+      "relevance": 0.565,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1781,12 +1781,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1817,12 +1817,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.548,
+      "relevance": 0.539,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1853,12 +1853,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1885,12 +1885,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1919,12 +1919,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1955,12 +1955,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -1992,12 +1992,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.573,
+      "relevance": 0.565,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2026,12 +2026,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2062,12 +2062,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2094,12 +2094,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.498,
+      "relevance": 0.49,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2130,12 +2130,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2168,12 +2168,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2203,12 +2203,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.498,
+      "relevance": 0.49,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2237,12 +2237,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2273,12 +2273,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2309,12 +2309,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2343,12 +2343,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2382,12 +2382,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.343,
+      "relevance": 0.335,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2418,12 +2418,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2435,27 +2435,28 @@
       "secondary_categories": [],
       "matched_keywords": [],
       "event_ids": [
-        "EVT-88edd022fd50c00e"
+        "EVT-88edd022fd50c00e",
+        "EVT-d57b922ea50dd27e"
       ],
       "domains": [
         "aljazeera.com"
       ],
-      "n_articles": 1,
+      "n_articles": 2,
       "n_domains": 1,
       "countries_mentioned": [],
       "regions": [],
       "source_countries": [],
       "first_published": "2026-12-02T17:00:20+00:00",
       "first_collected": "2026-12-02T20:38:42+00:00",
-      "last_collected": "2026-12-02T20:38:42+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2486,12 +2487,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2520,12 +2521,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2558,12 +2559,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.508,
+      "relevance": 0.499,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2598,12 +2599,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.36,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2632,12 +2633,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.468,
+      "relevance": 0.46,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2666,12 +2667,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2698,12 +2699,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2734,12 +2735,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.518,
+      "relevance": 0.509,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2768,12 +2769,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2806,12 +2807,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2847,12 +2848,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.473,
+      "relevance": 0.464,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.833,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2879,12 +2880,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2913,12 +2914,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2945,12 +2946,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -2983,12 +2984,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.309,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3021,12 +3022,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3057,12 +3058,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.398,
+      "relevance": 0.389,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3089,12 +3090,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3125,12 +3126,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3164,12 +3165,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3201,12 +3202,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.423,
+      "relevance": 0.415,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3237,12 +3238,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.368,
+      "relevance": 0.359,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3273,12 +3274,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3307,12 +3308,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3341,12 +3342,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3378,12 +3379,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.383,
+      "relevance": 0.374,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3410,12 +3411,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3442,12 +3443,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3476,12 +3477,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3512,12 +3513,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3550,12 +3551,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.518,
+      "relevance": 0.509,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.333,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3588,12 +3589,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.418,
+      "relevance": 0.41,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3622,12 +3623,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3658,12 +3659,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3694,12 +3695,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3712,28 +3713,29 @@
       "matched_keywords": [],
       "event_ids": [
         "EVT-de5ae44e2c923338",
-        "EVT-e904ab63c17dfe78"
+        "EVT-e904ab63c17dfe78",
+        "EVT-241c973877bd7bdd"
       ],
       "domains": [
         "aljazeera.com",
         "bbc.co.uk"
       ],
-      "n_articles": 2,
+      "n_articles": 3,
       "n_domains": 2,
       "countries_mentioned": [],
       "regions": [],
       "source_countries": [],
       "first_published": "2026-12-02T17:17:36+00:00",
       "first_collected": "2026-12-02T20:38:42+00:00",
-      "last_collected": "2026-12-02T20:38:42+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.638,
+      "relevance": 0.63,
       "relevance_components": {
         "impact": 1.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -3760,12 +3762,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3792,12 +3794,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3829,12 +3831,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.423,
+      "relevance": 0.415,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.5,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3865,12 +3867,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3897,12 +3899,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.308,
+      "relevance": 0.299,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3929,12 +3931,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.498,
+      "relevance": 0.49,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3961,12 +3963,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "institutional_source",
       "factual_confirmation": "unverified",
-      "relevance": 0.348,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.9,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -3993,12 +3995,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.318,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4027,12 +4029,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4061,12 +4063,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4097,12 +4099,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.358,
+      "relevance": 0.349,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4131,12 +4133,12 @@
       "last_collected": "2026-12-02T20:38:42+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.268,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.985,
+        "novelty": 0.93,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4165,12 +4167,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4197,12 +4199,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.309,
+      "relevance": 0.3,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4231,12 +4233,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4271,12 +4273,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.329,
+      "relevance": 0.32,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.8
       }
@@ -4309,12 +4311,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.319,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4343,12 +4345,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4379,12 +4381,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4413,12 +4415,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4447,12 +4449,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4493,12 +4495,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.349,
+      "relevance": 0.34,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 1.0
       }
@@ -4530,12 +4532,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.289,
+      "relevance": 0.28,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -4568,12 +4570,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.319,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4602,12 +4604,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4634,12 +4636,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.309,
+      "relevance": 0.3,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4668,12 +4670,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4702,12 +4704,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4742,12 +4744,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.319,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4774,12 +4776,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.309,
+      "relevance": 0.3,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4808,12 +4810,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4842,12 +4844,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4876,12 +4878,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4910,12 +4912,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4944,12 +4946,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -4976,12 +4978,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.319,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.75,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5008,12 +5010,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.309,
+      "relevance": 0.3,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.7,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5042,12 +5044,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5076,12 +5078,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5112,12 +5114,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.289,
+      "relevance": 0.28,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.4
       }
@@ -5146,12 +5148,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5180,12 +5182,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5214,12 +5216,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5250,12 +5252,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.359,
+      "relevance": 0.35,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.7,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5289,12 +5291,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.534,
+      "relevance": 0.525,
       "relevance_components": {
         "impact": 0.5,
         "breadth": 0.5,
         "reliability": 0.7,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5327,12 +5329,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.319,
+      "relevance": 0.31,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.333,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5361,12 +5363,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5395,12 +5397,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5429,12 +5431,12 @@
       "last_collected": "2026-12-02T21:05:45+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.269,
+      "relevance": 0.26,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.0,
         "reliability": 0.5,
-        "novelty": 0.991,
+        "novelty": 0.935,
         "trend_link": 0.0,
         "coverage": 0.2
       }
@@ -5467,10 +5469,453 @@
       "last_collected": "2026-12-02T21:44:59+00:00",
       "evidence_level": "media_coverage",
       "factual_confirmation": "unverified",
-      "relevance": 0.41,
+      "relevance": 0.401,
       "relevance_components": {
         "impact": 0.0,
         "breadth": 0.667,
+        "reliability": 0.7,
+        "novelty": 0.943,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-0de23e69e51ef75d",
+      "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-0de23e69e51ef75d"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T21:54:19+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-27f60c9ec8c49bb5",
+      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-27f60c9ec8c49bb5"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "SDN",
+        "SOM"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-03T00:15:55+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.535,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.5,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-33cc2dbcd4758fab",
+      "title": "Achraf Hakimi, Temwa Chawinga win 2026 African Player of the Year awards",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-33cc2dbcd4758fab"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T22:15:16+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-3d5dea38d997e9fb",
+      "title": "US court approves $35m payout from Epstein estate to victims",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-3d5dea38d997e9fb"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T23:40:45+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-459dd6572f840c52",
+      "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-459dd6572f840c52"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "IRN"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-03T00:00:00+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.51,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.333,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-5a4d734a0b512e16",
+      "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-5a4d734a0b512e16"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "SAU"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-02T22:16:12+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.51,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.333,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-60b976f4f2e81f71",
+      "title": "US appeals court clears the way for Nidal Hasan’s execution",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-60b976f4f2e81f71"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-03T01:45:39+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-681661c01deb7634",
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [
+        "war"
+      ],
+      "event_ids": [
+        "EVT-681661c01deb7634"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "ITA",
+        "POL",
+        "UKR"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-03T00:55:43+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.56,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.667,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-6ba71686a914c984",
+      "title": "Morocco’s Hakimi named African Player of the Year",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-6ba71686a914c984"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-03T00:36:14+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-931c8c7c2be4fdc6",
+      "title": "Judge dismisses Trump administration transgender sports case against Maine",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-931c8c7c2be4fdc6"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-03T00:29:00+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.31,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-a45c2ace21f9c309",
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-a45c2ace21f9c309"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [
+        "ISR"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "source_countries": [],
+      "first_published": "2026-12-03T01:30:20+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.36,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.333,
+        "reliability": 0.7,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-aeca3f27ceb61b1a",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-aeca3f27ceb61b1a"
+      ],
+      "domains": [
+        "bbc.co.uk"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-02T23:01:50+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.32,
+      "relevance_components": {
+        "impact": 0.0,
+        "breadth": 0.0,
+        "reliability": 0.75,
+        "novelty": 1.0,
+        "trend_link": 0.0,
+        "coverage": 0.2
+      }
+    },
+    {
+      "id": "CLU-e158d43c80194997",
+      "title": "Priced out of paradise: Cape Town’s housing crisis",
+      "category": "geopolitics",
+      "secondary_categories": [],
+      "matched_keywords": [],
+      "event_ids": [
+        "EVT-e158d43c80194997"
+      ],
+      "domains": [
+        "aljazeera.com"
+      ],
+      "n_articles": 1,
+      "n_domains": 1,
+      "countries_mentioned": [],
+      "regions": [],
+      "source_countries": [],
+      "first_published": "2026-12-03T00:02:08+00:00",
+      "first_collected": "2026-12-03T02:03:10+00:00",
+      "last_collected": "2026-12-03T02:03:10+00:00",
+      "evidence_level": "media_coverage",
+      "factual_confirmation": "unverified",
+      "relevance": 0.46,
+      "relevance_components": {
+        "impact": 0.5,
+        "breadth": 0.0,
         "reliability": 0.7,
         "novelty": 1.0,
         "trend_link": 0.0,
@@ -5479,6 +5924,17 @@
     }
   ],
   "relations": [
+    {
+      "a": "CLU-6344dbaa9914614d",
+      "b": "CLU-27f60c9ec8c49bb5",
+      "kind": "co-occurrence",
+      "shared_countries": [
+        "SDN",
+        "SOM"
+      ],
+      "shared_keywords": [],
+      "weight": 2
+    },
     {
       "a": "CLU-d3984db2912feeda",
       "b": "CLU-cf226e5c85589f32",
