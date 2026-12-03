@@ -5,7 +5,7 @@
   "language": "pt-BR",
   "limits": {
     "max_news_per_run": 250,
-    "max_gemini_calls_per_day": 20,
+    "max_gemini_calls_per_day": 40,
     "max_tokens_per_analysis": 8000,
     "max_events_in_ai_context": 80,
     "max_history_days_processed": 90,
