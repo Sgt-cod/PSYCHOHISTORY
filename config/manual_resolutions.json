@@ -1,0 +1,1 @@
+{"schema_version":1,"note":"Confirmação humana de resultados. Formato: {\"FC-ID\": {\"outcome\": \"yes|no|inconclusive|partial\", \"source_url\": \"https://...\", \"note\": \"...\"}}. yes/no exigem source_url.","resolutions":{}}
