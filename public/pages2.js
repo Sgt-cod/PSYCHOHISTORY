@@ -29,6 +29,7 @@
     return h("article", { class: "card forecast" },
       h("div", { class: "row between" }, h("span", { class: "muted small" }, f.id), h("span", null, P.badge(STATUS[f.status] || f.status, "st-" + f.status), " ", P.badge(f.type === "ai_analysis" ? "IA" : "estatística"), " ", P.badge(P.dimLabel(f.category)))),
       h("h4", { class: "desc" }, f.description),
+      f.reference ? h("p", { class: "note small" }, `Previsão sobre o dado de ${f.reference.year + 1} que o World Bank ainda vai publicar (indicadores anuais saem com meses de defasagem). Não é previsão sobre um fato já conhecido: o resultado só existe após a publicação.`) : null,
       h("div", { class: "prob" }, h("span", { class: "prob-num" }, P.pct(cur)), h("span", { class: "bar-track" }, h("span", { class: "bar-fill", style: { width: Math.round(cur * 100) + "%" } }))),
       h("div", { class: "meta" }, `Horizonte: ${f.horizon_label || f.horizon_days + " dias"} · verificação: ${P.date(f.verification_date)} · qualidade dos dados: ${LEVEL[f.data_quality] || f.data_quality} · confiança na análise: ${LEVEL[f.analysis_confidence] || f.analysis_confidence}`),
       det);
