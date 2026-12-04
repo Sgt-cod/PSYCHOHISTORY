@@ -2,7 +2,7 @@
   "schema_version": 1,
   "days": {
     "2026-12-03": 30,
-    "2026-12-04": 2
+    "2026-12-04": 9
   },
   "model_state": {
     "gemini-3.5-flash": {

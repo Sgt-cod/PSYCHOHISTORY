@@ -348,6 +348,126 @@
       "status": "active",
       "p_ai_raw": 0.4,
       "resolution_source": "ONU / Agência Internacional de Energia Atômica"
+    },
+    {
+      "id": "FC-20261204-a8d55f",
+      "type": "ai_analysis",
+      "created_at": "2026-12-04T06:50:58+00:00",
+      "description": "O Conselho de Segurança das Nações Unidas aprovará ao menos uma nova resolução autorizando a implantação ou ampliação de força internacional de segurança/paz no Oriente Médio nos próximos 90 dias.",
+      "category": "geopolitics",
+      "probability": 0.42,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-04",
+      "resolution_criteria": "Aprovação formal e publicação de resolução no acervo oficial do Conselho de Segurança da ONU autorizando ou estendendo contingente militar/de paz de forças internacionais no Oriente Médio até 04/03/2027.",
+      "indicators": [
+        "Votações de resoluções sobre o Oriente Médio no CSNU",
+        "Declarações oficiais de membros permanentes do CSNU sobre força internacional de segurança"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-5e802bbd14163494",
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "relevance": 0.533
+        },
+        {
+          "cluster_id": "CLU-5df74efe346be382",
+          "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+          "relevance": 0.657
+        }
+      ],
+      "sources": [
+        {
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "Crescente pressão diplomática multilateral para conter desestabilização e crises humanitárias na região."
+      ],
+      "invalidating_factors": [
+        "Exercício de poder de veto por qualquer membro permanente do CSNU impedindo resoluções sobre o tema."
+      ],
+      "alternative_scenarios": [
+        "Impasse diplomático mantido no CSNU, resultando no não envio de forças multilaterais adicionais."
+      ],
+      "method": "ai_analysis v1 (gemini-3.5-flash); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.4,
+      "resolution_source": "United Nations Security Council Official Records (https://www.un.org/securitycouncil/)"
+    },
+    {
+      "id": "FC-20261204-d75837",
+      "type": "ai_analysis",
+      "created_at": "2026-12-04T06:50:58+00:00",
+      "description": "Ocorrerá pelo menos um incidente com minas navais ou ataques diretos contra embarcações petroleiras comerciais na região do Estreito de Ormuz nos próximos 180 dias.",
+      "category": "environment",
+      "probability": 0.38,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-02",
+      "resolution_criteria": "Notificação pública e confirmação oficial por órgãos marítimos (como UKMTO ou U.S. Naval Forces Central Command) de ataque por minas ou mísseis contra navio petroleiro no Estreito de Ormuz até 02/06/2027.",
+      "indicators": [
+        "Alertas de incidentes marítimos emitidos pela UKMTO",
+        "Registros de sinistros com petroleiros em trânsito no Estreito de Ormuz"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-d52db6121468217c",
+          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+          "relevance": 0.51
+        },
+        {
+          "cluster_id": "CLU-459dd6572f840c52",
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "relevance": 0.474
+        },
+        {
+          "cluster_id": "CLU-b3393ebcc0c24bf8",
+          "title": "Maritime trade stagnates amid geopolitical uncertainty",
+          "relevance": 0.308
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Maritime trade stagnates amid geopolitical uncertainty",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "Manutenção da presença militar irregular e de minas navais em rotas de transporte de hidrocarbonetos."
+      ],
+      "invalidating_factors": [
+        "Assinatura de acordo global de desmilitarização de rotas marítimas no Oriente Médio."
+      ],
+      "alternative_scenarios": [
+        "Aumento da patrulha e escolta militar ocidental neutralizando ameaças sem incidentes registrados."
+      ],
+      "method": "ai_analysis v1 (gemini-3.5-flash); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.35,
+      "resolution_source": "UK Maritime Trade Operations (UKMTO) Advisories e relatórios da International Maritime Bureau (IMB)"
     }
   ]
 }
