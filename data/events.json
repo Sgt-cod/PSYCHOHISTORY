@@ -7026,6 +7026,2372 @@
         "source_country": "Canada",
         "language": "English"
       }
+    },
+    {
+      "id": "EVT-f1a2d614de26c069",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "sunny1065.iheart.com",
+      "domain": "sunny1065.iheart.com",
+      "url": "https://sunny1065.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-04T00:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2c4d8f1c9291a29c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "SunLive - Joe Manukau leaves indelible mark - The Bay News First",
+      "summary": "",
+      "source": "sunlive.co.nz",
+      "domain": "sunlive.co.nz",
+      "url": "https://www.sunlive.co.nz/news/387742-joe-manukau-leaves----indelible-mark----.html",
+      "published_at": "2026-12-04T00:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7006a50a130dcd5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Michelle Grattan | Jim Chalmers puts savings at the centre of the budget update | Cootamundra Herald",
+      "summary": "",
+      "source": "cootamundraherald.com.au",
+      "domain": "cootamundraherald.com.au",
+      "url": "https://www.cootamundraherald.com.au/story/9403156/michelle-grattan-jim-chalmers-puts-savings-at-the-centre-of-the-budget-update",
+      "published_at": "2026-12-04T00:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a3099bc4d1fe7b7f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "New draft tax laws expose rushed process , moving target",
+      "summary": "",
+      "source": "accountantsdaily.com.au",
+      "domain": "accountantsdaily.com.au",
+      "url": "https://www.accountantsdaily.com.au/business/23188-new-draft-tax-laws-expose-rushed-process-moving-target",
+      "published_at": "2026-12-04T00:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8337b5fc964acb26",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Duck Dynasty star , Montana Republicans gather for America 250 as GOP D . C . reign ends",
+      "summary": "",
+      "source": "bozemandailychronicle.com",
+      "domain": "bozemandailychronicle.com",
+      "url": "http://www.bozemandailychronicle.com/news/local/duck-dynasty-star-montana-republicans-gather-for-america-250-as-gop-s-d-c-reign/article_3593ee4c-5edd-4d99-b70e-ea1cc51a51c1.html",
+      "published_at": "2026-12-04T00:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5fada4675d82c22b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "5 Undervalued Stocks With Massive Upside Potential Right Now",
+      "summary": "",
+      "source": "insidermonkey.com",
+      "domain": "insidermonkey.com",
+      "url": "https://www.insidermonkey.com/news/5-undervalued-stocks-with-massive-upside-potential-right-now-1873682",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc49f0f0a04d6292",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Kings fired Doug Christie , but the NBA worst team has bigger problems",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/kings-fired-doug-christie-nbas-223242000.html",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-797f60e95fb10a79",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+      "summary": "",
+      "source": "gcaptain.com",
+      "domain": "gcaptain.com",
+      "url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90a7c29276e01700",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "No budget slash and burn despite big revenue hit",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9403036/no-budget-slash-and-burn-despite-big-revenue-hit",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0796e02e626d3d6d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "xl93.iheart.com",
+      "domain": "xl93.iheart.com",
+      "url": "https://xl93.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bb4023014265d2e5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "955thebull.iheart.com",
+      "domain": "955thebull.iheart.com",
+      "url": "https://955thebull.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-351a8ddebfb62d87",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "WNBA : Will Aces , Sky be able to move aging , overpriced vets ?",
+      "summary": "",
+      "source": "swishappeal.com",
+      "domain": "swishappeal.com",
+      "url": "https://www.swishappeal.com/wnba/91560/trades-free-agency-offseason-contracts-overpaid-move-jewell-loyd-aces-vegas-skylar-diggins-chi-sky-sea-storm-portland-fire-houston-comets-future-washed-stars",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a7701e692276b864",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Canadian military leader warns geography no longer offers country same protection – Brandon Sun",
+      "summary": "",
+      "source": "brandonsun.com",
+      "domain": "brandonsun.com",
+      "url": "https://www.brandonsun.com/national/2026/12/03/canadian-military-leader-warns-geography-no-longer-offers-country-same-protection",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5ca3332cfca84d4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Senate Panel Moves To Subpoena Commerce Secretary Lutnick | News Radio 920 AM & 104 . 7 FM",
+      "summary": "",
+      "source": "newsradiori.iheart.com",
+      "domain": "newsradiori.iheart.com",
+      "url": "https://newsradiori.iheart.com/content/2026-12-03-senate-panel-moves-to-subpoena-commerce-secretary-lutnick",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3407ee22c3afb647",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "summary": "",
+      "source": "orovillemr.com",
+      "domain": "orovillemr.com",
+      "url": "https://www.orovillemr.com/2026/12/03/federal-reserve-warsh-trump",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-621a8ab168b1f04a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Senate Panel Moves To Subpoena Commerce Secretary Lutnick",
+      "summary": "",
+      "source": "newstalk1230.iheart.com",
+      "domain": "newstalk1230.iheart.com",
+      "url": "https://newstalk1230.iheart.com/content/2026-12-03-senate-panel-moves-to-subpoena-commerce-secretary-lutnick",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-acd7a70d9d704781",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "k99country.iheart.com",
+      "domain": "k99country.iheart.com",
+      "url": "https://k99country.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bd1787c38fb576eb",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "SNAC International Seeks Industry Experts to Lead Education Sessions at SNAXPO27",
+      "summary": "",
+      "source": "potatopro.com",
+      "domain": "potatopro.com",
+      "url": "https://www.potatopro.com/news/2026/snac-international-seeks-industry-experts-lead-education-sessions-snaxpo27",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72926edfc60bb9d3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Australian labels owed millions in David Jones collapse",
+      "summary": "",
+      "source": "ragtrader.com.au",
+      "domain": "ragtrader.com.au",
+      "url": "https://www.ragtrader.com.au/news/australian-labels-owed-millions-in-david-jones-collapse",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6aa950312137f5f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "kez999.iheart.com",
+      "domain": "kez999.iheart.com",
+      "url": "https://kez999.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d17e02469d109e0e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Alberta legislature wraps as boundary maps now law , NDP poised for legal challenge – Brandon Sun",
+      "summary": "",
+      "source": "brandonsun.com",
+      "domain": "brandonsun.com",
+      "url": "https://www.brandonsun.com/business/2026/12/03/alberta-legislature-wraps-as-boundary-maps-now-law-ndp-poised-for-legal-challenge",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d93deca3ce5d6ce6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Mortgage Rates Are Stable This Week , but Could Head Higher",
+      "summary": "",
+      "source": "bransontrilakesnews.com",
+      "domain": "bransontrilakesnews.com",
+      "url": "https://www.bransontrilakesnews.com/news/national/article_e3d6ad40-b02a-5531-a830-fc6e53923f84.html",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bcee4b83ac637ced",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Post - Election Revisions & AI Whiplash with Retirement Intelligence Thom Brueckner",
+      "summary": "",
+      "source": "1370wfea.com",
+      "domain": "1370wfea.com",
+      "url": "https://1370wfea.com/morning-update/post-election-revisions-ai-whiplash-with-retirement-intelligences-thom-brueckner",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-236ba297209e57f4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "How to hard - fork to save most user funds in a quantum emergency",
+      "summary": "",
+      "source": "ethresear.ch",
+      "domain": "ethresear.ch",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ac4dd7fb9894793",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Several groups hit Dhubri streets ; seek scrapping of labour codes , halt to evictions",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/several-groups-hit-dhubri-streets-seek-scrapping-of-labour-codes-halt-to-evictions/articleshow/136432344.cms",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1a22bf8a99c89d01",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Flyers Notebook : Low production from Owen Tippett part of offensive inconsistency",
+      "summary": "",
+      "source": "timesherald.com",
+      "domain": "timesherald.com",
+      "url": "https://www.timesherald.com/2026/12/03/flyers-notebook-low-production-from-owen-tippett-part-of-offensive-inconsistency",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d0643399c48b1341",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Senate Panel Moves To Subpoena Commerce Secretary Lutnick",
+      "summary": "",
+      "source": "600wmtradio.iheart.com",
+      "domain": "600wmtradio.iheart.com",
+      "url": "https://600wmtradio.iheart.com/content/2026-12-03-senate-panel-moves-to-subpoena-commerce-secretary-lutnick",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fc00f1ac21cfbc7c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Chicago Bear Jeffery Simmons makes noise even before snap",
+      "summary": "",
+      "source": "chicagotribune.com",
+      "domain": "chicagotribune.com",
+      "url": "https://www.chicagotribune.com/2026/12/03/chicago-bears-jeffery-simmons-making-noise",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-66d5e359ccd50424",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Tamworth economic outlook : strong industries , labour shortages | The Northern Daily Leader",
+      "summary": "",
+      "source": "northerndailyleader.com.au",
+      "domain": "northerndailyleader.com.au",
+      "url": "https://www.northerndailyleader.com.au/story/9402994/tamworth-economic-outlook-strong-industries-labour-shortages",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-be8cc6c98c14d6f7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Top Route 66 attractions from the Gateway Arch to Cadillac Ranch | Harden Murrumburrah Express",
+      "summary": "",
+      "source": "hardenexpress.com.au",
+      "domain": "hardenexpress.com.au",
+      "url": "https://www.hardenexpress.com.au/story/9397959/top-route-66-attractions-from-the-gateway-arch-to-cadillac-ranch",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60bcba13822459d8",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "bull1057.iheart.com",
+      "domain": "bull1057.iheart.com",
+      "url": "https://bull1057.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f484c1663659b9d0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Dune 3 Forecasts , James Bond : What Mattered at Content London 2026",
+      "summary": "",
+      "source": "hollywoodreporter.com",
+      "domain": "hollywoodreporter.com",
+      "url": "https://www.hollywoodreporter.com/business/business-news/dune-3-forecasts-baywatch-escapism-1236767386",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a7adb675bf8d98ca",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "easy1350.iheart.com",
+      "domain": "easy1350.iheart.com",
+      "url": "https://easy1350.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27f258295dc1f400",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Super El Niño brings mild weather and warm ocean temperatures to Victoria",
+      "summary": "",
+      "source": "martlet.ca",
+      "domain": "martlet.ca",
+      "url": "https://martlet.ca/super-el-nino-brings-mild-weather-and-warm-ocean-temperatures-to-victoria",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-963da9d97e5352a2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PRINCIPAL TECHNOLOGIES PROVIDES UPDATE ON DEBT SETTLEMENT TRANSACTION AND DATE FOR 2026 ANNUAL GENERAL MEETING OF SHAREHOLDERS",
+      "summary": "",
+      "source": "cantechletter.com",
+      "domain": "cantechletter.com",
+      "url": "https://www.cantechletter.com/newswires/principal-technologies-provides-update-on-debt-settlement-transaction-and-date-for-2026-annual-general-meeting-of-shareholders",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e445feb33219e1f9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nick Nurse season is off to a great start",
+      "summary": "",
+      "source": "libertyballers.com",
+      "domain": "libertyballers.com",
+      "url": "https://www.libertyballers.com/76ers-analysis/103374/nick-nurse-sixers-coach-of-the-month-lebron-james-joel-embiid-tyrese-maxey",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ddeeffd0019f8dd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "kfyi.iheart.com",
+      "domain": "kfyi.iheart.com",
+      "url": "https://kfyi.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f67c9f548229d918",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "z1043.iheart.com",
+      "domain": "z1043.iheart.com",
+      "url": "https://z1043.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9c3c527f3377a55b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "10 Worst Dow Jones Stocks to Buy Right Now",
+      "summary": "",
+      "source": "insidermonkey.com",
+      "domain": "insidermonkey.com",
+      "url": "https://www.insidermonkey.com/news/10-worst-dow-jones-stocks-to-buy-right-now-1873956",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d4d34ef879262079",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Major Drilling Announces Record Quarterly Revenue , 34 % Increase in EBITDA , and 83 % Increase in Net Earnings",
+      "summary": "",
+      "source": "nationalpost.com",
+      "domain": "nationalpost.com",
+      "url": "https://nationalpost.com/press-releases/globe-newswire/major-drilling-announces-record-quarterly-revenue-34-increase-in-ebitda-and-83-increase-in-net-earnings",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21d3dd3146006578",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "JC Flowers files insolvency plea against Mcleod Russel",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/jc-flowers-files-insolvency-plea-against-mcleod-russel/articleshow/136434136.cms",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2409afd6f6c60e37",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India – USA : Strategic Partnership or Managed Dependence ?",
+      "summary": "",
+      "source": "newsindiatimes.com",
+      "domain": "newsindiatimes.com",
+      "url": "https://newsindiatimes.com/india-usa-strategic-partnership-or-managed-dependence",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-69074c97cba1af93",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "b1047.iheart.com",
+      "domain": "b1047.iheart.com",
+      "url": "https://b1047.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6c141c0519e07bf0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Top Route 66 attractions from the Gateway Arch to Cadillac Ranch | Nyngan Observer",
+      "summary": "",
+      "source": "nynganobserver.com.au",
+      "domain": "nynganobserver.com.au",
+      "url": "https://www.nynganobserver.com.au/story/9397959/top-route-66-attractions-from-the-gateway-arch-to-cadillac-ranch",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f460d159c02163b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Senate Panel Moves To Subpoena Commerce Secretary Lutnick",
+      "summary": "",
+      "source": "whoradio.iheart.com",
+      "domain": "whoradio.iheart.com",
+      "url": "https://whoradio.iheart.com/content/2026-12-03-senate-panel-moves-to-subpoena-commerce-secretary-lutnick",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ccd3c89065aaafcf",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "mix1077.iheart.com",
+      "domain": "mix1077.iheart.com",
+      "url": "https://mix1077.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b1bb07cc71fd53f3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump Legacy Is an Uglier Capital and an Uglier World",
+      "summary": "",
+      "source": "newyorker.com",
+      "domain": "newyorker.com",
+      "url": "https://www.newyorker.com/news/letter-from-trumps-washington/trumps-legacy-is-an-uglier-capital-and-an-uglier-world",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a112a2a2354439b5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Diversified Royalty Corp . Announces December 2026 Cash Dividend",
+      "summary": "",
+      "source": "nationalpost.com",
+      "domain": "nationalpost.com",
+      "url": "https://nationalpost.com/press-releases/globe-newswire/diversified-royalty-corp-announces-december-2026-cash-dividend",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e957906db6eaed5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Voters want more than a change in power in Washington",
+      "summary": "",
+      "source": "kval.com",
+      "domain": "kval.com",
+      "url": "https://kval.com/news/connect-to-congress/voters-want-more-than-a-change-in-power-in-washington",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aa3de49427abd831",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "kisslouisville.iheart.com",
+      "domain": "kisslouisville.iheart.com",
+      "url": "https://kisslouisville.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b10d36dab9e1314f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Embraer Aims for US$15 Billion in Sales",
+      "summary": "",
+      "source": "riotimesonline.com",
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/embraer-aims-for-us15-billion-in-sales",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-77fa14837716ca25",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+      "summary": "",
+      "source": "gx94radio.com",
+      "domain": "gx94radio.com",
+      "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25dd4230688c2512",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Aeroméxico Pilots Vote to Avert Strike",
+      "summary": "",
+      "source": "riotimesonline.com",
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/aeromexico-pilots-vote-to-avert-strike",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3e24c3ff59bb7f47",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Uhuru joins high - level Africa dialogue in Accra , Ghana",
+      "summary": "",
+      "source": "the-star.co.ke",
+      "domain": "the-star.co.ke",
+      "url": "https://www.the-star.co.ke/news/2026-12-03-uhuru-joins-high-level-africa-dialogue-in-accra-ghana",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d424617ae5f759a0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Holyrood opposition parties wont support Scottish Government proposed Budget",
+      "summary": "",
+      "source": "dailyrecord.co.uk",
+      "domain": "dailyrecord.co.uk",
+      "url": "https://www.dailyrecord.co.uk/news/politics/holyrood-opposition-parties-wont-support-37943198",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-355168cc5d6fc03a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Union Rules Out Volaris - Viva Merger Layoffs",
+      "summary": "",
+      "source": "riotimesonline.com",
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/union-rules-out-volaris-viva-merger-layoffs",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-48093bbcb9f36ff7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "rock107mb.iheart.com",
+      "domain": "rock107mb.iheart.com",
+      "url": "https://rock107mb.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc5f8ac344450241",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Mullen Group Ltd . Announces 2027 Business Plan and 14 . 3 Percent Increase to the Dividend",
+      "summary": "",
+      "source": "stratfordbeaconherald.com",
+      "domain": "stratfordbeaconherald.com",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/mullen-group-ltd-announces-2027-business-plan-and-14-3-percent-increase-to-the-dividend",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6c9f4960d8446da2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Family Dollar shoppers : You may be eligible to receive money",
+      "summary": "",
+      "source": "wapt.com",
+      "domain": "wapt.com",
+      "url": "https://www.wapt.com/article/family-dollar-shoppers-you-may-be-eligible-to-receive-money/74605031",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-264dbc064fde93e4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining | Magic 107 . 7",
+      "summary": "",
+      "source": "magic107.iheart.com",
+      "domain": "magic107.iheart.com",
+      "url": "https://magic107.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0b422bf15b0021b9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US unemployment claims tumble to 181 , 000 , lowest since 1969 as layoffs remain scarce",
+      "summary": "",
+      "source": "eldoradonews.com",
+      "domain": "eldoradonews.com",
+      "url": "https://www.eldoradonews.com/news/2026/dec/03/us-unemployment-claims-tumble-to-181000-lowest",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-473cf19b2b98c70c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Toronto home sales fall in November , but board optimistic buyers will return in 2027",
+      "summary": "",
+      "source": "chch.com",
+      "domain": "chch.com",
+      "url": "https://www.chch.com/chch-news/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5a093c66f932d3b8",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Voters want more than a change in power in Washington",
+      "summary": "",
+      "source": "fox8tv.com",
+      "domain": "fox8tv.com",
+      "url": "https://fox8tv.com/news/nation-world/voters-want-more-than-a-change-in-power-in-washington",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a022e34ee04c0f15",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : Piyush Goyal",
+      "summary": "",
+      "source": "newsindiatimes.com",
+      "domain": "newsindiatimes.com",
+      "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2b20ad37518f99aa",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Poll : 1 in 3 Americans skipped medical care because of costs",
+      "summary": "",
+      "source": "mynbc5.com",
+      "domain": "mynbc5.com",
+      "url": "https://www.mynbc5.com/article/healthcare-costs-medical-supplies-insurance/74604055",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4210f350d6459251",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "David Plemel",
+      "summary": "",
+      "source": "greenriverstar.com",
+      "domain": "greenriverstar.com",
+      "url": "https://www.greenriverstar.com/story/2026/12/03/obituaries/david-plemel/14496.html",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3e92fe1aa5a3c44",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Franchisees acquire 31 Qdoba restaurants",
+      "summary": "",
+      "source": "nrn.com",
+      "domain": "nrn.com",
+      "url": "https://www.nrn.com/fast-casual/two-large-applebee-s-franchisees-add-more-qdoba-restaurants-to-diversify-their-portfolios",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b41362b68e65106",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Toy prices up 13 . 2 % ahead of the holiday shopping season",
+      "summary": "",
+      "source": "ksat.com",
+      "domain": "ksat.com",
+      "url": "https://www.ksat.com/news/local/2026/12/03/toy-prices-up-132-ahead-of-the-holiday-shopping-season",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a23cd36bf19a8f6e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Family Dollar shoppers : You may be eligible to receive money",
+      "summary": "",
+      "source": "wbaltv.com",
+      "domain": "wbaltv.com",
+      "url": "https://www.wbaltv.com/article/family-dollar-shoppers-you-may-be-eligible-to-receive-money/74605031",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-390f5ea6343f5aa4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "myhot105.iheart.com",
+      "domain": "myhot105.iheart.com",
+      "url": "https://myhot105.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1c5fc8c9d8b07fe2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "991wqik.iheart.com",
+      "domain": "991wqik.iheart.com",
+      "url": "https://991wqik.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df3bd80aa8f0a121",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "wrno.iheart.com",
+      "domain": "wrno.iheart.com",
+      "url": "https://wrno.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da10af66785207de",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Business Confidence Holds Steady Amid Inflation , Energy Costs and Global Uncertainty , AICPA and CIMA Survey Finds",
+      "summary": "",
+      "source": "cpapracticeadvisor.com",
+      "domain": "cpapracticeadvisor.com",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/03/business-confidence-holds-steady-amid-inflation-energy-costs-and-global-uncertainty-aicpa-and-cima-survey-finds/195174",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-585c47d5ec14802e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "China - Laos Railway brings immense benefits to Laos : Lao minister",
+      "summary": "",
+      "source": "beijingbulletin.com",
+      "domain": "beijingbulletin.com",
+      "url": "http://www.beijingbulletin.com/news/279481920/china-laos-railway-brings-immense-benefits-to-laos-lao-minister",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b94cc64752651dab",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Port : Kelly Armstrong plan to rein in North Dakota spending",
+      "summary": "",
+      "source": "inforum.com",
+      "domain": "inforum.com",
+      "url": "https://www.inforum.com/opinion/columns/port-kelly-armstrong-north-dakota-budget-government-spending",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2973db60e9fd5308",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Poll : 1 in 3 Americans skipped medical care because of costs",
+      "summary": "",
+      "source": "wbaltv.com",
+      "domain": "wbaltv.com",
+      "url": "https://www.wbaltv.com/article/healthcare-costs-medical-supplies-insurance/74604055",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-80a0207981343daa",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Stock Market Today , Dec . 3 : Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips?source=iedfolrf0000001",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d05a46c8a471fd7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Development cooperation in a fragmented world : the 2026 Mitchell Oration - Devpolicy Blog from the Development Policy Centre",
+      "summary": "",
+      "source": "devpolicy.org",
+      "domain": "devpolicy.org",
+      "url": "https://devpolicy.org/development-cooperation-in-a-fragmented-world-the-2026-mitchell-oration",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2110c16955d9813f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Stratford budget delayed by Strong Mayor election rules",
+      "summary": "",
+      "source": "stratfordbeaconherald.com",
+      "domain": "stratfordbeaconherald.com",
+      "url": "https://www.stratfordbeaconherald.com/news/local-politics/stratfords-budget-delayed-by-strong-mayor-election-rules",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3bb926661e4a1209",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The $1 , 660 holiday season : What driving holiday spending in 2026 ?",
+      "summary": "",
+      "source": "cullmantimes.com",
+      "domain": "cullmantimes.com",
+      "url": "https://cullmantimes.com/syndicated/the-1660-holiday-season-whats-driving-holiday-spending-in-2026",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7b5e48966c0b7348",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The future of a Midlands drug manufacturer is in the hands of a merger and bankruptcy lawyer",
+      "summary": "",
+      "source": "greenvillebusinessmag.com",
+      "domain": "greenvillebusinessmag.com",
+      "url": "http://www.greenvillebusinessmag.com/premium/stories/the-future-of-a-midlands-drug-manufacturer-is-in-the-hands-of-a-merger-and-bankruptcy-lawyer,65853",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8d744bf1d5e73995",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "kzbb.iheart.com",
+      "domain": "kzbb.iheart.com",
+      "url": "https://kzbb.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-64cdc2e1626c63c2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Messenger Kids is moving into Messenger , and parents can now read their kid chats",
+      "summary": "",
+      "source": "makeuseof.com",
+      "domain": "makeuseof.com",
+      "url": "https://www.makeuseof.com/messenger-kids-moving-into-messenger-parents-read-chats",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8035706f5a5de294",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Uganda Says Its Economy Is 15 % Bigger",
+      "summary": "",
+      "source": "riotimesonline.com",
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/uganda-gdp-rebased-economy-15-percent-larger",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6b7b463e210039a7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "now1051.iheart.com",
+      "domain": "now1051.iheart.com",
+      "url": "https://now1051.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df1c8d48b1c7083d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Major Drilling Announces Record Quarterly Revenue , 34 % Increase in EBITDA , and 83 % Increase in Net Earnings",
+      "summary": "",
+      "source": "stratfordbeaconherald.com",
+      "domain": "stratfordbeaconherald.com",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/major-drilling-announces-record-quarterly-revenue-34-increase-in-ebitda-and-83-increase-in-net-earnings",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b4334baf814e0cbd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "720thevoice.iheart.com",
+      "domain": "720thevoice.iheart.com",
+      "url": "https://720thevoice.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dcb7ef620ae88d1f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "AI Voice Cloning Scam Warning Now Issued in Northern Minnesota",
+      "summary": "",
+      "source": "squatchrocks.com",
+      "domain": "squatchrocks.com",
+      "url": "https://squatchrocks.com/ixp/150/p/ai-voice-cloning-scam-minnesota",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-371aa705c709c694",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Voters want more than a change in power in Washington",
+      "summary": "",
+      "source": "fox11online.com",
+      "domain": "fox11online.com",
+      "url": "https://fox11online.com/news/nation-world/voters-want-more-than-a-change-in-power-in-washington",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27ca65844dc1cabd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Donald Trump Pants on Fire claim that economic growth data was purposefully faked – PolitiFact",
+      "summary": "",
+      "source": "politifact.com",
+      "domain": "politifact.com",
+      "url": "https://politifact.com/factchecks/2026/dec/03/donald-trump/gdp-fake-data-bureau-economic-analysis",
+      "published_at": "2026-12-03T22:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c12478fbbb1fb9d4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Royal Bank ( RY ) Q4 2026 Earnings Call Transcript",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/royal-bank-ry-q4-2026-204311000.html",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-67d9b1cae2408a4d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Top Route 66 attractions from the Gateway Arch to Cadillac Ranch | The Singleton Argus",
+      "summary": "",
+      "source": "singletonargus.com.au",
+      "domain": "singletonargus.com.au",
+      "url": "https://www.singletonargus.com.au/story/9397959/top-route-66-attractions-from-the-gateway-arch-to-cadillac-ranch",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3e13a591b9e54c0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Here the Average Social Security Benefit by Age From 62 to 80",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/retirement/social-security/2026/12/03/heres-the-average-social-security-benefit-by-age-from-62-to-80?source=iedfolrf0000001",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2fc242e79efb4263",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rent Prices Set To Rise In 2027 , After Several Years Of Declining",
+      "summary": "",
+      "source": "929thebigdog.iheart.com",
+      "domain": "929thebigdog.iheart.com",
+      "url": "https://929thebigdog.iheart.com/content/2026-12-03-rent-prices-set-to-rise-in-2027-after-several-years-of-declining",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25cf33015f9eed5d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Senate Panel Moves To Subpoena Commerce Secretary Lutnick",
+      "summary": "",
+      "source": "powertalk1360.iheart.com",
+      "domain": "powertalk1360.iheart.com",
+      "url": "https://powertalk1360.iheart.com/content/2026-12-03-senate-panel-moves-to-subpoena-commerce-secretary-lutnick",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-594170adba037940",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Your Paid - Off Home Could Still Become Unaffordable in Retirement - Here Why",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/paid-off-home-could-still-193800000.html",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d880b9293786016",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "New Shanghai - Auckland - Santiago airline route planned",
+      "summary": "",
+      "source": "nzherald.co.nz",
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/business/companies/airlines/new-shanghai-auckland-santiago-airline-route-planned/premium/RCPQS7AEKZASRDLASJHPGEONBY",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e433d616c98b99e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Copart : 3 Key Takeaways for Long - Term Investors",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b6d1ee39a7883f23",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "19 state power utilities gear up for public floats",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/19-state-power-utilities-gear-up-for-public-floats/articleshow/136434118.cms",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ca83278bb6bf6aa",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Isaiah Joe is making it hard to envision Pistons interest in Tyler Herro",
+      "summary": "",
+      "source": "behindthebuckpass.com",
+      "domain": "behindthebuckpass.com",
+      "url": "https://behindthebuckpass.com/isaiah-joe-making-hard-envision-pistons-interest-tyler-herro",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-91357d3317b1727c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T23:02:31+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c87da565e9b64bc4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T22:01:10+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7dac2d359bf9ee9f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T22:21:29+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-79e6a29c5f8fce1f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T19:10:57+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5256a530d38ea0bc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T18:50:25+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-91ebe589a2fc1dba",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T18:53:03+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-046886f48b1beaec",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T13:51:18+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e79e1d658c731d7a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T14:55:41+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-19af242b35b6e9a5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T16:46:35+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0e6c4eafa4137c01",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T09:49:12+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ef6ce20e80212dce",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T14:52:17+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4ca695dd156f5dd5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T10:41:17+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b573fa8c88912fb1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T15:17:53+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8833dd89fe64a711",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T14:20:47+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-99e6d0f3c6dda164",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T09:28:18+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5d84079bc26acfbe",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T12:44:57+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dc21103256a209be",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T13:56:25+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e0bf8409265a5a65",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T23:15:32+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a59e3f2e7740791",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T17:17:29+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0becb8d879ac67f9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T13:58:20+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3e722a9b33f718c1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+      "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T05:11:47+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-844a7a17774bcc9f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T22:59:13+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fb0e9c7dbefddc0a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T18:48:17+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-80810c7686519c65",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T00:31:07+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f6da29eccc57ce68",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T03:32:31+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f51ba529299efe0a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What we know about the Senegal migrant boat tragedy",
+      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T16:26:47+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-06fd310c7497b3d9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Malawi motorists spend days in queues as shortages drive up prices",
+      "summary": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T00:31:39+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e50affc235073228",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T07:15:29+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-56ee8c86820ad62a",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+      "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a high-level open debate under the presidential gavel of Liberia on Thursday, the Security Council is examining how to better protect civilian seafarers endangered by maritime conflict.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-306fcc795d6bc30e",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+      "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0f2193527e163676",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fcc94abde784bc55",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d541d9537aaa7f75",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+      "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5875bd3e57bad5f7",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+      "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0682b75df1e6165b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Can Ghana turn its raw commodities into industrial wealth?",
+      "summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
+      "published_at": "2026-12-04T00:48:55+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-514fbbca7c35581d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Clashes in Beirut as Hezbollah protests enter third day",
+      "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+      "published_at": "2026-12-04T00:35:06+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d52db6121468217c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+      "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dcd89559c05b30d6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump signs permitting bill for development despite environment concerns",
+      "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+      "published_at": "2026-12-03T23:54:34+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-be0f6bd83bf5feec",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+      "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
+      "published_at": "2026-12-03T23:53:49+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-04b7930a5b346919",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+      "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
+      "published_at": "2026-12-03T23:38:42+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7a6163ac77342099",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Muslim groups report bomb threat against mosques in North Carolina",
+      "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
+      "published_at": "2026-12-03T23:10:25+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fbc0b7469efc0677",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
+      "summary": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
+      "published_at": "2026-12-03T23:06:42+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-93c913bc051bf418",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+      "summary": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+      "published_at": "2026-12-03T22:45:20+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1461935bb9e364c7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+      "summary": "Trump’s former national security adviser faces up to five years in prison under a plea agreement.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
+      "published_at": "2026-12-03T22:19:21+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bf45463931138e71",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "summary": "Nvidia CEO Jensen Huang faced a public Senate questioning on Thursday over his affair with an alleged Chinese spy.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+      "published_at": "2026-12-03T22:12:15+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d8a08692959d58b5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "50-vehicle pile-up in northern Italy leaves several people injured",
+      "summary": "At least 50 vehicles have been involved in a pile up in northern Italy after a series of crashes on the same highway.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
+      "published_at": "2026-12-03T21:22:22+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7eb089710c62f6e0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+      "summary": "Fuel shortages threaten essential medical services across Gaza, putting patients at risk.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
+      "published_at": "2026-12-03T21:12:27+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c25c408afa23d791",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+      "summary": "Nonprofit states that criminal groups have a presence in 423 of the region's 773 cities, doubling over last three years.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss",
+      "published_at": "2026-12-03T21:09:36+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b1a1b618d9277849",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Masked French police attack protesters outside high school",
+      "summary": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
+      "published_at": "2026-12-03T20:52:10+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-907e39c4b352602c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
+      "summary": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
+      "published_at": "2026-12-03T20:49:33+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8855a88767680e48",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+      "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+      "published_at": "2026-12-03T20:45:35+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fbd59a67953214ee",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+      "summary": "Israel's Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+      "published_at": "2026-12-03T20:30:29+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-840e10ddb551cabc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Bitcoin plunges on encryption warnings",
+      "summary": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
+      "published_at": "2026-12-03T20:29:09+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1cae2e525b3b22b8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+      "summary": "Vatican commission report faults the church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
+      "published_at": "2026-12-03T20:09:38+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8fa8a3fe6d880fc5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Manchester United crisis: How much would Premier League relegation cost?",
+      "summary": "Man United face Coventry on Saturday in what is seen as a must win in scrap against the financial hazard of relegation.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/3/manchester-united-crisis-how-much-would-premier-league-relegation-cost?traffic_source=rss",
+      "published_at": "2026-12-03T20:02:09+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fd02d45185b4d97a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
+      "summary": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
+      "published_at": "2026-12-03T19:59:56+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c011530fdd2a8aa5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+      "summary": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+      "published_at": "2026-12-03T19:37:42+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0d94074e45766f9f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+      "summary": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+      "published_at": "2026-12-03T19:04:01+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5b559d4139c02db0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Millions in US skip essentials to afford healthcare, survey finds",
+      "summary": "The financial burden of household healthcare is a routine source of stress for a majority of Americans, poll finds.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/millions-in-us-skip-essentials-to-afford-healthcare-survey-finds?traffic_source=rss",
+      "published_at": "2026-12-03T18:48:24+00:00",
+      "collected_at": "2026-12-04T01:04:02+00:00",
+      "metadata": {}
     }
   ]
 }
