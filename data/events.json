@@ -9392,6 +9392,2098 @@
       "published_at": "2026-12-03T18:48:24+00:00",
       "collected_at": "2026-12-04T01:04:02+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-2d80fcedd8ccc695",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Surrey man whisks people to the past with his DeLorean time machine",
+      "summary": "",
+      "source": "cloverdalereporter.com",
+      "domain": "cloverdalereporter.com",
+      "url": "https://cloverdalereporter.com/2026/12/03/surrey-man-whisks-people-to-the-past-with-his-delorean-time-machine",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73e19eb027a1c905",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Agridynamics Robotics - AG INFORMATION NETWORK OF THE WEST",
+      "summary": "",
+      "source": "aginfo.net",
+      "domain": "aginfo.net",
+      "url": "https://www.aginfo.net/report/66646/5/Agridynamics-Robotics",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f08749331a930f66",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Andhra Pradesh Explores Innovative Public Financing Models",
+      "summary": "",
+      "source": "telugupeople.com",
+      "domain": "telugupeople.com",
+      "url": "https://www.telugupeople.com/news/news.asp?newsID=109750",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1725985d86169865",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Assembly Place data breach hits Campus student hostel website",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/assembly-place-suffers-data-breach-campus-student-hostel-website",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e2ba11e8bf9f69ae",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Crypto executives see existential risk for bitcoin amid encryption threat",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/opinion/crypto-executives-see-existential-risk-for-bitcoin-amid-encryption-threat-14095650.html",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6ce46de61223bb25",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AccessifyLabs Launches AccessifyOS to Find , Fix and Prove Digital Accessibility in One Place",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279482964/accessifylabs-launches-accessifyos-to-find-fix-and-prove-digital-accessibility-in-one-place",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-028b00a60664ab7d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "BoG says containing AI - powered cyberattacks remains the immediate priority – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/04/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d78a1b5473916de9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor",
+      "summary": "",
+      "source": "clickondetroit.com",
+      "domain": "clickondetroit.com",
+      "url": "https://www.clickondetroit.com/news/politics/2026/12/04/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0e99455ad1aa9fd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Hyderabad BharathCloud Surpasses 3 , 000 Clients - TeluguPeople . com News",
+      "summary": "",
+      "source": "telugupeople.com",
+      "domain": "telugupeople.com",
+      "url": "https://www.telugupeople.com/news/news.asp?newsId=109751",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ca08bd6407ddcac0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Fast - Growing Companies in India Leading Innovation",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279482900/fast-growing-companies-in-india-leading-innovation",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-56becaa514d726ea",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "A day before , Cloudflare joined Apple , Google , Microsoft and Oracle asking companies to move to new encryption ; its CEO Matthew Prince said : My hunch is that …",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-day-before-cloudflare-joined-apple-google-microsoft-and-oracle-asking-companies-to-move-to-new-encryption-its-ceo-matthew-prince-said-my-hunch-is-that-/articleshow/136441963.cms",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5e1538425dc8f094",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor",
+      "summary": "",
+      "source": "sitkasentinel.com",
+      "domain": "sitkasentinel.com",
+      "url": "http://www.sitkasentinel.com/stories/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor,190748",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-63388d92e4283002",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash says customer data exposed in AI - assisted breach",
+      "summary": "",
+      "source": "kten.com",
+      "domain": "kten.com",
+      "url": "https://www.kten.com/news/business/doordash-says-customer-data-exposed-in-ai-assisted-breach/article_f175b3b2-ecf4-5fc2-a10f-bfd590521437.html",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e29ae44dab0c018a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Canada warns of AI threats ; 125 , 000 govt files affected in cyber breach",
+      "summary": "",
+      "source": "theshillongtimes.com",
+      "domain": "theshillongtimes.com",
+      "url": "https://theshillongtimes.com/2026/12/04/canada-warns-of-ai-threats-125000-govt-files-affected-in-cyber-breach",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e770fffe8b8bf2c3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Gold falls along with stocks after crypto - driven haven rally",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-along-stocks-after-crypto-driven-haven-rally",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f572fa960e1ec081",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "summary": "",
+      "source": "wltx.com",
+      "domain": "wltx.com",
+      "url": "https://www.wltx.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c3e48e50f7df6890",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+      "summary": "",
+      "source": "thedailytimes.com",
+      "domain": "thedailytimes.com",
+      "url": "http://www.thedailytimes.com/news/tech-companies-back-us-call-to-upgrade-digital-security-systems-as-ai-fears-mount/article_6c2c9d23-b45e-5c14-8d38-d2991c465395.html",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-095d38ab5dc07cba",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Dragonfly Managing Partner Says ECC Migration Timeline Could Be Months , Not Years",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Dragonfly-Managing-Partner-Says-ECC-Migration-Timeline-Could-Be-Months-Not-Years-1783202",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-63b779fe972a843d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Yuan weakens against dollar despite Chinese central bank strongest midpoint in over four years",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-weakens-against-dollar-despite-chinese-central-banks-strongest-midpoint-in-over-four-years/articleshow/136442492.cms",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2d6a4674827013e6",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Tech giants warn of AI threat to confidential information",
+      "summary": "",
+      "source": "pajhwok.com",
+      "domain": "pajhwok.com",
+      "url": "https://pajhwok.com/2026/12/04/tech-giants-warn-of-ai-threat-to-confidential-information",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Afghanistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-693efab31399b06d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Asia - Pacific growth to remain resilient in 2027 , burst in AI boom poses risk : Fitch",
+      "summary": "",
+      "source": "iraqsun.com",
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279482889/asia-pacific-growth-to-remain-resilient-in-2027-burst-in-ai-boom-poses-risk-fitch",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f014eb96a2e38476",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Bitcoin hits two - year low over AI encryption fears – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/04/bitcoin-hits-two-year-low-over-ai-encryption-fears",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0346e502b94cb24d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Supermarket Giant Hack Exposes 14 Million Australian Customer Records",
+      "summary": "",
+      "source": "theepochtimes.com",
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/world/supermarket-giant-hack-exposes-14-million-australian-customer-records-6132819",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eba012eedfd75aa3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Germany ties with Taiwan not up to China , representative says",
+      "summary": "",
+      "source": "taipeitimes.com",
+      "domain": "taipeitimes.com",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868882",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Taiwan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9301a4616ee12261",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "India Vision for 6G : Shaping the Global Spectrum Agenda , Says NITI Aayog , ETTelecom",
+      "summary": "",
+      "source": "telecom.economictimes.indiatimes.com",
+      "domain": "telecom.economictimes.indiatimes.com",
+      "url": "https://telecom.economictimes.indiatimes.com/news/policy/india-must-shape-global-6g-spectrum-agenda-niti-aayogs-abhay-karandikar/136438628",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-826593382bdaf29a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "summary": "",
+      "source": "sitkasentinel.com",
+      "domain": "sitkasentinel.com",
+      "url": "http://www.sitkasentinel.com/stories/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines,190746",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-526aba38e033fb70",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Feature : Chinese screen stories are finding new ways to travel",
+      "summary": "",
+      "source": "singaporestar.com",
+      "domain": "singaporestar.com",
+      "url": "http://www.singaporestar.com/news/279482744/feature-chinese-screen-stories-are-finding-new-ways-to-travel",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4c10ffd513088cbe",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Global Tech Giants Eye Telangana Investments - TeluguPeople . com News",
+      "summary": "",
+      "source": "telugupeople.com",
+      "domain": "telugupeople.com",
+      "url": "https://www.telugupeople.com/news/news.asp?newsId=109755",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-23dfd671665f5646",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom",
+      "summary": "",
+      "source": "telecom.economictimes.indiatimes.com",
+      "domain": "telecom.economictimes.indiatimes.com",
+      "url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-42e49fcf5e6723a5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UN still hasnt agreed on its next secretary - general as Dec . 31 deadline nears",
+      "summary": "",
+      "source": "clickondetroit.com",
+      "domain": "clickondetroit.com",
+      "url": "https://www.clickondetroit.com/news/politics/2026/12/04/un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b5378b91a772e7b4",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia faces scrutiny , succession concerns despite Huang return",
+      "summary": "",
+      "source": "orissapost.com",
+      "domain": "orissapost.com",
+      "url": "https://www.orissapost.com/nvidia-faces-scrutiny-succession-concerns-despite-huangs-return",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c1ddcf45606281fe",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Forward - deployed engineer jobs are surging : Which courses are worth taking ?",
+      "summary": "",
+      "source": "the-star.co.ke",
+      "domain": "the-star.co.ke",
+      "url": "https://www.the-star.co.ke/sasa/technology/2026-12-04-forward-deployed-engineer-jobs-are-surging-which-courses-are-worth-taking",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b05cda177786d4e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia chief pummelled in Senate questioning over affairs , China",
+      "summary": "",
+      "source": "ecr.co.za",
+      "domain": "ecr.co.za",
+      "url": "https://www.ecr.co.za/news/news/nvidia-chief-pummelled-in-senate-questioning-over-affa",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9198f6f2319778a7",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Google Expands AI Infrastructure in Visakhapatnam - TeluguPeople . com News",
+      "summary": "",
+      "source": "telugupeople.com",
+      "domain": "telugupeople.com",
+      "url": "https://www.telugupeople.com/news/news.asp?newsId=109756",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c483201fcb6fca9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Fast - Growing Companies in India Leading Innovation",
+      "summary": "",
+      "source": "hongkongherald.com",
+      "domain": "hongkongherald.com",
+      "url": "http://www.hongkongherald.com/news/279482900/fast-growing-companies-in-india-leading-innovation",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0a0d50be3ae23503",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AccessifyLabs Launches AccessifyOS to Find , Fix and Prove Digital Accessibility in One Place",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279482964/accessifylabs-launches-accessifyos-to-find-fix-and-prove-digital-accessibility-in-one-place",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a8723a995426a929",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "TSMC Arizona Buildout Projected to Support More Than 21 , 000 Jobs Ahead of Trump Visit",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/TSMC-Arizona-Buildout-Projected-to-Support-More-Than-21-000-Jobs-Ahead-of-Trump-Visit-1783199",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-afdf4ea04b5bb3a2",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Surrey man whisks people to the past with his DeLorean time machine",
+      "summary": "",
+      "source": "peacearchnews.com",
+      "domain": "peacearchnews.com",
+      "url": "https://peacearchnews.com/2026/12/03/surrey-man-whisks-people-to-the-past-with-his-delorean-time-machine",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-23e6ddef5a07ec61",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Andhra Pradesh Plans Clean Energy Hubs - TeluguPeople . com News",
+      "summary": "",
+      "source": "telugupeople.com",
+      "domain": "telugupeople.com",
+      "url": "https://www.telugupeople.com/news/news.asp?newsId=109752",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0a9f1419f18f31ef",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Jaishankar and Anthropic Discuss Future of AI and Cybersecurity in New Delhi , ETTelecom",
+      "summary": "",
+      "source": "telecom.economictimes.indiatimes.com",
+      "domain": "telecom.economictimes.indiatimes.com",
+      "url": "https://telecom.economictimes.indiatimes.com/news/policy/jaishankar-meets-anthropic-global-affairs-chief-tino-cuellar-discusses-technology-collaborations/136437842",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f51eb35fa3e6c7d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AI automation : AI can unlock cash tied up in operations to fund next wave of automation : McKinsey",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-can-unlock-cash-tied-up-in-operations-to-fund-next-wave-of-automation-mckinsey/articleshow/136441782.cms",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae47b4cfeb96bc37",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "OpenAI falling behind internal revenue target : report",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/openai-falling-behind-internal-revenue-target-report",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62b335e6c9a1c16d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "EvoluteIQ Accelerates Global Growth with Appointment of Andy Weiss as Chief Marketing Officer , Advancing its Enterprise Agentic AI Leadership",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279482927/evoluteiq-accelerates-global-growth-with-appointment-of-andy-weiss-as-chief-marketing-officer-advancing-its-enterprise-agentic-ai-leadership",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5f29bb90128d4781",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "myColorado app back online after cybersecurity incident in November",
+      "summary": "",
+      "source": "krdo.com",
+      "domain": "krdo.com",
+      "url": "https://krdo.com/news/2026/12/03/mycolorado-app-back-online-after-cybersecurity-incident-in-november",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-19ff0a5f9f8b41cb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "EvoluteIQ Accelerates Global Growth with Appointment of Andy Weiss as Chief Marketing Officer , Advancing its Enterprise Agentic AI Leadership",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279482953/evoluteiq-accelerates-global-growth-with-appointment-of-andy-weiss-as-chief-marketing-officer-advancing-its-enterprise-agentic-ai-leadership",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-edc63bc9d24facbb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Tesla , SpaceX yet to agree on mega merger",
+      "summary": "",
+      "source": "bdnews24.com",
+      "domain": "bdnews24.com",
+      "url": "https://bdnews24.com/business/47rrr82kce",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-96996f567f4e4ab1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
+      "summary": "",
+      "source": "journalgazette.net",
+      "domain": "journalgazette.net",
+      "url": "https://www.journalgazette.net/business/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/article_cacfb51e-5821-5345-90ff-179cf42df0fb.html",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ed8aa649b40702aa",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "summary": "",
+      "source": "ksdk.com",
+      "domain": "ksdk.com",
+      "url": "https://www.ksdk.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ee285c66cdbd5378",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Anthropic to join Nasdaq 100 , paving way for passive fund buying",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ffccf0a45fd4562c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Woolworths hit by cyber attack hours after court ruling",
+      "summary": "",
+      "source": "newcastleherald.com.au",
+      "domain": "newcastleherald.com.au",
+      "url": "https://www.newcastleherald.com.au/story/9403515/woolworths-hit-by-cyber-attack-hours-after-court-ruling",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5035234b9eb55bde",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Humanoid AI robot seeks to win over sceptical New Yorkers",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/humanoid-ai-robot-seeks-to-win-over-sceptical-new-yorkers",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72ed985c5bf809f8",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/ade/ap/business/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of/article_98287e7a-566e-53ec-a0ff-18b5f5622d3c.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7dd8b3c4a2a235c4",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Schools curriculum reforms teacher shortage warning",
+      "summary": "",
+      "source": "malverngazette.co.uk",
+      "domain": "malverngazette.co.uk",
+      "url": "https://www.malverngazette.co.uk/news/26786379.schools-curriculum-reforms-teacher-shortage-warning",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4182a1fae740c897",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Quad Counterterrorism Working Group 2026 - statement",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/quad-counterterrorism-working-group-2026-1788641",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c21a2b802a33a92d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "With the World Biggest Tech Stocks Down as Much as 57 %, Here What the Most Popular Market Indicators Are Signaling",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aef433643a543b9d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "US stocks close mixed as Nasdaq rises , Dow slips ahead of jobs report",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/economy/us-stocks-close-mixed-as-nasdaq-rises-dow-slips-ahead-of-jobs-report/4147304",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2777070518860420",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Globe , Kickstart Ventures tap global startup innovation to expand digital ecosystem",
+      "summary": "",
+      "source": "bworldonline.com",
+      "domain": "bworldonline.com",
+      "url": "https://bworldonline.com/spotlight/2026/12/04/798530/globe-kickstart-ventures-tap-global-startup-innovation-to-expand-digital-ecosystem",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a51375e9d3211735",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Asian shares fall after US stocks zigzag , while bitcoin tumbles past a 2 - year low – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-04573e522018b854",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AWS to bring DuckDB - powered analytics to Mumbai region in upcoming months",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/aws-to-bring-duckdb-powered-analytics-to-mumbai-region-in-upcoming-months/article71775874.ece",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eaf8b08d51fdd2f0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Macronix at electronica 2026 : Deepening Presence in European Markets",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261203PR202.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab95b3bb45ad66a1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "STMicroelectronics to acquire PICadvanced , strengthening European photonics and AI optical capabilities",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261204VL225/photonics-stmicroelectronics-portugal-manufacturing-silicon.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0f0e0ce2298cef92",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "summary": "",
+      "source": "wwltv.com",
+      "domain": "wwltv.com",
+      "url": "https://www.wwltv.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dffe757cfbd7392b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AP News in Brief at 12 : 04 a . m . EST – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/04/ap-news-in-brief-at-1204-a-m-est-520",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e1ebab4b63de671",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Chinese AI firms step up embodied - intelligence hiring as model capabilities move toward robotics",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261204VL210/deepseek-moonshot-robot-hardware-talent.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f1a0634d077067d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Senators discuss giving Commerce Secretary Lutnick a subpoena following social media post",
+      "summary": "",
+      "source": "fox4beaumont.com",
+      "domain": "fox4beaumont.com",
+      "url": "https://fox4beaumont.com/news/nation-world/senators-discuss-giving-commerce-secretary-lutnick-a-subpoena-following-social-media-post-john-kennedy-tim-scott-elizabeth-warren-republican-rrt",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea6d05efd920a764",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Valdez Funds Women Entrepreneurship Hub , Launches 2026 Report",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/valdez-funds-womens-entrepreneurship-hub-1788649",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-631f2ca450a7e8b6",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "December 4 , 2026",
+      "summary": "",
+      "source": "sciencefriday.com",
+      "domain": "sciencefriday.com",
+      "url": "https://www.sciencefriday.com/episodes/december-4-2026",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e6d709598f94d9b3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Towards a Digital Left International against Digital Capitalism",
+      "summary": "",
+      "source": "countercurrents.org",
+      "domain": "countercurrents.org",
+      "url": "https://countercurrents.org/2026/12/towards-a-digital-left-international-against-digital-capitalism",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a9658c04156d16c7",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Changzhou Microintelligence Co ., Ltd Lists on the Main Board of Hong Kong Stock Exchange Today – IT Business Net",
+      "summary": "",
+      "source": "itbusinessnet.com",
+      "domain": "itbusinessnet.com",
+      "url": "https://itbusinessnet.com/2026/12/changzhou-microintelligence-co-ltd-lists-on-the-main-board-of-hong-kong-stock-exchange-today",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ab2d29e21a8fd60",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Poland just handed Palantir a $300 million military contract as Europe searches for ways to escape American defense technology",
+      "summary": "",
+      "source": "techradar.com",
+      "domain": "techradar.com",
+      "url": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0ca04eb97a7e5adf",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Korean won advances to 2 - year high , defying dollar strength",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/korean-won-advances-to-2-year-high-defying-dollar-strength",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e96259c705ebe7c3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share , Added 43 % More Amazon , and Bought Another Trillion - Dollar AI Giant",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/03/billionaire-stanley-druckenmiller-sold-every-alphabet-share-added-43-more-amazon-and-bought-another-trillion-dollar-ai-giant",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab2bed6a030c2c85",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The AI Apocalypse : Bernie Sander Warning and the Urgent Need to Rein in Artificial Intelligence",
+      "summary": "",
+      "source": "countercurrents.org",
+      "domain": "countercurrents.org",
+      "url": "https://countercurrents.org/2026/12/the-ai-apocalypse-bernie-sanders-warning-and-the-urgent-need-to-rein-in-artificial-intelligence",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3c20e93fb71a6ce5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Avendus Deal to Spur Cross - border M & A Ties",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/epaper/delhicapital/2026/dec/04/et-front/avendus-deal-to-spur-cross-border-ma-ties/articleshow/136434344.cms",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-252a9a80e019270e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Scammers use AI images to target owners of lost pets",
+      "summary": "",
+      "source": "firstalert4.com",
+      "domain": "firstalert4.com",
+      "url": "https://www.firstalert4.com/2026/12/04/scammers-use-ai-images-target-owners-lost-pets",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8bc692fdd41d0023",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261204VL216/renesas-plant-lcd-sharp-production.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f5f0f905fed3f8a3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/04/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b40cce75d5e6f7ba",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "summary": "",
+      "source": "wtol.com",
+      "domain": "wtol.com",
+      "url": "https://www.wtol.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-344020e8a325b8f5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "myColorado app still down",
+      "summary": "",
+      "source": "thecherrycreeknews.com",
+      "domain": "thecherrycreeknews.com",
+      "url": "https://thecherrycreeknews.com/mycolorado-app-still-down",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e56fb34bc8189227",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Huang faces Senate grilling over Nvidia China chip exports , national security risks , and undisclosed affairs",
+      "summary": "",
+      "source": "shanghaisun.com",
+      "domain": "shanghaisun.com",
+      "url": "http://www.shanghaisun.com/news/279482731/huang-faces-senate-grilling-over-nvidia-china-chip-exports-national-security-risks-and-undisclosed-affairs",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef2da38ec1a17e6e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Infineon warns power semiconductor supply will stay tight through 2027",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261203PD242/data-center-infineon-2027-revenue-demand.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d42ce8898885666b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "TSMC Faces China Risks as Foreign Investors Retreat From Taiwan Shares",
+      "summary": "",
+      "source": "chinamoneynetwork.com",
+      "domain": "chinamoneynetwork.com",
+      "url": "https://www.chinamoneynetwork.com/2026/12/04/tsmc-faces-china-risks-as-foreign-investors-retreat-from-taiwan-shares",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef5761807147b2c2",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "China , Hong Kong stocks slip as rally fades , cybersecurity shares buck market fall",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-hong-kong-stocks-slip-as-rally-fades-cybersecurity-shares-buck-market-fall/articleshow/136442021.cms",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d9a2ac29efa8de3d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Asian shares fall after US stocks zigzag , while bitcoin tumbles past a 2 - year low",
+      "summary": "",
+      "source": "niagarafallsreview.ca",
+      "domain": "niagarafallsreview.ca",
+      "url": "https://www.niagarafallsreview.ca/business/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/article_7f32f1d8-140c-54a3-baf7-af977ca69fa2.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-91617ba1ff713664",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Gold holds gains as AI - driven crypto rout revives haven demand",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cdeacbaa60db0882",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Billionaire wealth surges 25 % to record level : UBS",
+      "summary": "",
+      "source": "enca.com",
+      "domain": "enca.com",
+      "url": "https://www.enca.com/business/billionaires-wealth-surges-25-record-level-ubs",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-006e0a43c4bcb9a1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02a95f4646532d1d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Fear AI could break encryption sends investors chasing quantum - safe assets",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/article71775884.ece",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f155634b31cfc2c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Fall From Grace of Jensen Huang",
+      "summary": "",
+      "source": "bankinfosecurity.com",
+      "domain": "bankinfosecurity.com",
+      "url": "https://www.bankinfosecurity.com/fall-from-grace-jensen-huang-a-33602",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b405af47f88b53c1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/04/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d206720dd4b7efde",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Most students witness cyberbullying , study finds , as AI fuels abuse",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/most-students-witness-cyberbullying-study-finds-as-ai-fuels-abuse",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dcab939ff59a02b6",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Woolworths hit by cyber attack hours after court ruling",
+      "summary": "",
+      "source": "naroomanewsonline.com.au",
+      "domain": "naroomanewsonline.com.au",
+      "url": "https://www.naroomanewsonline.com.au/story/9403515/woolworths-hit-by-cyber-attack-hours-after-court-ruling",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6cda305433c569cd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UN still hasnt agreed on its next secretary - general as Dec . 31 deadline nears – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/04/un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9c4f027a2ae231de",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UP sugarcane cost benchmark rises sharply . Why sugar mill stocks are still up",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/opinion/up-sugarcane-cost-benchmark-rises-sharply-why-sugar-mill-stocks-are-still-up-14095778.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f931b2d9ef99e6a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "JMCSS cybersecurity incident disrupts district services",
+      "summary": "",
+      "source": "wbbjtv.com",
+      "domain": "wbbjtv.com",
+      "url": "https://www.wbbjtv.com/2026/12/04/jmcss-cybersecurity-incident-disrupts-district-services",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e341d23aec63f998",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash says AI - powered cyberattack accessed some user information",
+      "summary": "",
+      "source": "9news.com",
+      "domain": "9news.com",
+      "url": "https://www.9news.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de38e1b71c3cce07",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Why Era4 chose Newport for its £4bn AI data centre",
+      "summary": "",
+      "source": "southwalesargus.co.uk",
+      "domain": "southwalesargus.co.uk",
+      "url": "https://www.southwalesargus.co.uk/news/26778426.era4-chose-newport-4bn-ai-data-centre",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2406938d9d021940",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Woolworths hit by cyber attack hours after court ruling",
+      "summary": "",
+      "source": "examiner.com.au",
+      "domain": "examiner.com.au",
+      "url": "https://www.examiner.com.au/story/9403515/woolworths-hit-by-cyber-attack-hours-after-court-ruling",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4b2040aa53deabb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "California Faculty Association ( CFA ) Members Vote YES to Authorize a Strike in 2027",
+      "summary": "",
+      "source": "wibailoutpeople.org",
+      "domain": "wibailoutpeople.org",
+      "url": "https://wibailoutpeople.org/2026/12/03/california-faculty-association-cfa-members-vote-yes-to-authorize-a-strike-in-2027",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f9e55a1604cf32a2",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AWS in talks with Samsung , SK Hynix for next - gen HBM",
+      "summary": "",
+      "source": "digitimes.com",
+      "domain": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21a6cb4d89512710",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T09:21:24+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d191860275e4251a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T04:38:48+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a22bcaa526a2d2cc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T11:09:58+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-008f234d12a64f6b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T04:22:31+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-79520cdcc4c217c4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T01:51:56+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e84d95a01b308525",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T09:59:28+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e573c36e631bb98c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T09:35:40+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-882d89600487dc09",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T00:19:25+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-eb6382d0cc3b14db",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T05:10:30+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4b705632539f1c21",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T22:57:43+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ed481249cd6a2415",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How El Niño is impacting global weather",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T18:02:08+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3332a4dfa009d8f6",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+      "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2d2c993a716d7091",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ceb136f07c1f808b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq’s prime minister has authority, but he is still searching for control",
+      "summary": "A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+      "published_at": "2026-12-04T10:25:22+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b264f129765e5ceb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+      "summary": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-04T10:24:28+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-99efecc542af0908",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+      "summary": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
+      "published_at": "2026-12-04T10:11:57+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-841d8ae6874abbf7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+      "summary": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+      "published_at": "2026-12-04T09:39:19+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-31b6a3bbb63499aa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+      "summary": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
+      "published_at": "2026-12-04T09:32:36+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-99f65aea45b6365b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Philippine VP Sara Duterte testifies at impeachment trial",
+      "summary": "Protesters gathered outside the Senate demanding Philippine Vice President's conviction.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+      "published_at": "2026-12-04T09:23:45+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6740b9a586b4e0b8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
+      "summary": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
+      "published_at": "2026-12-04T09:09:47+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a2eda9cd8e8c2f1c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+      "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+      "published_at": "2026-12-04T09:09:16+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2490e302c6464f08",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+      "summary": "Emergency services say radiation levels are within normal range after incident.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+      "published_at": "2026-12-04T08:54:56+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dcd3edcc3b0fec55",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
+      "summary": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
+      "published_at": "2026-12-04T08:28:11+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-29a4e6348ca6d4a5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+      "summary": "World's billionaires command nearly $20 trillion between them, according to annual wealth report by UBS.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
+      "published_at": "2026-12-04T08:22:12+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1acb4b6edfb14f58",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+      "summary": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+      "published_at": "2026-12-04T08:20:17+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c5a53a2f8857d4ed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Marseille fan charged after violence at Europa League match against Levski",
+      "summary": "Marseille's UEFA Europa League match against Levski Sofia was the focus of attention after allegations of Nazi salutes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
+      "published_at": "2026-12-04T08:01:18+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fea4142f9c772fc3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Indonesian police report at least 62 people killed in Papua unrest",
+      "summary": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
+      "published_at": "2026-12-04T07:57:49+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-123f3fc1944bddc9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
+      "summary": "Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
+      "published_at": "2026-12-04T07:36:12+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-978ae2e2cbc10af6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli settlers want to rid the Holy Land of Christians",
+      "summary": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
+      "published_at": "2026-12-04T06:48:59+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d490a6cada680337",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The Gambia’s Barrow seeks re-election on a broken promise",
+      "summary": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
+      "published_at": "2026-12-04T06:47:39+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-572db03a45a83053",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+      "summary": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living as Israeli bombing continues.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+      "published_at": "2026-12-04T06:14:51+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cda033464aeb1e47",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+      "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+      "published_at": "2026-12-04T05:24:06+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-47d823c07f230e6a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "published_at": "2026-12-04T05:22:45+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f2c9095ea3c3a1cb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+      "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+      "published_at": "2026-12-04T05:12:21+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c9c97835f37a67c1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+      "summary": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over an exhibit.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
+      "published_at": "2026-12-04T05:07:15+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-034133f8821b2e9d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+      "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
+      "published_at": "2026-12-04T04:36:06+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-288a677e630baae6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "AI enables mass surveillance and profiling of the public, study warns",
+      "summary": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+      "published_at": "2026-12-04T04:20:32+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cc73845f24cc44f0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+      "summary": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+      "published_at": "2026-12-04T03:50:26+00:00",
+      "collected_at": "2026-12-04T11:11:29+00:00",
+      "metadata": {}
     }
   ]
 }
