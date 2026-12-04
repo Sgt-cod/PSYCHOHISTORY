@@ -25,40 +25,53 @@
   }
   const dayFmt = (ts) => new Date(ts).toISOString().slice(5, 10);
 
-  /* ---------------- OVERVIEW ---------------- */
+  /* ---------------- OVERVIEW (HUD) ---------------- */
   P.pages.overview = { title: "Global Overview", render() {
     const ws = P.data.world_state, fc = P.list("forecasts", "forecasts"), acc = P.data.accuracy, risk = P.riskIndex();
     const active = fc.filter((f) => P.OPEN.includes(f.status)).length;
     const closed = fc.filter((f) => ["resolved", "inconclusive"].includes(f.status)).length;
-    const root = h("div");
+    const recent = P.recentClusters(7);
+    const root = h("div", { class: "hud-page" });
     const alerts = [];
     if (ws && ws.integrity_ok === false) alerts.push(h("li", { class: "bad" }, "ALERTA DE INTEGRIDADE: alteração retroativa detectada em previsões. Veja o relatório semanal e o System Log."));
     const degraded = Object.values(P.latestAnalyses()).filter((a) => a.status === "degraded");
     if (degraded.length) alerts.push(h("li", { class: "warn" }, `${degraded.length} análise(s) em modo degradado (sem IA) na última execução.`));
     for (const a of (ws && ws.indicator_alerts) || []) alerts.push(h("li", null, `${a.label} (${a.country}, ${a.date}): variação ${P.num(a.change, 2)} fora do padrão histórico (z=${P.num(a.zscore, 1)}).`));
+
     root.appendChild(h("div", { class: "stats" },
       P.stat("Status do sistema", ws ? (ws.status || "n/d") : "sem dados", ws ? "Atualizado: " + P.dt(ws.last_update) : "world_state.json indisponível", ws && ws.status === "observing" ? "ok" : "warn"),
       P.stat("Eventos monitorados", ws && ws.events_monitored != null ? ws.events_monitored : "n/d", "total acumulado"),
       P.stat("Agrupamentos", ws && ws.clusters != null ? ws.clusters : "n/d", "eventos relacionados unificados"),
-      P.stat("Previsões ativas", fc.length ? active : "n/d", fc.length ? `${closed} concluída(s)` : "nenhuma previsão ainda"),
-      P.stat("Desempenho (Brier)", acc && acc.n_scored > 0 ? P.num(acc.overall.brier_mean, 3) : "n/d", acc ? `${acc.n_scored} avaliada(s) · menor é melhor` : "sem avaliações"),
-      P.stat("Índice de risco sistêmico", risk ? risk.index + "/100" : "n/d", "heurístico de atenção, não é probabilidade")));
+      P.stat("Previsões ativas", fc.length ? active : "n/d", fc.length ? `${closed} concluída(s)` : "nenhuma previsão ainda")));
+
+    /* mapa + medidores */
+    const detail = h("div", { class: "map-detail" }, h("p", { class: "muted" }, "Toque em um país destacado ou em uma bolha para ver os agrupamentos."));
+    const inst = recent.length ? recent.filter((c) => c.evidence_level === "institutional_source").length / recent.length : null;
+    const gauges = h("div", { class: "gauges" },
+      P.gauge({ label: "Atenção sistêmica", frac: risk ? risk.index / 100 : null, text: risk ? String(risk.index) : "n/d", sub: "/100 heurístico", color: risk && risk.index >= 60 ? "#f59e0b" : "#22d3ee" }),
+      P.gauge({ label: "Previsões encerradas", frac: fc.length ? closed / fc.length : null, text: fc.length ? `${closed}/${fc.length}` : "n/d", sub: "resolvidas ou inconclusivas", color: "#3b82f6" }),
+      P.gauge({ label: "Taxa de acerto", frac: acc && acc.n_scored > 0 ? acc.overall.hit_rate : null, text: acc && acc.n_scored > 0 ? P.pct(acc.overall.hit_rate) : "n/d", sub: acc && acc.n_scored > 0 ? `n=${acc.n_scored}` : "sem avaliações", color: "#34d399" }),
+      P.gauge({ label: "Fontes institucionais", frac: inst, text: inst === null ? "n/d" : P.pct(inst), sub: "agrupamentos 7 dias", color: "#818cf8" }));
+    root.appendChild(h("div", { class: "hero" },
+      P.card("Mapa mundial — países citados (7 dias)",
+        P.worldMap(recent, (iso, name, list) => { clear(detail); detail.appendChild(h("h4", null, name)); detail.appendChild(P.clusterList(list.sort((a, b) => b.relevance - a.relevance), 6)); }),
+        detail, h("p", { class: "muted small" }, "País citado ≠ país onde o evento ocorreu necessariamente. Cor = relevância média; intensidade = nº de agrupamentos.")),
+      h("div", { class: "side" }, P.card("Medidores", gauges, h("p", { class: "muted small" }, "Atenção sistêmica é heurística (não é probabilidade). Medidores sem dados aparecem vazios.")),
+        P.card("Alertas relevantes", alerts.length ? h("ul", { class: "items" }, ...alerts) : P.empty("nenhum alerta ativo.")))));
+
+    /* feed ao vivo + distribuição */
+    const feed = P.list("events", "events").slice().sort((a, b) => ((b.collected_at || "") > (a.collected_at || "") ? 1 : -1)).slice(0, 7);
+    const dist = Object.keys(P.DIMS).map((d) => ({ label: P.dimLabel(d), value: recent.filter((c) => c.category === d).length, color: P.DIMS[d].color }));
     root.appendChild(h("div", { class: "cols" },
-      P.card("Alertas relevantes", alerts.length ? h("ul", { class: "items" }, ...alerts) : P.empty("nenhum alerta ativo.")),
+      P.card("Feed de observação", feed.length ? h("ul", { class: "feed" }, ...feed.map((e) => h("li", null, h("span", { class: "ts" }, P.date(e.collected_at).slice(5) + " ›"), " ", P.link(e.title, e.url), h("span", { class: "muted small" }, " · " + e.domain)))) : P.empty("nenhum evento coletado.")),
+      P.card("Agrupamentos por dimensão (7 dias)", recent.length ? P.bars(dist, Math.max(1, ...dist.map((x) => x.value))) : P.empty("sem agrupamentos recentes."))));
+    root.appendChild(h("div", { class: "cols" },
       P.card("Tendências emergentes (análises mais recentes)", (() => {
         const rows = Object.values(P.latestAnalyses()).filter((a) => a.status === "ok" && a.emerging_trends.length);
         return rows.length ? h("ul", { class: "items" }, ...rows.flatMap((a) => a.emerging_trends.slice(0, 2).map((t) => h("li", null, P.badge(P.dimLabel(a.dimension)), " ", t)))) : P.empty("sem análises interpretativas disponíveis.");
-      })())));
-    const detail = h("div", { class: "map-detail" }, h("p", { class: "muted" }, "Toque em uma bolha para ver os agrupamentos do país."));
-    const recent = P.recentClusters(7);
-    root.appendChild(P.card("Mapa mundial — países citados nos últimos 7 dias",
-      h("div", { class: "cols map-cols" }, P.worldMap(recent, (iso, name, list) => {
-        clear(detail); detail.appendChild(h("h4", null, name));
-        detail.appendChild(P.clusterList(list.sort((a, b) => b.relevance - a.relevance), 6));
-      }), detail),
-      h("p", { class: "muted small" }, "Posições aproximadas (sem contornos). País citado ≠ país onde o evento ocorreu necessariamente. Tamanho = nº de agrupamentos; cor = relevância média.")));
-    root.appendChild(P.card("Agrupamentos novos por dia (30 dias)", P.lineChart({ series: perDaySeries(30), xFmt: dayFmt, yFmt: (v) => P.num(v, 0), emptyMsg: "sem agrupamentos no período." }),
-      h("p", { class: "muted small" }, "Mede volume de cobertura coletada, não probabilidade de ocorrência.")));
+      })()),
+      P.card("Agrupamentos novos por dia (30 dias)", P.lineChart({ series: perDaySeries(30), xFmt: dayFmt, yFmt: (v) => P.num(v, 0), emptyMsg: "sem agrupamentos no período." }),
+        h("p", { class: "muted small" }, "Mede volume de cobertura coletada, não probabilidade de ocorrência."))));
     return root;
   } };
 
