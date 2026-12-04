@@ -1,222 +1,1610 @@
 {
-  "schema_version": 1,
-  "note": "Gazetteer mínimo (detecção por nome no título/resumo). Ampliar conforme necessário.",
-  "countries": {
-    "United States": [
-      "USA",
-      "Americas"
-    ],
-    "Canada": [
-      "CAN",
-      "Americas"
-    ],
-    "Mexico": [
-      "MEX",
-      "Americas"
-    ],
-    "Brazil": [
-      "BRA",
-      "Americas"
-    ],
-    "Argentina": [
-      "ARG",
-      "Americas"
-    ],
-    "Venezuela": [
-      "VEN",
-      "Americas"
-    ],
-    "Colombia": [
-      "COL",
-      "Americas"
-    ],
-    "Chile": [
-      "CHL",
-      "Americas"
-    ],
-    "Cuba": [
-      "CUB",
-      "Americas"
-    ],
-    "United Kingdom": [
-      "GBR",
-      "Europe"
-    ],
-    "Britain": [
-      "GBR",
-      "Europe"
-    ],
-    "France": [
-      "FRA",
-      "Europe"
-    ],
-    "Germany": [
-      "DEU",
-      "Europe"
-    ],
-    "Italy": [
-      "ITA",
-      "Europe"
-    ],
-    "Spain": [
-      "ESP",
-      "Europe"
-    ],
-    "Poland": [
-      "POL",
-      "Europe"
-    ],
-    "Ukraine": [
-      "UKR",
-      "Europe"
-    ],
-    "Russia": [
-      "RUS",
-      "Europe"
-    ],
-    "Netherlands": [
-      "NLD",
-      "Europe"
-    ],
-    "Sweden": [
-      "SWE",
-      "Europe"
-    ],
-    "Hungary": [
-      "HUN",
-      "Europe"
-    ],
-    "China": [
-      "CHN",
-      "Asia"
-    ],
-    "Japan": [
-      "JPN",
-      "Asia"
-    ],
-    "India": [
-      "IND",
-      "Asia"
-    ],
-    "Pakistan": [
-      "PAK",
-      "Asia"
-    ],
-    "South Korea": [
-      "KOR",
-      "Asia"
-    ],
-    "North Korea": [
-      "PRK",
-      "Asia"
-    ],
-    "Taiwan": [
-      "TWN",
-      "Asia"
-    ],
-    "Indonesia": [
-      "IDN",
-      "Asia"
-    ],
-    "Vietnam": [
-      "VNM",
-      "Asia"
-    ],
-    "Philippines": [
-      "PHL",
-      "Asia"
-    ],
-    "Afghanistan": [
-      "AFG",
-      "Asia"
-    ],
-    "Myanmar": [
-      "MMR",
-      "Asia"
-    ],
-    "Bangladesh": [
-      "BGD",
-      "Asia"
-    ],
-    "Israel": [
-      "ISR",
-      "Middle East"
-    ],
-    "Iran": [
-      "IRN",
-      "Middle East"
-    ],
-    "Iraq": [
-      "IRQ",
-      "Middle East"
-    ],
-    "Syria": [
-      "SYR",
-      "Middle East"
-    ],
-    "Saudi Arabia": [
-      "SAU",
-      "Middle East"
-    ],
-    "Turkey": [
-      "TUR",
-      "Middle East"
-    ],
-    "Lebanon": [
-      "LBN",
-      "Middle East"
-    ],
-    "Yemen": [
-      "YEM",
-      "Middle East"
-    ],
-    "Gaza": [
-      "PSE",
-      "Middle East"
-    ],
-    "Egypt": [
-      "EGY",
-      "Africa"
-    ],
-    "Nigeria": [
-      "NGA",
-      "Africa"
-    ],
-    "South Africa": [
-      "ZAF",
-      "Africa"
-    ],
-    "Ethiopia": [
-      "ETH",
-      "Africa"
-    ],
-    "Kenya": [
-      "KEN",
-      "Africa"
-    ],
-    "Sudan": [
-      "SDN",
-      "Africa"
-    ],
-    "Congo": [
-      "COD",
-      "Africa"
-    ],
-    "Libya": [
-      "LBY",
-      "Africa"
-    ],
-    "Somalia": [
-      "SOM",
-      "Africa"
-    ],
-    "Australia": [
-      "AUS",
-      "Oceania"
-    ],
-    "New Zealand": [
-      "NZL",
-      "Oceania"
-    ]
-  }
+"schema_version": 1,
+"note": "Gazetteer: nomes, aliases, demônimos e capitais -> [ISO3, região]. Detecção por correspondência exata (maiúsculas/minúsculas) e do nome mais longo para o mais curto. Georgia e Chad (ambíguos) ficam de fora.",
+"countries": {
+"Addis Ababa": [
+"ETH",
+"Africa"
+],
+"Afghan": [
+"AFG",
+"Asia"
+],
+"Afghanistan": [
+"AFG",
+"Asia"
+],
+"Albania": [
+"ALB",
+"Europe"
+],
+"Algeria": [
+"DZA",
+"Africa"
+],
+"America": [
+"USA",
+"Americas"
+],
+"American": [
+"USA",
+"Americas"
+],
+"American Samoa": [
+"ASM",
+"Oceania"
+],
+"Andorra": [
+"AND",
+"Europe"
+],
+"Angola": [
+"AGO",
+"Africa"
+],
+"Anguilla": [
+"AIA",
+"Americas"
+],
+"Ankara": [
+"TUR",
+"Middle East"
+],
+"Antigua & Barbuda": [
+"ATG",
+"Americas"
+],
+"Antigua and Barbuda": [
+"ATG",
+"Americas"
+],
+"Argentina": [
+"ARG",
+"Americas"
+],
+"Argentine": [
+"ARG",
+"Americas"
+],
+"Argentinian": [
+"ARG",
+"Americas"
+],
+"Armenia": [
+"ARM",
+"Asia"
+],
+"Aruba": [
+"ABW",
+"Americas"
+],
+"Australia": [
+"AUS",
+"Oceania"
+],
+"Australian": [
+"AUS",
+"Oceania"
+],
+"Austria": [
+"AUT",
+"Europe"
+],
+"Azerbaijan": [
+"AZE",
+"Asia"
+],
+"Baghdad": [
+"IRQ",
+"Middle East"
+],
+"Bahamas": [
+"BHS",
+"Americas"
+],
+"Bahrain": [
+"BHR",
+"Middle East"
+],
+"Bangladesh": [
+"BGD",
+"Asia"
+],
+"Bangladeshi": [
+"BGD",
+"Asia"
+],
+"Barbados": [
+"BRB",
+"Americas"
+],
+"Beijing": [
+"CHN",
+"Asia"
+],
+"Belarus": [
+"BLR",
+"Europe"
+],
+"Belarusian": [
+"BLR",
+"Europe"
+],
+"Belgian": [
+"BEL",
+"Europe"
+],
+"Belgium": [
+"BEL",
+"Europe"
+],
+"Belize": [
+"BLZ",
+"Americas"
+],
+"Benin": [
+"BEN",
+"Africa"
+],
+"Berlin": [
+"DEU",
+"Europe"
+],
+"Bermuda": [
+"BMU",
+"Americas"
+],
+"Bhutan": [
+"BTN",
+"Asia"
+],
+"Bolivia": [
+"BOL",
+"Americas"
+],
+"Bosnia": [
+"BIH",
+"Europe"
+],
+"Bosnia & Herzegovina": [
+"BIH",
+"Europe"
+],
+"Bosnia and Herzegovina": [
+"BIH",
+"Europe"
+],
+"Botswana": [
+"BWA",
+"Africa"
+],
+"Brasilia": [
+"BRA",
+"Americas"
+],
+"Brasília": [
+"BRA",
+"Americas"
+],
+"Brazil": [
+"BRA",
+"Americas"
+],
+"Brazilian": [
+"BRA",
+"Americas"
+],
+"Britain": [
+"GBR",
+"Europe"
+],
+"British": [
+"GBR",
+"Europe"
+],
+"British Indian Ocean Territory": [
+"IOT",
+"Asia"
+],
+"British Virgin Islands": [
+"VGB",
+"Americas"
+],
+"Brunei": [
+"BRN",
+"Asia"
+],
+"Budapest": [
+"HUN",
+"Europe"
+],
+"Bulgaria": [
+"BGR",
+"Europe"
+],
+"Burkina Faso": [
+"BFA",
+"Africa"
+],
+"Burma": [
+"MMR",
+"Asia"
+],
+"Burmese": [
+"MMR",
+"Asia"
+],
+"Burundi": [
+"BDI",
+"Africa"
+],
+"Cairo": [
+"EGY",
+"Africa"
+],
+"Cambodia": [
+"KHM",
+"Asia"
+],
+"Cameroon": [
+"CMR",
+"Africa"
+],
+"Canada": [
+"CAN",
+"Americas"
+],
+"Canadian": [
+"CAN",
+"Americas"
+],
+"Canberra": [
+"AUS",
+"Oceania"
+],
+"Cape Verde": [
+"CPV",
+"Africa"
+],
+"Caracas": [
+"VEN",
+"Americas"
+],
+"Cayman Islands": [
+"CYM",
+"Americas"
+],
+"Central African Republic": [
+"CAF",
+"Africa"
+],
+"Chile": [
+"CHL",
+"Americas"
+],
+"Chilean": [
+"CHL",
+"Americas"
+],
+"China": [
+"CHN",
+"Asia"
+],
+"Chinese": [
+"CHN",
+"Asia"
+],
+"Colombia": [
+"COL",
+"Americas"
+],
+"Colombian": [
+"COL",
+"Americas"
+],
+"Comoros": [
+"COM",
+"Africa"
+],
+"Congo": [
+"COD",
+"Africa"
+],
+"Congo-Brazzaville": [
+"COG",
+"Africa"
+],
+"Congo-Kinshasa": [
+"COD",
+"Africa"
+],
+"Congolese": [
+"COD",
+"Africa"
+],
+"Cook Islands": [
+"COK",
+"Oceania"
+],
+"Costa Rica": [
+"CRI",
+"Americas"
+],
+"Cote d'Ivoire": [
+"CIV",
+"Africa"
+],
+"Croatia": [
+"HRV",
+"Europe"
+],
+"Croatian": [
+"HRV",
+"Europe"
+],
+"Cuba": [
+"CUB",
+"Americas"
+],
+"Cuban": [
+"CUB",
+"Americas"
+],
+"Curaçao": [
+"CUW",
+"Americas"
+],
+"Cyprus": [
+"CYP",
+"Asia"
+],
+"Czech Republic": [
+"CZE",
+"Europe"
+],
+"Czechia": [
+"CZE",
+"Europe"
+],
+"Côte d'Ivoire": [
+"CIV",
+"Africa"
+],
+"DR Congo": [
+"COD",
+"Africa"
+],
+"DRC": [
+"COD",
+"Africa"
+],
+"Damascus": [
+"SYR",
+"Middle East"
+],
+"Danish": [
+"DNK",
+"Europe"
+],
+"Delhi": [
+"IND",
+"Asia"
+],
+"Democratic Republic of Congo": [
+"COD",
+"Africa"
+],
+"Democratic Republic of the Congo": [
+"COD",
+"Africa"
+],
+"Denmark": [
+"DNK",
+"Europe"
+],
+"Djibouti": [
+"DJI",
+"Africa"
+],
+"Dominica": [
+"DMA",
+"Americas"
+],
+"Dominican Republic": [
+"DOM",
+"Americas"
+],
+"Dutch": [
+"NLD",
+"Europe"
+],
+"East Timor": [
+"TLS",
+"Asia"
+],
+"Ecuador": [
+"ECU",
+"Americas"
+],
+"Egypt": [
+"EGY",
+"Africa"
+],
+"Egyptian": [
+"EGY",
+"Africa"
+],
+"El Salvador": [
+"SLV",
+"Americas"
+],
+"Emirati": [
+"ARE",
+"Middle East"
+],
+"England": [
+"GBR",
+"Europe"
+],
+"Equatorial Guinea": [
+"GNQ",
+"Africa"
+],
+"Eritrea": [
+"ERI",
+"Africa"
+],
+"Estonia": [
+"EST",
+"Europe"
+],
+"Eswatini": [
+"SWZ",
+"Africa"
+],
+"Ethiopia": [
+"ETH",
+"Africa"
+],
+"Ethiopian": [
+"ETH",
+"Africa"
+],
+"Falkland Islands": [
+"FLK",
+"Americas"
+],
+"Faroe Islands": [
+"FRO",
+"Europe"
+],
+"Fiji": [
+"FJI",
+"Oceania"
+],
+"Filipino": [
+"PHL",
+"Asia"
+],
+"Finland": [
+"FIN",
+"Europe"
+],
+"Finnish": [
+"FIN",
+"Europe"
+],
+"France": [
+"FRA",
+"Europe"
+],
+"French": [
+"FRA",
+"Europe"
+],
+"French Polynesia": [
+"PYF",
+"Oceania"
+],
+"French Southern Territories": [
+"ATF",
+"Other"
+],
+"Gabon": [
+"GAB",
+"Africa"
+],
+"Gambia": [
+"GMB",
+"Africa"
+],
+"Gaza": [
+"PSE",
+"Middle East"
+],
+"German": [
+"DEU",
+"Europe"
+],
+"Germany": [
+"DEU",
+"Europe"
+],
+"Ghana": [
+"GHA",
+"Africa"
+],
+"Great Britain": [
+"GBR",
+"Europe"
+],
+"Greece": [
+"GRC",
+"Europe"
+],
+"Greek": [
+"GRC",
+"Europe"
+],
+"Greenland": [
+"GRL",
+"Americas"
+],
+"Grenada": [
+"GRD",
+"Americas"
+],
+"Guam": [
+"GUM",
+"Oceania"
+],
+"Guatemala": [
+"GTM",
+"Americas"
+],
+"Guernsey": [
+"GGY",
+"Europe"
+],
+"Guinea": [
+"GIN",
+"Africa"
+],
+"Guinea-Bissau": [
+"GNB",
+"Africa"
+],
+"Guyana": [
+"GUY",
+"Americas"
+],
+"Haiti": [
+"HTI",
+"Americas"
+],
+"Haitian": [
+"HTI",
+"Americas"
+],
+"Hanoi": [
+"VNM",
+"Asia"
+],
+"Havana": [
+"CUB",
+"Americas"
+],
+"Heard & McDonald Islands": [
+"HMD",
+"Other"
+],
+"Heard and McDonald Islands": [
+"HMD",
+"Other"
+],
+"Holland": [
+"NLD",
+"Europe"
+],
+"Holy See": [
+"VAT",
+"Europe"
+],
+"Honduras": [
+"HND",
+"Americas"
+],
+"Hong Kong": [
+"CHN",
+"Asia"
+],
+"Houthi": [
+"YEM",
+"Middle East"
+],
+"Houthis": [
+"YEM",
+"Middle East"
+],
+"Hungarian": [
+"HUN",
+"Europe"
+],
+"Hungary": [
+"HUN",
+"Europe"
+],
+"Iceland": [
+"ISL",
+"Europe"
+],
+"India": [
+"IND",
+"Asia"
+],
+"Indian": [
+"IND",
+"Asia"
+],
+"Indonesia": [
+"IDN",
+"Asia"
+],
+"Indonesian": [
+"IDN",
+"Asia"
+],
+"Iran": [
+"IRN",
+"Middle East"
+],
+"Iranian": [
+"IRN",
+"Middle East"
+],
+"Iraq": [
+"IRQ",
+"Middle East"
+],
+"Iraqi": [
+"IRQ",
+"Middle East"
+],
+"Ireland": [
+"IRL",
+"Europe"
+],
+"Irish": [
+"IRL",
+"Europe"
+],
+"Islamabad": [
+"PAK",
+"Asia"
+],
+"Isle of Man": [
+"IMN",
+"Europe"
+],
+"Israel": [
+"ISR",
+"Middle East"
+],
+"Israeli": [
+"ISR",
+"Middle East"
+],
+"Italian": [
+"ITA",
+"Europe"
+],
+"Italy": [
+"ITA",
+"Europe"
+],
+"Ivory Coast": [
+"CIV",
+"Africa"
+],
+"Jakarta": [
+"IDN",
+"Asia"
+],
+"Jamaica": [
+"JAM",
+"Americas"
+],
+"Japan": [
+"JPN",
+"Asia"
+],
+"Japanese": [
+"JPN",
+"Asia"
+],
+"Jersey": [
+"JEY",
+"Europe"
+],
+"Jerusalem": [
+"ISR",
+"Middle East"
+],
+"Jordan": [
+"JOR",
+"Middle East"
+],
+"Jordanian": [
+"JOR",
+"Middle East"
+],
+"Kabul": [
+"AFG",
+"Asia"
+],
+"Kazakh": [
+"KAZ",
+"Asia"
+],
+"Kazakhstan": [
+"KAZ",
+"Asia"
+],
+"Kenya": [
+"KEN",
+"Africa"
+],
+"Kenyan": [
+"KEN",
+"Africa"
+],
+"Khartoum": [
+"SDN",
+"Africa"
+],
+"Kiev": [
+"UKR",
+"Europe"
+],
+"Kinshasa": [
+"COD",
+"Africa"
+],
+"Kiribati": [
+"KIR",
+"Oceania"
+],
+"Kosovo": [
+"XKX",
+"Europe"
+],
+"Kremlin": [
+"RUS",
+"Europe"
+],
+"Kuwait": [
+"KWT",
+"Middle East"
+],
+"Kyiv": [
+"UKR",
+"Europe"
+],
+"Kyrgyzstan": [
+"KGZ",
+"Asia"
+],
+"Laos": [
+"LAO",
+"Asia"
+],
+"Latvia": [
+"LVA",
+"Europe"
+],
+"Lebanese": [
+"LBN",
+"Middle East"
+],
+"Lebanon": [
+"LBN",
+"Middle East"
+],
+"Lesotho": [
+"LSO",
+"Africa"
+],
+"Liberia": [
+"LBR",
+"Africa"
+],
+"Libya": [
+"LBY",
+"Africa"
+],
+"Libyan": [
+"LBY",
+"Africa"
+],
+"Liechtenstein": [
+"LIE",
+"Europe"
+],
+"Lithuania": [
+"LTU",
+"Europe"
+],
+"London": [
+"GBR",
+"Europe"
+],
+"Luxembourg": [
+"LUX",
+"Europe"
+],
+"Macau": [
+"CHN",
+"Asia"
+],
+"Macedonia": [
+"MKD",
+"Europe"
+],
+"Madagascar": [
+"MDG",
+"Africa"
+],
+"Madrid": [
+"ESP",
+"Europe"
+],
+"Malawi": [
+"MWI",
+"Africa"
+],
+"Malaysia": [
+"MYS",
+"Asia"
+],
+"Malaysian": [
+"MYS",
+"Asia"
+],
+"Maldives": [
+"MDV",
+"Asia"
+],
+"Mali": [
+"MLI",
+"Africa"
+],
+"Malta": [
+"MLT",
+"Europe"
+],
+"Manila": [
+"PHL",
+"Asia"
+],
+"Marshall Islands": [
+"MHL",
+"Oceania"
+],
+"Mauritania": [
+"MRT",
+"Africa"
+],
+"Mauritius": [
+"MUS",
+"Africa"
+],
+"Mexican": [
+"MEX",
+"Americas"
+],
+"Mexico": [
+"MEX",
+"Americas"
+],
+"Micronesia": [
+"FSM",
+"Oceania"
+],
+"Minsk": [
+"BLR",
+"Europe"
+],
+"Moldova": [
+"MDA",
+"Europe"
+],
+"Monaco": [
+"MCO",
+"Europe"
+],
+"Mongolia": [
+"MNG",
+"Asia"
+],
+"Montenegro": [
+"MNE",
+"Europe"
+],
+"Montserrat": [
+"MSR",
+"Americas"
+],
+"Morocco": [
+"MAR",
+"Africa"
+],
+"Moscow": [
+"RUS",
+"Europe"
+],
+"Mozambique": [
+"MOZ",
+"Africa"
+],
+"Myanmar": [
+"MMR",
+"Asia"
+],
+"Nairobi": [
+"KEN",
+"Africa"
+],
+"Namibia": [
+"NAM",
+"Africa"
+],
+"Nauru": [
+"NRU",
+"Oceania"
+],
+"Nepal": [
+"NPL",
+"Asia"
+],
+"Netherlands": [
+"NLD",
+"Europe"
+],
+"New Caledonia": [
+"NCL",
+"Oceania"
+],
+"New Delhi": [
+"IND",
+"Asia"
+],
+"New Zealand": [
+"NZL",
+"Oceania"
+],
+"Nicaragua": [
+"NIC",
+"Americas"
+],
+"Niger": [
+"NER",
+"Africa"
+],
+"Nigeria": [
+"NGA",
+"Africa"
+],
+"Nigerian": [
+"NGA",
+"Africa"
+],
+"Niue": [
+"NIU",
+"Oceania"
+],
+"Norfolk Island": [
+"NFK",
+"Oceania"
+],
+"North Korea": [
+"PRK",
+"Asia"
+],
+"North Korean": [
+"PRK",
+"Asia"
+],
+"North Macedonia": [
+"MKD",
+"Europe"
+],
+"Northern Ireland": [
+"GBR",
+"Europe"
+],
+"Northern Mariana Islands": [
+"MNP",
+"Oceania"
+],
+"Norway": [
+"NOR",
+"Europe"
+],
+"Norwegian": [
+"NOR",
+"Europe"
+],
+"Oman": [
+"OMN",
+"Middle East"
+],
+"Ottawa": [
+"CAN",
+"Americas"
+],
+"Pakistan": [
+"PAK",
+"Asia"
+],
+"Pakistani": [
+"PAK",
+"Asia"
+],
+"Palau": [
+"PLW",
+"Oceania"
+],
+"Palestine": [
+"PSE",
+"Middle East"
+],
+"Palestinian": [
+"PSE",
+"Middle East"
+],
+"Panama": [
+"PAN",
+"Americas"
+],
+"Papua New Guinea": [
+"PNG",
+"Oceania"
+],
+"Paraguay": [
+"PRY",
+"Americas"
+],
+"Paris": [
+"FRA",
+"Europe"
+],
+"Peru": [
+"PER",
+"Americas"
+],
+"Peruvian": [
+"PER",
+"Americas"
+],
+"Philippines": [
+"PHL",
+"Asia"
+],
+"Pitcairn Islands": [
+"PCN",
+"Other"
+],
+"Poland": [
+"POL",
+"Europe"
+],
+"Polish": [
+"POL",
+"Europe"
+],
+"Portugal": [
+"PRT",
+"Europe"
+],
+"Portuguese": [
+"PRT",
+"Europe"
+],
+"Pretoria": [
+"ZAF",
+"Africa"
+],
+"Puerto Rico": [
+"PRI",
+"Americas"
+],
+"Pyongyang": [
+"PRK",
+"Asia"
+],
+"Qatar": [
+"QAT",
+"Middle East"
+],
+"Qatari": [
+"QAT",
+"Middle East"
+],
+"Republic of Korea": [
+"KOR",
+"Asia"
+],
+"Republic of the Congo": [
+"COG",
+"Africa"
+],
+"Riyadh": [
+"SAU",
+"Middle East"
+],
+"Romania": [
+"ROU",
+"Europe"
+],
+"Romanian": [
+"ROU",
+"Europe"
+],
+"Rome": [
+"ITA",
+"Europe"
+],
+"Russia": [
+"RUS",
+"Europe"
+],
+"Russian": [
+"RUS",
+"Europe"
+],
+"Russian Federation": [
+"RUS",
+"Europe"
+],
+"Rwanda": [
+"RWA",
+"Africa"
+],
+"Samoa": [
+"WSM",
+"Oceania"
+],
+"San Marino": [
+"SMR",
+"Europe"
+],
+"Saudi": [
+"SAU",
+"Middle East"
+],
+"Saudi Arabia": [
+"SAU",
+"Middle East"
+],
+"Scotland": [
+"GBR",
+"Europe"
+],
+"Senegal": [
+"SEN",
+"Africa"
+],
+"Seoul": [
+"KOR",
+"Asia"
+],
+"Serbia": [
+"SRB",
+"Europe"
+],
+"Serbian": [
+"SRB",
+"Europe"
+],
+"Seychelles": [
+"SYC",
+"Africa"
+],
+"Sierra Leone": [
+"SLE",
+"Africa"
+],
+"Singapore": [
+"SGP",
+"Asia"
+],
+"Sint Maarten": [
+"SXM",
+"Other"
+],
+"Slovakia": [
+"SVK",
+"Europe"
+],
+"Slovenia": [
+"SVN",
+"Europe"
+],
+"Solomon Islands": [
+"SLB",
+"Oceania"
+],
+"Somali": [
+"SOM",
+"Africa"
+],
+"Somalia": [
+"SOM",
+"Africa"
+],
+"South Africa": [
+"ZAF",
+"Africa"
+],
+"South African": [
+"ZAF",
+"Africa"
+],
+"South Georgia & South Sandwich Islands": [
+"SGS",
+"Americas"
+],
+"South Georgia and South Sandwich Islands": [
+"SGS",
+"Americas"
+],
+"South Korea": [
+"KOR",
+"Asia"
+],
+"South Korean": [
+"KOR",
+"Asia"
+],
+"South Sudan": [
+"SSD",
+"Africa"
+],
+"Spain": [
+"ESP",
+"Europe"
+],
+"Spanish": [
+"ESP",
+"Europe"
+],
+"Sri Lanka": [
+"LKA",
+"Asia"
+],
+"St. Barthélemy": [
+"BLM",
+"Americas"
+],
+"St. Helena": [
+"SHN",
+"Africa"
+],
+"St. Kitts & Nevis": [
+"KNA",
+"Americas"
+],
+"St. Kitts and Nevis": [
+"KNA",
+"Americas"
+],
+"St. Lucia": [
+"LCA",
+"Americas"
+],
+"St. Martin": [
+"MAF",
+"Americas"
+],
+"St. Pierre & Miquelon": [
+"SPM",
+"Americas"
+],
+"St. Pierre and Miquelon": [
+"SPM",
+"Americas"
+],
+"St. Vincent & Grenadines": [
+"VCT",
+"Americas"
+],
+"St. Vincent and Grenadines": [
+"VCT",
+"Americas"
+],
+"Sudan": [
+"SDN",
+"Africa"
+],
+"Sudanese": [
+"SDN",
+"Africa"
+],
+"Suriname": [
+"SUR",
+"Americas"
+],
+"Swaziland": [
+"SWZ",
+"Africa"
+],
+"Sweden": [
+"SWE",
+"Europe"
+],
+"Swedish": [
+"SWE",
+"Europe"
+],
+"Swiss": [
+"CHE",
+"Europe"
+],
+"Switzerland": [
+"CHE",
+"Europe"
+],
+"Syria": [
+"SYR",
+"Middle East"
+],
+"Syrian": [
+"SYR",
+"Middle East"
+],
+"São Tomé & Príncipe": [
+"STP",
+"Africa"
+],
+"São Tomé and Príncipe": [
+"STP",
+"Africa"
+],
+"Taipei": [
+"TWN",
+"Asia"
+],
+"Taiwan": [
+"TWN",
+"Asia"
+],
+"Taiwanese": [
+"TWN",
+"Asia"
+],
+"Tajikistan": [
+"TJK",
+"Asia"
+],
+"Tanzania": [
+"TZA",
+"Africa"
+],
+"Tehran": [
+"IRN",
+"Middle East"
+],
+"Tel Aviv": [
+"ISR",
+"Middle East"
+],
+"Thai": [
+"THA",
+"Asia"
+],
+"Thailand": [
+"THA",
+"Asia"
+],
+"The Gambia": [
+"GMB",
+"Africa"
+],
+"Timor-Leste": [
+"TLS",
+"Asia"
+],
+"Togo": [
+"TGO",
+"Africa"
+],
+"Tokyo": [
+"JPN",
+"Asia"
+],
+"Tonga": [
+"TON",
+"Oceania"
+],
+"Trinidad & Tobago": [
+"TTO",
+"Americas"
+],
+"Trinidad and Tobago": [
+"TTO",
+"Americas"
+],
+"Tripoli": [
+"LBY",
+"Africa"
+],
+"Tunisia": [
+"TUN",
+"Africa"
+],
+"Turkey": [
+"TUR",
+"Middle East"
+],
+"Turkish": [
+"TUR",
+"Middle East"
+],
+"Turkiye": [
+"TUR",
+"Middle East"
+],
+"Turkmenistan": [
+"TKM",
+"Asia"
+],
+"Turks & Caicos Islands": [
+"TCA",
+"Americas"
+],
+"Turks and Caicos Islands": [
+"TCA",
+"Americas"
+],
+"Türkiye": [
+"TUR",
+"Middle East"
+],
+"U.K.": [
+"GBR",
+"Europe"
+],
+"U.S.": [
+"USA",
+"Americas"
+],
+"U.S. Virgin Islands": [
+"VIR",
+"Americas"
+],
+"UAE": [
+"ARE",
+"Middle East"
+],
+"UK": [
+"GBR",
+"Europe"
+],
+"US": [
+"USA",
+"Americas"
+],
+"Uganda": [
+"UGA",
+"Africa"
+],
+"Ukraine": [
+"UKR",
+"Europe"
+],
+"Ukrainian": [
+"UKR",
+"Europe"
+],
+"United Arab Emirates": [
+"ARE",
+"Middle East"
+],
+"United Kingdom": [
+"GBR",
+"Europe"
+],
+"United States": [
+"USA",
+"Americas"
+],
+"Uruguay": [
+"URY",
+"Americas"
+],
+"Uzbekistan": [
+"UZB",
+"Asia"
+],
+"Vanuatu": [
+"VUT",
+"Oceania"
+],
+"Vatican": [
+"VAT",
+"Europe"
+],
+"Vatican City": [
+"VAT",
+"Europe"
+],
+"Venezuela": [
+"VEN",
+"Americas"
+],
+"Venezuelan": [
+"VEN",
+"Americas"
+],
+"Viet Nam": [
+"VNM",
+"Asia"
+],
+"Vietnam": [
+"VNM",
+"Asia"
+],
+"Vietnamese": [
+"VNM",
+"Asia"
+],
+"Wales": [
+"GBR",
+"Europe"
+],
+"Wallis & Futuna": [
+"WLF",
+"Oceania"
+],
+"Wallis and Futuna": [
+"WLF",
+"Oceania"
+],
+"Warsaw": [
+"POL",
+"Europe"
+],
+"Washington": [
+"USA",
+"Americas"
+],
+"West Bank": [
+"PSE",
+"Middle East"
+],
+"Western Sahara": [
+"ESH",
+"Africa"
+],
+"Yemen": [
+"YEM",
+"Middle East"
+],
+"Yemeni": [
+"YEM",
+"Middle East"
+],
+"Zambia": [
+"ZMB",
+"Africa"
+],
+"Zimbabwe": [
+"ZWE",
+"Africa"
+],
+"Åland Islands": [
+"ALA",
+"Europe"
+]
+}
 }
