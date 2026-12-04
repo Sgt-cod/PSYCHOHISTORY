@@ -36,7 +36,7 @@
     for (const s of o.series) {
       if (!s.points.length) continue;
       svg.appendChild(S("polyline", { points: s.points.map((p) => sx(p.x) + "," + sy(p.y)).join(" "), fill: "none", stroke: s.color || "#22d3ee", "stroke-width": 2 }));
-      for (const p of s.points) svg.appendChild(S("circle", { cx: sx(p.x), cy: sy(p.y), r: 3.5, fill: s.color || "#22d3ee", class: "dot" }, S("title", null, `${s.name}: ${xFmt(p.x)} → ${yFmt(p.y)}`)));
+      for (const p of s.points) svg.appendChild(S("circle", { cx: sx(p.x), cy: sy(p.y), r: 3.5, fill: s.color || "#22d3ee", class: "pt" }, S("title", null, `${s.name}: ${xFmt(p.x)} → ${yFmt(p.y)}`)));
     }
     const legend = o.series.length > 1 || o.legend ? h("div", { class: "legend" }, ...o.series.map((s) =>
       h("span", { class: "leg" }, h("i", { style: { background: s.color || "#22d3ee" } }), s.name))) : null;
@@ -58,6 +58,19 @@
     for (const b of bins) svg.appendChild(S("circle", { cx: sc(b.mean_predicted), cy: sy(b.observed_frequency), r: 4 + Math.min(10, b.n), fill: "#22d3ee",
       opacity: b.reliable ? 0.9 : 0.35 }, S("title", null, `previsto ${P.num(b.mean_predicted)} · observado ${P.num(b.observed_frequency)} · n=${b.n}${b.reliable ? "" : " (amostra pequena)"}`)));
     return svg;
+  };
+
+  /* Medidor circular HUD. frac em [0,1] ou null (n/d). Mostra só dados reais. */
+  P.gauge = function (o) {
+    const R = 44, CIRC = 2 * Math.PI * R, frac = o.frac === null || o.frac === undefined || isNaN(o.frac) ? null : Math.max(0, Math.min(1, o.frac));
+    const svg = S("svg", { viewBox: "0 0 120 120", class: "gauge", role: "img", "aria-label": o.label + ": " + o.text });
+    for (let i = 0; i < 48; i++) { const a = (i / 48) * 2 * Math.PI, r1 = 54, r2 = i % 4 === 0 ? 49 : 51.5;
+      svg.appendChild(S("line", { x1: 60 + r1 * Math.cos(a), y1: 60 + r1 * Math.sin(a), x2: 60 + r2 * Math.cos(a), y2: 60 + r2 * Math.sin(a), class: "gtick" })); }
+    svg.appendChild(S("circle", { cx: 60, cy: 60, r: R, class: "gtrack" }));
+    if (frac !== null) svg.appendChild(S("circle", { cx: 60, cy: 60, r: R, class: "gval", stroke: o.color || "#22d3ee", "stroke-dasharray": `${CIRC * frac} ${CIRC}`, transform: "rotate(-90 60 60)" }));
+    svg.appendChild(S("text", { x: 60, y: 62, class: "gtext", "text-anchor": "middle" }, o.text));
+    svg.appendChild(S("text", { x: 60, y: 78, class: "gsub", "text-anchor": "middle" }, o.sub || ""));
+    return h("div", { class: "gauge-box" }, svg, h("div", { class: "gauge-label" }, o.label));
   };
 
   const ARROW = { positive: "#34d399", negative: "#f87171", ambiguous: "#fbbf24" };
