@@ -75,7 +75,7 @@ def indicator_forecasts(settings, now):
             label = entry["label"]
             rec = make_record(
                 now=now, ftype="indicator_model", category=t["category"], probability_=p,
-                description=f"{label} ({country}): o valor de {year + 1} será menor que o de {year} ({ys[-1]}).",
+                description=f"Quando o World Bank publicar o dado de {year + 1}, {label} ({country}) será menor que o de {year} ({ys[-1]}).",
                 horizon_days=(ver - now).days, verification_date=ver.date().isoformat(),
                 indicators=[t["indicator"]],
                 evidence=[{"type": "indicator_series", "indicator": t["indicator"], "country": country,
@@ -95,7 +95,8 @@ def indicator_forecasts(settings, now):
                                      f"{year} registrado na criação). NÃO se for maior ou igual. Inconclusivo se o valor não estiver publicado."),
                 extra={"reference": {"indicator": t["indicator"], "country": country, "year": year, "value": ys[-1]},
                        "p_components": {k: round(res[k], 4) for k in ("p_trend", "p_mc", "p_base")},
-                       "baseline_probability": round(res["p_base"], 4)})
+                       "baseline_probability": round(res["p_base"], 4),
+                       "timing_note": f"O dado de {year + 1} ainda não foi publicado; indicadores anuais do World Bank saem com meses de defasagem. A previsão trata do valor que será divulgado, não de um fato já conhecido."})
             storage.add_forecast(rec)
             existing[key] = rec["id"]
             created += 1
@@ -105,6 +106,7 @@ def indicator_forecasts(settings, now):
 # ------------------------------------------------------------------ previsões propostas pela IA
 def build_forecast_prompt(analyses, active, today, cfg):
     block = {"data_de_hoje": today,
+             "nota_temporal": "Indicadores anuais têm defasagem: o ano corrente e o anterior podem não ter dado publicado. Não trate o ano corrente como passado.",
              "analises": [{"dimensao": a["dimension"], "resumo": sanitize(a["summary"], 500),
                            "tendencias": [sanitize(x, 150) for x in a["emerging_trends"][:4]],
                            "instabilidade": [sanitize(x, 150) for x in a["instability_factors"][:4]],
