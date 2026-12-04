@@ -567,6 +567,30 @@
         "duplicates_merged": 143,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-04T16:25:24+00:00",
+      "level": "INFO",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 0,
+        "degraded": 0,
+        "skipped": 6
+      }
+    },
+    {
+      "time": "2026-12-04T16:25:51+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 0,
+        "indicator_revised": 0,
+        "ai_created": 2,
+        "ai_revised": 1,
+        "ai_rejected": 0
+      }
     }
   ]
 }

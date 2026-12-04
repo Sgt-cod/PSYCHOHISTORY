@@ -24,6 +24,25 @@
         }
       ],
       "justification": "A evidência recente aponta para um aumento na militarização e incidentes com minas navais no Oriente Médio, elevando o risco de interrupção em rotas de petróleo."
+    },
+    {
+      "forecast_id": "FC-20261204-d75837",
+      "date": "2026-12-04T16:25:51+00:00",
+      "previous_probability": 0.54,
+      "new_probability": 0.62,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-d52db6121468217c",
+          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+          "relevance": 0.487
+        },
+        {
+          "cluster_id": "CLU-459dd6572f840c52",
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "relevance": 0.51
+        }
+      ],
+      "justification": "A presença convergente de relatórios apontando uso de mísseis e minas navais em rotas marítimas estratégicas no Oriente Médio eleva a probabilidade de incidentes contra transporte comercial de hidrocarbonetos."
     }
   ]
 }

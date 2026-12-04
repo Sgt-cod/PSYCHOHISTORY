@@ -524,6 +524,96 @@
       "status": "active",
       "p_ai_raw": 0.85,
       "resolution_source": "National Bureau of Statistics (China)"
+    },
+    {
+      "id": "FC-20261204-2d41be",
+      "type": "ai_analysis",
+      "created_at": "2026-12-04T16:25:24+00:00",
+      "description": "O Congresso dos Estados Unidos realizará ao menos uma audiência pública formal envolvendo investigações sobre a Nvidia e regulações no setor de semicondutores/IA nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.58,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-02",
+      "resolution_criteria": "Confirmação por meio de registros oficiais do Congress.gov indicando a realização de audiência pública formal com pauta sobre a Nvidia ou a regulação de semicondutores até 02/06/2027.",
+      "indicators": [
+        "Convocação ou convite formal a executivos da indústria de semicondutores",
+        "Publicação de relatórios preliminares de comitês do Congresso sobre exportações e segurança de chips"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-80a0207981343daa",
+          "title": "Stock Market Today , Dec . 3 : Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+          "relevance": 0.247
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stock Market Today , Dec . 3 : Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips?source=iedfolrf0000001",
+          "domain": "fool.com"
+        }
+      ],
+      "assumptions": [
+        "O escrutínio legislativo dos EUA sobre a cadeia de suprimentos e tecnologia estratégica de IA continuará elevado."
+      ],
+      "invalidating_factors": [
+        "Mudanças repentinas nas prioridades da agenda parlamentar ou paralisação do Congresso dos EUA."
+      ],
+      "alternative_scenarios": [
+        "Análises e regulações conduzidas estritamente por órgãos executivos (como o Departamento de Comércio) sem audiências públicas no Congresso."
+      ],
+      "method": "ai_analysis v1 (gemini-3.5-flash); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.6,
+      "resolution_source": "Registros do Congresso dos Estados Unidos (Congress.gov)"
+    },
+    {
+      "id": "FC-20261204-46faeb",
+      "type": "ai_analysis",
+      "created_at": "2026-12-04T16:25:24+00:00",
+      "description": "A Organização Mundial da Saúde (OMS) ou autoridade sanitária regional notificará a perda do status de eliminação de ao menos uma doença infecciosa evitável por vacina em um país nos próximos 365 dias.",
+      "category": "society",
+      "probability": 0.484,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-04",
+      "resolution_criteria": "Publicação de relatório epidemiológico oficial da OMS confirmando a reintrodução contínua e a perda de status de eliminação de doença prevenível por vacinação (ex: sarampo ou rubéola) até 04/12/2027.",
+      "indicators": [
+        "Queda contínua das taxas de cobertura vacinal infantil em nível municipal e regional",
+        "Aumento na taxa de transmissibilidade sustentada de surtos virais comunitários"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-647dcfd475591887",
+          "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+          "relevance": 0.445
+        }
+      ],
+      "sources": [
+        {
+          "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "A desinformação e a hesitação vacinal continuarão a comprometer as metas de imunização de rebanho."
+      ],
+      "invalidating_factors": [
+        "Realização bem-sucedida de campanhas de vacinação de resgate de alta cobertura em áreas críticas."
+      ],
+      "alternative_scenarios": [
+        "Containment eficaz de surtos episódicos mantendo o status formal de eliminação do país afetado."
+      ],
+      "method": "ai_analysis v1 (gemini-3.5-flash); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.48,
+      "resolution_source": "Boletins epidemiológicos e comunicados oficiais da Organização Mundial da Saúde (OMS)"
     }
   ]
 }
