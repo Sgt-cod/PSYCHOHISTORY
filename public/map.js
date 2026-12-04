@@ -1,19 +1,8 @@
 "use strict";
-/* Mapa-múndi interativo (projeção equiretangular, sem contornos): bolhas nos centroides aproximados dos países
-   citados em agrupamentos de notícias. Posições aproximadas; tamanho = nº de agrupamentos; cor = relevância média. */
+/* Mapa-múndi interativo (projeção equiretangular): países reais clicáveis + bolhas nos centroides aproximados dos países
+   citados em agrupamentos de notícias. Tamanho = nº de agrupamentos; cor = relevância média. */
 (function (P) {
-  const C = {
-    USA: ["Estados Unidos", 39, -98], CAN: ["Canadá", 56, -106], MEX: ["México", 23, -102], BRA: ["Brasil", -10, -52], ARG: ["Argentina", -34, -64],
-    VEN: ["Venezuela", 7, -66], COL: ["Colômbia", 4, -72], CHL: ["Chile", -33, -71], CUB: ["Cuba", 22, -79], GBR: ["Reino Unido", 54, -2],
-    FRA: ["França", 46, 2], DEU: ["Alemanha", 51, 10], ITA: ["Itália", 42, 12], ESP: ["Espanha", 40, -4], POL: ["Polônia", 52, 19],
-    UKR: ["Ucrânia", 49, 32], RUS: ["Rússia", 60, 90], NLD: ["Países Baixos", 52, 5], SWE: ["Suécia", 62, 15], HUN: ["Hungria", 47, 19],
-    CHN: ["China", 35, 103], JPN: ["Japão", 36, 138], IND: ["Índia", 21, 78], PAK: ["Paquistão", 30, 70], KOR: ["Coreia do Sul", 36, 128],
-    PRK: ["Coreia do Norte", 40, 127], TWN: ["Taiwan", 23.7, 121], IDN: ["Indonésia", -2, 118], VNM: ["Vietnã", 16, 107], PHL: ["Filipinas", 12, 122],
-    AFG: ["Afeganistão", 34, 66], MMR: ["Mianmar", 21, 96], BGD: ["Bangladesh", 24, 90], ISR: ["Israel", 31, 35], IRN: ["Irã", 32, 53],
-    IRQ: ["Iraque", 33, 44], SYR: ["Síria", 35, 38], SAU: ["Arábia Saudita", 24, 45], TUR: ["Turquia", 39, 35], LBN: ["Líbano", 34, 36],
-    YEM: ["Iêmen", 15, 48], PSE: ["Palestina/Gaza", 31.5, 34.5], EGY: ["Egito", 26, 30], NGA: ["Nigéria", 9, 8], ZAF: ["África do Sul", -29, 24],
-    ETH: ["Etiópia", 9, 40], KEN: ["Quênia", 0, 38], SDN: ["Sudão", 15, 30], COD: ["Congo (RDC)", -3, 23], LBY: ["Líbia", 27, 17],
-    SOM: ["Somália", 5, 46], AUS: ["Austrália", -25, 134], NZL: ["Nova Zelândia", -41, 174] };
+  const C = (window.PSY_WORLD && window.PSY_WORLD.meta) || {};   // ISO3 -> [nome, lat, lon]
   P.COUNTRIES = C;
 
   P.worldMap = function (clusters, onPick) {
