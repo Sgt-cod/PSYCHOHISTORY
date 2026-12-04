@@ -11484,6 +11484,1644 @@
       "published_at": "2026-12-04T03:50:26+00:00",
       "collected_at": "2026-12-04T11:11:29+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-53f3671f459bba43",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How a solar Hanukkah project brought light to a village in Uganda",
+      "summary": "",
+      "source": "kpbs.org",
+      "domain": "kpbs.org",
+      "url": "https://www.kpbs.org/news/arts-culture/2026/12/04/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76c045d9dd4b7f87",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "UN Urges Removal of Aid Barriers in Gaza Amid Floods",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/un-urges-removal-of-aid-barriers-in-gaza-amid-1788762",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8dc090658092e6d2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "2 Beaten - Down Dividend Stocks to Buy and Hold Forever",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/2-beaten-down-dividend-stocks-090502000.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bda7f385b6012abc",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Norway invests more in mental health than Canada . Here what that looks like",
+      "summary": "",
+      "source": "cbc.ca",
+      "domain": "cbc.ca",
+      "url": "https://www.cbc.ca/radio/whitecoat/norway-mental-health-care-9.7442365",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-482ef489ed788a2d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Swedish prime minister unveils new Cabinet , names Ebba Busch foreign minister",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/europe/swedish-prime-minister-unveils-new-cabinet-names-ebba-busch-foreign-minister/4147667",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-507e0ee983f44c3d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Global alarm - Serious incident leaves 5 dead at Sarov nuclear center - Russia : Radiation levels normal",
+      "summary": "",
+      "source": "bankingnews.gr",
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/914922/global-alarm-serious-incident-leaves-5-dead-at-sarov-nuclear-center-russia-radiation-levels-normal",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d0b45d3c9f25dce",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Just Jonathan : Merry Thanksgiving ! | News , Sports , Jobs - Tama - Toledo News Chronicle",
+      "summary": "",
+      "source": "tamatoledonews.com",
+      "domain": "tamatoledonews.com",
+      "url": "https://www.tamatoledonews.com/opinion/local-columns/2026/12/04/just-jonathan-merry-thanksgiving",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-617135be205a0826",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "FRC issues guidance on audit quality management systems",
+      "summary": "",
+      "source": "theaccountant-online.com",
+      "domain": "theaccountant-online.com",
+      "url": "https://www.theaccountant-online.com/news/frc-issues-guidance-on-audit-quality-management-systems",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b43a4f9560a4250",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The Failure of Global Elites",
+      "summary": "",
+      "source": "resilience.org",
+      "domain": "resilience.org",
+      "url": "https://www.resilience.org/stories/2026-12-04/the-failure-of-global-elites",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b4dcd7eafec73681",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How a solar Hanukkah project brought light to a village in Uganda",
+      "summary": "",
+      "source": "wxxinews.org",
+      "domain": "wxxinews.org",
+      "url": "https://www.wxxinews.org/npr-news/2026-12-04/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-128feb6016faed24",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How Resilient Cities Can Create Local and Global Benefits",
+      "summary": "",
+      "source": "blogs.adb.org",
+      "domain": "blogs.adb.org",
+      "url": "https://blogs.adb.org/blog/how-resilient-cities-can-create-local-and-global-benefits",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f079ae4ef7c75133",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nigeria records 5 . 3 million new family planning acceptors in nine months",
+      "summary": "",
+      "source": "premiumtimesng.com",
+      "domain": "premiumtimesng.com",
+      "url": "https://www.premiumtimesng.com/health/health-news/930061-nigeria-records-5-3-million-new-family-planning-acceptors-in-nine-months-unfpa.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-07bae9c68a2a23a6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Why African Rice Struggles to Compete with Imports : A Value Chain Perspective",
+      "summary": "",
+      "source": "downtoearth.org.in",
+      "domain": "downtoearth.org.in",
+      "url": "https://www.downtoearth.org.in/africa/is-africas-homegrown-rice-less-competitive-than-whats-imported",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8b6c59fa8dc51f3e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "What To Watch On TV And Streaming Friday , December 4 , 2026",
+      "summary": "",
+      "source": "tvline.com",
+      "domain": "tvline.com",
+      "url": "https://www.tvline.com/2334771/what-to-watch-december-4-2026-tv-shows-movies-streaming",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2bb972da136b1aa5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Report : Hood Canal Bridge redesign would offer long - term fish fix",
+      "summary": "",
+      "source": "peninsuladailynews.com",
+      "domain": "peninsuladailynews.com",
+      "url": "https://www.peninsuladailynews.com/2026/12/04/report-hood-canal-bridge-redesign-would-offer-long-term-fish-fix",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2923d6da51dd67f5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Media : Latvia has no plans to accept migrants under EU solidarity quota",
+      "summary": "",
+      "source": "sb.by",
+      "domain": "sb.by",
+      "url": "https://www.sb.by/en/media-latvia-has-no-plans-to-accept-migrants-under-eu-solidarity-quota.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Belarus",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6239242b0245bb5f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How a solar Hanukkah project brought light to a village in Uganda",
+      "summary": "",
+      "source": "wnmufm.org",
+      "domain": "wnmufm.org",
+      "url": "https://www.wnmufm.org/2026-12-04/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8b2f16c35d33624f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "India Promising Role in Global Semiconductor Supply Chains : Insights from Dutch Envoy Marisa Gerards , ETTelecom",
+      "summary": "",
+      "source": "telecom.economictimes.indiatimes.com",
+      "domain": "telecom.economictimes.indiatimes.com",
+      "url": "https://telecom.economictimes.indiatimes.com/news/policy/very-promising-role-dutch-envoy-marisa-gerards-on-indias-growing-role-in-global-semiconductor-supply-chains/136446893",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-444e3c4cce134f40",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Cooling water demand in India data centres to surge 139 % by 2030",
+      "summary": "",
+      "source": "downtoearth.org.in",
+      "domain": "downtoearth.org.in",
+      "url": "https://www.downtoearth.org.in/water/cooling-water-demand-in-indias-data-centres-to-surge-139-by-2030",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-945505bf745cfc9c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "National Bank of Canada reports its Fourth Quarter and 2026 Annual Results and raises its quarterly dividend by 11 cents to $1 . 43 per share",
+      "summary": "",
+      "source": "cantechletter.com",
+      "domain": "cantechletter.com",
+      "url": "https://www.cantechletter.com/newswires/national-bank-of-canada-reports-its-fourth-quarter-and-2026-annual-results-and-raises-its-quarterly-dividend-by-11-cents-to-1-43-per-share",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c063ddcd9bce9eba",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nearly half of united kingdom adults do not consider EPA and DHA levels important",
+      "summary": "",
+      "source": "ealingtimes.co.uk",
+      "domain": "ealingtimes.co.uk",
+      "url": "https://www.ealingtimes.co.uk/news/26788483.nearly-half-uk-adults-not-consider-epa-dha-levels-important",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9531b1c1137dfe87",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Party has no future in Bihar : JD ( U ) targets RJD amid cross - voting row over Delimitation Bill",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279483422/party-has-no-future-in-bihar-jdu-targets-rjd-amid-cross-voting-row-over-delimitation-bill",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6f31a8b34c7c4a30",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How a solar Hanukkah project brought light to a village in Uganda",
+      "summary": "",
+      "source": "news.prairiepublic.org",
+      "domain": "news.prairiepublic.org",
+      "url": "https://news.prairiepublic.org/news-from-npr/2026-12-04/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f88de0d75c7d34c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How a solar Hanukkah project brought light to a village in Uganda",
+      "summary": "",
+      "source": "wvik.org",
+      "domain": "wvik.org",
+      "url": "https://www.wvik.org/npr-top-stories/2026-12-04/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3c1be439cb7cb844",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trump Immigration Crackdown Trending U . S . Toward Population Reversal For First Time In 100 Years | NewsRadio 740 KTRH",
+      "summary": "",
+      "source": "ktrh.iheart.com",
+      "domain": "ktrh.iheart.com",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-03-trumps-immigration-crackdown-trending-us-toward-population-reversal-for-first-time-in-100-years",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16934b836946f548",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Geese numbers up , campground revenue down at Lake Antoine",
+      "summary": "",
+      "source": "ironmountaindailynews.com",
+      "domain": "ironmountaindailynews.com",
+      "url": "https://www.ironmountaindailynews.com/news/local-news/2026/12/geese-numbers-up-campground-revenue-down-at-lake-antoine",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a848c2d6171bc7ca",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Jefferson Parish Schools sees big drop in Hispanic students | News",
+      "summary": "",
+      "source": "nola.com",
+      "domain": "nola.com",
+      "url": "https://www.nola.com/news/jefferson-parish-schools-enrollment-drop-hispanic-students/article_f9e81eb9-9d44-4478-a920-4850ae05ac9b.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d6cf58cbb31bc586",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Starlink says it has met security conditions , awaits final India approval",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/starlink-says-it-has-met-security-conditions-awaits-final-india-approval--20261204113913",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1196d568c1ddf5ee",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Where the gas money goes",
+      "summary": "",
+      "source": "tribune.com.pk",
+      "domain": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2643770/where-the-gas-money-goes",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-204eed35844a2514",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "BTS Leads Spotify Wrapped 2026 K - Pop Ranking as Stray Kids , JENNIE and ENHYPEN Follow",
+      "summary": "",
+      "source": "kpopstarz.com",
+      "domain": "kpopstarz.com",
+      "url": "https://www.kpopstarz.com/articles/323487/20261203/bts-tops-spotify-wrapped-global-kpop-ranking-2026.htm",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "South Korea",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb70bf9cbcda8e29",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Local pastor to offer herself in exchange for ICE detainee , a Fort Wayne man",
+      "summary": "",
+      "source": "journalgazette.net",
+      "domain": "journalgazette.net",
+      "url": "https://www.journalgazette.net/local/local-pastor-to-offer-herself-in-exchange-for-ice-detainee-a-fort-wayne-man/article_43d49ddc-f46f-4741-bff3-9d976f9fbed3.html",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ee33f394b235471",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "BU event celebrates multilingual writing from Vietnamese tongue - twisters to French rap",
+      "summary": "",
+      "source": "dailyfreepress.com",
+      "domain": "dailyfreepress.com",
+      "url": "https://dailyfreepress.com/12/03/22/222885/bu-event-celebrates-multilingual-writing-from-vietnamese-tongue-twisters-to-french-rap",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7c6a0846dcbcf2d2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Special gift on International Cheetah Day : Union Minister Bhupender Yadav hails birth of four cheetah cubs at Kuno National Park",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279482818/special-gift-on-international-cheetah-day-union-minister-bhupender-yadav-hails-birth-of-four-cheetah-cubs-at-kuno-national-park",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72d338e42c2bdeec",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "San Francisco federal judge questions ICE arrest tactics – NBC Bay Area",
+      "summary": "",
+      "source": "nbcbayarea.com",
+      "domain": "nbcbayarea.com",
+      "url": "https://www.nbcbayarea.com/news/local/sf-federal-judge-ice-arrests/4185706",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f8e809f3af4d59a7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Seattle Ranks Fourth Among Best Cities For Singles",
+      "summary": "",
+      "source": "newstalk870.am",
+      "domain": "newstalk870.am",
+      "url": "https://newstalk870.am/ixp/1135/p/seattle-best-cities-singles",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Armenia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5d48d01c20e7678",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis",
+      "summary": "",
+      "source": "iraqsun.com",
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cdc7859cea13e045",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "All those who contributed earned merit : Uttarakhand CM Dhami backs DMK backing of Delimitation Bill after IYC protest",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279482954/all-those-who-contributed-earned-merit-uttarakhand-cm-dhami-backs-dmk-backing-of-delimitation-bill-after-iyc-protest",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0564f0783a7ccddf",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Live coconut rhinoceros beetle found in Kaluakoi , Molokai",
+      "summary": "",
+      "source": "kitv.com",
+      "domain": "kitv.com",
+      "url": "https://www.kitv.com/news/live-coconut-rhinoceros-beetle-found-in-kaluakoi-molokai/article_43cabed3-4cd7-4a72-94b9-4f666915b9bb.html",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43ae95d15ba58337",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "RBI Repo Rate Hike 2026 : RBI Raises Interest Rate by 50 Basis Points to 6 %; Check Key Details and How It Will Affect You",
+      "summary": "",
+      "source": "jagranjosh.com",
+      "domain": "jagranjosh.com",
+      "url": "https://www.jagranjosh.com/general-knowledge/rbi-repo-rate-hike-2026-rbi-raises-interest-rate-by-50-basis-points-to-6-check-key-details-and-how-it-will-affect-you-1820014444-1",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc640919de1c3cae",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "All those who contributed earned merit : Uttarakhand CM Dhami backs DMK backing of Delimitation Bill after IYC protest",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279482954/all-those-who-contributed-earned-merit-uttarakhand-cm-dhami-backs-dmk-backing-of-delimitation-bill-after-iyc-protest",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1406679ee992cc95",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "I cannot reset Ghana alone – Mahama calls for collective effort – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/04/i-cannot-reset-ghana-alone-mahama-calls-for-collective-effort",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e2633e7df3dd0c6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Our pension fund is our children : Indonesia sandwich generation feels the squeeze",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/international/asean/our-pension-fund-our-children-indonesias-sandwich-generation-feels-squeeze",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f5b3bf2053828781",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "At Least 2 , 350 Bitcoin Shift From Pre - 2011 Holdings Amid Quantum Debate",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/At-Least-2-350-Bitcoin-Shift-From-Pre-2011-Holdings-Amid-Quantum-Debate-1783195",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-92174ebea05aa731",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis",
+      "summary": "",
+      "source": "greekherald.com",
+      "domain": "greekherald.com",
+      "url": "http://www.greekherald.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61394952d0bea961",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Vancouver property owners could see a 10 per cent bump in taxes",
+      "summary": "",
+      "source": "vancouversun.com",
+      "domain": "vancouversun.com:443",
+      "url": "https://vancouversun.com:443/news/vancouver-property-owners-could-see-a-10-per-cent-bump-in-taxes",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e6ea37e0d41bc2c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Iowa Heart Foundation donates 300th AED in Urbandale",
+      "summary": "",
+      "source": "kcci.com",
+      "domain": "kcci.com",
+      "url": "https://www.kcci.com/article/iowa-heart-foundation-300th-aed-donation/74605115",
+      "published_at": "2026-12-04T06:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d8665ede9d2ea486",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Inclusive Emergency Communications in Multilingual Contexts",
+      "summary": "",
+      "source": "link.springer.com",
+      "domain": "link.springer.com",
+      "url": "https://link.springer.com/book/10.1007/978-981-92-0925-5",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Netherlands",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16c229333aadc6e7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Atlanta Renewvia Raises $3M to Power Rural Nigeria with Commercially Viable Solar Mesh - Grid Tech",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/atlantas-renewvia-raises-3m-to-power-rural-nigeria-with-commercially-viable-solar-mesh-grid-tech-302957457.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8bfe95709d48aae8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Locride outside the high - speed train . « A condemnation to marginality »",
+      "summary": "",
+      "source": "odnako.org",
+      "domain": "odnako.org",
+      "url": "https://www.odnako.org/locride-outside-the-high-speed-train-a-condemnation-to-marginality",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bb51e4e63fabc2f7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Caught in the middle : How Filipinos can balance caring for family with planning for their own future",
+      "summary": "",
+      "source": "philstar.com",
+      "domain": "philstar.com",
+      "url": "https://www.philstar.com/lifestyle/health-and-family/2026/12/04/2574388/caught-middle-how-filipinos-can-balance-caring-family-planning-their-own-future",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-24b8898f87b04559",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Improved weather monitoring could mitigate cloudburst damage in Kashmir",
+      "summary": "",
+      "source": "eco-business.com",
+      "domain": "eco-business.com",
+      "url": "https://www.eco-business.com/news/improved-weather-monitoring-could-mitigate-cloudburst-damage-in-kashmir",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-41f7ad8987ef9d90",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Uzbekistan , Germany seek to build on growing bilateral cooperation",
+      "summary": "",
+      "source": "trend.az",
+      "domain": "trend.az",
+      "url": "https://www.trend.az/casia/uzbekistan/4253778.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2870dccda1180d9e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Hospitals report sharp rise in flu patients amid record - breaking wave in united kingdom",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/europe/hospitals-report-sharp-rise-in-flu-patients-amid-record-breaking-wave-in-uk/4147328",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8823d45dd7741250",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Who vandalized the churches in Samaria ?",
+      "summary": "",
+      "source": "israelnationalnews.com",
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437831",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6252c1ecf2e567e6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "അമേരിക്കന്‍ ഉപരോധം ജനതയ്ക്കുമേലുള്ള ശിക്ഷാനടപടി ; ഇറാന്റെ തുറമുഖ ഉപരോധം അവസാനിപ്പിക്കണമെന്ന് യുഎന്‍ രക്ഷാസമിതിയോട് ഇറാന്‍",
+      "summary": "",
+      "source": "thejasnews.com",
+      "domain": "thejasnews.com",
+      "url": "https://www.thejasnews.com/sublead/iran-says-us-blockade-amounts-to-collective-punishment-276946",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-038e92e703cf1763",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Beyond Netanyahu : Delusional thinking",
+      "summary": "",
+      "source": "israelnationalnews.com",
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437838",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7bfc9ce8c8d76f75",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Marquette dental school receives $2 million in federal funding for upgrades",
+      "summary": "",
+      "source": "biztimes.com",
+      "domain": "biztimes.com",
+      "url": "https://biztimes.com/marquette-dental-school-receives-2-million-in-federal-funding-for-upgrades",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-95274982ed047e62",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Renewvia Raises USD 3M to Power 32 , 000+ in Niger Delta with Commercially Viable Mesh - Grid Tech",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/renewvia-raises-usd-3m-to-power-32-000-in-niger-delta-with-commercially-viable-mesh-grid-tech-302957450.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7eed0121d1e5847e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The Excessive Expansion of Medical Student Admissions in Iran : Implications and Risks for the Future of the Health System",
+      "summary": "",
+      "source": "countercurrents.org",
+      "domain": "countercurrents.org",
+      "url": "https://countercurrents.org/2026/12/the-excessive-expansion-of-medical-student-admissions-in-iran-implications-and-risks-for-the-future-of-the-health-system",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cdb1fb77468c70d6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Live Coconut Rhinoceros Beetle found at Kaluakoʻi , Molokaʻi : Maui Now",
+      "summary": "",
+      "source": "mauinow.com",
+      "domain": "mauinow.com",
+      "url": "https://mauinow.com/2026/12/03/live-coconut-rhinoceros-beetle-found-at-kaluako%CA%BBi-moloka%CA%BBi",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2c59569b56e26c90",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "5 rehabilitated black bears released after historic year for human - bear conflicts",
+      "summary": "",
+      "source": "9news.com",
+      "domain": "9news.com",
+      "url": "https://www.9news.com/article/life/animals/5-rehabilitated-black-bears-released/73-493cb037-9544-4d85-b270-baa0e68ec73b",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-46bfe46b63d06e2c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "IBM CEO Urges Immediate Action on Post - Quantum Security , Points to Technology and Expertise Available Today",
+      "summary": "",
+      "source": "newsroom.ibm.com",
+      "domain": "newsroom.ibm.com",
+      "url": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a26ad4885b451ba1",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Alongside Sheikh Abdullah , Remembering B . P . L . Bedi : The Intellectual Behind Kashmir Land Reforms",
+      "summary": "",
+      "source": "countercurrents.org",
+      "domain": "countercurrents.org",
+      "url": "https://countercurrents.org/2026/12/alongside-sheikh-abdullah-remembering-b-p-l-bedi-the-intellectual-behind-kashmirs-land-reforms",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c6a4875cc7acfbd3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Roughly 2 , 600 trade workers on site at Harwood data center campus , company says",
+      "summary": "",
+      "source": "kfyrtv.com",
+      "domain": "kfyrtv.com",
+      "url": "https://www.kfyrtv.com/2026/12/04/roughly-2600-trade-workers-site-harwood-data-center-campus-company-says",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c21c63112bd88e54",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Woman Is Willing To House MIL On Her Property , But Refuses To Let Her Through The Door",
+      "summary": "",
+      "source": "boredpanda.com",
+      "domain": "boredpanda.com",
+      "url": "https://www.boredpanda.com/woman-refuses-partners-mother-live-their-house?cexp_id=165817&_f=homepage_featured&cexp_var=0",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1c9972f7654afa2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "EXPLAINER | Why the race is on to protect encryption from AI and quantum computers",
+      "summary": "",
+      "source": "businessday.co.za",
+      "domain": "businessday.co.za",
+      "url": "https://www.businessday.co.za/world/2026-12-04-explainer-why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f39712d37d3a9efe",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Luxury retail in Australia : Declining sales and economic pressure fail to stop the expansion of high - end brands in Sydney",
+      "summary": "",
+      "source": "theage.com.au",
+      "domain": "theage.com.au",
+      "url": "https://www.theage.com.au/business/consumer-affairs/sky-high-rents-new-stores-luxury-retail-defies-the-downturn-just-20261204-p61jlf.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-83e85facf52414be",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape – IT Business Net",
+      "summary": "",
+      "source": "itbusinessnet.com",
+      "domain": "itbusinessnet.com",
+      "url": "https://itbusinessnet.com/2026/12/01-quantum-ahead-of-the-curve-as-ai-reshapes-the-global-cybersecurity-landscape",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5e90af13ee56c0d8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/ade/ap/business/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor/article_2ff8b5b2-8090-5853-a248-3c463db776a0.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5702efa943993e18",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Unifor outraged by House of Commons passage of Bill C - 39 , calls on Senate to protect worker rights",
+      "summary": "",
+      "source": "financialpost.com",
+      "domain": "financialpost.com",
+      "url": "https://financialpost.com/press-releases/pr-newswire/unifor-outraged-by-house-of-commons-passage-of-bill-c-39-calls-on-senate-to-protect-workers-rights",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf3fafc9288902ab",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Exclusive : AI must not change how music sounds , says Sennheiser CEO Lilika Beck on the future of headphones and audio",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/technology/exclusive-ai-must-not-change-how-music-sounds-says-sennheiser-ceo-lilika-beck-on-the-future-of-headphones-and-audio-101796362036986.html",
+      "published_at": "2026-12-04T06:15:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a9486c59345df343",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "App - Booked Minibuses Linked to Lower Healthcare Spending in Osaka",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/app-booked-minibuses-linked-to-lower-healthcare-1788631",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e961bfe0f5077d03",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Farooq Abdullah calls Engineer Rashid",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279482759/farooq-abdullah-calls-engineer-rashid-bjp-spy-accuses-owaisi-of-dividing-muslim-community",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e992b5eaef4c3b1b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Sportsman Bridge opens to traffic on Montana Highway 82",
+      "summary": "",
+      "source": "helenair.com",
+      "domain": "helenair.com",
+      "url": "https://helenair.com/news/community/article_4507c592-0aa4-5078-9581-75f7cb171556.html",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2bda9956ad69d129",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "San Joaquin County hopes to upgrade parks and zoo over the next decade",
+      "summary": "",
+      "source": "kcra.com",
+      "domain": "kcra.com",
+      "url": "https://www.kcra.com/article/san-joaquin-county-parks-and-zoo-upgrades/74606765",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6104de9a4ee02e50",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nvidia faces challenges despite Huang return , from congressional scrutiny to lack of successor",
+      "summary": "",
+      "source": "goskagit.com",
+      "domain": "goskagit.com",
+      "url": "http://www.goskagit.com/news/politics/nvidia-faces-challenges-despite-huangs-return-from-congressional-scrutiny-to-lack-of-successor/article_fad83cfb-8976-5c06-a842-abf0eac3b10a.html",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5c84b568e07de0f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Iran blames US for navigation disruptions in Persian Gulf and Strait of Hormuz ; condemns",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279482873/iran-blames-us-for-navigation-disruptions-in-persian-gulf-and-strait-of-hormuz-condemns-unlawful-blockade",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ac9972868f851ce9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The number of billionaires surges past 3 , 000 as their wealth hits nearly $20 trillion",
+      "summary": "",
+      "source": "latimes.com",
+      "domain": "latimes.com",
+      "url": "https://www.latimes.com/world-nation/story/2026-12-03/number-of-billionaires-surges-past-3-000-as-their-wealth-hits-nearly-20-trillion",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-45f178944176c43d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Carlisle GP surgery rated good in all five CQC areas",
+      "summary": "",
+      "source": "newsandstar.co.uk",
+      "domain": "newsandstar.co.uk",
+      "url": "https://www.newsandstar.co.uk/news/26787118.carlisle-gp-surgery-rated-good-five-cqc-areas",
+      "published_at": "2026-12-04T05:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9523a3648d7708ce",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Michelle Grattan | Jim Chalmers puts savings at the centre of the budget update | The Maitland Mercury",
+      "summary": "",
+      "source": "maitlandmercury.com.au",
+      "domain": "maitlandmercury.com.au",
+      "url": "https://www.maitlandmercury.com.au/story/9403156/michelle-grattan-jim-chalmers-puts-savings-at-the-centre-of-the-budget-update",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e94bd0ffea31d0b8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Friday jobs report is expected to show a labor market that back to slow growth",
+      "summary": "",
+      "source": "finance.yahoo.com",
+      "domain": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d2301f509d095d6c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Seniors get paper - bill exemption as budget talks conclude",
+      "summary": "",
+      "source": "paherald.sk.ca",
+      "domain": "paherald.sk.ca",
+      "url": "https://paherald.sk.ca/seniors-get-paper-bill-exemption-as-budget-talks-conclude",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5fe30e1590f043df",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "As overdose deaths decline , Black families confront toll of the opioid crisis",
+      "summary": "",
+      "source": "wptv.com",
+      "domain": "wptv.com",
+      "url": "https://www.wptv.com/shows/scripps-news-reports/as-overdose-deaths-decline-black-families-confront-the-lasting-toll-of-the-opioid-crisis",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4188f66dd98925f2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PYMNTS | Supplier Hacks Leave CFOs Waiting Too Long to Find Out",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/news/b2b-payments/2026/your-supplier-was-hacked-when-do-they-have-to-tell-your-cfo",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-319e1a2d1e2d0659",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "As overdose deaths decline , Black families confront toll of the opioid crisis",
+      "summary": "",
+      "source": "kktv.com",
+      "domain": "kktv.com",
+      "url": "https://www.kktv.com/shows/scripps-news-reports/as-overdose-deaths-decline-black-families-confront-the-lasting-toll-of-the-opioid-crisis",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e100f21faca47e4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Attitudes to violence against women have stalled . Laws and leaders can change them",
+      "summary": "",
+      "source": "watoday.com.au",
+      "domain": "watoday.com.au",
+      "url": "https://www.watoday.com.au/national/western-australia/attitudes-to-violence-against-women-have-stalled-laws-and-leaders-can-change-them-20261204-p61jwi.html",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd99a686f2a40ced",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Conservative triumph in Spain due to immigration * WorldNetDaily * by Andy Schlafly",
+      "summary": "",
+      "source": "wnd.com",
+      "domain": "wnd.com",
+      "url": "https://www.wnd.com/2026/12/conservative-triumph-spain-due-immigration",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b97638fc952229e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "England hospitals report sharp rise in flu patients",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/england-s-hospitals-report-sharp-rise-in-flu-patients",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16af5e4c015e5f4a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PYMNTS | Quantum Risk Puts Bank Payment Partners Under Scrutiny",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/cybersecurity/2026/quantum-risk-puts-banks-payment-partners-under-scrutiny",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1faf90ff21b9018c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Michelle Grattan | Jim Chalmers puts savings at the centre of the budget update | Harden Murrumburrah Express",
+      "summary": "",
+      "source": "hardenexpress.com.au",
+      "domain": "hardenexpress.com.au",
+      "url": "https://www.hardenexpress.com.au/story/9403156/michelle-grattan-jim-chalmers-puts-savings-at-the-centre-of-the-budget-update",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1ebb267ba8912e1d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Unifor outraged by House of Commons passage of Bill C - 39 , calls on Senate to protect worker rights",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/pr-newswire/unifor-outraged-by-house-of-commons-passage-of-bill-c-39-calls-on-senate-to-protect-workers-rights",
+      "published_at": "2026-12-04T04:30:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73fb3352270031c9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "More infant remains recovered at former mother-and-babies home",
+      "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T13:37:02+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7954e923cc2ceb49",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-31de6f9891fbc14f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tech giants sound alarm over encryption tech: What you need to know",
+      "summary": "Tech companies warn organisations to adopt 'post-quantum cryptography' to protect against cyber threats.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
+      "published_at": "2026-12-04T13:23:17+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5fb6eb5d47947d13",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
+      "summary": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
+      "published_at": "2026-12-04T13:05:17+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0005dd2782847c8b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+      "summary": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+      "published_at": "2026-12-04T12:38:40+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4b6938b3f9979bae",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+      "summary": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+      "published_at": "2026-12-04T12:27:00+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a8ccd188d6b22828",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
+      "summary": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
+      "published_at": "2026-12-04T12:16:58+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a6802c0aa26fe389",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
+      "summary": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
+      "published_at": "2026-12-04T12:15:52+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d6a194ff758e1704",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+      "summary": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+      "published_at": "2026-12-04T12:02:10+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-170344e6252d452b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Indian minister uses derogatory slur against Muslims in parliament",
+      "summary": "India’s Home Minister Amit Shah has caused outrage after using an Islamophobic slur during a speech in parliament.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
+      "published_at": "2026-12-04T11:38:36+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-14d0249b37d49525",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+      "summary": "Prosecutors argued Yoon abused authority to provoke North Korea as pretext for declaring martial law in December 2024.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
+      "published_at": "2026-12-04T11:28:35+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d0344c90ea4a24b6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Italy’s right has made Islam itself the enemy",
+      "summary": "From 'terrorism' to ‘political Islam’ to Islam itself, the targets of Italy’s right have steadily shifted.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/4/italys-right-has-made-islam-itself-the-enemy?traffic_source=rss",
+      "published_at": "2026-12-04T11:09:29+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3a9421b8bd982e0f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chelsea vs Liverpool: Premier League – teams, prediction, lineups, start",
+      "summary": "Chelsea and Liverpool meet at Stamford Bridge after mixed starts to the season, with both needing late midweek goals.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+      "published_at": "2026-12-04T11:09:09+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-78997abe8c390a59",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+      "summary": "Colour-coded drums are also used in the voting process in a tradition dating back to the 1960s.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss",
+      "published_at": "2026-12-04T11:07:12+00:00",
+      "collected_at": "2026-12-04T13:53:50+00:00",
+      "metadata": {}
     }
   ]
 }
