@@ -15,6 +15,12 @@ def files(*dirs):
                 yield p
 
 
+def test_frontend_files_exist():
+    required = ["index.html", "style.css", "core.js", "charts.js", "worldmap_data.js", "map.js", "pages1.js", "pages2.js", "pages3.js", "app.js"]
+    missing = [f for f in required if not (REPO / "public" / f).exists()]
+    assert missing == [], f"arquivos faltando em public/: {missing}"
+
+
 def test_no_api_keys_committed():
     pat = re.compile(r"AIza[0-9A-Za-z_\-]{30,}|sk-[A-Za-z0-9]{30,}|ghp_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----")
     bad = [str(p.relative_to(REPO)) for p in files("engine", "config", "public", ".github", "tests", "data") if pat.search(p.read_text(encoding="utf-8", errors="ignore"))]
