@@ -40,10 +40,16 @@ def classify(text, topics):
 
 
 def find_countries(text, gazetteer):
+    """Uma única expressão regular com os nomes do mais longo ao mais curto: 'South Sudan' não marca também 'Sudan'."""
+    rx = gazetteer.get("_re")
+    if rx is None:
+        names = sorted(gazetteer["countries"], key=len, reverse=True)
+        rx = gazetteer["_re"] = re.compile(r"(?<!\w)(?:" + "|".join(re.escape(n) for n in names) + r")(?!\w)")
     found, regions = set(), set()
-    for name, (iso, region) in gazetteer["countries"].items():
-        if re.search(r"\b" + re.escape(name) + r"\b", text):
-            found.add(iso)
+    for m in rx.finditer(text):
+        iso, region = gazetteer["countries"][m.group(0)]
+        found.add(iso)
+        if region != "Other":
             regions.add(region)
     return found, regions
 
