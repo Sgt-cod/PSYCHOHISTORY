@@ -1,1 +1,29 @@
-{"schema_version":1,"revisions":[]}
+{
+  "schema_version": 1,
+  "revisions": [
+    {
+      "forecast_id": "FC-20261204-d75837",
+      "date": "2026-12-04T11:09:55+00:00",
+      "previous_probability": 0.38,
+      "new_probability": 0.54,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-d52db6121468217c",
+          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+          "relevance": 0.51
+        },
+        {
+          "cluster_id": "CLU-459dd6572f840c52",
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "relevance": 0.474
+        },
+        {
+          "cluster_id": "CLU-0717633d8f4b62a5",
+          "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+          "relevance": 0.358
+        }
+      ],
+      "justification": "A evidência recente aponta para um aumento na militarização e incidentes com minas navais no Oriente Médio, elevando o risco de interrupção em rotas de petróleo."
+    }
+  ]
+}

@@ -468,6 +468,62 @@
       "status": "active",
       "p_ai_raw": 0.35,
       "resolution_source": "UK Maritime Trade Operations (UKMTO) Advisories e relatórios da International Maritime Bureau (IMB)"
+    },
+    {
+      "id": "FC-20261204-c8b184",
+      "type": "ai_analysis",
+      "created_at": "2026-12-04T11:09:33+00:00",
+      "description": "A China registrará uma queda populacional absoluta superior a 0,1% em relação ao ano anterior, conforme dados oficiais do NBS (National Bureau of Statistics).",
+      "category": "demography",
+      "probability": 0.78,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-04",
+      "resolution_criteria": "Dados oficiais do NBS da China confirmando declínio populacional absoluto.",
+      "indicators": [
+        "Taxa de natalidade",
+        "Taxa de mortalidade",
+        "Crescimento populacional anual"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-614b564ebd1cc368",
+          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+          "relevance": 0.308
+        },
+        {
+          "cluster_id": "CLU-bc47b9daa5ce05ba",
+          "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+          "relevance": 0.308
+        }
+      ],
+      "sources": [
+        {
+          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "A tendência de declínio demográfico observada em 2025 se mantém constante."
+      ],
+      "invalidating_factors": [
+        "Mudanças drásticas e inesperadas nas políticas de natalidade com impacto imediato na demografia."
+      ],
+      "alternative_scenarios": [
+        "Estabilização populacional devido a políticas de incentivo."
+      ],
+      "method": "ai_analysis v1 (gemini-3.1-flash-lite); probabilidade da IA encolhida 20% em direção a 0,5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "high",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.85,
+      "resolution_source": "National Bureau of Statistics (China)"
     }
   ]
 }
