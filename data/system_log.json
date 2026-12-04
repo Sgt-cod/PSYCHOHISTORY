@@ -419,6 +419,31 @@
         "duplicates_merged": 108,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-04T06:04:10+00:00",
+      "level": "INFO",
+      "module": "evaluator",
+      "message": "avaliação concluída",
+      "extra": {
+        "resolved": 0,
+        "inconclusive": 0,
+        "awaiting": 0,
+        "pending_review": 0,
+        "errors": 0,
+        "n_scored": 0
+      }
+    },
+    {
+      "time": "2026-12-04T06:05:20+00:00",
+      "level": "INFO",
+      "module": "scenarios",
+      "message": "cenários gerados",
+      "extra": {
+        "status": "ok",
+        "has_anchors": true,
+        "edges": 18
+      }
     }
   ]
 }
