@@ -526,6 +526,20 @@
         "duplicates_merged": 128,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-04T11:12:43+00:00",
+      "level": "INFO",
+      "module": "evaluator",
+      "message": "avaliação concluída",
+      "extra": {
+        "resolved": 0,
+        "inconclusive": 0,
+        "awaiting": 0,
+        "pending_review": 0,
+        "errors": 0,
+        "n_scored": 0
+      }
     }
   ]
 }
