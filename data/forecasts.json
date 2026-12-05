@@ -912,6 +912,85 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Atualizações trimestrais da Entity List do BIS são frequentes em períodos de alta tensão concorrencial e geopolítica no setor de alta tecnologia.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261205-73a6ed",
+      "type": "ai_analysis",
+      "created_at": "2026-12-05T23:32:33+00:00",
+      "description": "A Agência Internacional de Energia Atômica (AIEA) ou o governo dos Estados Unidos confirmarão oficialmente que o Irã testou ou possui uma arma nuclear funcional até 5 de dezembro de 2027?",
+      "category": "geopolitics",
+      "probability": 0.05,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-05",
+      "resolution_criteria": "A pergunta será resolvida como SIM se a AIEA, o governo dos EUA ou autoridades governamentais do Irã anunciarem ou confirmarem publicamente que o Irã realizou um teste nuclear detonavél bem-sucedido ou possui pelo menos uma arma nuclear funcional até 5 de dezembro de 2027. Acumulação de urânio enriquecido sem a confirmação de um dispositivo nuclear/teste não é suficiente.",
+      "indicators": [],
+      "evidence": [
+        {
+          "cluster_id": "CLU-5ab2ba28f48d2979",
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "relevance": 0.68
+        },
+        {
+          "cluster_id": "CLU-b6f1dab68a67ea71",
+          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+          "relevance": 0.56
+        },
+        {
+          "cluster_id": "CLU-bc0b811618faaf13",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "relevance": 0.542
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+          "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A confirmação oficial exige declaração formal da AIEA, do governo dos EUA ou do governo do Irã sobre arma funcional ou teste detonável."
+      ],
+      "invalidating_factors": [
+        "Anúncio oficial pela AIEA, EUA ou Irã de um teste nuclear bem-sucedido ou detecção de artefato nuclear funcional antes de 5 de dezembro de 2027."
+      ],
+      "alternative_scenarios": [
+        "O Irã permanece no limiar nuclear sem realizar um teste detonável ou anúncio oficial até o fim do prazo."
+      ],
+      "method": "manual_event v1 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.05",
+      "data_quality": "low",
+      "analysis_confidence": "low",
+      "status": "active",
+      "origin": "manual",
+      "request_id": "REQ-20261205-233233",
+      "request_text": "Irã conseguir desenvolver uma bomba nuclear",
+      "rarity": "rare",
+      "base_rate": 0.05,
+      "base_rate_reasoning": "A transição de um programa nuclear de limiar para a realização de um teste ou confirmação de posse de bomba nuclear em um horizonte de 12 meses é um evento historicamente raro devido a fortes pressões diplomáticas, ameaças de intervenção militar e sigilo estratégico.",
+      "p_ai_raw": 0.05,
+      "p_ai_shrunk": 0.05,
+      "resolution_source": "Relatórios oficiais da AIEA (IAEA), comunicados da Casa Branca ou Departamento de Estado dos EUA, e declarações oficiais do governo do Irã divulgadas por grandes agências internacionais de notícias (c",
+      "analysis_summary": "Não existem evidências concretas nos dados coletados de que a AIEA ou o governo dos EUA tenham confirmado a realização de um teste nuclear ou a posse de uma arma nuclear funcional pelo Irã. Na ausência de provas diretas que alterem o cenário base, a probabilidade é mantida próxima à taxa de referência de 5%.",
+      "supporting_factors": [
+        "A escalada de conflito bélico entre EUA e Irã mencionada nas notícias pode intensificar incentivos estratégicos."
+      ],
+      "opposing_factors": [
+        "Não há dados ou relatórios da AIEA ou do governo dos EUA confirmando teste ou posse de arma nuclear funcional pelo Irã nos dados fornecidos.",
+        "Acumulação de urânio por si só não cumpre o critério de resolução sem a confirmação oficial de dispositivo/teste."
+      ],
+      "insufficient_evidence": true,
+      "baseline_probability": 0.05
     }
   ]
 }

@@ -770,6 +770,17 @@
         "duplicates_merged": 170,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-05T23:33:01+00:00",
+      "level": "INFO",
+      "module": "manual_event",
+      "message": "evento manual analisado",
+      "extra": {
+        "forecast": "FC-20261205-73a6ed",
+        "p": 0.05,
+        "insufficient_evidence": true
+      }
     }
   ]
 }

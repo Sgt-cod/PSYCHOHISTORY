@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "requests": [
+    {
+      "id": "REQ-20261205-233233",
+      "created_at": "2026-12-05T23:32:33+00:00",
+      "text": "Irã conseguir desenvolver uma bomba nuclear",
+      "horizon_days": 365,
+      "status": "created",
+      "forecast_id": "FC-20261205-73a6ed",
+      "reason": "",
+      "interpretation": {
+        "verifiable": true,
+        "question_pt": "A Agência Internacional de Energia Atômica (AIEA) ou o governo dos Estados Unidos confirmarão oficialmente que o Irã testou ou possui uma arma nuclear funcional até 5 de dezembro de 2027?",
+        "category": "geopolitics",
+        "rarity": "rare",
+        "base_rate": 0.05
+      },
+      "probability": 0.05,
+      "market_errors": []
+    }
+  ]
+}
