@@ -770,6 +770,148 @@
       ],
       "blend_weight": 0.6,
       "baseline_probability": 0.0795
+    },
+    {
+      "id": "FC-20261205-1dc0d3",
+      "type": "ai_analysis",
+      "created_at": "2026-12-05T16:36:16+00:00",
+      "description": "A Organização Internacional para as Migrações (OIM) ou a ONU publicará relatório confirmando que o número total de pessoas deslocadas internamente no Haiti ultrapassou 1,8 milhão nos próximos 365 dias.",
+      "category": "demography",
+      "probability": 0.5442,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-05",
+      "resolution_criteria": "SIM se a OIM (IOM), ACNUR ou o Conselho de Segurança das Nações Unidas publicarem atualização oficial registrando 1.800.000 ou mais pessoas deslocadas internamente no Haiti até 05/12/2027.",
+      "indicators": [
+        "Relatórios periódicos da DTM/OIM sobre o Haiti",
+        "Índice de violência e controle territorial por gangues em Porto Príncipe"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-614b564ebd1cc368",
+          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+          "relevance": 0.332
+        },
+        {
+          "cluster_id": "CLU-e84d95a01b308525",
+          "title": "Young Africans increasingly keen to study and work in China, report shows",
+          "relevance": 0.337
+        },
+        {
+          "cluster_id": "CLU-9ad70468335ca87c",
+          "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+          "relevance": 0.459
+        }
+      ],
+      "sources": [
+        {
+          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "Young Africans increasingly keen to study and work in China, report shows",
+          "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "A deterioração da segurança no Haiti continuará forçando deslocamentos populacionais adicionais",
+        "A capacidade de monitoramento da OIM e de agências parceiras no país permanecerá ativa"
+      ],
+      "invalidating_factors": [
+        "Estabilização acelerada da segurança por forças internacionais permitindo o retorno em massa dos deslocados"
+      ],
+      "alternative_scenarios": [
+        "Estabilização do número de deslocados na faixa de 1,5 a 1,7 milhão por esgotamento de fluxos urbanos"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.4 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.58,
+      "p_ai_shrunk": 0.5442,
+      "rarity": "common",
+      "resolution_source": "Relatórios oficiais do Displacement Tracking Matrix (DTM) da OIM ou comunicados formais da ONU.",
+      "base_rate": 0.4,
+      "base_rate_reasoning": "Em cenários de grave colapso de segurança institucional e escalada de conflito urbano, os deslocamentos forçados tendem a manter trajetória ascendente até que a segurança seja restabelecida.",
+      "baseline_probability": 0.4
+    },
+    {
+      "id": "FC-20261205-c04223",
+      "type": "ai_analysis",
+      "created_at": "2026-12-05T16:36:16+00:00",
+      "description": "O Departamento de Comércio dos EUA (BIS) anunciará novas sanções restritivas ou inclusões na Entidade List contra pelo menos 3 empresas internacionais do setor de semicondutores devido a transferências não autorizadas de tecnologias/chips para a China nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.4851,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-03",
+      "resolution_criteria": "SIM se o Bureau of Industry and Security (BIS) dos EUA ou o Departamento do Tesouro publicar no Federal Register a adição de ao menos 3 empresas de tecnologia/semicondutores à Entity List ou lista de sanções secundárias alegando desvio de tecnologia restrita para a China até 03/06/2027.",
+      "indicators": [
+        "Notificações formais do BIS no Federal Register",
+        "Investigações e audiências parlamentares no Congresso dos EUA sobre desvio de chips"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-4e1ebab4b63de671",
+          "title": "Chinese AI firms step up embodied - intelligence hiring as model capabilities move toward robotics",
+          "relevance": 0.287
+        },
+        {
+          "cluster_id": "CLU-0a9f1419f18f31ef",
+          "title": "Jaishankar and Anthropic Discuss Future of AI and Cybersecurity in New Delhi , ETTelecom",
+          "relevance": 0.287
+        },
+        {
+          "cluster_id": "CLU-23dfd671665f5646",
+          "title": "Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom",
+          "relevance": 0.287
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chinese AI firms step up embodied - intelligence hiring as model capabilities move toward robotics",
+          "url": "https://www.digitimes.com/news/a20261204VL210/deepseek-moonshot-robot-hardware-talent.html",
+          "domain": "digitimes.com"
+        },
+        {
+          "title": "Jaishankar and Anthropic Discuss Future of AI and Cybersecurity in New Delhi , ETTelecom",
+          "url": "https://telecom.economictimes.indiatimes.com/news/policy/jaishankar-meets-anthropic-global-affairs-chief-tino-cuellar-discusses-technology-collaborations/136437842",
+          "domain": "telecom.economictimes.indiatimes.com"
+        },
+        {
+          "title": "Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom",
+          "url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
+          "domain": "telecom.economictimes.indiatimes.com"
+        }
+      ],
+      "assumptions": [
+        "O governo dos EUA manterá rigorosa fiscalização sobre evasão de sanções e regras de controle de exportação de semicondutores",
+        "Atividades de intermediação e triangulação comercial de chips continuarão sob escrutínio de inteligência econômica"
+      ],
+      "invalidating_factors": [
+        "Acordo bilateral abrangente de flexibilização tecnológica assinado entre EUA e China"
+      ],
+      "alternative_scenarios": [
+        "Aplicação de sanções direcionadas apenas a entidades chinesas, sem afetar intermediários internacionais terceiros"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.52,
+      "p_ai_shrunk": 0.4851,
+      "rarity": "common",
+      "resolution_source": "Publicações oficiais do Federal Register ou comunicados à imprensa do Departamento de Comércio dos EUA (BIS).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Atualizações trimestrais da Entity List do BIS são frequentes em períodos de alta tensão concorrencial e geopolítica no setor de alta tecnologia.",
+      "baseline_probability": 0.35
     }
   ]
 }
