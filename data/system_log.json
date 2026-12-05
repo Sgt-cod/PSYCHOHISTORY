@@ -737,6 +737,39 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-05T17:14:04+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124756,
+        "collected": 83,
+        "new_events": 30,
+        "sources_ok": 3,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "gdelt:environment",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28climate+OR+energy+OR+emissions+OR+drought+OR+oil+OR+renewable%29+sourcelang%3Aenglish&mode=artlist&for"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-05T17:14:04+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 1063,
+        "clusters": 893,
+        "new_or_rebuilt": 893,
+        "duplicates_merged": 170,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
