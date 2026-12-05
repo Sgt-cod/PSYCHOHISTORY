@@ -4,7 +4,7 @@
 (function () {
   const P = (window.PSY = { data: {}, errors: {}, pages: {} });
   P.FILES = ["world_state", "indicators", "events", "clusters", "analyses", "forecasts", "revisions",
-    "evaluations", "accuracy", "scenarios", "system_log", "reports_index", "manifest", "markets"];
+    "evaluations", "accuracy", "scenarios", "system_log", "reports_index", "manifest", "markets", "manual_requests"];
   P.DIMS = {
     economy: { label: "Economia", color: "#22d3ee" }, geopolitics: { label: "Geopolítica", color: "#f59e0b" },
     technology: { label: "Tecnologia", color: "#818cf8" }, demography: { label: "Demografia", color: "#34d399" },
