@@ -21,6 +21,9 @@
       h("h4", null, "Fontes"), f.sources && f.sources.length ? h("ul", null, ...f.sources.map((s) => h("li", null, P.link(s.title || s.url, s.url)))) : h("p", { class: "muted" }, "—"),
       h("div", { class: "cols" }, h("div", null, h("h4", null, "Premissas"), P.list_ul(f.assumptions)), h("div", null, h("h4", null, "Fatores que invalidariam"), P.list_ul(f.invalidating_factors)),
         h("div", null, h("h4", null, "Cenários alternativos"), P.list_ul(f.alternative_scenarios))),
+      f.analysis_summary ? h("div", null, h("h4", null, "Resumo da análise" + (f.insufficient_evidence ? " (evidência insuficiente)" : "")), h("p", null, f.analysis_summary),
+        h("div", { class: "cols" }, h("div", null, h("h4", null, "A favor"), P.list_ul(f.supporting_factors)), h("div", null, h("h4", null, "Contra"), P.list_ul(f.opposing_factors))),
+        f.request_text ? h("p", { class: "muted small" }, "Pedido original: “" + f.request_text + "”") : null) : null,
       h("h4", null, "Método"), h("p", { class: "small" }, f.method || "—"),
       f.p_ai_raw != null ? h("div", null, h("h4", null, "Cálculo da probabilidade"), h("ul", { class: "small" },
         h("li", null, "IA (bruta): " + P.pct(f.p_ai_raw)), h("li", null, "Após encolhimento rumo à taxa de referência" + (f.base_rate != null ? " (" + P.pct(f.base_rate) + ")" : "") + ": " + P.pct(f.p_ai_shrunk)),
@@ -31,7 +34,7 @@
       ev ? h("div", null, h("h4", null, "Avaliação"), h("p", null, `${RESULT[ev.result] || ev.result} · método: ${ev.resolution_method}` + (ev.brier_initial != null ? ` · Brier ${P.num(ev.brier_initial, 3)}` : "")),
         ev.evidence && ev.evidence.length ? h("ul", null, ...ev.evidence.map((e) => h("li", null, e.url ? P.link(e.title || e.source || e.url, e.url) : (e.note || "—")))) : null) : null);
     return h("article", { class: "card forecast" },
-      h("div", { class: "row between" }, h("span", { class: "muted small" }, f.id), h("span", null, P.badge(STATUS[f.status] || f.status, "st-" + f.status), " ", P.badge(f.type === "ai_analysis" ? "IA" : "estatística"), " ", P.badge(P.dimLabel(f.category)))),
+      h("div", { class: "row between" }, h("span", { class: "muted small" }, f.id), h("span", null, P.badge(STATUS[f.status] || f.status, "st-" + f.status), " ", P.badge(f.type === "ai_analysis" ? "IA" : "estatística"), " ", f.origin === "manual" ? P.badge("manual") : null, f.origin === "manual" ? " " : null, P.badge(P.dimLabel(f.category)))),
       h("h4", { class: "desc" }, f.description),
       f.reference ? h("p", { class: "note small" }, `Previsão sobre o dado de ${f.reference.year + 1} que o World Bank ainda vai publicar (indicadores anuais saem com meses de defasagem). Não é previsão sobre um fato já conhecido: o resultado só existe após a publicação.`) : null,
       h("div", { class: "prob" }, h("span", { class: "prob-num" }, P.pct(cur)), h("span", { class: "bar-track" }, h("span", { class: "bar-fill", style: { width: Math.round(cur * 100) + "%" } }))),
@@ -40,8 +43,11 @@
   }
 
   P.pages.predictions = { title: "Predictions", render() {
-    const fc = P.list("forecasts", "forecasts");
-    if (!fc.length) return P.empty("nenhuma previsão registrada ainda (rode o workflow Daily Analysis).");
+    const fc = P.list("forecasts", "forecasts"), reqs = P.list("manual_requests", "requests").slice(-6).reverse();
+    const RS = { created: "criada", rejected: "rejeitada", duplicate: "duplicada", error: "erro" };
+    const reqCard = reqs.length ? P.card("Pedidos manuais recentes", h("ul", { class: "items" }, ...reqs.map((r) => h("li", null, `“${r.text}” — ${RS[r.status] || r.status}`,
+      h("div", { class: "meta" }, `${P.date(r.created_at)} · ${r.horizon_days} dias` + (r.forecast_id ? ` · ${r.forecast_id}` : "") + (r.reason ? ` · ${r.reason}` : "")))))) : null;
+    if (!fc.length) return h("div", null, reqCard, P.empty("nenhuma previsão registrada ainda (rode o workflow Daily Analysis)."));
     const revs = P.revMap(), evs = {};
     for (const e of P.list("evaluations", "evaluations")) evs[e.forecast_id] = e;
     let st = "all", cat = "all";
@@ -55,6 +61,7 @@
     };
     bar.appendChild(h("select", { onchange: (e) => { st = e.target.value; draw(); } }, h("option", { value: "all" }, "Todos os status"), h("option", { value: "open" }, "Em aberto"), h("option", { value: "closed" }, "Encerradas")));
     bar.appendChild(h("select", { onchange: (e) => { cat = e.target.value; draw(); } }, h("option", { value: "all" }, "Todas as categorias"), ...Object.keys(P.DIMS).map((d) => h("option", { value: d }, P.dimLabel(d)))));
+    if (reqCard) root.appendChild(reqCard);
     root.appendChild(h("p", { class: "note" }, "Probabilidade ≠ confiança na análise. Previsões originais nunca são sobrescritas: mudanças aparecem como revisões."));
     root.appendChild(bar); root.appendChild(list); draw();
     return root;
