@@ -34,14 +34,16 @@ def test_ambiguous_names_and_lowercase_words_not_matched():
     assert iso("Georgia primary results; chad and us talk about turkey recipes") == set()
 
 
-def test_every_gazetteer_country_has_map_metadata():
-    js = (REPO / "public/worldmap_data.js").read_text(encoding="utf-8")
-    world = json.loads(js[js.index("window.PSY_WORLD=") + len("window.PSY_WORLD="):js.rindex(";")])
+def test_every_gazetteer_country_has_globe_metadata():
+    js = (REPO / "public/globe_data.js").read_text(encoding="utf-8")
+    world = json.loads(js[js.index("window.PSY_GLOBE=") + len("window.PSY_GLOBE="):js.rindex(";")])
     codes = {v[0] for v in gaz()["countries"].values()}
     assert codes <= set(world["meta"]), sorted(codes - set(world["meta"]))[:10]
     assert len(world["meta"]) >= 230 and len(world["countries"]) >= 170
-    for k, (name, lat, lon) in world["meta"].items():
-        assert -90 <= lat <= 90 and -180 <= lon <= 180, k
+    conts = {"north_america", "south_america", "europe", "africa", "asia", "oceania", "other"}
+    for k, (name, lat, lon, cont) in world["meta"].items():
+        assert -90 <= lat <= 90 and -180 <= lon <= 180 and cont in conts, k
+    assert {world["meta"][i][3] for i in ("BRA", "USA", "FRA", "NGA", "CHN", "AUS")} == {"south_america", "north_america", "europe", "africa", "asia", "oceania"}
 
 
 def test_detection_is_fast_enough_for_full_reprocessing():
