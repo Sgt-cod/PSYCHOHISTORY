@@ -13,6 +13,7 @@ from .collector import sanitize
 from .processor import jaccard, tokens
 
 MODULE = "forecaster"
+OPEN_STATUS = ("active", "awaiting_evidence", "pending_review")
 HORIZON_LABEL = {30: "30 dias", 90: "90 dias", 180: "6 meses", 365: "1 ano"}
 
 
