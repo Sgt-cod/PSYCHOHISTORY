@@ -17,7 +17,7 @@ IMMUTABLE = ("id", "type", "created_at", "description", "category", "probability
 CRITICAL = ["forecasts.json", "revisions.json", "evaluations.json", "accuracy.json", "scenarios.json",
             "analyses.json", "integrity.json", "world_state.json"]
 SITE_FILES = ["world_state", "indicators", "clusters", "analyses", "forecasts", "revisions", "evaluations", "accuracy",
-              "scenarios", "system_log", "reports_index", "markets"]
+              "scenarios", "system_log", "reports_index", "markets", "manual_requests"]
 DEFAULTS = {"backup_every_days": 7, "keep_backups": 8, "archive_events_after_days": 120, "site_event_days": 90}
 
 
