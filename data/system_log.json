@@ -687,6 +687,20 @@
         "ai_revised": 1,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-05T14:38:14+00:00",
+      "level": "INFO",
+      "module": "evaluator",
+      "message": "avaliação concluída",
+      "extra": {
+        "resolved": 0,
+        "inconclusive": 0,
+        "awaiting": 0,
+        "pending_review": 0,
+        "errors": 0,
+        "n_scored": 0
+      }
     }
   ]
 }
