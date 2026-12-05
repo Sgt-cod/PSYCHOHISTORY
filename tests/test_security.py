@@ -16,7 +16,7 @@ def files(*dirs):
 
 
 def test_frontend_files_exist():
-    required = ["index.html", "style.css", "core.js", "charts.js", "worldmap_data.js", "map.js", "pages1.js", "pages2.js", "pages3.js", "app.js"]
+    required = ["index.html", "style.css", "core.js", "charts.js", "worldmap_data.js", "map.js", "pages1.js", "pages2.js", "pages3.js", "pages4.js", "app.js"]
     missing = [f for f in required if not (REPO / "public" / f).exists()]
     assert missing == [], f"arquivos faltando em public/: {missing}"
 
