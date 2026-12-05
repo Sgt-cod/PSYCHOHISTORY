@@ -1,0 +1,58 @@
+name: Manual Event
+on:
+  workflow_dispatch:
+    inputs:
+      event_text:
+        description: "Evento ou pergunta (texto curto, até 300 caracteres). Ex.: Irã obtém arma nuclear"
+        required: true
+        type: string
+      horizon_days:
+        description: "Horizonte da previsão (dias)"
+        required: true
+        type: choice
+        options: ["30", "90", "180", "365"]
+        default: "365"
+permissions:
+  contents: write
+concurrency:
+  group: psychohistory-data
+  cancel-in-progress: false
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests (abort if broken)
+        run: pytest -q
+      - name: Analyze event
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVENT_TEXT: ${{ inputs.event_text }}
+          HORIZON_DAYS: ${{ inputs.horizon_days }}
+        run: python -m engine.run_manual_event | tee manual_summary.txt
+      - name: Job summary
+        run: |
+          echo '### PSYCHOHISTORY manual event' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          cat manual_summary.txt >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit data
+        run: |
+          git config user.name "psychohistory-bot"
+          git config user.email "psychohistory-bot@users.noreply.github.com"
+          git ls-files | grep -E "__pycache__|\.pytest_cache" | xargs -r git rm -r -q --cached
+          git add data
+          git status --short | head -20
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "data: manual event $(date -u +%F)"
+            git pull --rebase --autostash
+            git push
+          fi
