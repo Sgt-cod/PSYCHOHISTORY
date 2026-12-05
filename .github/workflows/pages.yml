@@ -1,7 +1,7 @@
 name: Deploy Dashboard
 on:
   workflow_run:
-    workflows: ["Daily Observation", "Daily Analysis", "Monthly Evaluation", "Weekly Review"]
+    workflows: ["Daily Observation", "Daily Analysis", "Monthly Evaluation", "Weekly Review", "Manual Event"]
     types: [completed]
   push:
     branches: [main]
