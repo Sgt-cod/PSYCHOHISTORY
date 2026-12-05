@@ -2,7 +2,7 @@
 /* Roteador e inicialização do Command Center. */
 (function (P) {
   const h = P.h;
-  const NAV = [["overview", "◉", "Global Overview"], ["trends", "∿", "Global Trends"], ["predictions", "◈", "Predictions"], ["scenarios", "◇", "Future Scenarios"],
+  const NAV = [["overview", "◉", "Global Overview"], ["trends", "∿", "Global Trends"], ["predictions", "◈", "Predictions"], ["markets", "⬡", "Prediction Markets"], ["scenarios", "◇", "Future Scenarios"],
     ["risk", "△", "Risk Monitor"], ["accuracy", "◎", "Accuracy"], ["memory", "▤", "Civilization Memory"], ["log", "≡", "System Log"]];
   const clear = (el) => { while (el.firstChild) el.removeChild(el.firstChild); };
   const current = () => { const id = (location.hash || "").replace(/^#\/?/, ""); return P.pages[id] ? id : "overview"; };
