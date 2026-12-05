@@ -614,6 +614,162 @@
       "status": "active",
       "p_ai_raw": 0.48,
       "resolution_source": "Boletins epidemiológicos e comunicados oficiais da Organização Mundial da Saúde (OMS)"
+    },
+    {
+      "id": "FC-20261205-dd2a7b",
+      "type": "ai_analysis",
+      "created_at": "2026-12-05T14:35:17+00:00",
+      "description": "Anúncio formal de um cessar-fogo geral entre a Rússia e a Ucrânia por autoridades oficiais de ambos os países nos próximos 90 dias.",
+      "category": "geopolitics",
+      "probability": 0.1409,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-05",
+      "resolution_criteria": "SIM se Rússia e Ucrânia anunciarem formalmente um cessar-fogo geral em vigor até a data de verificação, confirmado por fontes oficiais de ambos os lados.",
+      "indicators": [
+        "Negociações diplomáticas diretas mediadas por terceiros",
+        "Redução de declarações de confronto direto entre OTAN e Rússia",
+        "Trocas massivas de prisioneiros e desaceleração das operações ofensivas na linha de frente"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-b264f129765e5ceb",
+          "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+          "relevance": 0.552
+        },
+        {
+          "cluster_id": "CLU-d3984db2912feeda",
+          "title": "Rubio: Russia-Ukraine war could spread across the globe",
+          "relevance": 0.518
+        }
+      ],
+      "sources": [
+        {
+          "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Rubio: Russia-Ukraine war could spread across the globe",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Divergências territoriais substanciais impedem acordo diplomático imediato de curto prazo",
+        "Dinamismo de fricção militar ativa desestimula tréguas não negociadas"
+      ],
+      "invalidating_factors": [
+        "Mudança abrupta na liderança política de uma das partes conflitantes",
+        "Pressão internacional decisiva de grandes fiadores forçando interrupção imediata das hostilidades"
+      ],
+      "alternative_scenarios": [
+        "Continuidade da guerra de atrito sem trégua formalizada",
+        "Cessar-fogo temporário ou localizado restrito a corredores específicos"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.15; mistura com mercados preditivos (peso 0.6) (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.08,
+      "p_ai_shrunk": 0.0911,
+      "rarity": "common",
+      "resolution_source": "Declarações formais do Ministério das Relações Exteriores da Rússia e da Presidência da Ucrânia, reportadas por agências internacionais de notícias como Reuters e AFP.",
+      "base_rate": 0.15,
+      "base_rate_reasoning": "Acordos de cessar-fogo em guerras abertas têm taxa de referência moderada de 15%, porém os dados indicam atrito diplomático elevado com membros da OTAN e risco de contágio regional, reduzindo a probabilidade de curto prazo.",
+      "watch_id": "russia_ukraine_ceasefire",
+      "p_market": 0.1742,
+      "market_refs": [
+        {
+          "source": "polymarket",
+          "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+          "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
+          "probability": 0.055,
+          "p_adjusted": 0.1742,
+          "volume": 3843296.8404530007,
+          "close_time": "2027-01-01T04:59:00Z"
+        }
+      ],
+      "blend_weight": 0.6,
+      "baseline_probability": 0.1742
+    },
+    {
+      "id": "FC-20261205-31a371",
+      "type": "ai_analysis",
+      "created_at": "2026-12-05T14:35:17+00:00",
+      "description": "Execução de invasão, bloqueio naval/aéreo declarado ou ataque militar direto da China contra território controlado por Taiwan nos próximos 365 dias.",
+      "category": "geopolitics",
+      "probability": 0.0587,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-05",
+      "resolution_criteria": "SIM se, até a data de verificação, forças chinesas realizarem invasão, bloqueio naval/aéreo declarado ou ataque militar direto a território controlado por Taiwan, conforme confirmado por pelo menos duas agências internacionais.",
+      "indicators": [
+        "Mobilização de larga escala de forças anfíbias na costa de Fujian",
+        "Anúncio formal de exclusão marítima ou aérea ao redor de Taiwan pelas Forças Armadas Chinesas",
+        "Evacuação emergencial de diplomatas e cidadãos estrangeiros"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-008b062e3b37c870",
+          "title": "As US, China deploy weapons into orbit, is a space war on the horizon?",
+          "relevance": 0.542
+        },
+        {
+          "cluster_id": "CLU-77fa14837716ca25",
+          "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+          "relevance": 0.3
+        }
+      ],
+      "sources": [
+        {
+          "title": "As US, China deploy weapons into orbit, is a space war on the horizon?",
+          "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+          "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington",
+          "domain": "gx94radio.com"
+        }
+      ],
+      "assumptions": [
+        "A política da China prioriza a dissuasão e a pressão na zona cinzenta em vez do conflito direto aberto no horizonte de 12 meses",
+        "O custo econômico e sistêmico de sanções globais desencoraja ações militares imediatas"
+      ],
+      "invalidating_factors": [
+        "Declaração formal e unilateral de independência constitucional por Taiwan",
+        "Escalada não intencional derivada de colisões ou incidentes no espaço aéreo/marítimo"
+      ],
+      "alternative_scenarios": [
+        "Manutenção de exercícios militares periódicos e pressão diplomática/econômica sem invasão",
+        "Intensificação de ações cibernéticas e interferência em infraestruturas críticas sem uso de força cinética"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.02; mistura com mercados preditivos (peso 0.6) (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.03,
+      "p_ai_shrunk": 0.0277,
+      "rarity": "rare",
+      "resolution_source": "Comunicados oficiais das autoridades de defesa de Taiwan e da China, corroborados por cobertura convergente de agências internacionais (Reuters, Associated Press).",
+      "base_rate": 0.02,
+      "base_rate_reasoning": "Ações militares diretas como invasões ou bloqueios formais no Estreito de Taiwan constituem eventos historicamente raros (taxa base anual estimada em 2%), motivo pelo qual a probabilidade permanece calibrada em patamar baixo.",
+      "watch_id": "taiwan_military_action",
+      "p_market": 0.0795,
+      "market_refs": [
+        {
+          "source": "polymarket",
+          "title": "Will China invade Taiwan by December 31, 2027?",
+          "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+          "probability": 0.085,
+          "p_adjusted": 0.0795,
+          "volume": 4139699.6911189994,
+          "close_time": "2028-01-01T04:59:00Z"
+        }
+      ],
+      "blend_weight": 0.6,
+      "baseline_probability": 0.0795
     }
   ]
 }

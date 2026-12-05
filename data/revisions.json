@@ -43,6 +43,25 @@
         }
       ],
       "justification": "A presença convergente de relatórios apontando uso de mísseis e minas navais em rotas marítimas estratégicas no Oriente Médio eleva a probabilidade de incidentes contra transporte comercial de hidrocarbonetos."
+    },
+    {
+      "forecast_id": "FC-20261204-d75837",
+      "date": "2026-12-05T14:35:49+00:00",
+      "previous_probability": 0.62,
+      "new_probability": 0.6804,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-47d823c07f230e6a",
+          "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+          "relevance": 0.527
+        },
+        {
+          "cluster_id": "CLU-bc0b811618faaf13",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "relevance": 0.56
+        }
+      ],
+      "justification": "Registros recentes de mais de 150 ataques a embarcações, abate de aeronave militar e explotação ativa de minas navais contra petroleiros no Estreito de Ormuz indicam patamar de risco significativamente superior ao baseline inicial."
     }
   ]
 }

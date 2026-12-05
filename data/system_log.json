@@ -651,6 +651,42 @@
         "duplicates_merged": 168,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-05T14:33:26+00:00",
+      "level": "INFO",
+      "module": "markets",
+      "message": "mercados atualizados",
+      "extra": {
+        "markets_scanned": 5521,
+        "matched": 46,
+        "errors": []
+      }
+    },
+    {
+      "time": "2026-12-05T14:35:17+00:00",
+      "level": "INFO",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 6,
+        "degraded": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "time": "2026-12-05T14:35:49+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 0,
+        "indicator_revised": 0,
+        "market_revised": 0,
+        "ai_created": 2,
+        "ai_revised": 1,
+        "ai_rejected": 0
+      }
     }
   ]
 }
