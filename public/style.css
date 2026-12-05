@@ -87,3 +87,8 @@ polyline{filter:drop-shadow(0 0 3px rgba(34,211,238,.6))}
   .stats{grid-template-columns:repeat(2,1fr)}.card{padding:14px 12px 12px}
 }
 @media (prefers-reduced-motion:reduce){.ring,.scan,.dot.busy{animation:none}.ring{display:none}}
+
+/* globo holográfico */
+.globe-wrap{position:relative}.globe-wrap canvas{display:block;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}.globe-wrap canvas:active{cursor:grabbing}
+.globe-hud{font:11.5px var(--mono);color:var(--muted);letter-spacing:.04em;padding:0 0 6px;min-height:20px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips .tab{padding:5px 10px;font-size:12px}
