@@ -781,6 +781,17 @@
         "p": 0.05,
         "insufficient_evidence": true
       }
+    },
+    {
+      "time": "2026-12-05T23:44:24+00:00",
+      "level": "INFO",
+      "module": "manual_event",
+      "message": "evento manual analisado",
+      "extra": {
+        "forecast": "FC-20261205-ef095f",
+        "p": 0.04,
+        "insufficient_evidence": true
+      }
     }
   ]
 }
