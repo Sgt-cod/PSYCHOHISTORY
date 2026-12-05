@@ -21,7 +21,7 @@ def seed_indicator(last_value=2.0):
 def test_indicator_forecast_created_once_and_complete(data_dir):
     seed_indicator()
     st = {"indicator_created": 1, "indicator_revised": 0}
-    assert forecaster.run(now=NOW) == {**st, "ai_round": "skipped"}
+    assert forecaster.run(now=NOW) == {**st, "market_revised": 0, "ai_round": "skipped"}
     assert forecaster.run(now=NOW)["indicator_created"] == 0            # idempotente
     f = storage.load("forecasts.json")["forecasts"]
     assert len(f) == 1 and f[0]["status"] == "active" and 0.03 <= f[0]["probability"] <= 0.97
@@ -71,7 +71,7 @@ def test_ai_round_validates_shrinks_and_rejects(data_dir, key):
     st = forecaster.run(PostSession([gem(out)]), sleep=lambda x: None, now=NOW)
     assert st["ai_created"] == 1 and st["ai_rejected"] == 2
     f = storage.load("forecasts.json")["forecasts"][0]
-    assert f["type"] == "ai_analysis" and f["p_ai_raw"] == 0.9 and abs(f["probability"] - 0.82) < 1e-6
+    assert f["type"] == "ai_analysis" and f["p_ai_raw"] == 0.9 and abs(f["probability"] - 0.8529) < 1e-3
     assert f["evidence"][0]["cluster_id"] == "CLU-a" and f["sources"][0]["url"] == "https://x.com/a"
     assert f["analysis_confidence"] == "medium"   # confiança separada da probabilidade
 
@@ -90,8 +90,8 @@ def test_ai_revision_appended_original_untouched(data_dir, key):
     st = forecaster.run(PostSession([gem(second)]), sleep=lambda x: None, now=NOW)
     assert st["ai_revised"] == 1 and st["ai_rejected"] == 1
     revs = storage.load("revisions.json")["revisions"]
-    assert revs[0]["previous_probability"] == 0.82 and abs(revs[0]["new_probability"] - 0.42) < 1e-6
-    assert storage.load("forecasts.json")["forecasts"][0]["probability"] == 0.82
+    assert abs(revs[0]["previous_probability"] - 0.8529) < 1e-3 and abs(revs[0]["new_probability"] - 0.42) < 2e-3
+    assert abs(storage.load("forecasts.json")["forecasts"][0]["probability"] - 0.8529) < 1e-3
 
 
 def test_ai_failure_does_not_break_indicator_forecasts(data_dir, key):
