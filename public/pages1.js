@@ -53,9 +53,9 @@
       P.gauge({ label: "Taxa de acerto", frac: acc && acc.n_scored > 0 ? acc.overall.hit_rate : null, text: acc && acc.n_scored > 0 ? P.pct(acc.overall.hit_rate) : "n/d", sub: acc && acc.n_scored > 0 ? `n=${acc.n_scored}` : "sem avaliações", color: "#34d399" }),
       P.gauge({ label: "Fontes institucionais", frac: inst, text: inst === null ? "n/d" : P.pct(inst), sub: "agrupamentos 7 dias", color: "#818cf8" }));
     root.appendChild(h("div", { class: "hero" },
-      P.card("Mapa mundial — países citados (7 dias)",
-        P.worldMap(recent, (iso, name, list) => { clear(detail); detail.appendChild(h("h4", null, name)); detail.appendChild(P.clusterList(list.sort((a, b) => b.relevance - a.relevance), 6)); }),
-        detail, h("p", { class: "muted small" }, "País citado ≠ país onde o evento ocorreu necessariamente. Cor = relevância média; intensidade = nº de agrupamentos.")),
+      P.card("Globo — países citados (7 dias)",
+        P.globe(recent, (iso, name, list) => { clear(detail); detail.appendChild(h("h4", null, name)); detail.appendChild(P.clusterList(list.sort((a, b) => b.relevance - a.relevance), 6)); }),
+        detail, h("p", { class: "muted small" }, "País citado ≠ país onde o evento ocorreu necessariamente. No zoom: cor = relevância média; tamanho do ponto = nº de agrupamentos. Posições aproximadas.")),
       h("div", { class: "side" }, P.card("Medidores", gauges, h("p", { class: "muted small" }, "Atenção sistêmica é heurística (não é probabilidade). Medidores sem dados aparecem vazios.")),
         P.card("Alertas relevantes", alerts.length ? h("ul", { class: "items" }, ...alerts) : P.empty("nenhum alerta ativo.")))));
 
