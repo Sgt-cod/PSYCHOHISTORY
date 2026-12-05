@@ -153,17 +153,11 @@ def run(session=None, sleep=time.sleep, now=None):
     return out
 
 
-def reference_probability(watch_id, target_days, now=None):
-    """Probabilidade de mercado para a pergunta, no horizonte do nosso evento. Retorna (p, referências) ou None.
-    Por fonte usa o mercado líquido de maior volume; converte o horizonte (risco constante); média igual entre fontes."""
-    now = now or datetime.now(timezone.utc)
-    doc, wl = ai_client.load_or("markets.json", {"watch": {}}), storage.load_config("watchlist.json")
-    w = doc["watch"].get(watch_id)
-    if not w:
-        return None
+def aggregate(matches, target_days, now):
+    """Por fonte usa o mercado líquido de maior volume; converte o horizonte (risco constante); média igual entre fontes."""
     best = {}
-    for m in w["matches"]:
-        if not m["liquid"]:
+    for m in matches:
+        if not m.get("liquid"):
             continue
         d = _days_until(m["close_time"], now)
         p = probability.rescale_horizon(m["probability"], d, target_days) if d else None
@@ -174,3 +168,10 @@ def reference_probability(watch_id, target_days, now=None):
     p = sum(b["p_adjusted"] for b in best.values()) / len(best)
     return p, [{"source": b["source"], "title": b["title"], "url": b["url"], "probability": b["probability"], "p_adjusted": round(b["p_adjusted"], 4),
                 "volume": b["volume"], "close_time": b["close_time"]} for b in best.values()]
+
+
+def reference_probability(watch_id, target_days, now=None):
+    """Probabilidade de mercado para uma pergunta do watchlist, no horizonte do nosso evento. Retorna (p, referências) ou None."""
+    now = now or datetime.now(timezone.utc)
+    w = ai_client.load_or("markets.json", {"watch": {}})["watch"].get(watch_id)
+    return aggregate(w["matches"], target_days, now) if w else None
