@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "note": "Perguntas monitoradas. include = todas as palavras; any = ao menos uma; exclude = nenhuma (comparação sem diferenciar maiúsculas). base_rate e rarity são PREMISSAS EDITÁVEIS do projeto (não fatos): revise-as. Mercados só entram se líquidos.",
+  "settings": {
+    "kalshi_enabled": true,
+    "polymarket_enabled": true,
+    "kalshi_max_pages": 10,
+    "min_volume": {"kalshi": 5000, "polymarket": 20000},
+    "blend_weight_market": 0.6,
+    "market_window_days": [14, 800]
+  },
+  "questions": [
+    {"id": "taiwan_military_action", "label": "Ação militar da China contra Taiwan", "category": "geopolitics", "rarity": "rare", "base_rate": 0.02,
+     "include": ["taiwan"], "any": ["invade", "invasion", "blockade", "attack", "military"], "exclude": ["sports", "chip", "tariff"],
+     "polymarket_queries": ["China invade Taiwan", "Taiwan blockade"],
+     "resolution_criteria": "SIM se, até a data de verificação, forças chinesas realizarem invasão, bloqueio naval/aéreo declarado ou ataque militar direto a território controlado por Taiwan, conforme confirmado por pelo menos duas agências internacionais."},
+    {"id": "nuclear_weapon_use", "label": "Uso de arma nuclear em combate", "category": "geopolitics", "rarity": "rare", "base_rate": 0.005,
+     "include": ["nuclear"], "any": ["detonat", "weapon", "strike", "use"], "exclude": ["energy", "power plant", "deal", "treaty talks"],
+     "polymarket_queries": ["nuclear weapon detonation", "nuclear weapon used"],
+     "resolution_criteria": "SIM se uma arma nuclear for detonada em combate (não em teste) até a data de verificação, confirmado por organismos internacionais e pelo menos duas agências de notícias."},
+    {"id": "russia_ukraine_ceasefire", "label": "Cessar-fogo Rússia–Ucrânia", "category": "geopolitics", "rarity": "common", "base_rate": 0.15,
+     "include": ["ukraine"], "any": ["ceasefire", "cease-fire", "peace deal", "peace agreement"], "exclude": [],
+     "polymarket_queries": ["Russia Ukraine ceasefire"],
+     "resolution_criteria": "SIM se Rússia e Ucrânia anunciarem formalmente um cessar-fogo geral em vigor até a data de verificação, confirmado por fontes oficiais de ambos os lados."},
+    {"id": "us_recession", "label": "Recessão nos EUA", "category": "economy", "rarity": "common", "base_rate": 0.15,
+     "include": ["recession"], "any": ["us ", "u.s.", "united states", "american"], "exclude": [],
+     "polymarket_queries": ["US recession"],
+     "resolution_criteria": "SIM se o NBER declarar recessão com início dentro do período, ou se o PIB real dos EUA cair em dois trimestres consecutivos publicados pelo BEA até a data de verificação."},
+    {"id": "fed_rate_cut", "label": "Corte de juros pelo Fed", "category": "economy", "rarity": "common", "base_rate": 0.4,
+     "include": ["fed"], "any": ["cut", "lower rates"], "exclude": ["bps hike"],
+     "polymarket_queries": ["Fed rate cut"],
+     "resolution_criteria": "SIM se o FOMC anunciar redução da meta da taxa de fundos federais em reunião até a data de verificação."}
+  ]
+}
