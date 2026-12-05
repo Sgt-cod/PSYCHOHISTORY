@@ -13694,6 +13694,1962 @@
       "published_at": "2026-12-04T18:12:02+00:00",
       "collected_at": "2026-12-04T23:15:34+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-07538392f68a040f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "AP News Summary at 2 : 06 a . m . EST",
+      "summary": "",
+      "source": "ktvo.com",
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/ap-news-summary-at-2-06-a-m-est/article_bbf52f7e-e2a0-5d21-9e4d-cef457c77942.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a99bba1f293a07f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Thune : Congress Needs Funding Deal by Weekend to Avoid Government Shutdown | NewsRadio 740 KTRH",
+      "summary": "",
+      "source": "ktrh.iheart.com",
+      "domain": "ktrh.iheart.com",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-thune-congress-needs-funding-deal-by-weekend-to-avoid-government-shutdown",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7463831e0b2d6f3a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "OECD raises global growth forecasts as AI investment cushions energy shock",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/economy/oecd-raises-global-growth-forecasts-as-ai-investment-cushions-energy-shock/4147743",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-432c9de3de1495e8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Climate , energy sector could create 11 million new jobs globally by 2032 : WEF",
+      "summary": "",
+      "source": "eco-business.com",
+      "domain": "eco-business.com",
+      "url": "https://www.eco-business.com/news/climate-energy-sector-could-create-11-million-new-jobs-globally-by-2032-wef",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-354e1c35c8a3f311",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Morning news brief",
+      "summary": "",
+      "source": "wvik.org",
+      "domain": "wvik.org",
+      "url": "https://www.wvik.org/2026-12-04/morning-news-brief",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dee48b3643ac6e52",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "DEA Finalizes Permanent Telemedicine Controlled Substance Rules",
+      "summary": "",
+      "source": "natlawreview.com",
+      "domain": "natlawreview.com",
+      "url": "https://natlawreview.com/article/drug-enforcement-administration-finalizes-long-awaited-telemedicine-prescribing",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e42b96f448d95893",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Strangers at the farm table : What it really like to host WWOOFers",
+      "summary": "",
+      "source": "resilience.org",
+      "domain": "resilience.org",
+      "url": "https://www.resilience.org/stories/2026-12-04/strangers-at-the-farm-table-what-its-really-like-to-host-wwoofers",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1c035023301da221",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fire kills five at Russia main nuclear weapons research centre",
+      "summary": "",
+      "source": "euronews.com",
+      "domain": "euronews.com",
+      "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13fed224f5866999",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump says resuming Israeli strikes on Iran after new govt forms",
+      "summary": "",
+      "source": "iraqsun.com",
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279483064/trump-says-resuming-israeli-strikes-on-iran-after-new-govt-forms-would-certainly-make-sense",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-49f56363b9c10c57",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "ealingtimes.co.uk",
+      "domain": "ealingtimes.co.uk",
+      "url": "https://www.ealingtimes.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b58f27f3b735d3bd",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pakistani military accused of killing two Nushki residents in staged encounter",
+      "summary": "",
+      "source": "mexicostar.com",
+      "domain": "mexicostar.com",
+      "url": "http://www.mexicostar.com/news/279483256/pakistani-military-accused-of-killing-two-nushki-residents-in-staged-encounter",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Mexico",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65e482b71b6269e4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Serbians in Malta have until Saturday to register for presidential election",
+      "summary": "",
+      "source": "timesofmalta.com",
+      "domain": "timesofmalta.com",
+      "url": "https://timesofmalta.com/article/serbians-malta-saturday-register-presidential-election.1138111",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Malta",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae75d769e3cc16af",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
+      "summary": "",
+      "source": "miragenews.com",
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8cd5b06686545d64",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "clactonandfrintongazette.co.uk",
+      "domain": "clactonandfrintongazette.co.uk",
+      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d6c2780337f784cd",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jake Johnson Win Gives Dems 260 Seats | Talk Radio 105 . 9",
+      "summary": "",
+      "source": "talkradio1059.iheart.com",
+      "domain": "talkradio1059.iheart.com",
+      "url": "https://talkradio1059.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-abd1086326d271db",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "newburytoday.co.uk",
+      "domain": "newburytoday.co.uk",
+      "url": "https://www.newburytoday.co.uk/national/inflation-to-surge-to-4-5-next-year-but-uk-growth-forecasts-improve-oecd-175145",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d438b61afe8d76aa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Death toll from Papua independence riots rises to 62",
+      "summary": "",
+      "source": "queanbeyanage.com.au",
+      "domain": "queanbeyanage.com.au",
+      "url": "https://www.queanbeyanage.com.au/story/9403030/death-toll-from-papua-independence-riots-rises-to-62",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-55b9a072cb4f2ac0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jake Johnson Win Gives Dems 260 Seats",
+      "summary": "",
+      "source": "klvi.iheart.com",
+      "domain": "klvi.iheart.com",
+      "url": "https://klvi.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df96c4ae9c9173b8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Death toll rises to 62 in unrest in Indonesia Papua region after independence anniversary",
+      "summary": "",
+      "source": "clickorlando.com",
+      "domain": "clickorlando.com",
+      "url": "https://www.clickorlando.com/news/world/2026/12/04/death-toll-rises-to-62-in-unrest-in-indonesias-papua-region-after-independence-anniversary",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3279b9388c584806",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Maatrubhumi Public Review : Salman Khan Film Opens To Mixed Reactions",
+      "summary": "",
+      "source": "mensxp.com",
+      "domain": "mensxp.com",
+      "url": "https://www.mensxp.com/entertainment/bollywood/187100-maatrubhumi-public-reactions-salman-khan-chitrangada-singh-battle-of-galwan.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16d891f6afdeeafe",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Exhaustion from unfinished tasks",
+      "summary": "",
+      "source": "thenational.com.pg",
+      "domain": "thenational.com.pg",
+      "url": "https://www.thenational.com.pg/exhaustion-from-unfinished-tasks",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Papua New Guinea",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-256a3bbacef86c5a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Insurance against apocalypse",
+      "summary": "",
+      "source": "sb.by",
+      "domain": "sb.by",
+      "url": "https://www.sb.by/en/insurance-against-apocalypse.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Belarus",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4dc2a7b91c6ee550",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "They left Iraq for a better life . They died on the front lines of Russia war",
+      "summary": "",
+      "source": "krvs.org",
+      "domain": "krvs.org",
+      "url": "https://www.krvs.org/npr-news/2026-12-04/they-left-iraq-for-a-better-life-they-died-on-the-front-lines-of-russias-war",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0e3655e5758d6623",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jamhuri Day celebrations to showcase infrastructure and innovation investments",
+      "summary": "",
+      "source": "standardmedia.co.ke",
+      "domain": "standardmedia.co.ke",
+      "url": "https://www.standardmedia.co.ke/national/article/2001563644/jamhuri-day-celebrations-to-showcase-infrastructure-and-innovation-investments",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9d38393c6bf211dc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Chinese hackers target Taiwan major political parties",
+      "summary": "",
+      "source": "russiaherald.com",
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279483291/chinese-hackers-target-taiwan-major-political-parties",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4627492eda695b47",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tiger Global tax case : CBDT eases treaty rules , offers relief to foreign investors on legacy investments",
+      "summary": "",
+      "source": "businesstoday.in",
+      "domain": "businesstoday.in",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tiger-global-tax-case-cbdt-eases-treaty-rules-offers-relief-to-foreign-investors-on-legacy-investments-571334-2026-12-04",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43eed712c3219b79",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/oecd-lifts-global-growth-forecasts-100521000.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ff188c562a17bab6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Five killed in incident at Russian nuclear research facility , authorities say",
+      "summary": "",
+      "source": "ktvz.com",
+      "domain": "ktvz.com",
+      "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/04/five-killed-in-incident-at-russian-nuclear-research-facility-authorities-say",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-37a74e5417edd1e0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Concerned India condemns attacks on commercial shipping , guarantees safety to its seafaring community",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/concerned-india-condemns-attacks-on-commercial-shipping-guarantees-safety-to-its-seafaring-community--20261204155253",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90b245471eda7d55",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Sean Hannity To Host FOX Nation Annual Patriot Awards On Dec . 10",
+      "summary": "",
+      "source": "tvnewscheck.com",
+      "domain": "tvnewscheck.com",
+      "url": "https://tvnewscheck.com/programming/article/sean-hannity-to-host-fox-nations-annual-patriot-awards-on-dec-10",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0bb0a8689adcb482",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Air - breathing engines are in a race for the lowest Earth orbits",
+      "summary": "",
+      "source": "technologyreview.com",
+      "domain": "technologyreview.com",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b476b83e9813b1a5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Maatrubhumi Review : Salman Khan War Drama Fails to Deliver Even in Its Strongest Moments",
+      "summary": "",
+      "source": "mensxp.com",
+      "domain": "mensxp.com",
+      "url": "https://www.mensxp.com/entertainment/movie-reviews/187102-maatrubhumi-review-salman-khan-apoorva-lakhia-chitrangada-singh.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ad3ff8684998a53d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "DEA Publishes Final Rule on Telemedicine Registration",
+      "summary": "",
+      "source": "natlawreview.com",
+      "domain": "natlawreview.com",
+      "url": "https://natlawreview.com/article/dea-special-registration-telemedicine-rule-frequently-asked-questions-faqs",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f11fd3a257e069e3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "JKNIA chairman accuses Pakistan of state - sponsored terrorism , raises alarm over oppression",
+      "summary": "",
+      "source": "malaysiasun.com",
+      "domain": "malaysiasun.com",
+      "url": "http://www.malaysiasun.com/news/279483259/jknia-chairman-accuses-pakistan-of-state-sponsored-terrorism-raises-alarm-over-oppression",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2cd320109db01035",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Thailand : Film sparks dialogue on protecting children",
+      "summary": "",
+      "source": "icrc.org",
+      "domain": "icrc.org",
+      "url": "https://www.icrc.org/en/article/thailand-through-film-multigenerational-dialogue-protecting-children-in-conflict",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7d53a117c74890d4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Minister Blade Nzimande : SA – Cuba Fidel Castro Lecture held on margins of 2026 Science Forum South Africa",
+      "summary": "",
+      "source": "gov.za",
+      "domain": "gov.za",
+      "url": "https://www.gov.za/news/speeches/minister-blade-nzimande-sa%e2%80%93cuba-fidel-castro-lecture-held-margins-2026-science-forum",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5df689d5634eb360",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Syrian officials , Turkish ambassador receive bodies of 4 officers killed in Saudi training accident",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/syrian-officials-turkish-ambassador-receive-bodies-of-4-officers-killed-in-saudi-training-accident/4147575",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5ccad724f80a339e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "nwemail.co.uk",
+      "domain": "nwemail.co.uk",
+      "url": "https://www.nwemail.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-203a62bfb4e537d3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Harris County Judge - Elect Letitia Plummer Wants ICE Out of County Jail | NewsRadio 740 KTRH",
+      "summary": "",
+      "source": "ktrh.iheart.com",
+      "domain": "ktrh.iheart.com",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-04-harris-county-judge-elect-letitia-plummer-wants-ice-out-of-county-jail",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-667a50a9b70525c7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Gaza winter emergency committee declares displacement sites disaster zones",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-sites-disaster-zones-/4147455",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bdee5f26bbc66258",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Warren presses Huang on chips to China in first public hearing",
+      "summary": "",
+      "source": "chinanationalnews.com",
+      "domain": "chinanationalnews.com",
+      "url": "http://www.chinanationalnews.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4510deba7f7728f3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2027 Politics Watch : From calls for journalist release to Ndume campaign suspension over supporter deaths",
+      "summary": "",
+      "source": "premiumtimesng.com",
+      "domain": "premiumtimesng.com",
+      "url": "https://www.premiumtimesng.com/news/top-news/930085-2027-politics-watch-from-calls-for-journalists-release-to-ndumes-campaign-suspension-over-supporters-deaths.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0bc93669791ad3ac",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Liberia : Why the Mida Deal Deserves Approval ? - the One Is Better Than Zero Scenario Fits",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612040238.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28177505a1e17b90",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What the point of the Republican Party ?",
+      "summary": "",
+      "source": "berkshireeagle.com",
+      "domain": "berkshireeagle.com",
+      "url": "https://www.berkshireeagle.com/opinion-columnists/whats-the-point-of-the-republican-party/5689298",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-112ea405ea27b96c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Palestinian woman dies from charcoal fumes used for heating in Gaza",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/palestinian-woman-dies-from-charcoal-fumes-used-for-heating-in-gaza/4147745",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-33a194befbb3a4fd",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "peeblesshirenews.com",
+      "domain": "peeblesshirenews.com",
+      "url": "https://www.peeblesshirenews.com/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb670f0a56d5986c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PM Modi extends greetings on Navy Day 2026 ; hails courage of naval personnel in securing maritime borders",
+      "summary": "",
+      "source": "mexicostar.com",
+      "domain": "mexicostar.com",
+      "url": "http://www.mexicostar.com/news/279483128/pm-modi-extends-greetings-on-navy-day-2026-hails-courage-of-naval-personnel-in-securing-maritime-borders",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Mexico",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3076067005625dea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Warren presses Huang on chips to China in first public hearing",
+      "summary": "",
+      "source": "sydneysun.com",
+      "domain": "sydneysun.com",
+      "url": "http://www.sydneysun.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-506735017431c664",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "When America got hypnotized",
+      "summary": "",
+      "source": "berkshireeagle.com",
+      "domain": "berkshireeagle.com",
+      "url": "https://www.berkshireeagle.com/opinion-columnists/when-america-got-hypnotized/5689097",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a282900f8e5ff8ee",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "An anonymous donation | News , Sports , Jobs - Tama - Toledo News Chronicle",
+      "summary": "",
+      "source": "tamatoledonews.com",
+      "domain": "tamatoledonews.com",
+      "url": "https://www.tamatoledonews.com/news/local-news/2026/12/04/an-anonymous-donation",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5664e5d8a7999c84",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD | Harwich and Manningtree Standard",
+      "summary": "",
+      "source": "harwichandmanningtreestandard.co.uk",
+      "domain": "harwichandmanningtreestandard.co.uk",
+      "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-58cf4ea323fd560c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Iraqi premier vows to ban weapons outside state control , end chaos in Baghdad speech",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/world/iraqi-premier-vows-to-ban-weapons-outside-state-control-end-chaos-in-baghdad-speech/4147361",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08ef2c1fe2fab2cc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "salisburyjournal.co.uk",
+      "domain": "salisburyjournal.co.uk",
+      "url": "https://www.salisburyjournal.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7dbb4ff59a642c4f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What does right - wing victory in Spain mean for climate and energy ?",
+      "summary": "",
+      "source": "resilience.org",
+      "domain": "resilience.org",
+      "url": "https://www.resilience.org/stories/2026-12-04/what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-42c6424d9f400895",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Indian Shares Snap Three - day Losing Streak",
+      "summary": "",
+      "source": "finanzen.ch",
+      "domain": "finanzen.ch",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Switzerland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-155036e80221afe0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Is Palantir Still a Millionaire - Maker Stock ?",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93f5c30483e90429",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Finance Ministry notifies new tax residency rules",
+      "summary": "",
+      "source": "businesstoday.in",
+      "domain": "businesstoday.in",
+      "url": "https://www.businesstoday.in/latest/corporate/story/finance-ministry-notifies-new-tax-residency-rules-571338-2026-12-04",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b284fe344ca4a359",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Two letters from Filipino Americans Gia Carrascoso and James Fedos Entertainment Columnists",
+      "summary": "",
+      "source": "asianjournal.com",
+      "domain": "asianjournal.com",
+      "url": "https://asianjournal.com/entertainment/entertainment-columnists/two-letters-from-filipino-americans-gia-carrascoso-and-james-fedos",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-96727c22c63fd14d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Felt sleazy : ex - premier adviser recalls union lunch",
+      "summary": "",
+      "source": "bluemountainsgazette.com.au",
+      "domain": "bluemountainsgazette.com.au",
+      "url": "https://www.bluemountainsgazette.com.au/story/9403341/felt-sleazy-ex-premiers-adviser-recalls-union-lunch",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c11c1465b1854fbf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Switzerland , United Kingdom and Norway Ask OSCE Forum to Map Politico - Military Risks",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Switzerland-United-Kingdom-and-Norway-Ask-OSCE-Forum-to-Map-Politico-Military-Risks-1783295",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-385b910ae9dbf018",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Warren Buffett Made His First Investment in 1942 While Bad News Arrived Daily . He Says $114 . 75 in an S & P 500 Index Fund Would Have Grown to $606 , 811 .",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef375cc7517d3280",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Shakespeare fool in today political system",
+      "summary": "",
+      "source": "michigandaily.com",
+      "domain": "michigandaily.com",
+      "url": "https://www.michigandaily.com/arts/b-side/shakespeares-king-lear-our-poor-fools",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d86ffa244abed2cf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8f4304730259e991",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Warren presses Huang on chips to China in first public hearing",
+      "summary": "",
+      "source": "texasguardian.com",
+      "domain": "texasguardian.com",
+      "url": "http://www.texasguardian.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1864a8a1b104288",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "3 Lebanese soldiers injured in attack near Beirut airport amid Hezbollah protests",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/world/3-lebanese-soldiers-injured-in-attack-near-beirut-airport-amid-hezbollah-protests/4147510",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c68b2b2269feacc9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Heather King : Advent book gives us a reflection for each day",
+      "summary": "",
+      "source": "angelusnews.com",
+      "domain": "angelusnews.com",
+      "url": "https://angelusnews.com/voices/literary-advent-reflections",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d8e719946d4a42c0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Opposition to sending US weapons to Israel exceeds support for 1st time in Reagan survey",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/americas/opposition-to-sending-us-weapons-to-israel-exceeds-support-for-1st-time-in-reagan-survey/4147664",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-800a1eb6c46cf383",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jake Johnson Win Gives Dems 260 Seats | KFYR 550 AM / 99 . 7 FM",
+      "summary": "",
+      "source": "kfyr.iheart.com",
+      "domain": "kfyr.iheart.com",
+      "url": "https://kfyr.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c70b6de0f24894a6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "France to summon Russian envoy over fake Macron - Burnham exchange on Ukraine",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/world/france-to-summon-russian-envoy-over-fake-macron-burnham-exchange-on-ukraine/4147517",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc81ccd3d0400bf0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah calls for day of anger as protests over explosives case enter fourth day",
+      "summary": "",
+      "source": "thenationalnews.com",
+      "domain": "thenationalnews.com",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a78bcc16e7d3e961",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "A long time coming : new - look cabinet sworn in",
+      "summary": "",
+      "source": "bluemountainsgazette.com.au",
+      "domain": "bluemountainsgazette.com.au",
+      "url": "https://www.bluemountainsgazette.com.au/story/9403042/a-long-time-coming-new-look-cabinet-sworn-in",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-04583d810240ffcc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Maatrubhumi : May War Rest in Peace review : Salman Khan delivers an emotionally charged stellar performance",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/maatrubhumi-may-war-rest-in-peace-review-salman-khan-delivers-an-emotionally-charged-stellar-performance--20261204142105",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-084e8c1293ed8f6e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump , admit your defeat - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100 bomb",
+      "summary": "",
+      "source": "bankingnews.gr",
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a210bc54051beb89",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "DWP new temporary disruption update for benefit claimants as it says be patient",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/dwp-temporary-disruption-benefit-claimants-103150000.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-79a1efda0007ccc1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia summons united kingdom and French ambassadors over alleged Macron - Burnham transcript branded fake",
+      "summary": "",
+      "source": "clickorlando.com",
+      "domain": "clickorlando.com",
+      "url": "https://www.clickorlando.com/news/world/2026/12/04/russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-fake",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-066efb1e1cc579fb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Judge extends block on arch , siding with veterans and Kennedy family",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/judge-extends-block-arch-siding-064317000.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f4a1345e0e1ecb5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Morning news brief",
+      "summary": "",
+      "source": "wnmufm.org",
+      "domain": "wnmufm.org",
+      "url": "https://www.wnmufm.org/2026-12-04/morning-news-brief",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b058f4c2b63db09",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/iran-says-3-oil-tankers-exploded-in-strait-of-hormuz-after-striking-naval-mines/4147668",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c44b91e0e6e52169",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "OECD Raises united kingdom Growth Outlook While Inflation May Reach 4 . 5 %",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/OECD-Raises-UK-Growth-Outlook-While-Inflation-May-Reach-4-5-1783284",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1839034453efef71",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Foster Campbell is ending 50 years in Louisiana politics | Local Politics",
+      "summary": "",
+      "source": "nola.com",
+      "domain": "nola.com",
+      "url": "https://www.nola.com/news/politics/foster-campbell-is-ending-50-years-in-louisiana-politics/article_e9213f9e-885b-4d63-ade4-7600fbbe60a6.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5bf5a7f89eb2b753",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "December 4 : Westward Expansion",
+      "summary": "",
+      "source": "news.prairiepublic.org",
+      "domain": "news.prairiepublic.org",
+      "url": "https://news.prairiepublic.org/podcast/dakota-datebook/2026-12-04/december-4-westward-expansion",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-94c1242181dc85c6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "South Korean court reduces ex - President Yoon sentence to 23 years over drone operation",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/asia-pacific/south-korean-court-reduces-ex-president-yoons-sentence-to-23-years-over-drone-operation/4147431",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d289ed9d45b97323",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Turkish vice president meets Iranian president in Tehran , stresses diplomacy to resolve conflict",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/turkish-vice-president-meets-iranian-president-in-tehran-stresses-diplomacy-to-resolve-conflict/4147630",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-440ed7129158b839",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "UK Publishes Summary of united kingdom - New Zealand Satellite - Servicing Liability Framework",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/UK-Publishes-Summary-of-UK-New-Zealand-Satellite-Servicing-Liability-Framework-1783290",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-75fd328800b4187b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "European plan to isolate and annex Kaliningrad . Russia also accuses Italy ( without evidence ) and threatens a military response",
+      "summary": "",
+      "source": "thevermilion.com",
+      "domain": "thevermilion.com",
+      "url": "https://www.thevermilion.com/european-plan-to-isolate-and-annex-kaliningrad-russia-also-accuses-italy-without-evidence-and-threatens-a-military-response/article_23536",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0cd50c021d85ad40",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Suspected China - linked Threads accounts targeted Taiwan polls with thousands of posts , think - tank says",
+      "summary": "",
+      "source": "channelnewsasia.com",
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/asia/taiwan-elections-china-doublethink-lab-threads-6604446",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-09f24e1c387d1b76",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Warren presses Huang on chips to China in first public hearing",
+      "summary": "",
+      "source": "mexicostar.com",
+      "domain": "mexicostar.com",
+      "url": "http://www.mexicostar.com/news/279482053/warren-presses-huang-on-chips-to-china-in-first-public-hearing",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Mexico",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b29f0c55d20665ee",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ethiopia : Eight Prisoners Held in Kality Tanker Punishment Unit Launch Hunger Strike , Lawyer Says",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612040257.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1ea2d2994ca88f4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "He Sold His Company for a $20 Million Gain and Owed $4 . 76 Million . Then He Moved the Gain Into an Opportunity Zone",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/sold-company-20-million-gain-101330000.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-818a718a5d125997",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Council passes Port Angeles city budget | Peninsula Daily News",
+      "summary": "",
+      "source": "peninsuladailynews.com",
+      "domain": "peninsuladailynews.com",
+      "url": "https://www.peninsuladailynews.com/2026/12/04/council-passes-port-angeles-city-budget",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5291daae06d8af78",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "dunmowbroadcast.co.uk",
+      "domain": "dunmowbroadcast.co.uk",
+      "url": "https://www.dunmowbroadcast.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-db32a344532fc987",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PEEPS AT OUR PAST",
+      "summary": "",
+      "source": "antigojournal.com",
+      "domain": "antigojournal.com",
+      "url": "https://www.antigojournal.com/opinion/peeps-at-our-past/article_4ac0822c-1e80-4b8e-a6b8-278643a3b679.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aea5ddf5024ec89c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Felt sleazy : ex - premier adviser recalls union lunch",
+      "summary": "",
+      "source": "queanbeyanage.com.au",
+      "domain": "queanbeyanage.com.au",
+      "url": "https://www.queanbeyanage.com.au/story/9403341/felt-sleazy-ex-premiers-adviser-recalls-union-lunch",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-005ac2985a1e555c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "leaderlive.co.uk",
+      "domain": "leaderlive.co.uk",
+      "url": "https://www.leaderlive.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-779cc3d1669b47d0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Venezuelan opposition figure Edmundo Gonzalez returns after 27 months in exile",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/world/venezuelan-opposition-figure-edmundo-gonzalez-returns-after-27-months-in-exile/4147332",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5565ae8728a0fd58",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "summary": "",
+      "source": "somersetcountygazette.co.uk",
+      "domain": "somersetcountygazette.co.uk",
+      "url": "https://www.somersetcountygazette.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cea7ea619228f772",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Nigel Farage Reform win election but Restore gain big chunk of vote",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/nigel-farages-reform-win-election-102300000.html",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8ad6416d8dabf16d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "They left Iraq for a better life . They died on the front lines of Russia war",
+      "summary": "",
+      "source": "wnmufm.org",
+      "domain": "wnmufm.org",
+      "url": "https://www.wnmufm.org/2026-12-04/they-left-iraq-for-a-better-life-they-died-on-the-front-lines-of-russias-war",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e1748735de58ffa9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T03:44:06+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ffd2289f66cb3e29",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T05:25:10+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-00d160a730dcb0e4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T03:57:42+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7849b54dd8f5e5e3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T06:05:38+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a7c2a7ad7aa5bdf5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T01:42:21+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-015b76a64ee3d963",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T06:57:02+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ad1c1e1c2f9937bc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T02:08:26+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-89cea921ede62df0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T17:17:58+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-780ea6f88abad14a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T00:11:33+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bd5f68fcd95f9661",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Meet the face behind a viral AI chatbot",
+      "summary": "An AI chatbot modeled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T06:56:25+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-18dc14426338efd1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T23:00:13+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1924e6cb55273c42",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T01:32:28+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f71ba9ad3f6ba9d2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "published_at": "2026-12-05T06:59:57+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0cc368dfed0d2d12",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+      "summary": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+      "published_at": "2026-12-05T06:59:50+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7081bd57cbe639a0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The peril of affordability politics",
+      "summary": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+      "published_at": "2026-12-05T06:16:32+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7eb4d0b49414ea44",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why Europe is struggling to contain the rise of the far right",
+      "summary": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+      "published_at": "2026-12-05T06:08:25+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e7e9e9570f51958d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "published_at": "2026-12-05T05:28:55+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7e3101749e58340f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump mocks California county, renames forest after John Wayne",
+      "summary": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+      "published_at": "2026-12-05T05:03:35+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ac87df363d4c97bc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+      "summary": "Truck catches fire in Fujian province, and flames spread to other vehicles, according to state media.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+      "published_at": "2026-12-05T04:42:38+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6d10cbda48c84b08",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Man in hospital after being shot by ICE officer in Texas",
+      "summary": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+      "published_at": "2026-12-05T04:33:57+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5f9ac3edff860dd3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "published_at": "2026-12-05T04:16:28+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0bb84037de3a585a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+      "summary": "Transcript shows Jensen Huang had a 'wilful blindness', according to the chair of the House Foreign Affairs Committee.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+      "published_at": "2026-12-05T03:48:59+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-19db551c46dfc218",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "summary": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "published_at": "2026-12-05T03:10:28+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-61c44041e7e65b6e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+      "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+      "published_at": "2026-12-05T03:04:37+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f1731e98b2335706",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "published_at": "2026-12-05T02:27:54+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e59c4b251468b334",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "published_at": "2026-12-05T02:14:48+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-071bd5633ad2a0e8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+      "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-05T01:21:19+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bc0b811618faaf13",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a9b7ef72687a59ab",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "published_at": "2026-12-04T23:47:16+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b58c1f7fa41dabfe",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "published_at": "2026-12-04T23:45:38+00:00",
+      "collected_at": "2026-12-05T07:42:38+00:00",
+      "metadata": {}
     }
   ]
 }
