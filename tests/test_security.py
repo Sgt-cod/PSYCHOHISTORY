@@ -16,7 +16,7 @@ def files(*dirs):
 
 
 def test_frontend_files_exist():
-    required = ["index.html", "style.css", "core.js", "charts.js", "worldmap_data.js", "map.js", "pages1.js", "pages2.js", "pages3.js", "pages4.js", "app.js"]
+    required = ["index.html", "style.css", "core.js", "charts.js", "globe_data.js", "globe.js", "pages1.js", "pages2.js", "pages3.js", "pages4.js", "app.js"]
     missing = [f for f in required if not (REPO / "public" / f).exists()]
     assert missing == [], f"arquivos faltando em public/: {missing}"
 
@@ -59,7 +59,7 @@ def test_all_workflows_parse_and_use_concurrency_for_data_writers():
     for p in (REPO / ".github/workflows").glob("*.yml"):
         wf = yaml.safe_load(p.read_text())
         assert wf["jobs"], p.name
-    for n in ("daily_observation.yml", "daily_analysis.yml", "monthly_evaluation.yml", "weekly_review.yml"):
+    for n in ("daily_observation.yml", "daily_analysis.yml", "monthly_evaluation.yml", "weekly_review.yml", "manual_event.yml"):
         wf = load_wf(n)
         assert wf["concurrency"]["group"] == "psychohistory-data" and wf["concurrency"]["cancel-in-progress"] is False, n
         assert wf["permissions"] == {"contents": "write"}, n
@@ -69,12 +69,12 @@ def test_gemini_key_only_in_ai_workflows_and_never_echoed():
     for p in (REPO / ".github/workflows").glob("*.yml"):
         txt = p.read_text()
         if "GEMINI_API_KEY" in txt:
-            assert p.name in ("daily_analysis.yml", "monthly_evaluation.yml"), p.name
+            assert p.name in ("daily_analysis.yml", "monthly_evaluation.yml", "manual_event.yml"), p.name
             assert "secrets.GEMINI_API_KEY" in txt and "echo $GEMINI" not in txt
 
 
 def test_pages_workflow_triggers_match_workflow_names():
-    names = {load_wf(n)["name"] for n in ("daily_observation.yml", "daily_analysis.yml", "monthly_evaluation.yml", "weekly_review.yml")}
+    names = {load_wf(n)["name"] for n in ("daily_observation.yml", "daily_analysis.yml", "monthly_evaluation.yml", "weekly_review.yml", "manual_event.yml")}
     wf = load_wf("pages.yml")
     assert set(wf[True]["workflow_run"]["workflows"]) == names
     assert wf["permissions"]["pages"] == "write" and wf["permissions"]["id-token"] == "write"
@@ -83,4 +83,13 @@ def test_pages_workflow_triggers_match_workflow_names():
 def test_python_code_never_logs_or_prints_env_secrets():
     for p in (REPO / "engine").glob("*.py"):
         src = p.read_text()
-        assert "os.environ" not in src or p.name in ("ai_client.py", "collector.py", "scenarios.py", "storage.py"), p.name
+        assert "os.environ" not in src or p.name in ("ai_client.py", "collector.py", "scenarios.py", "storage.py", "run_manual_event.py"), p.name
+
+
+def test_manual_event_workflow_passes_user_text_only_through_env():
+    txt = (REPO / ".github/workflows/manual_event.yml").read_text()
+    assert "EVENT_TEXT: ${{ inputs.event_text }}" in txt
+    run_blocks = [l for l in txt.splitlines() if l.strip().startswith(("run:", "echo", "python"))]
+    assert not any("inputs.event_text" in l for l in run_blocks)       # nunca interpolado em comando de shell
+    wf = load_wf("manual_event.yml")
+    assert wf[True]["workflow_dispatch"]["inputs"]["event_text"]["required"] is True
