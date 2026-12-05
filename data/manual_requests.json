@@ -36,6 +36,24 @@
       },
       "probability": 0.04,
       "market_errors": []
+    },
+    {
+      "id": "REQ-20261205-234909",
+      "created_at": "2026-12-05T23:49:09+00:00",
+      "text": "Uma liderança política com relevância mundial sofrerá um atentado contra sua vida.",
+      "horizon_days": 365,
+      "status": "created",
+      "forecast_id": "FC-20261205-5412bb",
+      "reason": "",
+      "interpretation": {
+        "verifiable": true,
+        "question_pt": "Pelo menos um chefe de Estado ou de Governo em exercício de um país membro do G20 sofrerá um atentado ou tentativa confirmada de assassinato até 5 de dezembro de 2027?",
+        "category": "geopolitics",
+        "rarity": "rare",
+        "base_rate": 0.05
+      },
+      "probability": 0.05,
+      "market_errors": []
     }
   ]
 }

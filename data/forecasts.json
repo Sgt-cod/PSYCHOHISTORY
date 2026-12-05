@@ -1033,6 +1033,50 @@
       "opposing_factors": [],
       "insufficient_evidence": true,
       "baseline_probability": 0.04
+    },
+    {
+      "id": "FC-20261205-5412bb",
+      "type": "ai_analysis",
+      "created_at": "2026-12-05T23:49:09+00:00",
+      "description": "Pelo menos um chefe de Estado ou de Governo em exercício de um país membro do G20 sofrerá um atentado ou tentativa confirmada de assassinato até 5 de dezembro de 2027?",
+      "category": "geopolitics",
+      "probability": 0.05,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-05",
+      "resolution_criteria": "A pergunta será resolvida como 'SIM' se, entre 5 de dezembro de 2026 e 5 de dezembro de 2027, ocorrer um ataque físico direto ou tentativa confirmada de assassinato visando a vida de um chefe de Estado ou de Governo em exercício de qualquer país membro do G20, conforme verificado e reportado por fontes de imprensa de referência internacional ou agências governamentais oficiais. Caso não ocorra nenhum evento desse tipo no período, a pergunta será resolvida como 'NÃO'.",
+      "indicators": [],
+      "evidence": [],
+      "sources": [],
+      "assumptions": [
+        "A frequência de atentados contra líderes do G20 segue historicamente uma taxa de base muito baixa (em torno de 5% ao ano)."
+      ],
+      "invalidating_factors": [
+        "Confirmação por fontes oficiais ou agências de notícias internacionais de um ataque direto a um chefe de Estado ou de Governo do G20."
+      ],
+      "alternative_scenarios": [
+        "Ocorrência de um atentado confirmado contra um líder do G20 devido ao agravamento de tensões políticas centrais."
+      ],
+      "method": "manual_event v1 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.05",
+      "data_quality": "low",
+      "analysis_confidence": "low",
+      "status": "active",
+      "origin": "manual",
+      "request_id": "REQ-20261205-234909",
+      "request_text": "Uma liderança política com relevância mundial sofrerá um atentado contra sua vida.",
+      "rarity": "rare",
+      "base_rate": 0.05,
+      "base_rate_reasoning": "Atentados contra a vida de líderes de alto escalão de grandes potências (como os países do G20) são eventos historicamente raros, ocorrendo em média de 0 a 1 vez por ano no mundo todo.",
+      "p_ai_raw": 0.05,
+      "p_ai_shrunk": 0.05,
+      "resolution_source": "Agências de notícias internacionais de grande credibilidade (como Reuters, Associated Press, Agence France-Presse) e comunicados oficiais de segurança estatal.",
+      "analysis_summary": "Não existem evidências nos dados fornecidos apontando para atentados ou tentativas de assassinato contra chefes de Estado ou de Governo em exercício dos países membros do G20. Diante da insuficiência de evidências concretas, a estimativa de probabilidade permanece alinhada com a taxa de referência de 5%.",
+      "supporting_factors": [],
+      "opposing_factors": [
+        "Nenhuma das evidências coletadas reporta qualquer plano, ameaça direta ou tentativa de assassinato contra chefes de Estado ou de Governo do G20."
+      ],
+      "insufficient_evidence": true,
+      "baseline_probability": 0.05
     }
   ]
 }
