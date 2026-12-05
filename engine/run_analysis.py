@@ -2,12 +2,12 @@
 import json
 import sys
 
-from . import analyzer, forecaster, storage
+from . import analyzer, forecaster, markets, storage
 
 
 def main(argv):
     out = {}
-    for name, fn in (("analysis", analyzer.run), ("forecasting", forecaster.run)):
+    for name, fn in (("markets", markets.run), ("analysis", analyzer.run), ("forecasting", forecaster.run)):
         try:
             out[name] = fn()
         except Exception as e:  # nunca apagar dados: só registrar
