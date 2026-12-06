@@ -906,6 +906,13 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-06T18:03:27+00:00",
+      "level": "INFO",
+      "module": "maintenance",
+      "message": "backup criado: backup_20261206.tar.gz",
+      "extra": {}
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reports": [
+    {
+      "id": "weekly-2026-W49",
+      "kind": "weekly",
+      "period": "2026-W49",
+      "path": "historical_reports/weekly_2026-W49.md",
+      "generated_at": "2026-12-06T18:03:27+00:00"
+    },
+    {
+      "id": "monthly-2026-12",
+      "kind": "monthly",
+      "period": "2026-12",
+      "path": "historical_reports/monthly_2026-12.md",
+      "generated_at": "2026-12-06T18:03:27+00:00"
+    }
+  ]
+}

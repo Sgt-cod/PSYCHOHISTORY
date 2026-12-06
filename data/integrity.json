@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "registered": {
+    "FC-20261203-a61987": {
+      "fingerprint": "f2a8cf4088fbf6acacc6ecbf0431eda46988465da8dcbb7b7bae9a964de43915",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261203-697ef0": {
+      "fingerprint": "2a52ba2deccdf472db2ee42f9c42ac698b10e3cd818b19c286400e8093e0b594",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261203-942028": {
+      "fingerprint": "d32217cb93cc0b608e6b4cd57bb8cf883fb1817cd35cc06ddce7a3d3d5eca8a0",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261203-b13cce": {
+      "fingerprint": "308ff9fcfc03cea5cf5a16446b4aa3c6147d61f961016677652574dc86c5053f",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261203-559a3d": {
+      "fingerprint": "b4703c336c2492d315b3740dea4fbf8061bd78810583d528d432c24852297a72",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261204-a8d55f": {
+      "fingerprint": "8c6098c56719a8d5efacc50906cb87418f44d54e7c62b30d88866b1a97994f1e",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261204-d75837": {
+      "fingerprint": "aada6ab88e4e2b772c10a3e4b168c683aceeeba740743c0e88bec52ada1ef027",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261204-c8b184": {
+      "fingerprint": "4f0a207d464a9b6aa0167ad6ab5a38cc0b8246c995d8b6862365607bdb331333",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261204-2d41be": {
+      "fingerprint": "b87c1ddda68e19a6c3666152c7fb305d5214d32d0b39d2581956f5139bdd678d",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261204-46faeb": {
+      "fingerprint": "637f855e342a891d6926ffc855c1660e052002baa999eca10e2c308e405bb35b",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-dd2a7b": {
+      "fingerprint": "30cb96e5a5ce24f7706783ae564322c14d8336173834f629cdda2b30c41f56c5",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-31a371": {
+      "fingerprint": "e495cf28dacf2c2e3c88a962d1c999de84b298b9b487c15fac58bef873e10b58",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-1dc0d3": {
+      "fingerprint": "3d73bbd1a5bc8b6519c86543daf0334213329706ffb70d15303a91527dca3e78",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-c04223": {
+      "fingerprint": "eea10043a4d1a51ad806a97734a320ebb1c9ad9c44bde5b10ed1b702d71a8840",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-73a6ed": {
+      "fingerprint": "00720a098dc7524bbce100a7fa2da2a86bd41aa53637e982ee336dc6793f97e3",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-ef095f": {
+      "fingerprint": "53d97238950df009cb8c0cb96b512ab923c33c2cf8d832ea4ef9edfbe92a9b53",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261205-5412bb": {
+      "fingerprint": "325d3179b31ca6c4e5945c8febfd779d0bce8bfe0659d6e33bbf469952a07072",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    },
+    "FC-20261206-8c177d": {
+      "fingerprint": "caa19d380f506c7b892db794cdba3fd870648a9cc6999bd2153575b6a672e193",
+      "registered_at": "2026-12-06T18:03:27+00:00"
+    }
+  }
+}
