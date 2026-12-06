@@ -1455,6 +1455,550 @@
         "CLU-eadbefcc7e08d951"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-06-economy",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T16:36:56+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A economia global demonstra estabilização em seus indicadores macroeconômicos agregados até 2025, com o crescimento do PIB global projetado em 2,92%, inflação em 3,04% e desemprego em 4,79%. Contudo, o ambiente de comércio internacional enfrenta estagnação no transporte marítimo impulsionada por incertezas geopolíticas (CLU-b3393ebcc0c24bf8). Simultaneamente, parceiros comerciais tradicionais como Canadá e Índia relatam dificuldades de avanço ou buscam alternativas devido à volatilidade das políticas comerciais dos Estados Unidos (CLU-77fa14837716ca25, CLU-a022e34ee04c0f15). Notam-se também pontos de pressão regional, como o aprofundamento da crise econômica no Irã (CLU-7570da448a70e6f2) e previsões de alta da inflação no Reino Unido (CLU-005ac2985a1e555c).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-b3393ebcc0c24bf8",
+          "why_relevant": "Informa a estagnação do comércio marítimo global motivada por incertezas geopolíticas."
+        },
+        {
+          "cluster_id": "CLU-a022e34ee04c0f15",
+          "why_relevant": "Registra atrasos na finalização de acordos comerciais entre Índia e EUA decorrentes de mudanças de políticas norte-americanas."
+        },
+        {
+          "cluster_id": "CLU-77fa14837716ca25",
+          "why_relevant": "Aborda a busca do Canadá por diversificação de parcerias comerciais mundiais diante de incertezas vindas dos EUA."
+        },
+        {
+          "cluster_id": "CLU-005ac2985a1e555c",
+          "why_relevant": "Destaca estimativas da OCDE indicando aceleração da inflação no Reino Unido para 4,5% no próximo ano."
+        },
+        {
+          "cluster_id": "CLU-7570da448a70e6f2",
+          "why_relevant": "Relata a discrepância de dados de inflação que mascaram uma crise econômica crescente no Irã."
+        },
+        {
+          "cluster_id": "CLU-5ab2ba28f48d2979",
+          "why_relevant": "Evidencia a busca por cooperação econômica coletiva em cúpula regional sediada no Irã."
+        },
+        {
+          "cluster_id": "CLU-123f3fc1944bddc9",
+          "why_relevant": "Mostra a aproximação comercial entre Uzbequistão e Afeganistão."
+        },
+        {
+          "cluster_id": "CLU-56ee8c86820ad62a",
+          "why_relevant": "Demonstra o impacto dos conflitos na segurança de trabalhadores do setor de transporte marítimo."
+        }
+      ],
+      "emerging_trends": [
+        "Busca por diversificação de parcerias comerciais internacionais para reduzir dependência das oscilações de políticas dos EUA (CLU-77fa14837716ca25, CLU-a022e34ee04c0f15).",
+        "Estagnação no ritmo do comércio marítimo mundial associada ao cenário de insegurança geopolítica (CLU-b3393ebcc0c24bf8).",
+        "Aprofundamento de conexões e acordos comerciais de âmbito regional na Ásia Central e Oriente Médio (CLU-123f3fc1944bddc9, CLU-5ab2ba28f48d2979)."
+      ],
+      "stability_factors": [
+        "Projeção de crescimento estável do PIB mundial em torno de 2,9% ao ano.",
+        "Tendência gradual de diminuição na taxa global de desemprego para 4,79% em 2025.",
+        "Manutenção da inflação global em níveis significativamente menores em relação aos picos de 2022."
+      ],
+      "instability_factors": [
+        "Falta de dinamismo e estagnação nas rotas de comércio marítimo global (CLU-b3393ebcc0c24bf8).",
+        "Inconstância regulatória e política nas relações comerciais dos EUA afetando negociações internacionais (CLU-a022e34ee04c0f15, CLU-77fa14837716ca25).",
+        "Crises inflacionárias e econômicas locais profundas, como no Irã (CLU-7570da448a70e6f2).",
+        "Expectativa de alta inflacionária localizada no Reino Unido (CLU-005ac2985a1e555c)."
+      ],
+      "possible_consequences": [
+        "Reorganização das cadeias de suprimento globais em direção a acordos bilaterais ou regionais alternativos.",
+        "Elevação de custos de frete e seguros logísticos caso persistam riscos ao transporte marítimo (CLU-b3393ebcc0c24bf8, CLU-56ee8c86820ad62a)."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica e Segurança: Conflitos e rivalidades geopolíticas afetam diretamente as rotas de navegação e o transporte de mercadorias (CLU-b3393ebcc0c24bf8, CLU-56ee8c86820ad62a).",
+        "Sociedade e Questões Humanitárias: Fome e crises de abastecimento persistem paralelamente ao cenário econômico macro (CLU-5875bd3e57bad5f7)."
+      ],
+      "uncertainties": [
+        "Ausência de dados consolidados de PIB, inflação e desemprego para o ano em andamento (2026) devido à defasagem de publicação.",
+        "Evolução real das diretrizes comerciais dos Estados Unidos e seu efeito de longo prazo sobre o comércio bilateral."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-005ac2985a1e555c",
+        "CLU-03b8e4c114499aea",
+        "CLU-123f3fc1944bddc9",
+        "CLU-20a0879e808f2bb9",
+        "CLU-371aa705c709c694",
+        "CLU-56ee8c86820ad62a",
+        "CLU-5875bd3e57bad5f7",
+        "CLU-5ab2ba28f48d2979",
+        "CLU-72926edfc60bb9d3",
+        "CLU-743cb94351070ea5",
+        "CLU-7570da448a70e6f2",
+        "CLU-77fa14837716ca25",
+        "CLU-a022e34ee04c0f15",
+        "CLU-b3393ebcc0c24bf8",
+        "CLU-c6a4875cc7acfbd3"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-06-geopolitics",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T16:36:56+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão geopolítica e de relações internacionais apresenta elevada instabilidade em múltiplos pontos do cenário global. No Oriente Médio, as hostilidades entre EUA e Irã envolvem a queda de aeronaves militares F-16 e a ocorrência de mais de 150 ataques a embarcações no Estreito de Hormuz [CLU-bc0b811618faaf13, CLU-d1b4e7cd22d9b8fa, CLU-47d823c07f230e6a], enquanto autoridades iranianas defendem negociações e buscam cooperação regional via cúpula da ECO [CLU-5ab2ba28f48d2979, CLU-b6f1dab68a67ea71]. Na Palestina, o Conselho de Segurança da ONU autorizou as primeiras tropas estrangeiras para Gaza [CLU-5e802bbd14163494]. Paralelamente, persistem atritos diplomáticos na Europa envolvendo a Rússia [CLU-b264f129765e5ceb, CLU-d3984db2912feeda] e intensifica-se a disputa de capacidades militares espaciais entre EUA e China [CLU-008b062e3b37c870].",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-bc0b811618faaf13",
+          "why_relevant": "Queda de caça F-16 das forças norte-americanas nas imediações do Estreito de Hormuz no contexto das hostilidades com o Irã."
+        },
+        {
+          "cluster_id": "CLU-47d823c07f230e6a",
+          "why_relevant": "Mapeamento de 150 incidentes e ataques a navios no Estreito de Hormuz e regiões adjacentes."
+        },
+        {
+          "cluster_id": "CLU-5e802bbd14163494",
+          "why_relevant": "Aprovação de tropas estrangeiras pelo Conselho de Segurança da ONU no âmbito de plano para Gaza."
+        },
+        {
+          "cluster_id": "CLU-5ab2ba28f48d2979",
+          "why_relevant": "Realização de cúpula da Organização de Cooperação Econômica (ECO) no Irã visando cooperação regional durante o conflito."
+        },
+        {
+          "cluster_id": "CLU-b6f1dab68a67ea71",
+          "why_relevant": "Declarações de autoridade iraniana argumentando a falha dos objetivos de guerra dos EUA e apelando para solução negociada."
+        },
+        {
+          "cluster_id": "CLU-008b062e3b37c870",
+          "why_relevant": "Mobilização e implantação de armamentos em órbita espacial por EUA e China."
+        },
+        {
+          "cluster_id": "CLU-d3984db2912feeda",
+          "why_relevant": "Alertas diplomáticos sobre o risco de alastramento do conflito entre Rússia e Ucrânia para escala global."
+        },
+        {
+          "cluster_id": "CLU-b264f129765e5ceb",
+          "why_relevant": "Convocação de embaixadores do Reino Unido e da França pelo governo russo."
+        }
+      ],
+      "emerging_trends": [
+        "Avanço do domínio espacial como arena de implantação de armamentos por grandes potências [CLU-008b062e3b37c870].",
+        "Persistência de ataques sistemáticos a rotas de navegação comercial e estratégica no Oriente Médio [CLU-47d823c07f230e6a].",
+        "Pressões políticas e civis internas para suspensão de transferências de armas a zonas de conflito [CLU-5e8897801688eabf].",
+        "Articulação de fóruns e cúpulas regionais para mitigação de impactos de sanções e guerras [CLU-5ab2ba28f48d2979]."
+      ],
+      "stability_factors": [
+        "Decisão do Conselho de Segurança da ONU autorizando tropas estrangeiras no âmbito do plano de paz para Gaza [CLU-5e802bbd14163494].",
+        "Posicionamentos e apelos formais por soluções negociadas para o conflito envolvendo Irã e EUA [CLU-b6f1dab68a67ea71].",
+        "Iniciativas de cooperação econômica e diplomática regional via cúpula da ECO [CLU-5ab2ba28f48d2979]."
+      ],
+      "instability_factors": [
+        "Confrontos diretos com perdas de aeronaves e ataques a mais de 150 navios na área do Estreito de Hormuz [CLU-bc0b811618faaf13, CLU-d1b4e7cd22d9b8fa, CLU-47d823c07f230e6a].",
+        "Retomada da guerra no Iêmen com desdobramentos humanitários e deslocamentos populacionais [CLU-5df74efe346be382].",
+        "Fricções diplomáticas diretas e convocação de embaixadores ocidentais pela Rússia [CLU-b264f129765e5ceb].",
+        "Risco apontado de alastramento global da guerra entre Rússia e Ucrânia [CLU-d3984db2912feeda]."
+      ],
+      "possible_consequences": [
+        "Agravamento do risco operacional e logístico nas rotas de navegação pelo Estreito de Hormuz [CLU-47d823c07f230e6a].",
+        "Mudanças na política externa e na cooperação de defesa de países europeus quanto ao envio de suprimentos militares [CLU-5e8897801688eabf].",
+        "Escalada da competição bélica para o espaço sideral [CLU-008b062e3b37c870]."
+      ],
+      "cross_dimension_links": [
+        "Relação com a dimensão humanitária e de saúde em Gaza e Iêmen [CLU-5df74efe346be382, CLU-76c045d9dd4b7f87, CLU-35cb4c5723135ab6].",
+        "Relação com a dimensão econômica devido a perturbações no transporte marítimo internacional [CLU-47d823c07f230e6a].",
+        "Relação com a dimensão de governança legal e crimes financeiros institucionais [CLU-de5ae44e2c923338]."
+      ],
+      "uncertainties": [
+        "Efetividade da implantação de tropas estrangeiras para a consolidação da paz em Gaza [CLU-5e802bbd14163494].",
+        "Disposição efetiva das partes envolvidas em aceitar negociações diplomáticas no conflito EUA-Irã [CLU-b6f1dab68a67ea71].",
+        "Nível real de desdobramento de capacidades militares no espaço por EUA e China [CLU-008b062e3b37c870]."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-008b062e3b37c870",
+        "CLU-02503680443cde01",
+        "CLU-35cb4c5723135ab6",
+        "CLU-47d823c07f230e6a",
+        "CLU-5ab2ba28f48d2979",
+        "CLU-5df74efe346be382",
+        "CLU-5e802bbd14163494",
+        "CLU-5e8897801688eabf",
+        "CLU-76c045d9dd4b7f87",
+        "CLU-b264f129765e5ceb",
+        "CLU-b6f1dab68a67ea71",
+        "CLU-bc0b811618faaf13",
+        "CLU-d1b4e7cd22d9b8fa",
+        "CLU-d3984db2912feeda",
+        "CLU-de5ae44e2c923338"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-06-technology",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T16:36:56+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de tecnologia, inteligência artificial e automação apresenta intensa atividade na cadeia de suprimentos de semicondutores, no desenvolvimento de inteligência incorporada e no enfrentamento de ameaças de cibersegurança. Destacam-se o aumento de ataques cibernéticos potencializados por IA e incidentes de exposição de dados, impulsionando exigências por atualizações em criptografia e conversas entre governos e empresas de IA. Paralelamente, o setor de semicondutores passa por grandes investimentos em capacidade produtiva, enquanto enfrenta escrutínio legislativo nos EUA e pressões geopolíticas envolvendo a China.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-0f0e0ce2298cef92",
+          "why_relevant": "Evidencia o uso de inteligência artificial na realização de ataques cibernéticos que comprometeram dados de usuários da DoorDash."
+        },
+        {
+          "cluster_id": "CLU-96996f567f4e4ab1",
+          "why_relevant": "Demonstra o apoio do setor de tecnologia ao chamado dos EUA para atualizar sistemas de criptografia diante do aumento das preocupações com cibersegurança."
+        },
+        {
+          "cluster_id": "CLU-4e1ebab4b63de671",
+          "why_relevant": "Ilustra o movimento de empresas chinesas de IA na contratação de profissionais focados em inteligência incorporada para a evolução de modelos rumo à robótica."
+        },
+        {
+          "cluster_id": "CLU-006e0a43c4bcb9a1",
+          "why_relevant": "Menciona o investimento de US$ 17 bilhões na atualização da fábrica da TSMC em Kumamoto para a tecnologia de 3nm."
+        },
+        {
+          "cluster_id": "CLU-23dfd671665f5646",
+          "why_relevant": "Reflete o escrutínio do Senado dos EUA sobre a Nvidia relativo a negócios com a China e questões de contrabando de chips."
+        },
+        {
+          "cluster_id": "CLU-0a9f1419f18f31ef",
+          "why_relevant": "Registra discussões entre autoridades da Índia e a Anthropic sobre o futuro da inteligência artificial e cibersegurança."
+        },
+        {
+          "cluster_id": "CLU-8b2f16c35d33624f",
+          "why_relevant": "Destaca a inserção da Índia na cadeia global de suprimentos de semicondutores."
+        },
+        {
+          "cluster_id": "CLU-131dd211012e0712",
+          "why_relevant": "Apresenta alerta da ONU sobre como ferramentas digitais estão alimentando o tráfico humano."
+        }
+      ],
+      "emerging_trends": [
+        "Uso de inteligência artificial como vetor para a realização de ciberataques complexos.",
+        "Aceleração nas contratações voltadas à inteligência incorporada (embodied intelligence) para integração com robótica.",
+        "Expansão dos investimentos em infraestrutura e capacidades produtivas avançadas de semicondutores (tecnologia de 3nm).",
+        "Mobilização para modernização de padrões de criptografia em resposta a crescentes ameaças cibernéticas."
+      ],
+      "stability_factors": [
+        "Aporte financeiro significativo em infraestrutura tecnológica de ponta, como a fábrica da TSMC.",
+        "Engajamento cooperativo entre empresas de tecnologia e governos para atualizar padrões de cibersegurança.",
+        "Diálogos institucionais estratégicos entre governos e desenvolvedores de IA avançada sobre segurança digital."
+      ],
+      "instability_factors": [
+        "Ataques cibernéticos impulsionados por IA e vazamentos massivos de dados de clientes.",
+        "Pressões geopolíticas e investigações legislativas sobre empresas de tecnologia devido a comércio e contrabando de chips envolvendo a China.",
+        "Uso ilícito de ferramentas digitais para facilitar o tráfico de pessoas."
+      ],
+      "possible_consequences": [
+        "Endurecimento das regulamentações sobre a exportação e fornecimento de semicondutores avançados.",
+        "Adoção compulsória ou acelerada de novas arquiteturas de criptografia pelas empresas de tecnologia.",
+        "Aumento na convergência entre modelos de linguagem/IA e sistemas robóticos físicos."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica e Relações Internacionais: investigações do Senado dos EUA sobre chips e relações comerciais na Ásia.",
+        "Segurança e Direitos Humanos: utilização de tecnologias digitais para a prática de tráfico humano.",
+        "Economia Global: grandes volumes de investimento na produção e cadeia de suprimentos de semicondutores."
+      ],
+      "uncertainties": [
+        "O resultado dos questionamentos legislativos dos EUA sobre a Nvidia e seus impactos no mercado mundial de chips.",
+        "A velocidade de transição e aplicação real dos modelos de inteligência incorporada em produtos robóticos.",
+        "A eficácia e o tempo de implementação dos novos sistemas de criptografia diante de ataques por IA."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-006e0a43c4bcb9a1",
+        "CLU-0346e502b94cb24d",
+        "CLU-0a9f1419f18f31ef",
+        "CLU-0f0e0ce2298cef92",
+        "CLU-131dd211012e0712",
+        "CLU-1b05cda177786d4e",
+        "CLU-23dfd671665f5646",
+        "CLU-4e1ebab4b63de671",
+        "CLU-5c483201fcb6fca9",
+        "CLU-5e1538425dc8f094",
+        "CLU-8b2f16c35d33624f",
+        "CLU-96996f567f4e4ab1",
+        "CLU-a51375e9d3211735",
+        "CLU-d42ce8898885666b",
+        "CLU-eba012eedfd75aa3"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-06-demography",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T16:36:56+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de Demografia e Migração em 2025 apresenta desaceleração do crescimento populacional em economias avançadas (Estados Unidos e Reino Unido) e encolhimento populacional na China (-2,39 milhões). Paralelamente, crises de deslocamento forçado atingem níveis recordes no Haiti [CLU-614b564ebd1cc368] e persistem tragédias em rotas migratórias marítimas na África Ocidental [CLU-bc47b9daa5ce05ba]. Ao mesmo tempo, destacam-se novos fluxos de mobilidade como o interesse crescente de jovens africanos por estudo e trabalho na China [CLU-e84d95a01b308525].",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-614b564ebd1cc368",
+          "why_relevant": "Registra a marca recorde de 1,5 milhão de pessoas deslocadas no Haiti segundo a agência de migração da ONU."
+        },
+        {
+          "cluster_id": "CLU-bc47b9daa5ce05ba",
+          "why_relevant": "Evidencia os riscos fatais nas rotas migratórias marítimas com tragédia na África Ocidental deixando mais de 100 mortos."
+        },
+        {
+          "cluster_id": "CLU-e84d95a01b308525",
+          "why_relevant": "Indica nova tendência de mobilidade internacional de jovens africanos rumo à China para estudos e trabalho."
+        },
+        {
+          "cluster_id": "CLU-6c192358b4ae8162",
+          "why_relevant": "Aborda escolhas diplomáticas de Bangladesh perante a crise contínua dos refugiados Rohingya."
+        },
+        {
+          "cluster_id": "CLU-3d3f93eaac08a638",
+          "why_relevant": "Trata dos possíveis efeitos orçamentários decorrentes de cortes nas políticas de migração."
+        },
+        {
+          "cluster_id": "CLU-9ad70468335ca87c",
+          "why_relevant": "Destaca o reconhecimento internacional a defensores de direitos de refugiados através do Prêmio Nansen."
+        }
+      ],
+      "emerging_trends": [
+        "Retração da população total na China registrada no indicador de 2025.",
+        "Queda acentuada na taxa de crescimento populacional anual nos EUA e Reino Unido em 2025.",
+        "Crescimento da atração acadêmica e profissional da China sobre a juventude africana.",
+        "Agravamento dos níveis de deslocamento interno populacional no Haiti."
+      ],
+      "stability_factors": [
+        "Premiação e suporte institucional a defensores dos direitos de refugiados (Prêmio Nansen da ONU)."
+      ],
+      "instability_factors": [
+        "Deslocamento recorde de 1,5 milhão de pessoas no Haiti devido a crises internas.",
+        "Mortalidade elevada em rotas de migração clandestina marítima na África Ocidental.",
+        "Pressões de refugiados e escolhas diplomáticas complexas associadas à crise dos Rohingya."
+      ],
+      "possible_consequences": [
+        "Potencial impacto negativo nos orçamentos nacionais caso haja cortes severos nas taxas de migração.",
+        "Reconfiguração dos fluxos educacionais e de capital humano entre países africanos e a China."
+      ],
+      "cross_dimension_links": [
+        "Economia e Finanças Públicas: Relação entre políticas de restrição migratória e impacto no orçamento nacional.",
+        "Geopolítica e Relações Internacionais: Atuação diplomática referente a populações deslocadas e refugiados (crise Rohingya)."
+      ],
+      "uncertainties": [
+        "Ausência de dados publicados para o ano corrente (2026) devido à defasagem temporal dos indicadores anuais.",
+        "Limitação em identificar as causas exatas da desaceleração populacional nos EUA e Reino Unido em 2025 apenas pelos alertas de indicadores."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-319e1a2d1e2d0659",
+        "CLU-3d3f93eaac08a638",
+        "CLU-3f88de0d75c7d34c",
+        "CLU-507e0ee983f44c3d",
+        "CLU-5a8d718e6db364d8",
+        "CLU-614b564ebd1cc368",
+        "CLU-6c192358b4ae8162",
+        "CLU-92174ebea05aa731",
+        "CLU-9ad70468335ca87c",
+        "CLU-a9ad70f7f183f152",
+        "CLU-bc47b9daa5ce05ba",
+        "CLU-c4a391e84fd1e67a",
+        "CLU-dc21103256a209be",
+        "CLU-e84d95a01b308525",
+        "CLU-f2053faebd90f81d"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-06-environment",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T16:36:56+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de meio ambiente, energia e recursos naturais apresenta graves riscos à segurança do transporte marítimo de hidrocarbonetos no Estreito de Ormuz devido a ataques e minas navais a petroleiros. Paralelamente, observam-se reduções acentuadas nas reservas estratégicas de petróleo nos EUA, elevação de custos de combustíveis, estagnação do comércio marítimo por incertezas geopolíticas e revisão de metas e decisões climáticas no Canadá e no Reino Unido. Por outro lado, há continuidade de disputas judiciais sobre exploração offshore e iniciativas comunitárias de adaptação climática no México.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-47d823c07f230e6a",
+          "why_relevant": "Mapeia cerca de 150 ataques a navios no Estreito de Ormuz e regiões próximas em meio ao conflito entre Irã e EUA."
+        },
+        {
+          "cluster_id": "CLU-4699b269495871e1",
+          "why_relevant": "Registra declarações sobre cinco petroleiros incendiados no Estreito de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-4b058f4c2b63db09",
+          "why_relevant": "Relata a explosão de três petroleiros no Estreito de Ormuz após colidirem com minas navais."
+        },
+        {
+          "cluster_id": "CLU-517aae1986914012",
+          "why_relevant": "Informa a queda na reserva de emergência de petróleo dos EUA a níveis mínimos não registrados desde 1982."
+        },
+        {
+          "cluster_id": "CLU-0717633d8f4b62a5",
+          "why_relevant": "Destaca a rejeição judicial da tentativa da Argentina de suspender a perfuração de petróleo offshore nas Ilhas Malvinas."
+        },
+        {
+          "cluster_id": "CLU-c87da565e9b64bc4",
+          "why_relevant": "Evidencia o abandono da meta climática de 2030 no Canadá enquanto avança projeto de lei para grandes empreendimentos."
+        },
+        {
+          "cluster_id": "CLU-cda033464aeb1e47",
+          "why_relevant": "Aponta o adiamento de decisão do Reino Unido sobre o projeto de petróleo de Rosebank até 2027."
+        },
+        {
+          "cluster_id": "CLU-d541d9537aaa7f75",
+          "why_relevant": "Ilustra esforços comunitários no México para enfrentar e se adaptar às mudanças climáticas."
+        }
+      ],
+      "emerging_trends": [
+        "Vulnerabilidade e ataques diretos a petroleiros em rotas estratégicas como o Estreito de Ormuz.",
+        "Flexibilização ou adiamento de compromissos e metas climáticas estatais em prol de projetos de infraestrutura ou energia.",
+        "Pressão sobre reservas de emergência e aumento dos custos operacionais no setor de combustíveis.",
+        "Ações descentralizadas de comunidades locais voltadas para adaptação climática."
+      ],
+      "stability_factors": [
+        "Decisão judicial mantendo direitos de exploração energética offshore nas Ilhas Malvinas.",
+        "Ações contínuas de forças de segurança no Iraque contra o contrabando de petróleo.",
+        "Engajamento de comunidades locais em projetos de mitigação e adaptação às mudanças climáticas no México."
+      ],
+      "instability_factors": [
+        "Ataques contra navios e presença de minas navais que afetam a navegação de petroleiros no Estreito de Ormuz.",
+        "Queda acentuada das reservas estratégicas de petróleo dos EUA.",
+        "Estagnação do comércio marítimo impulsionada por incertezas geopolíticas globais.",
+        "Alta nos preços do diesel elevando custos na cadeia de produção petrolífera."
+      ],
+      "possible_consequences": [
+        "Instabilidade na oferta global de energia e flutuações acentuadas no preço do petróleo devido a bloqueios e incidentes marítimos.",
+        "Dificuldade de cumprimento de metas internacionais de emissão decorrente de adiamentos regulatórios em países desenvolvidos.",
+        "Aumento de tensões legais e diplomáticas referentes à exploração offshore de recursos naturais em áreas disputadas."
+      ],
+      "cross_dimension_links": [
+        "Conflitos político-militares (guerra Irã-EUA) gerando impacto direto na segurança energética e no comércio marítimo de petróleo.",
+        "Decisões do sistema de justiça e governança internacional afetando a exploração de petróleo offshore.",
+        "Impactos econômicos decorrentes do aumento dos custos de combustível agrícola/industrial (diesel) e escassez de estoques de emergência."
+      ],
+      "uncertainties": [
+        "Extensão exata dos danos físicos e operacionais impostos pela presença de minas e ataques a petroleiros no Estreito de Ormuz.",
+        "Tempo necessário para recomposição das reservas estratégicas de emergência de petróleo nos EUA.",
+        "Desdobramentos regulatórios de longo prazo resultantes da postergação de decisões de exploração (como no projeto Rosebank) e do abandono de metas climáticas de 2030."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0717633d8f4b62a5",
+        "CLU-4699b269495871e1",
+        "CLU-47d823c07f230e6a",
+        "CLU-4b058f4c2b63db09",
+        "CLU-517aae1986914012",
+        "CLU-54ade3b4599ca0a8",
+        "CLU-56ee8c86820ad62a",
+        "CLU-6046e2c2bbbb0a6b",
+        "CLU-b3393ebcc0c24bf8",
+        "CLU-c87da565e9b64bc4",
+        "CLU-cda033464aeb1e47",
+        "CLU-d52db6121468217c",
+        "CLU-d541d9537aaa7f75",
+        "CLU-d58e9b4e3f1375ed",
+        "CLU-fccba81ea9ae59cd"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-06-society",
+      "date": "2026-12-06",
+      "created_at": "2026-12-06T16:36:56+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Na dimensão de sociedade, instituições e comportamento coletivo, os dados indicam pressões severas sobre redes de proteção social, saúde pública e segurança civil. Conflitos armados e deslocamentos populacionais continuam a comprometer a segurança de civis e de trabalhadores humanitários, além de ameaçar direitos de propriedade. No âmbito sanitário, registram-se retrocessos na manutenção da eliminação do sarampo nas Américas, ao mesmo tempo em que há avanços institucionais na cobertura de tratamento de HIV e no estabelecimento de redes de apoio a vítimas de violência interpessoal e crises hídricas.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-647dcfd475591887",
+          "why_relevant": "Demonstra o fortalecimento de redes institucionais e comunitárias de apoio social a mulheres vítimas de violência."
+        },
+        {
+          "cluster_id": "CLU-681f6300548988e1",
+          "why_relevant": "Indica avanço na resposta institucional de saúde com aumento significativo na cobertura de tratamento de HIV na Indonésia."
+        },
+        {
+          "cluster_id": "CLU-b33ea9f735a097cb",
+          "why_relevant": "Reflete retrocesso no comportamento coletivo ou na cobertura vacinal com a perda do status de eliminação do sarampo por EUA, México e Bolívia."
+        },
+        {
+          "cluster_id": "CLU-878e919a63057692",
+          "why_relevant": "Evidencia riscos extremos à integridade de agentes humanitários e profissionais de saúde em zonas de conflito."
+        },
+        {
+          "cluster_id": "CLU-60044e7b0961ff13",
+          "why_relevant": "Destaca ameaças institucionais aos direitos de propriedade e moradia de civis em territórios ocupados."
+        },
+        {
+          "cluster_id": "CLU-45f90257b1b31bd8",
+          "why_relevant": "Mostra a vulnerabilidade sanitária e social de populações expostas a eventos climáticos extremos e surtos de cólera."
+        },
+        {
+          "cluster_id": "CLU-c1c9d14ac2b91a7a",
+          "why_relevant": "Ilustra o impacto de crises e conflitos no deslocamento forçado de populações e no surgimento de focos de fome."
+        },
+        {
+          "cluster_id": "CLU-eadbefcc7e08d951",
+          "why_relevant": "Exemplifica iniciativas de inovação social e participação comunitária no enfrentamento do desabastecimento hídrico."
+        }
+      ],
+      "emerging_trends": [
+        "Perda de status de eliminação de doenças imunopreveníveis em países de alta e média renda.",
+        "Aumento da insegurança física e operacional para profissionais de saúde e redes humanitárias em áreas de conflito.",
+        "Expansão de iniciativas institucionais locais focadas na proteção social e acolhimento de populações vulneráveis."
+      ],
+      "stability_factors": [
+        "Ampliação da cobertura de tratamento para doenças crônicas transmissíveis, como o HIV na Indonésia.",
+        "Funcionamento de centros comunitários e de crise para acolhimento e proteção de mulheres contra a violência.",
+        "Iniciativas de inovação social voltadas à gestão comunitária de água e recursos essenciais."
+      ],
+      "instability_factors": [
+        "Ataques a infraestruturas médicas e profissionais de saúde em contextos de hostilidade armada.",
+        "Deslocamentos populacionais forçados decorrentes de violência e escassez de recursos básicos.",
+        "Risco de confisco patrimonial e desorganização social em áreas ocupadas por conflitos.",
+        "Surtos epidêmicos facilitados pela degradação de infraestruturas de saneamento durante desastres naturais."
+      ],
+      "possible_consequences": [
+        "Comprometimento permanente da resposta humanitária em zonas de conflito devido ao aumento do risco operacional para profissionais de saúde.",
+        "Ressurgimento de epidemias evitáveis por vacina caso haja redução continuada na adesão ou cobertura imunológica.",
+        "Aumento da pressão sobre serviços urbanos e assistenciais decorrente do fluxo contínuo de deslocados internos."
+      ],
+      "cross_dimension_links": [
+        "Interface entre clima e saúde pública: desastres meteorológicos impulsionando crises epidemiológicas de cólera.",
+        "Interface entre conflito armado e tecido social: degradação da segurança de civis, perda de moradias e desagregação comunitária.",
+        "Interface entre capacidade institucional e bem-estar social: eficiência de programas públicos na expansão de tratamentos médicos e proteção social."
+      ],
+      "uncertainties": [
+        "A capacidade de resposta continuada das organizações humanitárias diante da escalada de riscos operacionais em áreas de conflito.",
+        "A extensão dos impactos de longo prazo da perda do status de eliminação do sarampo na imunidade coletiva das populações afetadas.",
+        "A durabilidade e alcance das iniciativas comunitárias de acesso à água frente às mudanças nas condições climáticas regionais."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-2916a266f0dc1a6a",
+        "CLU-2d2c993a716d7091",
+        "CLU-2e9316787c45fe26",
+        "CLU-45f90257b1b31bd8",
+        "CLU-60044e7b0961ff13",
+        "CLU-6344dbaa9914614d",
+        "CLU-647dcfd475591887",
+        "CLU-681f6300548988e1",
+        "CLU-878e919a63057692",
+        "CLU-89032c5467f97619",
+        "CLU-ab87a4c0ec1f921f",
+        "CLU-b33ea9f735a097cb",
+        "CLU-c1c9d14ac2b91a7a",
+        "CLU-e4574735bfb7b096",
+        "CLU-eadbefcc7e08d951"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }

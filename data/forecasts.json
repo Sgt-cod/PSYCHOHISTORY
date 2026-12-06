@@ -1077,6 +1077,58 @@
       ],
       "insufficient_evidence": true,
       "baseline_probability": 0.05
+    },
+    {
+      "id": "FC-20261206-8c177d",
+      "type": "ai_analysis",
+      "created_at": "2026-12-06T16:40:38+00:00",
+      "description": "A Organização Mundial da Saúde (OMS) emitirá um alerta oficial ou relatório confirmando a perda do status de eliminação do sarampo em pelo menos um país adicional das Américas até dezembro de 2027.",
+      "category": "society",
+      "probability": 0.4978,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-06",
+      "resolution_criteria": "Publicação oficial da OMS ou autoridade sanitária regional (OPAS) confirmando a reintrodução endêmica ou perda de status de eliminação do sarampo em um país das Américas.",
+      "indicators": [
+        "Cobertura vacinal",
+        "Notificações de surtos de sarampo"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-647dcfd475591887",
+          "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+          "relevance": 0.417
+        }
+      ],
+      "sources": [
+        {
+          "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "A degradação das redes de proteção social e saúde pública continuará a impactar as taxas de vacinação.",
+        "A instabilidade social dificulta a manutenção de campanhas de imunização."
+      ],
+      "invalidating_factors": [
+        "Aumento repentino e sustentado na cobertura vacinal regional.",
+        "Controle eficaz de surtos isolados sem perda de status nacional."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status atual devido a esforços emergenciais de saúde pública."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.3 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.55,
+      "p_ai_shrunk": 0.4978,
+      "rarity": "common",
+      "resolution_source": "Relatórios oficiais da OMS/OPAS.",
+      "base_rate": 0.3,
+      "base_rate_reasoning": "Historicamente, a perda de status de eliminação de doenças imunopreveníveis tem ocorrido com frequência crescente em contextos de crise social.",
+      "baseline_probability": 0.3
     }
   ]
 }
