@@ -16443,6 +16443,949 @@
       "published_at": "2026-12-05T19:06:12+00:00",
       "collected_at": "2026-12-06T01:41:25+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-694624f89f276898",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Agenus Reports Long - Term Survival and Broad Clinical Activity with BOT+BAL Across Five Historically Immunotherapy - Resistant Cancers at ESMO Asia 2026",
+      "summary": "",
+      "source": "thewhig.com",
+      "domain": "thewhig.com",
+      "url": "https://www.thewhig.com/press-releases/business-wire/agenus-reports-long-term-survival-and-broad-clinical-activity-with-botbal-across-five-historically-immunotherapy-resistant-cancers-at-esmo-asia-2026",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-edb9d112325dfc22",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Letters to the Editor",
+      "summary": "",
+      "source": "sundaytimes.lk",
+      "domain": "sundaytimes.lk",
+      "url": "https://www.sundaytimes.lk/261206/plus/letters-to-the-editor-12-665573.html",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28f4d4501d642bd4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Local council duty neglect blamed for uptick in dengue",
+      "summary": "",
+      "source": "sundaytimes.lk",
+      "domain": "sundaytimes.lk",
+      "url": "https://www.sundaytimes.lk/261206/news/local-council-duty-neglect-blamed-for-uptick-in-dengue-666051.html",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-81b08e48cf38bd62",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "AJA Newsbites – December 6 , 2026",
+      "summary": "",
+      "source": "theasian.asia",
+      "domain": "theasian.asia",
+      "url": "https://theasian.asia/archives/205738",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e440883721e5c6c2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The NSA Quantum Warning Should Change What The World Buys - OpEd",
+      "summary": "",
+      "source": "eurasiareview.com",
+      "domain": "eurasiareview.com",
+      "url": "https://www.eurasiareview.com/06122026-the-nsas-quantum-warning-should-change-what-the-world-buys-oped",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c4a391e84fd1e67a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US , France , EU Demand Halt to Kabila - led Rebel Offensive on Uvira , Rwandan Troop Withdrawal",
+      "summary": "",
+      "source": "chimpreports.com",
+      "domain": "chimpreports.com",
+      "url": "https://chimpreports.com/us-france-eu-demand-halt-to-kabila-led-rebel-offensive-on-uvira-rwandan-troop-withdrawal",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Uganda",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc69d0d5710330f1",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Tiger zoo escape in India prompts search using drones , commandos … and goats | India",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6affaa14d4a3d99e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "IMF praise offers no remedy for growing public sector worker discontent",
+      "summary": "",
+      "source": "sundaytimes.lk",
+      "domain": "sundaytimes.lk",
+      "url": "https://www.sundaytimes.lk/261206/columns/imf-praise-offers-no-remedy-for-growing-public-sector-worker-discontent-666127.html",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f8fbf3bd78d781b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "AI models from Anthropic , OpenAI find weaknesses in how data is protected online",
+      "summary": "",
+      "source": "koreatimes.co.kr",
+      "domain": "koreatimes.co.kr",
+      "url": "https://www.koreatimes.co.kr/world/20261206/ai-models-from-anthropic-openai-find-weaknesses-in-how-data-is-protected-online",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "South Korea",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25ccf90f4c6eb2a6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The bitter lesson for agent memory",
+      "summary": "",
+      "source": "hatchery.build",
+      "domain": "hatchery.build",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-06856221bb1596f6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Secret Elliptic Curveballs",
+      "summary": "",
+      "source": "netmeister.org",
+      "domain": "netmeister.org",
+      "url": "https://www.netmeister.org/blog/curveballs.html",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3aefab086d97f0a3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Auditor General urges Health Ministry to take over resident visa health screening from IOM",
+      "summary": "",
+      "source": "sundaytimes.lk",
+      "domain": "sundaytimes.lk",
+      "url": "https://www.sundaytimes.lk/261206/news/auditor-general-urges-health-ministry-to-take-over-resident-visa-health-screening-from-iom-666199.html",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8b962f1af83fad15",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Baby Squid Brains Grow More Than 200 - Fold After Hatching , Fueled by Neural Fountains Behind Their Eyes",
+      "summary": "",
+      "source": "ibtimes.com.au",
+      "domain": "ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/baby-squid-brains-neurons-outside-brain-1879855",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52ab3f1b8e18f145",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Exclusive : Katie Hobbs outlines plan to grow Democratic gains as new head of governors association",
+      "summary": "",
+      "source": "union-bulletin.com",
+      "domain": "union-bulletin.com",
+      "url": "https://www.union-bulletin.com/news/national/exclusive-katie-hobbs-outlines-plan-to-grow-democratic-gains-as-new-head-of-governors-association/article_3b7a44bb-43fe-5a26-8a64-82db6db37aa0.html",
+      "published_at": "2026-12-06T04:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-afa384610b7d4d26",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Ahsan Iqbal calls for human - centric cities , mandatory green standards",
+      "summary": "",
+      "source": "arynews.tv",
+      "domain": "arynews.tv",
+      "url": "https://arynews.tv/ahsan-iqbal-calls-for-human-centric-cities-mandatory-green-standards",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61c03cbfd3b1d19d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Our mother tongue can anchor us to home – The Navhind Times",
+      "summary": "",
+      "source": "navhindtimes.in",
+      "domain": "navhindtimes.in",
+      "url": "https://navhindtimes.in/uncategorized/our-mother-tongue-can-anchor-us-to-home",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8fb8e4b48acc3c9b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Classic HBO Shows That Made Sunday Nights Must - Watch TV",
+      "summary": "",
+      "source": "theroot.com",
+      "domain": "theroot.com",
+      "url": "https://www.theroot.com/these-classic-hbo-shows-made-sunday-nights-must-watch-t-2000138054",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f2053faebd90f81d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "",
+      "source": "bbc.co.uk",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-88b32167a5a2fd1c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rival protests clash over Operation Vanguard in Colchester",
+      "summary": "",
+      "source": "halsteadgazette.co.uk",
+      "domain": "halsteadgazette.co.uk",
+      "url": "https://www.halsteadgazette.co.uk/news/26792078.rival-protests-clash-operation-vanguard-colchester",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20a0879e808f2bb9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "He Will Trade His Wenatchee Apple Orchard for a $1 . 1 Million House in Town . In 2028 , the House Will Put Him $100 , 000 Over Nursing Home Medicaid Cap , Which Exempts the Orchard He Sold",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/trade-wenatchee-apple-orchard-1-200330000.html",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7570da448a70e6f2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Iran Contradictory Inflation Figures Conceal a Deepening Economic Crisis",
+      "summary": "",
+      "source": "irannewsupdate.com",
+      "domain": "irannewsupdate.com",
+      "url": "https://irannewsupdate.com/news/economy/irans-contradictory-inflation-figures-conceal-a-deepening-economic-crisis",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Iran",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b2115a9a2c98f8d9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Border Patrol Chief gives blunt response to Native American tribe fighting Trump wall in court",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/05/us-news/border-patrol-chief-gives-blunt-response-to-native-american-tribe-fighting-trumps-wall-in-court",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f29b43e5ec0d3313",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Why Bangladesh parents turn to pharmacies instead of doctors",
+      "summary": "",
+      "source": "thedailystar.net",
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladeshs-parents-turn-pharmacies-instead-doctors-4353456",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5a8d718e6db364d8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Goan to Brazil , and other parts of Latin America",
+      "summary": "",
+      "source": "navhindtimes.in",
+      "domain": "navhindtimes.in",
+      "url": "https://navhindtimes.in/panorama/goan-to-brazil-and-other-parts-of-latin-america",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76c3a7d87c7f7465",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Florida Gained 310 , 892 Movers From Other States in 2022 . In 2025 It Gained 22 , 517 , and Alabama Beat It",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/florida-gained-310-892-movers-203756000.html",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6c192358b4ae8162",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The ICJ verdict and the Shenzhen summit : Bangladesh diplomatic choices on the Rohingya crisis | The Daily Star",
+      "summary": "",
+      "source": "thedailystar.net",
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/the-icj-verdict-and-the-shenzhen-summit-bangladeshs-diplomatic-choices-the-rohingya-crisis-4353471",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b6e0103bfe7c063",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Polls close in Gambia , where voters use marbles not ballots and President Barrow seeks a third term",
+      "summary": "",
+      "source": "rockymounttelegram.com",
+      "domain": "rockymounttelegram.com",
+      "url": "http://www.rockymounttelegram.com/news/world/polls-close-in-gambia-where-voters-use-marbles-not-ballots-and-president-barrow-seeks-a/article_37b8a684-2399-594b-8687-0804549b52b5.html",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d217c6d231cb4e48",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Identity checks reach further | Biometric Update",
+      "summary": "",
+      "source": "biometricupdate.com",
+      "domain": "biometricupdate.com",
+      "url": "https://www.biometricupdate.com/202612/identity-checks-reach-further",
+      "published_at": "2026-12-05T21:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d2d8ed2933bdced0",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Siobhan Connally Ittybits & Pieces : Nuts , seeds and other holiday stories – Saratogian",
+      "summary": "",
+      "source": "saratogian.com",
+      "domain": "saratogian.com",
+      "url": "https://www.saratogian.com/2026/12/05/siobhan-connallys-ittybits-pieces-nuts-seeds-and-other-holiday-stories",
+      "published_at": "2026-12-05T21:15:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d0378468bced89ca",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T10:51:18+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-859a57d09925a04e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T12:17:02+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-89b3e05c7c74debb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T13:24:41+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2e0af83d00b32cc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T08:58:29+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5e5c6b7d078408be",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T12:09:52+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1e53381cd9fe5b5e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T13:04:25+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-459bbf691b8fa38a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T02:39:16+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8323ebb25c1a018c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T01:04:36+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-37ae24c3e2d4b7d4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T23:02:49+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-681f6300548988e1",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2e9316787c45fe26",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+      "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-49bb40b4d65345bd",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bf050da0f1a1ff99",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+      "summary": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+      "published_at": "2026-12-06T12:49:19+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-757d2a3fed7d35c3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+      "summary": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+      "published_at": "2026-12-06T12:19:57+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-18e809ae710d3dbc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+      "summary": "New Yorkers demand justice after Chinese chef dies from subway attack",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+      "published_at": "2026-12-06T11:50:04+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-38a02577bb7f84dc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+      "summary": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel's capital.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+      "published_at": "2026-12-06T11:33:05+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e4dafc7d72536cb4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+      "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+      "published_at": "2026-12-06T10:52:20+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a044a946303f637f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+      "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+      "published_at": "2026-12-06T10:30:54+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2a91b3e8af90b317",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+      "summary": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+      "published_at": "2026-12-06T10:25:33+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f61f38c07d765c48",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+      "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+      "published_at": "2026-12-06T10:23:58+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1d3e0ce2a7e2314e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+      "published_at": "2026-12-06T09:54:37+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-53a7fc02b73d1e0e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+      "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+      "published_at": "2026-12-06T09:23:33+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f40dbea9cdbc9c10",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+      "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+      "published_at": "2026-12-06T09:16:37+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b79f237cc3db0dbf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+      "summary": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+      "published_at": "2026-12-06T09:03:59+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a2578756e2166b6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+      "summary": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
+      "published_at": "2026-12-06T08:28:15+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e078c296da0e9a72",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
+      "summary": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
+      "published_at": "2026-12-06T08:14:56+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b01ae0f3c94afb72",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+      "summary": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+      "published_at": "2026-12-06T08:08:14+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-725d56b332527c9e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+      "summary": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+      "published_at": "2026-12-06T07:15:07+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-050a90a91ba0764d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+      "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+      "published_at": "2026-12-06T07:14:50+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3f3641ddfb806692",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Netanyahu’s embrace of the far right may bring his demise",
+      "summary": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+      "published_at": "2026-12-06T07:00:36+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fe6c63b468cb4fb8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Children in war zones cannot wait for another anniversary",
+      "summary": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+      "published_at": "2026-12-06T06:51:17+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-82e88467218c92b9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+      "summary": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+      "published_at": "2026-12-06T06:17:58+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-44aafd40002d248e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+      "summary": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+      "published_at": "2026-12-06T05:48:16+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b2f67a3693028f2f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+      "summary": "At least one dead and three others missing, the national emergency services say.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+      "published_at": "2026-12-06T05:45:29+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dcc29d3db0dd2c0d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Albanian prosecutors probe former defence minister for corruption",
+      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+      "published_at": "2026-12-06T04:11:53+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-96051f4f794491f2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+      "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+      "published_at": "2026-12-06T03:40:01+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1b6e46e24c3bde4a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+      "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+      "published_at": "2026-12-06T02:51:02+00:00",
+      "collected_at": "2026-12-06T13:27:20+00:00",
+      "metadata": {}
     }
   ]
 }
