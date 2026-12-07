@@ -1009,6 +1009,39 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-07T21:52:44+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124769,
+        "collected": 88,
+        "new_events": 52,
+        "sources_ok": 3,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "gdelt:society",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28protest+OR+inequality+OR+%22public+health%22+OR+institutions+OR+misinformation%29+sourcelang%3Aenglish"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-07T21:52:45+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 1310,
+        "clusters": 1125,
+        "new_or_rebuilt": 1125,
+        "duplicates_merged": 185,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
