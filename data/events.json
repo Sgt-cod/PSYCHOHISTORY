@@ -17841,6 +17841,907 @@
       "published_at": "2026-12-06T15:39:18+00:00",
       "collected_at": "2026-12-06T22:46:43+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-106eda87a5f80530",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Hidden Cost of Artificial Intelligence : When Machines Think , Humans Stop Learning",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/the-hidden-cost-of-artificial-intelligence-when-machines-think-humans-stop-learning",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c30ec44c2bb043b9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Middle East Business : Culture Summit Abu Dhabi expands into year - round platform with 10 new initiatives",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1415013",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-142e69ca2d94eb7e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PDK to take part in march for Nasim Haradinaj , Vlora Çitaku announces",
+      "summary": "",
+      "source": "fax.al",
+      "domain": "fax.al",
+      "url": "http://fax.al/news/49127853/pdk-to-take-part-in-march-for-nasim-haradinaj-vlora-citaku-announces",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "Albania",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-905c667b77f83ea0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-780274150a2eaf5b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "This Cybersecurity Stock Just Topped Wall Street Expectations , and It Still Much Cheaper Than CrowdStrike and Palo Alto Networks",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/this-cybersecurity-stock-topped-wall-street-s-expectations-cheaper-crowdstrike-palo-alto-networks",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8f5dc42967ef03d7",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Tech industry captains call for focused growth for Mysuru",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/karnataka/tech-industry-captains-call-for-focused-growth-for-mysuru/article71781534.ece",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7efdc58c6aa1a2a1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Middle East Business : Culture Summit Abu Dhabi 2026 to welcome 250 global creatives",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1415008",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-57e22b31b4cfc94c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AI has upended the security of our online world",
+      "summary": "",
+      "source": "stcatharinesstandard.ca",
+      "domain": "stcatharinesstandard.ca",
+      "url": "https://www.stcatharinesstandard.ca/opinion/columnists/this-is-what-s-behind-the-sudden-rash-of-cyberattacks-better-prepare-for-some-chaos/article_a0844b32-c26c-5c4c-beda-ec9ea7ef3cfb.html",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-14bb038d1a6ee8f9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "summary": "",
+      "source": "wtol.com",
+      "domain": "wtol.com",
+      "url": "https://www.wtol.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3411c0925d6346ae",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df28b81a3a4f181c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1415018",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27df316fc43c4cf1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Best Data Labelling Tools in 2026 : 10 Platforms Reviewed",
+      "summary": "",
+      "source": "ventureburn.com",
+      "domain": "ventureburn.com",
+      "url": "https://ventureburn.com/best-data-labelling-tools",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fc097ac0d839c651",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "summary": "",
+      "source": "wthr.com",
+      "domain": "wthr.com",
+      "url": "https://www.wthr.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a2bd3a7253ce0d3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "New Steam Game is Pikmin Meets Hotel Management",
+      "summary": "",
+      "source": "gamerant.com",
+      "domain": "gamerant.com",
+      "url": "https://gamerant.com/pikmin-meets-hotel-management-steam-game",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-917ca28fb76d9409",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Data breaches via outsourced services surge in Japan",
+      "summary": "",
+      "source": "news.tuoitre.vn",
+      "domain": "news.tuoitre.vn",
+      "url": "https://news.tuoitre.vn/data-breaches-via-outsourced-services-surge-in-japan-1032612061807469.htm",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a2c19fc6240c8abd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94 % in 2027 , According to Wall Street",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/3-popular-ai-stocks-to-sell-before-they-fall-up-to-94-in-2027-according-to-wall-street",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3018c89b05b5683d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NetNewsLedger - OpenAI and Anthropic say unreleased AI models found weaknesses in online cryptography",
+      "summary": "",
+      "source": "netnewsledger.com",
+      "domain": "netnewsledger.com",
+      "url": "https://www.netnewsledger.com/2026/12/06/openai-and-anthropic-say-unreleased-ai-models-found-weaknesses-in-online-cryptography",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-255adea14b24746c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Czech PM interested in boosting economic cooperation , elevating Vietnam - Czech ties to new heights",
+      "summary": "",
+      "source": "news.tuoitre.vn",
+      "domain": "news.tuoitre.vn",
+      "url": "https://news.tuoitre.vn/czech-pm-interested-in-boosting-economic-cooperation-elevating-vietnam-czech-ties-to-new-heights-103261206181820433.htm",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-074288a661ff509b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "California could be the first state to require standards for powerful AI models",
+      "summary": "",
+      "source": "wxxinews.org",
+      "domain": "wxxinews.org",
+      "url": "https://www.wxxinews.org/npr-news/2026-12-06/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d128f20aa358e4a7",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-53771f4c3439f166",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "American choir rendition of 500 - year - old Indian song in Swiss church racks up 5M views on YouTube",
+      "summary": "",
+      "source": "stcatharinesstandard.ca",
+      "domain": "stcatharinesstandard.ca",
+      "url": "https://www.stcatharinesstandard.ca/business/american-choir-s-rendition-of-500-year-old-indian-song-in-swiss-church-racks-up-5m-views-on-youtube/article_c934e8d4-ea9c-5993-94aa-ebc58bbb490b.html",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b23760d4a8806b5a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Market Sell - Off : 2 AI Memory Stocks to Buy Hand Over Fist",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d9a4cdc7a94af2f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "summary": "",
+      "source": "12news.com",
+      "domain": "12news.com",
+      "url": "https://www.12news.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b28529b145e3914",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Northrop Grumman expands Apopka site with $70 million microchip investment",
+      "summary": "",
+      "source": "orlandosentinel.com",
+      "domain": "orlandosentinel.com",
+      "url": "https://www.orlandosentinel.com/2026/12/06/northrop-grumman-expands-apopka-site-with-70-million-microchip-investment",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-111b8c240fb253d9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Giving AI models bodies : Chinese firms recruit talent for embodied intelligence",
+      "summary": "",
+      "source": "globaltimes.cn",
+      "domain": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202612/1375720.shtml",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dd714592345fe546",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Best 3 Healthcare Stocks to Buy for 2027",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eecb6694182d8391",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-39e45efeb79d7db9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "KSA Business : SAP announces AI Engineering Lab in Riyadh",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1415012",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-14a8d807763dc51d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-95aeb400ef183382",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T07:41:57+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2be529a29b1b9f1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5b7ca63d523e3740",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T04:25:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4cfc410eeb9f1520",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T07:39:15+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e5cfc1cd24fcff5d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T22:51:59+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7a55848344a58487",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T00:28:18+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cc7e915e9ff7abc1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T01:20:04+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8da72acf0f26430f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:28:13+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-01c581274e2ef4e0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T00:05:38+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0c556e0e63068997",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+      "summary": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+      "published_at": "2026-12-07T07:47:59+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f8cd71fe26b3550a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+      "summary": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
+      "published_at": "2026-12-07T07:26:23+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2c6f720551c888e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+      "summary": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+      "published_at": "2026-12-07T07:09:40+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-00588daaecfc9bdc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nipah virus alert issued in southern India amid new infections",
+      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+      "published_at": "2026-12-07T07:06:04+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-eefbfeb8c23df8bf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The Democrats have a chance to rebuild US higher education",
+      "summary": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
+      "published_at": "2026-12-07T06:38:16+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-93c2a2d66450c170",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "A force cannot peacekeep in Gaza without a peace to keep",
+      "summary": "As UNIFIL’s experience shows, an international force cannot manufacture peace where there isn't any.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
+      "published_at": "2026-12-07T06:36:03+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-99d0684715961830",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Malaysia sends migrants back to war-torn Myanmar",
+      "summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "published_at": "2026-12-07T06:18:48+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-78273725a8fc526d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US admits F-16 shot down by ‘friendly fire’",
+      "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+      "published_at": "2026-12-07T06:14:58+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ff83ad182c5be908",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
+      "summary": "Atletico Madrid lost an 11-goal thriller to Real Betis at home on the night their rivals dropped points at Bilbao.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
+      "published_at": "2026-12-07T06:00:01+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-17ce28c2f6e1709d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
+      "summary": "The move comes only weeks after the UN's top court found Myanmar guilty of genocide.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
+      "published_at": "2026-12-07T05:15:53+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-191764e6c90a3282",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
+      "summary": "German-Iranian man, 22, is accused of committing 204 criminal offences online, including one murder.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
+      "published_at": "2026-12-07T05:04:59+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ffda3c70bca2c4e1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+      "summary": "Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
+      "published_at": "2026-12-07T04:47:15+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-713f081bbeb20a8d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+      "summary": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
+      "published_at": "2026-12-07T04:02:28+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4815b8a76186a943",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US admits F-16 shot down by ‘friendly fire’",
+      "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+      "published_at": "2026-12-07T03:38:10+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-33ed55a62aafd634",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "summary": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+      "published_at": "2026-12-07T03:24:48+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-65fefbf82f023a09",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+      "summary": "Malaysia's Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+      "published_at": "2026-12-07T03:15:58+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c37cf770d205e61f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "summary": "Community leader says more bodies have been discovered in different locations following the attacks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+      "published_at": "2026-12-07T03:04:49+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0851ba76c2dd65b0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "American detained by Israel, US Embassy refused to help",
+      "summary": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+      "published_at": "2026-12-07T02:42:51+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-12ceff8f1893f287",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pakistan says huge car bomb used in mine attack, blames India",
+      "summary": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+      "published_at": "2026-12-07T02:28:46+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c5f86405d45cfe8f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot wants to be different from Netanyahu",
+      "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+      "published_at": "2026-12-07T01:24:56+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dfeb4c0a3aaf3b24",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Context as Eisenkot says he has formed a new government in Israel",
+      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+      "published_at": "2026-12-07T01:22:26+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d3b1aaddf3683e08",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+      "summary": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's rule.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+      "published_at": "2026-12-07T01:14:39+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7ed07c2399f2ae4e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US military launches another boat strike in Caribbean Sea, killing two",
+      "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+      "published_at": "2026-12-07T00:40:11+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-525843284dcbd957",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+      "summary": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+      "published_at": "2026-12-07T00:04:59+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6e911fe85585f697",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: FM Araghchi to visit Iraq for talks with senior officials",
+      "summary": "Visit comes just days after a meeting between Araghchi and Iraq's FM in Qatar.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "collected_at": "2026-12-07T08:04:06+00:00",
+      "metadata": {}
     }
   ]
 }
