@@ -1129,6 +1129,134 @@
       "base_rate": 0.3,
       "base_rate_reasoning": "Historicamente, a perda de status de eliminação de doenças imunopreveníveis tem ocorrido com frequência crescente em contextos de crise social.",
       "baseline_probability": 0.3
+    },
+    {
+      "id": "FC-20261207-5a78be",
+      "type": "ai_analysis",
+      "created_at": "2026-12-07T21:06:42+00:00",
+      "description": "Ocorrerá o abate ou queda de ao menos uma aeronave militar das Forças Armadas dos EUA na região do Estreito de Ormuz ou no Golfo Pérsico nos próximos 180 dias.",
+      "category": "geopolitics",
+      "probability": 0.1168,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-05",
+      "resolution_criteria": "SIM se o Departamento de Defesa dos EUA ou pelo menos duas agências internacionais de notícias confirmarem a perda, abate ou queda de uma aeronave militar norte-americana na região do Estreito de Ormuz ou Golfo Pérsico no período.",
+      "indicators": [
+        "Frequência de patrulhas aéreas dos EUA na região do Golfo",
+        "Declarações de autoridades militares iranianas sobre defesa do espaço aéreo",
+        "Relatórios de incidentes de interferência eletrônica ou disparos no Estreito de Ormuz"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-bc0b811618faaf13",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "relevance": 0.6
+        },
+        {
+          "cluster_id": "CLU-d1b4e7cd22d9b8fa",
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "relevance": 0.64
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Manutenção das operações militares ostensivas dos EUA perto do espaço aéreo iraniano",
+        "Perceção contínua de risco militar elevado sem desescalada diplomática prévia"
+      ],
+      "invalidating_factors": [
+        "Assinatura imediata de acordo formal de desescalada de conflito no Oriente Médio",
+        "Retirada total de ativos aéreos militares dos EUA na região"
+      ],
+      "alternative_scenarios": [
+        "As forças americanas evitam espaço aéreo contestado e utilizam majoritariamente drones sem registros de baixas adicionais",
+        "Ocorre desescalada diplomática rápida entre as potências na região"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.04 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.15,
+      "p_ai_shrunk": 0.1168,
+      "rarity": "rare",
+      "resolution_source": "Comunicados oficiais do Departamento de Defesa dos EUA (Pentágono) e cobertura convergente por agências internacionais (Reuters, AP, AFP).",
+      "base_rate": 0.04,
+      "base_rate_reasoning": "Perdas de aeronaves de caça ou patrulha dos EUA por abates ou acidentes operacionais em regiões de alta tensão são eventos infreqüentes, embora a presença ostensiva aumente o risco.",
+      "baseline_probability": 0.04
+    },
+    {
+      "id": "FC-20261207-22a394",
+      "type": "ai_analysis",
+      "created_at": "2026-12-07T21:06:42+00:00",
+      "description": "Pelo menos um país membro do G7 anunciará formalmente o adiamento ou flexibilização de metas governamentais de transição energética ou redução de emissões nos próximos 365 dias.",
+      "category": "environment",
+      "probability": 0.3387,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-07",
+      "resolution_criteria": "SIM se o governo central ou ministério responsável pelo meio ambiente/energia de ao menos um país integrante do G7 (Canadá, França, Alemanha, Itália, Japão, Reino Unido, EUA) publicar ato ou comunicado oficial alterando ou postergando prazos/metas de descarbonização ou restrição a combustíveis fósseis.",
+      "indicators": [
+        "Declarações de ministros do meio ambiente e economia dos países do G7",
+        "Propostas legislativas de revisão de metas climáticas nacionais",
+        "Relatórios de segurança energética e custos de transição"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-c87da565e9b64bc4",
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "relevance": 0.392
+        },
+        {
+          "cluster_id": "CLU-cda033464aeb1e47",
+          "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+          "relevance": 0.387
+        }
+      ],
+      "sources": [
+        {
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Incertezas geopolíticas e preocupações com a segurança energética continuarão pressionando orçamentos e prioridades estatais",
+        "Resistência política ou econômica interna aos custos de curto prazo da transição energética"
+      ],
+      "invalidating_factors": [
+        "Adoção de acordos vinculantes globais de aceleração climática com sanções econômicas",
+        "Queda acentuada nos custos de fontes renováveis tornando a transição mais barata que combustíveis fósseis"
+      ],
+      "alternative_scenarios": [
+        "Governos mantêm as metas oficiais sem alterações formais, preferindo descumpri-las na prática sem anúncios públicos",
+        "Pressão popular obriga governos a antecipar metas em vez de adiá-las"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.2 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.38,
+      "p_ai_shrunk": 0.3387,
+      "rarity": "common",
+      "resolution_source": "Publicações e portais oficiais governamentais dos países membros do G7.",
+      "base_rate": 0.2,
+      "base_rate_reasoning": "Revisões e flexibilizações pontuais em cronogramas de políticas energéticas e ambientais ocorrem com relativa frequência em momentos de volatilidade geopolítica e econômica.",
+      "baseline_probability": 0.2
     }
   ]
 }
