@@ -1075,6 +1075,49 @@
         "duplicates_merged": 185,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-08T19:47:13+00:00",
+      "level": "INFO",
+      "module": "markets",
+      "message": "mercados atualizados",
+      "extra": {
+        "markets_scanned": 5516,
+        "matched": 46,
+        "errors": []
+      }
+    },
+    {
+      "time": "2026-12-08T19:52:24+00:00",
+      "level": "INFO",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 6,
+        "degraded": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "time": "2026-12-08T19:52:40+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-08T19:52:51+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 0,
+        "indicator_revised": 0,
+        "market_revised": 0,
+        "ai_created": 1,
+        "ai_revised": 0,
+        "ai_rejected": 0
+      }
     }
   ]
 }

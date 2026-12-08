@@ -1257,6 +1257,58 @@
       "base_rate": 0.2,
       "base_rate_reasoning": "Revisões e flexibilizações pontuais em cronogramas de políticas energéticas e ambientais ocorrem com relativa frequência em momentos de volatilidade geopolítica e econômica.",
       "baseline_probability": 0.2
+    },
+    {
+      "id": "FC-20261208-bf2623",
+      "type": "ai_analysis",
+      "created_at": "2026-12-08T19:52:24+00:00",
+      "description": "O governo do Canadá anunciará formalmente a assinatura de um novo acordo comercial bilateral com um país fora da América do Norte para diversificar parceiros comerciais até junho de 2027.",
+      "category": "economy",
+      "probability": 0.6021,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-06",
+      "resolution_criteria": "Anúncio oficial pelo governo canadense de um novo tratado de livre comércio ou parceria econômica estratégica com nação não pertencente ao USMCA.",
+      "indicators": [
+        "Diversificação de parceiros comerciais",
+        "Incertezas nas diretrizes comerciais dos EUA"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-77fa14837716ca25",
+          "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+          "relevance": 0.356
+        }
+      ],
+      "sources": [
+        {
+          "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+          "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington",
+          "domain": "gx94radio.com"
+        }
+      ],
+      "assumptions": [
+        "O governo canadense priorizará a mitigação de riscos das políticas comerciais dos EUA.",
+        "Haverá capacidade diplomática para concluir negociações em 6 meses."
+      ],
+      "invalidating_factors": [
+        "Mudança abrupta na política externa canadense focando apenas em acordos regionais existentes.",
+        "Crise econômica interna que paralise a agenda comercial."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status quo comercial sem novos acordos significativos."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.4 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.6021,
+      "rarity": "common",
+      "resolution_source": "Global Affairs Canada / Comunicados oficiais do governo canadense.",
+      "base_rate": 0.4,
+      "base_rate_reasoning": "Países de economia aberta como o Canadá frequentemente buscam novos acordos comerciais para mitigar riscos de dependência.",
+      "baseline_probability": 0.4
     }
   ]
 }
