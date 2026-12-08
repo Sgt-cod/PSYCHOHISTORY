@@ -19964,6 +19964,1553 @@
       "published_at": "2026-12-08T02:14:29+00:00",
       "collected_at": "2026-12-08T10:54:38+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-1fc61049ad78afd2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Three commercial establishments fined Rs 50 , 000 for dumping waste on Cross Cut Road in Coimbatore | Chennai News",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/three-commercial-establishments-fined-rs-50000-for-dumping-waste-on-cross-cut-road-in-coimbatore/articleshow/136568475.cms",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4723a7079fc9764c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bihar set example in women empowerment : Dy CM | Patna News",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-set-example-in-womens-empowerment-dy-cm/articleshow/136568464.cms",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d42c9613726cf32",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Akhilesh Yadav Convoy Hit by Protests and Vandalism in Ayodhya",
+      "summary": "",
+      "source": "asianage.com",
+      "domain": "asianage.com",
+      "url": "https://www.asianage.com/nation/politics/akhilesh-yadavs-convoy-hit-by-protests-and-vandalism-in-ayodhya-2011991",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aad3f926f25fb73f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Who is LImad , the new title sponsor of Abu Dhabi F1 Grand Prix after Etihad ?",
+      "summary": "",
+      "source": "gulfnews.com",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/business/markets/who-is-limad-the-new-title-sponsor-of-abu-dhabis-f1-grand-prix-after-etihad-1.500775861",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United Arab Emirates",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9a2ddeebdc4791ca",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "It shows magnitude of progress that a state made : Anupam Kher lauds Invest Telangana Global Summit 2026",
+      "summary": "",
+      "source": "kenyastar.com",
+      "domain": "kenyastar.com",
+      "url": "http://www.kenyastar.com/news/279490955/it-shows-magnitude-of-progress-that-a-state-made-anupam-kher-lauds-invest-telangana-global-summit-2026",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-29cc4bcd2d1b37a8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Court issues injunction against protest at MIA",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/court-issues-injunction-against-protest-at-mia/article71792097.ece",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-99f6b8952c5fe5be",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Theyre taking down more than John Wayne",
+      "summary": "",
+      "source": "beaufortcountynow.com",
+      "domain": "beaufortcountynow.com",
+      "url": "https://www.beaufortcountynow.com/post/99430/they-re-taking-down-more-than-john-wayne.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5274f630b1e193a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NSF announces inaugural X - Labs selections focused on advancing scientific instrumentation",
+      "summary": "",
+      "source": "nsf.gov",
+      "domain": "nsf.gov",
+      "url": "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c6905c401bcedbe1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "John T . Shaw : How do we make American politics younger",
+      "summary": "",
+      "source": "wctrib.com",
+      "domain": "wctrib.com",
+      "url": "https://www.wctrib.com/opinion/columns/john-t-shaw-how-do-we-make-american-politics-younger",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0fcd95a48886a4d4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bangladesh cannot afford Prime Minister still learning to govern : Awami League",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/bangladesh-cannot-afford-prime-minister-still-learning-to-govern-awami-league--20261208211245",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7601bbc23c8c8986",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cameroon to Connect Three Public Procurement Platforms in 2027",
+      "summary": "",
+      "source": "businessincameroon.com",
+      "domain": "businessincameroon.com",
+      "url": "https://www.businessincameroon.com/public-management/0812-17354-cameroon-to-connect-three-public-procurement-platforms-in-2027",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Cameroon",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1da2081216b6f0d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Congress treated Dr . Ambedkar with disdain",
+      "summary": "",
+      "source": "starofmysore.com",
+      "domain": "starofmysore.com",
+      "url": "https://starofmysore.com/congress-treated-dr-ambedkar-with-disdain",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c51933aa1ce5fd9b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New Tri - County strategy shifts from shared health concerns to coordinated action plan",
+      "summary": "",
+      "source": "fox11online.com",
+      "domain": "fox11online.com",
+      "url": "https://fox11online.com/news/local/new-tri-county-strategy-shifts-from-shared-health-concerns-to-coordinated-action-plan-fox-valley-calumet-outagamie-winnebago-healthcare-systems-mental-child-youth-basic-needs",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-971b7a6dfd0f7ee2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana Police strengthens ties with Dubai Police at World Police Summit",
+      "summary": "",
+      "source": "ghanaiantimes.com.gh",
+      "domain": "ghanaiantimes.com.gh",
+      "url": "https://ghanaiantimes.com.gh/ghana-police-strengthens-ties-with-dubai-police-at-world-police-summit",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5e5619ae4c514f54",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Dr Samia to officially open Nyanzaga Gold Mine operations in Jan 2027",
+      "summary": "",
+      "source": "dailynews.co.tz",
+      "domain": "dailynews.co.tz",
+      "url": "https://dailynews.co.tz/dr-samia-to-officially-open-nyanzaga-gold-mine-operations-in-jan-2027",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Tanzania",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0021ddb8d4f54bab",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bharat Biotech plans phase III trial of MTBVAC , a new - gen TB vaccine",
+      "summary": "",
+      "source": "kenyastar.com",
+      "domain": "kenyastar.com",
+      "url": "http://www.kenyastar.com/news/279490941/bharat-biotech-plans-phase-iii-trial-of-mtbvac-a-new-gen-tb-vaccine",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87a8b46ac6a616fa",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A far - right party will lead a German state for the first time since the Nazi era",
+      "summary": "",
+      "source": "krcu.org",
+      "domain": "krcu.org",
+      "url": "https://www.krcu.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70b852b094db4269",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Worthington pediatrician , public health officials urge measles vaccination",
+      "summary": "",
+      "source": "dglobe.com",
+      "domain": "dglobe.com",
+      "url": "https://www.dglobe.com/news/local/worthington-pediatrician-public-health-officials-urge-measles-vaccination",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a515715243bb5bf0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UAE launches Mira Lab to test AI government services at GITEX 2026",
+      "summary": "",
+      "source": "gulfnews.com",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/government/uae-launches-mira-lab-invites-public-to-test-ai-powered-government-services-1.500775775",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United Arab Emirates",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-56abb2c0391b5178",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vanthof questions Protect Ontario Northern and Rural Communities Act : My Timmins Now",
+      "summary": "",
+      "source": "mytimminsnow.com",
+      "domain": "mytimminsnow.com",
+      "url": "https://www.mytimminsnow.com/87327/news/government-of-ontario/vanthof-questions-protect-ontarios-northern-and-rural-communities-act",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8edb314a549bfe3d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Far - right politician wins election as premier of eastern German state - Jowhar News Leader",
+      "summary": "",
+      "source": "jowhar.com",
+      "domain": "jowhar.com",
+      "url": "https://jowhar.com/far-right-politician-wins-election-as-premier-of-eastern-german-state",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Somalia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e0275db857e491f6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Schools applaud Twisco for New ICT lab , classroom projects",
+      "summary": "",
+      "source": "ghanaiantimes.com.gh",
+      "domain": "ghanaiantimes.com.gh",
+      "url": "https://ghanaiantimes.com.gh/schools-applaud-twisco-for-new-ict-lab-classroom-projects",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-833ca1c851711d6a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations",
+      "summary": "",
+      "source": "ecfr.eu",
+      "domain": "ecfr.eu",
+      "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e73f8107cd96145f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tampa Bay Ocean Strategy Charts Course for Region to Become National Leader in Ocean Innovation",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/tampa-bay-ocean-strategy-charts-course-for-region-to-become-national-leader-in-ocean-innovation-302960844.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a7ad4f596192c69d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A 17 - year - old is indicted on murder charges in the Chinese chef NYC subway beating death",
+      "summary": "",
+      "source": "wwaytv3.com",
+      "domain": "wwaytv3.com",
+      "url": "https://www.wwaytv3.com/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e413859fe5c40ae2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Exhibition in Qatar showcases student designs for rebuilding Gaza - Shafaqna English",
+      "summary": "",
+      "source": "en.shafaqna.com",
+      "domain": "en.shafaqna.com",
+      "url": "https://en.shafaqna.com/498052/exhibition-in-qatar-showcases-student-designs-for-rebuilding-gaza",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Saudi Arabia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d749ad3e0038d092",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Wall Street opens first 23 - hour session as Asia looks on",
+      "summary": "",
+      "source": "birminghamstar.com",
+      "domain": "birminghamstar.com",
+      "url": "http://www.birminghamstar.com/news/279489196/wall-street-opens-first-23-hour-session-as-asia-looks-on",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7fc005ac1ab1423f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Russia is targeting London global finance hub , experts say , and it could impact ordinary American citizens",
+      "summary": "",
+      "source": "cbsnews.com",
+      "domain": "cbsnews.com",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-142773bc25fe4e6d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Far - right lawmaker wins premiership in an eastern German state - Jowhar News Leader",
+      "summary": "",
+      "source": "jowhar.com",
+      "domain": "jowhar.com",
+      "url": "https://jowhar.com/far-right-lawmaker-wins-premiership-in-an-eastern-german-state",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Somalia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-86f5ab7002689c22",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Adani group secures ₹5 , 000 crore loan from HUDCO for Dharavi project",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/companies/adani-group-secures-5000-crore-loan-from-hudco-for-dharavi-project/article71792496.ece",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-433855cca9ba0bea",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The united kingdom might shape the UN future . Will it do the right thing ?",
+      "summary": "",
+      "source": "taipeitimes.com",
+      "domain": "taipeitimes.com",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869129",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Taiwan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ce2a7937abdc6432",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pakistan civic freedoms remain restricted as activists , journalists face detention and prosecution : Report",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/pakistans-civic-freedoms-remain-restricted-as-activists-journalists-face-detention-and-prosecution-report--20261208204032",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1ce8f7cf562e640",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "El - Sayed for president ? Pressure from left could grow after AOC bows out",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/el-sayed-president-pressure-left-154032000.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9c74b3b3e71827e4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Exclusive : Cubans Fight Communism with Christ in Nationwide Prayer Services",
+      "summary": "",
+      "source": "breitbart.com",
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/faith/2026/12/08/exclusive-cubans-fight-communism-christ-nationwide-prayer-services",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e0f4b146a9058d0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SBI Holdings becomes first Asian investor in Seturion",
+      "summary": "",
+      "source": "valuewalk.com",
+      "domain": "valuewalk.com",
+      "url": "https://www.valuewalk.com/sbi-holdings-seturion-first-asian-investor",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ccfa17238232d95e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Wall Street opens first 23 - hour session as Asia looks on",
+      "summary": "",
+      "source": "theusnews.com",
+      "domain": "theusnews.com",
+      "url": "http://www.theusnews.com/news/279489196/wall-street-opens-first-23-hour-session-as-asia-looks-on",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef89d57e4d6b3b2a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "University of Arizona confirms cost cuts in Elevate Arizona",
+      "summary": "",
+      "source": "tucson.com",
+      "domain": "tucson.com",
+      "url": "https://tucson.com/news/local/education/college/article_df0364be-43a1-407e-ab12-31e7012fe022.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd4f88c26f57b9cf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Experts Aghast To Uncover Trump DOJ Fixer At Center Of Cartoonishly Evil Plot",
+      "summary": "",
+      "source": "crooksandliars.com",
+      "domain": "crooksandliars.com",
+      "url": "https://crooksandliars.com/2026/12/experts-aghast-uncover-trump-doj-fixer",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f341f0fecfd03334",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Harwich Elementary ban on mainstream holiday materials blasted at school committee meeting",
+      "summary": "",
+      "source": "sentinelandenterprise.com",
+      "domain": "sentinelandenterprise.com",
+      "url": "https://www.sentinelandenterprise.com/2026/12/07/harwich-elementary-ban-on-mainstream-holiday-materials-blasted-at-school-committee-meeting",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f8a558958a8b4e28",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "US stocks trading 23 / 5 : Liquidity trap or opportunity for Singapore investors ?",
+      "summary": "",
+      "source": "straitstimes.com",
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/business/when-wall-street-never-sleeps-is-it-a-trading-opportunity-or-a-liquidity-trap-for-spore-investors",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ed4b330bac7938c5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Lok Sabha Speaker discusses strengthening parliamentary cooperation with visiting united kingdom delegation",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/lok-sabha-speaker-discusses-strengthening-parliamentary-cooperation-with-visiting-uk-delegation--20261208220927",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-86f2456f8ae93a9e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Wall Street opens first 23 - hour session as Asia looks on",
+      "summary": "",
+      "source": "sandiegosun.com",
+      "domain": "sandiegosun.com",
+      "url": "http://www.sandiegosun.com/news/279489196/wall-street-opens-first-23-hour-session-as-asia-looks-on",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f3fda4be7c6e14f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Far - Left Mayor Vows to Block Le Pen Immigration Referendum in His City",
+      "summary": "",
+      "source": "breitbart.com",
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/politics/2026/12/08/far-left-mayor-bagayoko-vows-to-block-le-pen-immigration-referendum-in-his-city",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0112cba1e0dedff8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Beijing Demands Severe Punishment for Killers of Chef Jacky Liang in NYC",
+      "summary": "",
+      "source": "breitbart.com",
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/national-security/2026/12/08/beijing-demands-severe-punishment-for-killers-of-chef-jacky-liang-in-nyc",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d26d58f10bc998d3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Is We Built This City Worst Song Ever ? Its Writer Doesnt Care",
+      "summary": "",
+      "source": "q1077.com",
+      "domain": "q1077.com",
+      "url": "https://q1077.com/ixp/295/p/we-built-this-city-bernie-taupin-thoughts",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-826aaae0b488ece2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Dubai Residents Complete 147 Visa Transactions via WhatsApp in Just 36 Hours",
+      "summary": "",
+      "source": "gulfnews.com",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/dubai/dubai-residents-complete-147-visa-transactions-via-whatsapp-in-36-hours-1.500775817",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United Arab Emirates",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6c8b7e1d32d144e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "US stops Ebola hazard bonuses in DRC | The Straits Times",
+      "summary": "",
+      "source": "straitstimes.com",
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/world/us-halts-contributions-to-ebola-hazard-bonuses-calls-on-drc-to-do-more",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fade52aa71948117",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The Craft of Thirst Traps : An Interview with Chen Chen",
+      "summary": "",
+      "source": "prairieschooner.unl.edu",
+      "domain": "prairieschooner.unl.edu",
+      "url": "https://prairieschooner.unl.edu/digital-schooner/chen-chen-interview",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4cd4b399b1595331",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "LASTMA seals Pitstop Village , impounds 17 vehicles over seven - hour gridlock in Lagos",
+      "summary": "",
+      "source": "dailypost.ng",
+      "domain": "dailypost.ng",
+      "url": "https://dailypost.ng/2026/12/08/lastma-seals-pitstop-village-impounds-17-vehicles-over-seven-hour-gridlock-in-lagos",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e0394f2ae28be27",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pakistan : MQM - P announces protests after being denied move to table resolution against Sindhudesh in Sindh Assembly",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/pakistan-mqm-p-announces-protests-after-being-denied-move-to-table-resolution-against-sindhudesh-in-sindh-assembly--20261208185652",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c705495ef8b75eea",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Child predators retreating a year into social media ban",
+      "summary": "",
+      "source": "begadistrictnews.com.au",
+      "domain": "begadistrictnews.com.au",
+      "url": "https://www.begadistrictnews.com.au/story/9405733/child-predators-retreating-a-year-into-social-media-ban",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b84f46274f8675fa",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Wall Street opens first 23 - hour session as Asia looks on",
+      "summary": "",
+      "source": "albuquerqueexpress.com",
+      "domain": "albuquerqueexpress.com",
+      "url": "http://www.albuquerqueexpress.com/news/279489196/wall-street-opens-first-23-hour-session-as-asia-looks-on",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6471298f1c2915c3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bahrain News : National Day holiday announced",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1415264",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b9a67979266f278d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Arab News | AfD forms Germany first far - right state government since World War II",
+      "summary": "",
+      "source": "arabnews.com",
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/world/afd-forms-germanys-first-far-right-state-government-since-world-war-ii-3015688",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Saudi Arabia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-667a334299ca5023",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Turkey - Africa summit delay exposes Ankara diplomatic tightrope in Libya - International report",
+      "summary": "",
+      "source": "rfi.fr",
+      "domain": "rfi.fr",
+      "url": "https://www.rfi.fr/en/podcasts/international-report/20261208-turkey-africa-summit-delay-exposes-ankara-s-diplomatic-tightrope-in-libya",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "France",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f87708f4a7d27af0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "German migrant organisations call for protection as far - right premier elected",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/german-migrant-organisations-call-protection-162530000.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9bd8e29eddea1d68",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "International Anti - Corruption Day 2026 : From state capture to accountability - what has South Africa achieved ? | Government Communication and Information System ( GCIS )",
+      "summary": "",
+      "source": "gcis.gov.za",
+      "domain": "gcis.gov.za",
+      "url": "https://www.gcis.gov.za/international-anti-corruption-day-2026-from-state-capture-to-accountability-what-has-south-africa",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e94516fd3f3b5f94",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Child predators retreating a year into social media ban",
+      "summary": "",
+      "source": "canberratimes.com.au",
+      "domain": "canberratimes.com.au",
+      "url": "https://www.canberratimes.com.au/story/9405733/child-predators-retreating-a-year-into-social-media-ban",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a21213c0227ad773",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Quad , Squad , Match : Australia Indo - Pacific Policy Is Getting Results",
+      "summary": "",
+      "source": "ibtimes.com.au",
+      "domain": "ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/quad-squad-indo-pacific-security-cooperation-china-1880098",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3734db95b86dbaba",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Child predators retreating a year into social media ban",
+      "summary": "",
+      "source": "hardenexpress.com.au",
+      "domain": "hardenexpress.com.au",
+      "url": "https://www.hardenexpress.com.au/story/9405733/child-predators-retreating-a-year-into-social-media-ban",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5e9524c5cb9cbf92",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MGP plans to support MCC neem tree conservation drive",
+      "summary": "",
+      "source": "starofmysore.com",
+      "domain": "starofmysore.com",
+      "url": "https://starofmysore.com/mgp-plans-to-support-mccs-neem-tree-conservation-drive",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fafc8a02bd06434b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NIO asks Stormont to raise more revenue in return for budget deal flexibility",
+      "summary": "",
+      "source": "lynnnews.co.uk",
+      "domain": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/nio-asks-stormont-to-raise-more-revenue-in-return-for-budget-deal-flexibility-175293",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8761c4b50ff791a2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A far - right party will lead a German state for the first time since the Nazi era",
+      "summary": "",
+      "source": "wvxu.org",
+      "domain": "wvxu.org",
+      "url": "https://www.wvxu.org/news-from-npr/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ed72ddb0297cf559",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bharat Biotech advances TB vaccine candidate to Phase III trial in India",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/companies/bharat-biotech-advances-tb-vaccine-candidate-to-phase-iii-trial-in-india/article71792169.ece",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8a81c5922829728",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Global press freedom crackdown threatens tourism stability and traveler trust",
+      "summary": "",
+      "source": "eturbonews.com",
+      "domain": "eturbonews.com",
+      "url": "https://eturbonews.com/press-freedom-crackdown-threatens-global-tourism",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9445f8f074642ab0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T17:47:05+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bbc82080d61d613e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T18:58:15+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8f4d98b4b34535a1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T19:15:56+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d3ae6c9bb387e1c1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T17:18:43+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b8a11cf2f51250e5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T15:16:32+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-342aec99d0d6ed51",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T19:31:06+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-385666a8b8b7eabc",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f95daaa7986ef10c",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Nearly 4 million Syrians return home two years after political transition",
+      "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2d835844f8a3a611",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+      "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-817307a23727699f",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+      "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and how best to fight the growing scourge.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ba41cdbc59e47138",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-10726f1fae49ed2e",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e1a2510facf11ee0",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Aiming Higher initiative increases education opportunities for young refugees",
+      "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c047423eae0fc955",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-32836a5c706f7703",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+      "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+      "published_at": "2026-12-08T22:58:28+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b34b62b69f37262b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+      "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+      "published_at": "2026-12-08T22:38:48+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6de5660458fab5d0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+      "summary": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+      "published_at": "2026-12-08T22:23:32+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-90c52665da1961e0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+      "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+      "published_at": "2026-12-08T22:18:21+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ff0f9b108fe8c7d1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+      "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+      "published_at": "2026-12-08T21:27:41+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7a6321cafe551f6b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "summary": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "published_at": "2026-12-08T21:09:23+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f5ae3a52a70b01be",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "French government faces no-confidence vote over budget provision",
+      "summary": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+      "published_at": "2026-12-08T21:03:36+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1091bc234f020eab",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+      "summary": "Canada's Sikh community condemns Modi's visit, calling Carney's diplomatic approach a betrayal of fundamental rights.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+      "published_at": "2026-12-08T20:33:18+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9a6750c3cb52b22a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "summary": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "published_at": "2026-12-08T20:32:03+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5a9da4e50d429e5b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "summary": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+      "published_at": "2026-12-08T20:29:18+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a4c8893530507261",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jewish student disrupts AfD vote in German state parliament",
+      "summary": "The president of the Jewish Students' Union of Germany, disrupted the vote to elect the state premier of Saxony-Anhalt.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
+      "published_at": "2026-12-08T20:20:39+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e85902899c6c7d2b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+      "summary": "Mamdani proposes tax hikes on millionaires and businesses to fund universal childcare and free buses in New York City.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+      "published_at": "2026-12-08T19:51:10+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7ee6f57bf2af14d2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What are Trump’s third-country deportations, and are they legal?",
+      "summary": "In a class action lawsuit, the Supreme Court will hear arguments Wednesday on the process of third-country deportations.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+      "published_at": "2026-12-08T19:39:18+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fceb2a6796322e0f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+      "published_at": "2026-12-08T19:08:48+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ea09690b8ed6d51b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+      "summary": "The US National Security Agency has downplayed reports that it is seeking restrictions on AI cryptography research.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+      "published_at": "2026-12-08T19:06:37+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2e63f81defa5a427",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
+      "summary": "Record 15-time champions Real Madrid travel to London to face Premier League holders Arsenal in Wednesday's UCL fixture.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
+      "published_at": "2026-12-08T19:03:05+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-529b2b7f49826e11",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+      "summary": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+      "published_at": "2026-12-08T18:41:49+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c1c0853f82bcb481",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+      "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+      "published_at": "2026-12-08T18:21:33+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8530b1ef4c0dcd2f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+      "published_at": "2026-12-08T18:20:45+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8039563b002eb8f1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pakistan’s desert communities face a deepening climate crisis",
+      "summary": "Nearly 90% of crops in drought-hit areas of Pakistan’s Tharparkar have failed.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
+      "published_at": "2026-12-08T18:09:05+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-10f2a518286ded1f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+      "summary": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+      "published_at": "2026-12-08T17:41:26+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a06dd115cd64e36e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "AOC announces Senate bid, forgoing campaign for president",
+      "summary": "US House Representative and progressive leader Alexandria Ocasio-Cortez says she’ll run for Senate in 2028.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+      "published_at": "2026-12-08T17:18:57+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c95c9b9ab4fbb52e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China and Russia pledge closer security ties at Beijing talks",
+      "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+      "published_at": "2026-12-08T17:06:10+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-97adf2b453e63eac",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Barcelona 2-1 Manchester City: UEFA Champions League – as it happened",
+      "summary": "Updates with reaction and post-match interview coverage from our live text commentary stream as Haaland headlined.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
+      "published_at": "2026-12-08T16:59:15+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-594f0e3b226176b0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+      "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+      "published_at": "2026-12-08T16:53:12+00:00",
+      "collected_at": "2026-12-08T23:32:11+00:00",
+      "metadata": {}
     }
   ]
 }
