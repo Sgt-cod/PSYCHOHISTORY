@@ -1042,6 +1042,39 @@
         "duplicates_merged": 185,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-08T10:55:58+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124772,
+        "collected": 80,
+        "new_events": 42,
+        "sources_ok": 3,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "gdelt:technology",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22artificial+intelligence%22+OR+automation+OR+semiconductor+OR+cybersecurity+OR+robotics%29+sourcelan"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-08T10:55:59+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 1352,
+        "clusters": 1167,
+        "new_or_rebuilt": 1167,
+        "duplicates_merged": 185,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
