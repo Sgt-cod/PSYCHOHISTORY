@@ -1309,6 +1309,144 @@
       "base_rate": 0.4,
       "base_rate_reasoning": "Países de economia aberta como o Canadá frequentemente buscam novos acordos comerciais para mitigar riscos de dependência.",
       "baseline_probability": 0.4
+    },
+    {
+      "id": "FC-20261209-b67cdd",
+      "type": "ai_analysis",
+      "created_at": "2026-12-09T22:52:00+00:00",
+      "description": "O governo da Índia anunciará formalmente a assinatura de um novo acordo de parceria econômica ou livre comércio com um parceiro internacional nos próximos 180 dias.",
+      "category": "economy",
+      "probability": 0.5336,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-07",
+      "resolution_criteria": "Anúncio oficial do Ministério do Comércio e Indústria da Índia ou comunicado governamental confirmando a assinatura de um acordo comercial bilateral ou regional até a data de verificação.",
+      "indicators": [
+        "Assinatura de acordos comerciais bilaterais pela Índia",
+        "Comunicados oficiais de negociações comerciais concluídas",
+        "Declarações de cúpulas diplomáticas econômicas"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-2ecd29de74e32a8c",
+          "title": "India Confident of Trade Deal with Canada During PM Modi December Visit",
+          "relevance": 0.47
+        },
+        {
+          "cluster_id": "CLU-6d357843f8c62f8b",
+          "title": "EUIPO seeks stronger ties with Indian trade bodies to help companies expand in Europe : Director Inge Buffolo",
+          "relevance": 0.42
+        }
+      ],
+      "sources": [
+        {
+          "title": "India Confident of Trade Deal with Canada During PM Modi December Visit",
+          "url": "https://openthemagazine.com/world/99-confident-of-deal-indian-high-commissioner-to-canada-looks-forward-to-bilateral-trade-deal",
+          "domain": "openthemagazine.com"
+        },
+        {
+          "title": "EUIPO seeks stronger ties with Indian trade bodies to help companies expand in Europe : Director Inge Buffolo",
+          "url": "http://www.heraldglobe.com/news/279490937/euipo-seeks-stronger-ties-with-indian-trade-bodies-to-help-companies-expand-in-europe-director-inge-buffolo",
+          "domain": "heraldglobe.com"
+        }
+      ],
+      "assumptions": [
+        "A diplomacia indiana manterá a estratégia de diversificação de parcerias econômicas globais.",
+        "As negociações comerciais ativas não sofrerão paralisia diplomática inesperada."
+      ],
+      "invalidating_factors": [
+        "Ruptura abrupta de negociações por divergências tarifárias insuperáveis.",
+        "Crise geopolítica grave que paralise os canais diplomáticos indianos."
+      ],
+      "alternative_scenarios": [
+        "Adiam-se as assinaturas formais para além da janela de 180 dias devido a ajustes técnicos.",
+        "Assinam-se apenas memorandos de intenção não vinculantes."
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.58,
+      "p_ai_shrunk": 0.5336,
+      "rarity": "common",
+      "resolution_source": "Comunicados oficiais do Ministério do Comércio da Índia (commerce.gov.in) ou agências internacionais de notícias financeiras.",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "A Índia frequentemente conclui ou formaliza acordos de cooperação comercial em horizontes de 6 meses durante etapas de expansão diplomática.",
+      "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261209-ce3199",
+      "type": "ai_analysis",
+      "created_at": "2026-12-09T22:52:00+00:00",
+      "description": "Ao menos uma empresa multinacional listada no Fortune Global 500 divulgará formalmente um incidente relevante de cibersegurança com uso ou otimização explícita de ferramentas de Inteligência Artificial nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.4182,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-07",
+      "resolution_criteria": "Divulgação pública corporativa, comunicação regulatória (como relatórios à SEC) ou confirmação por agência oficial de cibersegurança sobre um ataque cibernético majoritário onde o uso de IA pelo atacante é formalmente atestado.",
+      "indicators": [
+        "Notificações regulatórias de incidentes de cibersegurança em grandes corporações",
+        "Relatórios técnicos de empresas de segurança confirmando uso de IA em ataques cibernéticos",
+        "Divulgações oficiais à imprensa por empresas afetadas"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-08b23528301c7b37",
+          "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+          "relevance": 0.5
+        },
+        {
+          "cluster_id": "CLU-0f0e0ce2298cef92",
+          "title": "DoorDash says AI - powered cyberattack accessed some user information",
+          "relevance": 0.406
+        },
+        {
+          "cluster_id": "CLU-64d187f393b7bbcf",
+          "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+          "relevance": 0.39
+        }
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+          "url": "http://www.haitisun.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+          "domain": "haitisun.com"
+        },
+        {
+          "title": "DoorDash says AI - powered cyberattack accessed some user information",
+          "url": "https://www.wwltv.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+          "domain": "wwltv.com"
+        },
+        {
+          "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+          "url": "https://www.news4jax.com/news/politics/2026/12/08/the-latest-rep-alexandria-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer",
+          "domain": "news4jax.com"
+        }
+      ],
+      "assumptions": [
+        "Táticas de invasão potencializadas por IA continuarão se difundindo entre atores cibernéticos hostis.",
+        "Empresas abertas manterão transparência nos relatórios obrigatoriedade de divulgação de incidentes."
+      ],
+      "invalidating_factors": [
+        "Implementação bem-sucedida de defesas preditivas que contenham invasões antes do vazamento de dados.",
+        "Ocultação deliberada do vetor de ataque por razões de confidencialidade técnica."
+      ],
+      "alternative_scenarios": [
+        "Ataques ocorrem, mas sem confirmação pública do envolvimento de ferramentas de IA.",
+        "O ataque afeta empresas de porte médio fora do índice Fortune Global 500."
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.3 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.45,
+      "p_ai_shrunk": 0.4182,
+      "rarity": "common",
+      "resolution_source": "Relatórios de incidentes cibernéticos públicos de empresas atingidas, comunicados à SEC ou alertas de agências governamentais de cibersegurança (ex.: CISA).",
+      "base_rate": 0.3,
+      "base_rate_reasoning": "Ataques cibernéticos graves ocorrem com frequência em grandes empresas, e o relato explícito do emprego de IA vem crescendo de maneira sustentada.",
+      "baseline_probability": 0.3
     }
   ]
 }

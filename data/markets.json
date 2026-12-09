@@ -13,13 +13,13 @@
           "market_id": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
           "title": "Will China invade Taiwan by end of 2026?",
           "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
-          "probability": 0.0095,
-          "volume": 48406077.455942005,
+          "probability": 0.009,
+          "volume": 48478592.48800501,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -27,64 +27,64 @@
           "title": "Will China invade Taiwan by December 31, 2027?",
           "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
           "probability": 0.085,
-          "volume": 4162720.920628,
+          "volume": 4169476.7030140003,
           "volume_24h": 0.0,
           "close_time": "2028-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 388.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 387.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x057da165b096d1f3a59d87bcad68649aecd18dc25c89a6d083530d1aaac18146",
           "title": "Will China invade Taiwan by June 30, 2027?",
           "url": "https://polymarket.com/event/will-china-invade-taiwan-by-june-30-2027",
-          "probability": 0.048,
-          "volume": 639165.572041,
+          "probability": 0.046,
+          "volume": 639562.3188809999,
           "volume_24h": 0.0,
           "close_time": "2027-07-01T03:59:00Z",
           "liquid": true,
-          "days_to_close": 204.3,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 203.2,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x96498c10c79ecaafa2bbb92ada36c7ff617913b03d9220f8c95ce7d6776a0b0c",
           "title": "Will China blockade Taiwan by December 31, 2026??",
           "url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026",
-          "probability": 0.0175,
-          "volume": 546676.794012,
+          "probability": 0.0165,
+          "volume": 550135.4740120001,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x88d94a120cac3331616d82b949de1d65d9a098a4bae3a86ada3fac1d0bd08f89",
           "title": "Will China blockade Taiwan by December 31, 2027?",
           "url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026",
-          "probability": 0.105,
-          "volume": 20384.988633999998,
+          "probability": 0.095,
+          "volume": 20516.618634,
           "volume_24h": 0.0,
           "close_time": "2028-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 388.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 387.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0xfbb181d1e887296084052a0127bc60a03228d395af023a1ae5742bd6f8260fae",
           "title": "Will China blockade Taiwan by June 30, 2027?",
           "url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026",
-          "probability": 0.055,
-          "volume": 15457.190664999998,
+          "probability": 0.065,
+          "volume": 16691.490839,
           "volume_24h": 0.0,
           "close_time": "2027-07-01T03:59:00Z",
           "liquid": false,
-          "days_to_close": 204.3,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 203.2,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         }
       ]
     },
@@ -108,26 +108,26 @@
           "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
           "title": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
-          "probability": 0.055,
-          "volume": 3890561.330842,
+          "probability": 0.06,
+          "volume": 3903754.697907,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
           "title": "Russia x Ukraine ceasefire by December 31, 2026?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
-          "probability": 0.0265,
-          "volume": 2279773.0366550004,
+          "probability": 0.0175,
+          "volume": 2301335.3927019997,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -135,51 +135,51 @@
           "title": "Russia x Ukraine ceasefire agreement by March 31, 2027?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
           "probability": 0.205,
-          "volume": 457973.40741300007,
+          "volume": 458167.669913,
           "volume_24h": 0.0,
           "close_time": "2027-04-01T03:59:00Z",
           "liquid": true,
-          "days_to_close": 113.3,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 112.2,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4",
           "title": "Russia x Ukraine ceasefire by March 31, 2027?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
-          "probability": 0.11,
-          "volume": 410092.898604,
+          "probability": 0.115,
+          "volume": 410255.281066,
           "volume_24h": 0.0,
           "close_time": "2027-04-01T03:59:00Z",
           "liquid": true,
-          "days_to_close": 113.3,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 112.2,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x6160c02bc34107f6f84ad8a9f1efd42c02e607fbcc154b720949231c5558acc2",
           "title": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
-          "probability": 0.465,
-          "volume": 376158.5718390001,
+          "probability": 0.475,
+          "volume": 377531.67381000007,
           "volume_24h": 0.0,
           "close_time": "2027-06-01T03:59:00Z",
           "liquid": true,
-          "days_to_close": 174.3,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 173.2,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723",
           "title": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
-          "probability": 0.12,
-          "volume": 368401.395621,
+          "probability": 0.115,
+          "volume": 369433.035818,
           "volume_24h": 0.0,
           "close_time": "2027-02-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 54.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 53.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -187,25 +187,25 @@
           "title": "Russia x Ukraine ceasefire agreement by June 30, 2027?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
           "probability": 0.515,
-          "volume": 255783.93302400003,
+          "volume": 256240.323024,
           "volume_24h": 0.0,
           "close_time": "2027-07-01T03:59:00Z",
           "liquid": true,
-          "days_to_close": 204.3,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 203.2,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x9d03dc73aeadaa0c31e31de3f4ac946fe1cf7c67a72020c5223aeab23a16ac9c",
           "title": "Russia x Ukraine ceasefire by December 31, 2027?",
           "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
-          "probability": 0.325,
-          "volume": 209044.448109,
+          "probability": 0.315,
+          "volume": 209369.03963999997,
           "volume_24h": 0.0,
           "close_time": "2028-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 388.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 387.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         }
       ]
     },
@@ -221,13 +221,13 @@
           "market_id": "0xfdc73f10edf0266756686f35b5712cffa828b0940fc015e0426c76c934c2105d",
           "title": "US recession by end of 2026?",
           "url": "https://polymarket.com/event/us-recession-by-end-of-2026",
-          "probability": 0.0205,
-          "volume": 2617935.243038001,
+          "probability": 0.0175,
+          "volume": 2621852.503038,
           "volume_24h": 0.0,
           "close_time": "2027-01-31T00:00:00Z",
           "liquid": true,
-          "days_to_close": 53.2,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 52.1,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -235,12 +235,12 @@
           "title": "US recession by end of 2027?",
           "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
           "probability": 0.325,
-          "volume": 68369.82223399998,
+          "volume": 68751.768512,
           "volume_24h": 0.0,
           "close_time": "2027-12-31T23:59:00Z",
           "liquid": true,
-          "days_to_close": 388.2,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 387.1,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -252,21 +252,21 @@
           "volume_24h": 0.0,
           "close_time": "2028-02-01T04:59:00Z",
           "liquid": false,
-          "days_to_close": 419.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 418.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0x7792ac948fb4883019481e5b446d777a0be2e23b60496a90e7c312bf36f43708",
           "title": "Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?",
           "url": "https://polymarket.com/event/dem-sweep-and-us-recession-by-end-of-2027",
-          "probability": 0.634,
+          "probability": 0.598,
           "volume": 3011.8933509999997,
           "volume_24h": 0.0,
           "close_time": "2028-02-01T04:59:00Z",
           "liquid": false,
-          "days_to_close": 419.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 418.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         }
       ]
     },
@@ -282,13 +282,13 @@
           "market_id": "0xd4e77ba6f29fc093509d24f508631abd445ecf506bbdc9c4c80e60256a318527",
           "title": "Will no Fed rate cuts happen in 2026?",
           "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-          "probability": 0.989,
-          "volume": 10107844.637902,
+          "probability": 0.9945,
+          "volume": 10182499.521977002,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -300,8 +300,8 @@
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -313,8 +313,8 @@
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -326,8 +326,21 @@
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
+        },
+        {
+          "source": "polymarket",
+          "market_id": "0x5e082f0b57f47a29044aa35b4c5658393122e659d5feae521c06b57cdd7f905c",
+          "title": "Will 1 Fed rate cut happen in 2026?",
+          "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
+          "probability": 0.0015,
+          "volume": 4288076.6585599985,
+          "volume_24h": 0.0,
+          "close_time": "2027-01-01T04:59:00Z",
+          "liquid": true,
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -339,8 +352,8 @@
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
@@ -348,38 +361,25 @@
           "title": "Will 12 or more Fed rate cuts happen in 2026?",
           "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
           "probability": 0.0005,
-          "volume": 4202983.159586,
+          "volume": 4203217.849586,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
-        },
-        {
-          "source": "polymarket",
-          "market_id": "0x5e082f0b57f47a29044aa35b4c5658393122e659d5feae521c06b57cdd7f905c",
-          "title": "Will 1 Fed rate cut happen in 2026?",
-          "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-          "probability": 0.004,
-          "volume": 4139530.747344,
-          "volume_24h": 0.0,
-          "close_time": "2027-01-01T04:59:00Z",
-          "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         },
         {
           "source": "polymarket",
           "market_id": "0xe0d9f508a249e0070db06eb7d1e1fb17eb23c963f6fb722c4c3f81e23240c1cd",
           "title": "Will 2 Fed rate cuts happen in 2026?",
           "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-          "probability": 0.0035,
-          "volume": 3779421.607825999,
+          "probability": 0.001,
+          "volume": 3831357.8416669997,
           "volume_24h": 0.0,
           "close_time": "2027-01-01T04:59:00Z",
           "liquid": true,
-          "days_to_close": 23.4,
-          "fetched_at": "2026-12-08T19:47:02+00:00"
+          "days_to_close": 22.3,
+          "fetched_at": "2026-12-09T22:46:19+00:00"
         }
       ]
     }
@@ -1872,8 +1872,376 @@
       "market_id": "0xffa0accb74987c0dc33a70eb3780c1da160206bcfb3ef5d16c1667bc5c459c78",
       "probability": 0.0005,
       "volume": 4202983.159586
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "taiwan_military_action",
+      "source": "polymarket",
+      "market_id": "0x057da165b096d1f3a59d87bcad68649aecd18dc25c89a6d083530d1aaac18146",
+      "probability": 0.046,
+      "volume": 639562.3188809999
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x08f1d018dc73d4df073a64f7184ab77aff8a977c076e28383a65394668a39be9",
+      "probability": 0.625,
+      "volume": 19037.260904
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x1007def1d4c6a24fed07e3149d7794c9bf8971eb344691259992a21968d434c8",
+      "probability": 0.085,
+      "volume": 10001.662864
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x1adf074e048fa613f4ddbc0766088748a48d120a3a713b0183e219032a411ae3",
+      "probability": 0.0005,
+      "volume": 5337669.288101
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x1e4ad3d340dbb9149ec6d2873bf6f519bddc1eb0f89665605fd90d226dd06b78",
+      "probability": 0.515,
+      "volume": 256240.323024
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x2368d2604c9c2b95bc98c51bd50c66e5351caebf05b9fe79d3398c387fe29a89",
+      "probability": 0.0005,
+      "volume": 3540630.6251669996
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x270b8e5dac0c25d7adf5f0df5472de74c1b0ad36260a67e403120d23006ccd3f",
+      "probability": 0.145,
+      "volume": 87002.45950100002
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x2b19d23ba678929babfd5154a155eade5c957656117eb1d601ba2c2cb74f2337",
+      "probability": 0.595,
+      "volume": 26707.310381999996
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x2ef59a55bf60ef28edad3a6eaa6ea9bcecbafa721dc9d0d1e73eb2c74516debd",
+      "probability": 0.205,
+      "volume": 458167.669913
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4",
+      "probability": 0.115,
+      "volume": 410255.281066
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "us_recession",
+      "source": "polymarket",
+      "market_id": "0x3407f91ec33975dff75a9ef4054d40d1bf73a64fbb09a4b40026639f46f8a577",
+      "probability": 0.325,
+      "volume": 68751.768512
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723",
+      "probability": 0.115,
+      "volume": 369433.035818
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x4914bfdd892a48c341b5e0f41ec10475a815f2277273110b16f95e21084bfe75",
+      "probability": 0.0005,
+      "volume": 4251610.740320001
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x4ec6fcb43fe1a32163c7da09d54a99ab9bf6abdc6fd49939d7ad67d696a3248b",
+      "probability": 0.0005,
+      "volume": 4336547.367517999
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
+      "probability": 0.06,
+      "volume": 3903754.697907
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x5e082f0b57f47a29044aa35b4c5658393122e659d5feae521c06b57cdd7f905c",
+      "probability": 0.0015,
+      "volume": 4288076.6585599985
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x6160c02bc34107f6f84ad8a9f1efd42c02e607fbcc154b720949231c5558acc2",
+      "probability": 0.475,
+      "volume": 377531.67381000007
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x757c144993b3cb831e04c42bfcff8c18864c7da4f4688a5939d2f62e031cbc87",
+      "probability": 0.0005,
+      "volume": 4994923.819515999
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "us_recession",
+      "source": "polymarket",
+      "market_id": "0x7792ac948fb4883019481e5b446d777a0be2e23b60496a90e7c312bf36f43708",
+      "probability": 0.598,
+      "volume": 3011.8933509999997
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x7ee722a07e0f84405f1267bc1c84eb95bd6348454453abf445618e778af8fd18",
+      "probability": 0.0005,
+      "volume": 3084058.710133999
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+      "probability": 0.0175,
+      "volume": 2301335.3927019997
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "us_recession",
+      "source": "polymarket",
+      "market_id": "0x8849f81a7d0a42510c1a6c06fb05b1ba7f2efd328b0366e0d8f4ca5600e473e3",
+      "probability": 0.325,
+      "volume": 4246.42627
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "taiwan_military_action",
+      "source": "polymarket",
+      "market_id": "0x88d94a120cac3331616d82b949de1d65d9a098a4bae3a86ada3fac1d0bd08f89",
+      "probability": 0.095,
+      "volume": 20516.618634
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x8d4966e84ae80f24b2e14643fdd45364e354229e11e2c17903b4b1763cfbe67c",
+      "probability": 0.0015,
+      "volume": 3171885.2707170006
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x8f6e229b232e78abeb98531958b046fe8edd1404642d194f04101bcd8f89a8a3",
+      "probability": 0.49,
+      "volume": 161.763798
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0x93a3b80b1fb485057add882b55d12011ea011fedd9abededad86ac6cb53a2802",
+      "probability": 0.0075,
+      "volume": 274636.91417600005
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "taiwan_military_action",
+      "source": "polymarket",
+      "market_id": "0x96498c10c79ecaafa2bbb92ada36c7ff617913b03d9220f8c95ce7d6776a0b0c",
+      "probability": 0.0165,
+      "volume": 550135.4740120001
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0x9d03dc73aeadaa0c31e31de3f4ac946fe1cf7c67a72020c5223aeab23a16ac9c",
+      "probability": 0.315,
+      "volume": 209369.03963999997
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0xa1092f590e543158e3f230aca48efd8c1c53198d68d96fcd9c6ef6a83937bb9d",
+      "probability": 0.645,
+      "volume": 100996.18542399998
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0xae554f30b7ba3de62193b969264d817329c44111cbb0364042a091e229b24d66",
+      "probability": 0.645,
+      "volume": 19152.102298
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xaece8d6062d3e3eb9845b32441a4ab06eb2ef332c0228bc6a36add450647c7c4",
+      "probability": 0.0005,
+      "volume": 2869220.1129900003
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0xb3b0aebe0883b11310c60e6eec36db02e94956fa81e5a534c654733759f0e5b6",
+      "probability": 0.64,
+      "volume": 88030.05712299998
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0xbdab12a222060b29a0238cbfff86c5108a31ee492ee67be3f292f8697eea7d31",
+      "probability": 0.265,
+      "volume": 148969.743475
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xc55bf1244918dc9063cba31d4845e4ac5e9afbf6c748c48056aac986be592f80",
+      "probability": 0.315,
+      "volume": 42.541920000000005
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0xc5f9143bcc0e82e37e85b04359dba98fc7266fc0b21e7e5efc98da0b3a181d38",
+      "probability": 0.145,
+      "volume": 9721.069073
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xd4e77ba6f29fc093509d24f508631abd445ecf506bbdc9c4c80e60256a318527",
+      "probability": 0.9945,
+      "volume": 10182499.521977002
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "taiwan_military_action",
+      "source": "polymarket",
+      "market_id": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
+      "probability": 0.009,
+      "volume": 48478592.48800501
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xe0d9f508a249e0070db06eb7d1e1fb17eb23c963f6fb722c4c3f81e23240c1cd",
+      "probability": 0.001,
+      "volume": 3831357.8416669997
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xe67323c3396c4732f6d811877cf6e4c1bb8fabe5e2386d4459cd0a6f8c162576",
+      "probability": 0.0255,
+      "volume": 11787.831235
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "taiwan_military_action",
+      "source": "polymarket",
+      "market_id": "0xe6d5e5da83874cd82c9b651a8a5d4fc541a800a295fb62e85124b4f5a04a4b7d",
+      "probability": 0.085,
+      "volume": 4169476.7030140003
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "russia_ukraine_ceasefire",
+      "source": "polymarket",
+      "market_id": "0xea73edf70a088c4939d28ef861eb45db380078ac9eede411608c774ced5e944b",
+      "probability": 0.555,
+      "volume": 25104.162268000004
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xee626bbe5e0c1e5d29e5f0b0155d09b5c980774bfe7fcaed6ff0e11976f3ef4c",
+      "probability": 0.295,
+      "volume": 982.736096
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "taiwan_military_action",
+      "source": "polymarket",
+      "market_id": "0xfbb181d1e887296084052a0127bc60a03228d395af023a1ae5742bd6f8260fae",
+      "probability": 0.065,
+      "volume": 16691.490839
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "us_recession",
+      "source": "polymarket",
+      "market_id": "0xfdc73f10edf0266756686f35b5712cffa828b0940fc015e0426c76c934c2105d",
+      "probability": 0.0175,
+      "volume": 2621852.503038
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xfe28cb84a714b1a964290d7fd2587e71d57e905678c8ab64488449b24be78e52",
+      "probability": 0.0005,
+      "volume": 3323607.1228899993
+    },
+    {
+      "date": "2026-12-09",
+      "watch_id": "fed_rate_cut",
+      "source": "polymarket",
+      "market_id": "0xffa0accb74987c0dc33a70eb3780c1da160206bcfb3ef5d16c1667bc5c459c78",
+      "probability": 0.0005,
+      "volume": 4203217.849586
     }
   ],
   "errors": [],
-  "updated_at": "2026-12-08T19:47:02+00:00"
+  "updated_at": "2026-12-09T22:46:19+00:00"
 }
