@@ -21511,6 +21511,1994 @@
       "published_at": "2026-12-08T16:53:12+00:00",
       "collected_at": "2026-12-08T23:32:11+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-a58932040796617f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Anthropic restricts Claude AI models from testing internet encryption over security concerns",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/technology/anthropic-restricts-claude-ai-models-from-testing-internet-encryption-over-security-concerns-article-14099496.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fd075087cea9155",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DoorDash Says Hackers Used AI Tools To Breach User Data",
+      "summary": "",
+      "source": "businessworld.in",
+      "domain": "businessworld.in",
+      "url": "https://www.businessworld.in/article/doordash-says-hackers-used-ai-tools-to-breach-user-data-637240",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65bf27dbc42e80c0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Australia Post data hack shows world we are in now",
+      "summary": "",
+      "source": "mandurahmail.com.au",
+      "domain": "mandurahmail.com.au",
+      "url": "https://www.mandurahmail.com.au/story/9405759/australia-post-data-hack-shows-world-we-are-in-now",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af73e63fb13f833c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Peru Expands Immigration Data Sharing for Travellers",
+      "summary": "",
+      "source": "riotimesonline.com",
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/peru-immigration-data-sharing-decree-expats-2026",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e812f3128967de8",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Iconic waterwall to glow in long - awaited arts Triennial",
+      "summary": "",
+      "source": "mandurahmail.com.au",
+      "domain": "mandurahmail.com.au",
+      "url": "https://www.mandurahmail.com.au/story/9406231/iconic-waterwall-to-glow-in-long-awaited-arts-triennial",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d00c5cc3ddb3695c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Somalia : Khaled Bin Mohamed Bin Zayed Opens 2026 United Nations Water Conference in Abu Dhabi",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612090113.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-049e5bb2937566b1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "India GCC Export Value Could Grow 2 . 6 - Fold To $255 Bn By FY31 : BCG",
+      "summary": "",
+      "source": "businessworld.in",
+      "domain": "businessworld.in",
+      "url": "https://www.businessworld.in/article/india-s-gcc-export-value-could-grow-2-6-fold-to-255-bn-by-fy3-637366",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-19d2012bb253f2f8",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Data Centre Firms Raise $1 . 6 Bn In 2026 , 60 Times 2025 Level",
+      "summary": "",
+      "source": "businessworld.in",
+      "domain": "businessworld.in",
+      "url": "https://www.businessworld.in/article/data-centre-firms-raise-1-6-bn-in-2026-60-times-2025-level-637367",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61d7e93663e0a8bc",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing , lawsuit says",
+      "summary": "",
+      "source": "asiaone.com",
+      "domain": "asiaone.com",
+      "url": "https://www.asiaone.com/world/chatgpt-helped-canada-school-shooter-avoid-detection-she-plotted-mass-killing-lawsuit-says",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-40ba31e347d36d1e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The new job market and skills that are in high demand",
+      "summary": "",
+      "source": "standardmedia.co.ke",
+      "domain": "standardmedia.co.ke",
+      "url": "https://www.standardmedia.co.ke/business/opinion/article/2001563875/the-new-job-market-and-skills-that-are-in-high-demand",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab91361097745a05",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Inside Woolworth day from hell as CEO answers questions for first time : Customers complain about being left out of pocket over cancelled orders - as supermarket says no timeline for end of online shopping total shutdown",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16355661/Woolworths-Amanda-Bardwell-update.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6397835d4b6bd5ea",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NEC Earns Two Major Wins in Digital Identity",
+      "summary": "",
+      "source": "laosnews.net",
+      "domain": "laosnews.net",
+      "url": "http://www.laosnews.net/news/279492354/nec-earns-two-major-wins-in-digital-identity",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8407125079f38e9a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Why Brand Differentiation Will Define Business Success in 2027",
+      "summary": "",
+      "source": "laosnews.net",
+      "domain": "laosnews.net",
+      "url": "http://www.laosnews.net/news/279492375/why-brand-differentiation-will-define-business-success-in-2027",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5ad2a8270ca076bb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Australia Post data hack shows world we are in now",
+      "summary": "",
+      "source": "greatlakesadvocate.com.au",
+      "domain": "greatlakesadvocate.com.au",
+      "url": "https://www.greatlakesadvocate.com.au/story/9405759/australia-post-data-hack-shows-world-we-are-in-now",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27dc9d81b5a34914",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "oklahomacitysun.com",
+      "domain": "oklahomacitysun.com",
+      "url": "http://www.oklahomacitysun.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b75782e24cc010d7",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "SRM AP Marks Sixth Convocation , Celebrating Academic Excellence and Achievement",
+      "summary": "",
+      "source": "laosnews.net",
+      "domain": "laosnews.net",
+      "url": "http://www.laosnews.net/news/279492363/srm-ap-marks-sixth-convocation-celebrating-academic-excellence-and-achievement",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c58419eb2881a340",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "SIBS 2026 surpasses target , records RM9 . 96 billion in potential transactions",
+      "summary": "",
+      "source": "malaysiakini.com",
+      "domain": "malaysiakini.com",
+      "url": "https://www.malaysiakini.com/announcement/916129-sibs-2026-surpasses-target-records-rm996-billion-in-potential-transactions",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6688b0a169c9d395",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Your degree may not be enough to get jobs anymore ; here how AI skills are rewriting India hiring rules",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/education/your-degree-may-not-be-enough-to-get-jobs-anymore-here-s-how-ai-skills-are-rewriting-india-s-hiring-rules-article-14099497.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6142d1c79c466629",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "summary": "",
+      "source": "hppr.org",
+      "domain": "hppr.org",
+      "url": "https://www.hppr.org/npr-news/2026-12-08/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ddddda5ca9e956aa",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "OpenAI : Infamou and worshipped : How ChatGPT helped a school shooter plan fatal attack",
+      "summary": "",
+      "source": "watoday.com.au",
+      "domain": "watoday.com.au",
+      "url": "https://www.watoday.com.au/world/north-america/infamous-and-worshipped-how-chatgpt-helped-a-school-shooter-plan-fatal-attack-20261209-p61kw8.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-894bbd6d0b5cf391",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "ADB raises India FY26 GDP growth forecast to 7 . 1 %, flags AI slowdown and rising inflation risks",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-50903109113e0202",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Britain to boost offensive cyber capabilities with £2 . 5 billion investment",
+      "summary": "",
+      "source": "933thedrive.com",
+      "domain": "933thedrive.com",
+      "url": "https://www.933thedrive.com/2026/12/09/britain-to-boost-offensive-cyber-capabilities-with-2-5-billion-investment",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47b612bce92b2c09",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Calm urged as Woolworth cyber outage triggers outrage",
+      "summary": "",
+      "source": "nynganobserver.com.au",
+      "domain": "nynganobserver.com.au",
+      "url": "https://www.nynganobserver.com.au/story/9405970/calm-urged-as-woolworths-cyber-outage-triggers-outrage",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2d45640f120a135a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Africell partners with Flytxt to advance digital customer engagement",
+      "summary": "",
+      "source": "laosnews.net",
+      "domain": "laosnews.net",
+      "url": "http://www.laosnews.net/news/279492353/africell-partners-with-flytxt-to-advance-digital-customer-engagement",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e9f4d23b6e57b68",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "From AI literacy to creative thinking : Top skills employers will value in 2027 , according to WEF report",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c0bb7cc7d0ab699e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan",
+      "summary": "",
+      "source": "asiaone.com",
+      "domain": "asiaone.com",
+      "url": "https://www.asiaone.com/asia/japan-targets-20-gw-new-ai-data-centre-capacity-2035-under-growth-plan",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-818374adecfb2323",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ceo-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors/article71794040.ece",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1420c2b90d77f802",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AI Shopping Agents Could Reshape How Consumers Choose FMCG Brands , Says Sanjiv Mehta",
+      "summary": "",
+      "source": "businessworld.in",
+      "domain": "businessworld.in",
+      "url": "https://www.businessworld.in/article/ai-shopping-agents-could-reshape-how-consumers-choose-fmcg-brands-says-sanjiv-mehta-637324",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf4252d762dabe58",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "greekherald.com",
+      "domain": "greekherald.com",
+      "url": "http://www.greekherald.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-53922b003b306edc",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "One job for every £13m : analysis raises questions over local benefits of datacentre investment",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bcb9496cc349441d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Australian Market Maintains Early Losses In Mid - market",
+      "summary": "",
+      "source": "rttnews.com",
+      "domain": "rttnews.com",
+      "url": "https://www.rttnews.com/story.aspx?Id=3721582",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-658791ff9dc39ab5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Anthropic Restricts Claude Models From Developing Methods To Break Encryption",
+      "summary": "",
+      "source": "businessworld.in",
+      "domain": "businessworld.in",
+      "url": "https://www.businessworld.in/article/anthropic-restricts-claude-models-from-developing-methods-to-break-encryption-637369",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cfc4004521bd127e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "mainemirror.com",
+      "domain": "mainemirror.com",
+      "url": "http://www.mainemirror.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b051a022febb20b5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nestlé investigating possible cyber attack after files theft",
+      "summary": "",
+      "source": "yorkpress.co.uk",
+      "domain": "yorkpress.co.uk",
+      "url": "https://www.yorkpress.co.uk/news/26799822.nestl-investigating-possible-cyberattack-files-theft",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ecd29de74e32a8c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "India Confident of Trade Deal with Canada During PM Modi December Visit",
+      "summary": "",
+      "source": "openthemagazine.com",
+      "domain": "openthemagazine.com",
+      "url": "https://openthemagazine.com/world/99-confident-of-deal-indian-high-commissioner-to-canada-looks-forward-to-bilateral-trade-deal",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4183a236b9ea4092",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Accra AI hackathon winner beat 1 , 000 sign - ups without CV – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/09/accra-ai-hackathon-winner-beat-1000-sign-ups-without-cv",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-699d20cdc1ac3ca1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Tinubu off to US for G20 Summit - Blueprint Newspapers Limited",
+      "summary": "",
+      "source": "blueprint.ng",
+      "domain": "blueprint.ng",
+      "url": "https://blueprint.ng/tinubu-off-to-us-for-g20-summit",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0a9e06f00690115d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Woolworths hack : How AI cyberattacks expose every big Australian business to similar attacks",
+      "summary": "",
+      "source": "theage.com.au",
+      "domain": "theage.com.au",
+      "url": "https://www.theage.com.au/business/companies/we-re-all-on-notice-after-woolies-debacle-including-corporate-australia-20261209-p61l0y.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-74f141b33ac48be5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Government launches new cyber plan to make united kingdom harder target for hackers",
+      "summary": "",
+      "source": "kentonline.co.uk",
+      "domain": "kentonline.co.uk",
+      "url": "https://www.kentonline.co.uk/news/national/government-launches-new-cyber-plan-to-make-uk-harder-target-for-hackers-175315",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a745b27b336abd48",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Calm urged as Woolworth cyber outage triggers outrage",
+      "summary": "",
+      "source": "mandurahmail.com.au",
+      "domain": "mandurahmail.com.au",
+      "url": "https://www.mandurahmail.com.au/story/9405970/calm-urged-as-woolworths-cyber-outage-triggers-outrage",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cee92275a8a7b203",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Citi Kospi target for 2027 and top picks",
+      "summary": "",
+      "source": "cnbc.com",
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-abf5f171220fc3e2",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Kenya has learned many lessons on nuclear energy from 60 countries",
+      "summary": "",
+      "source": "standardmedia.co.ke",
+      "domain": "standardmedia.co.ke",
+      "url": "https://www.standardmedia.co.ke/opinion/article/2001563877/kenya-has-learned-many-lessons-on-nuclear-energy-from-60-countries",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-130be3735bdc2721",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "shanghainews.net",
+      "domain": "shanghainews.net",
+      "url": "http://www.shanghainews.net/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-39959f59e95792b3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Lawmakers propose $12 . 5 billion in new funding for FAA air traffic control",
+      "summary": "",
+      "source": "kfgo.com",
+      "domain": "kfgo.com",
+      "url": "https://kfgo.com/2026/12/08/lawmakers-propose-12-5-billion-in-new-funding-for-faa-air-traffic-control",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c2dfd734f49d2b8a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "summary": "",
+      "source": "krvs.org",
+      "domain": "krvs.org",
+      "url": "https://www.krvs.org/npr-news/2026-12-08/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a3d4ed81cd457d34",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "russiaherald.com",
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-50decc57adc2beed",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Calm urged as Woolworth cyber outage triggers outrage",
+      "summary": "",
+      "source": "greatlakesadvocate.com.au",
+      "domain": "greatlakesadvocate.com.au",
+      "url": "https://www.greatlakesadvocate.com.au/story/9405970/calm-urged-as-woolworths-cyber-outage-triggers-outrage",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61949a5719dd4945",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Ethereum Foundation Advocates Open Scrutiny of Cryptography Work",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Ethereum-Foundation-Advocates-Open-Scrutiny-of-Cryptography-Work-1784812",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0e8500e790a35c4f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . prosecutors accuse Megaspeed of facilitating Nvidia chip smuggling to China",
+      "summary": "",
+      "source": "cphpost.dk",
+      "domain": "cphpost.dk",
+      "url": "https://cphpost.dk/2026-12-09/global/u-s-prosecutors-accuse-megaspeed-of-facilitating-nvidia-chip-smuggling-to-china",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Denmark",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ad7c0141f6f8b48c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Asian Markets Trade Mostly Lower",
+      "summary": "",
+      "source": "rttnews.com",
+      "domain": "rttnews.com",
+      "url": "https://www.rttnews.com/story.aspx?Id=3721581",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08b23528301c7b37",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+      "summary": "",
+      "source": "haitisun.com",
+      "domain": "haitisun.com",
+      "url": "http://www.haitisun.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22d31fc4e16f9732",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Why Australia needs to prepare against malicious nation - state backed cyber attacks",
+      "summary": "",
+      "source": "2gb.com",
+      "domain": "2gb.com",
+      "url": "https://www.2gb.com/why-australia-needs-to-prepare-against-malicious-nation-state-backed-cyber-attacks",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-85fd282d7bc608d1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Australia Post data hack shows world we are in now",
+      "summary": "",
+      "source": "nynganobserver.com.au",
+      "domain": "nynganobserver.com.au",
+      "url": "https://www.nynganobserver.com.au/story/9405759/australia-post-data-hack-shows-world-we-are-in-now",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a41da00341f4a3c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Jamie Dimon , David Solomon to attend White House AI security meeting",
+      "summary": "",
+      "source": "cnbc.com",
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published_at": "2026-12-09T06:30:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb7b30200ba6f159",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ccb9c915e1536bcb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The US AI advantage relies on hard power , not better tech",
+      "summary": "",
+      "source": "taipeitimes.com",
+      "domain": "taipeitimes.com",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Taiwan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6db25cec36a4f41f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "987theriver.iheart.com",
+      "domain": "987theriver.iheart.com",
+      "url": "https://987theriver.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-53da178540b77c31",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft calls for legal limits on dangerous AI capabilities , warns of risks to encryption",
+      "summary": "",
+      "source": "birminghamstar.com",
+      "domain": "birminghamstar.com",
+      "url": "http://www.birminghamstar.com/news/279490969/microsoft-calls-for-legal-limits-on-dangerous-ai-capabilities-warns-of-risks-to-encryption",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-45ae94d5a6a1d1e5",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AI companies are fueling fears of catastrophe . The US government is finally responding",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/ai-companies-fueling-fears-catastrophe-163215000.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-313d9de382c0854e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Microsoft calls for legal limits on dangerous AI capabilities , warns of risks to encryption",
+      "summary": "",
+      "source": "heraldglobe.com",
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279490969/microsoft-calls-for-legal-limits-on-dangerous-ai-capabilities-warns-of-risks-to-encryption",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-38d64f1cf8c064eb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nonpoint Address AI Artwork Allegations in New Statement",
+      "summary": "",
+      "source": "rock967online.com",
+      "domain": "rock967online.com",
+      "url": "https://rock967online.com/ixp/366/p/nonpoint-address-ai-artwork-allegations-statement",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9a2033b2d8defbbd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "buckeyecountry105.iheart.com",
+      "domain": "buckeyecountry105.iheart.com",
+      "url": "https://buckeyecountry105.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4aaa88e16c46b70f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Top 100 Taiwan business groups achieve record assets , revenue amid AI boom",
+      "summary": "",
+      "source": "taipeitimes.com",
+      "domain": "taipeitimes.com",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869121",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Taiwan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-596754b816922d45",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UAE key partner in strengthening global humanitarian response : OCHA",
+      "summary": "",
+      "source": "heraldglobe.com",
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279491131/uae-key-partner-in-strengthening-global-humanitarian-response-ocha",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d64f6fcd5e3e5375",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Wall Street opens higher , ending two - day sell - off",
+      "summary": "",
+      "source": "sentinelandenterprise.com",
+      "domain": "sentinelandenterprise.com",
+      "url": "https://www.sentinelandenterprise.com/2026/12/08/wall-street-ai-stocks",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e04eed58bb74bb96",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "wild955.iheart.com",
+      "domain": "wild955.iheart.com",
+      "url": "https://wild955.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-04c2edcd4fb83925",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NSA backs AI firms in cryptography research row",
+      "summary": "",
+      "source": "straitstimes.com",
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/world/us-nsa-says-it-is-collaborating-with-ai-firms-to-defend-against-foreign-spies",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9be41c1904398129",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "US NSA says it is collaborating with AI firms to defend against foreign spies",
+      "summary": "",
+      "source": "hot96.com",
+      "domain": "hot96.com",
+      "url": "https://hot96.com/2026/12/08/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af4600764385ebcf",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Global arms sales hit record $766 billion",
+      "summary": "",
+      "source": "albuquerqueexpress.com",
+      "domain": "albuquerqueexpress.com",
+      "url": "http://www.albuquerqueexpress.com/news/279489205/global-arms-sales-hit-record-usd766-billion",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-616e84e1c21ecb40",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "New York Times Sues Elon Musk AI Company Over Grok Copyright Claims",
+      "summary": "",
+      "source": "knst.iheart.com",
+      "domain": "knst.iheart.com",
+      "url": "https://knst.iheart.com/content/2026-12-08-new-york-times-sues-elon-musks-ai-company-over-grok-copyright-claims",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cb26effa1c45c339",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "kiss1045fm.iheart.com",
+      "domain": "kiss1045fm.iheart.com",
+      "url": "https://kiss1045fm.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6d357843f8c62f8b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "EUIPO seeks stronger ties with Indian trade bodies to help companies expand in Europe : Director Inge Buffolo",
+      "summary": "",
+      "source": "heraldglobe.com",
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279490937/euipo-seeks-stronger-ties-with-indian-trade-bodies-to-help-companies-expand-in-europe-director-inge-buffolo",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d921cc83d1e682df",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "New York Times Sues Elon Musk AI Company Over Grok Copyright Claims",
+      "summary": "",
+      "source": "1019bigwaax.iheart.com",
+      "domain": "1019bigwaax.iheart.com",
+      "url": "https://1019bigwaax.iheart.com/content/2026-12-08-new-york-times-sues-elon-musks-ai-company-over-grok-copyright-claims",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-58be6057fcec8149",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "newsroomamerica . com",
+      "summary": "",
+      "source": "newsroomamerica.com",
+      "domain": "newsroomamerica.com",
+      "url": "https://newsroomamerica.com/?before=128249",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-32c05d7ae243e887",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Here are the latest news and big news to follow",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/newsletter/the-morning-brew/here-are-the-latest-news-and-big-news-to-follow/article71792770.ece",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc3dc755ba42789a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "z1043.iheart.com",
+      "domain": "z1043.iheart.com",
+      "url": "https://z1043.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-776e1c2b694f349a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "channeldayton.iheart.com",
+      "domain": "channeldayton.iheart.com",
+      "url": "https://channeldayton.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5379f67019e48395",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UK moves to bring standalone AI chatbots under Online Safety Act",
+      "summary": "",
+      "source": "thenews.com.pk",
+      "domain": "thenews.com.pk",
+      "url": "https://www.thenews.com.pk/latest/1426882-uk-moves-to-bring-standalone-ai-chatbots-under-online-safety-act",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-059a07b15b8cbb87",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "kste.iheart.com",
+      "domain": "kste.iheart.com",
+      "url": "https://kste.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-64d187f393b7bbcf",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+      "summary": "",
+      "source": "news4jax.com",
+      "domain": "news4jax.com",
+      "url": "https://www.news4jax.com/news/politics/2026/12/08/the-latest-rep-alexandria-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54a2b96036cf1d6a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "kase1007.iheart.com",
+      "domain": "kase1007.iheart.com",
+      "url": "https://kase1007.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7c4082c1c81c1d09",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "VP Radhakrishnan meets united kingdom parliamentary delegation , highlights partnership under Vision 2035",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/vp-radhakrishnan-meets-uk-parliamentary-delegation-highlights-partnership-under-vision-2035--20261208205526",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-054f075f37135a6f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Global arms sales hit record $766 billion",
+      "summary": "",
+      "source": "birminghamstar.com",
+      "domain": "birminghamstar.com",
+      "url": "http://www.birminghamstar.com/news/279489205/global-arms-sales-hit-record-usd766-billion",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b03db34745b14e2f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "1073rocks.iheart.com",
+      "domain": "1073rocks.iheart.com",
+      "url": "https://1073rocks.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8537ccfa69d5e5a8",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "q947fm.iheart.com",
+      "domain": "q947fm.iheart.com",
+      "url": "https://q947fm.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e321f556471d7bd7",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Chinese Executive Who Worked on Behalf of Megaspeed Charged With Diverting Nvidia Chips to China",
+      "summary": "",
+      "source": "theepochtimes.com",
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/us/chinese-ceo-who-worked-on-behalf-of-megaspeed-charged-with-diverting-nvidia-chips-to-china-6134229",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-18a626403fb57812",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "A 35 - year - old actor licenses her voice to AI , making $4 , 500 a month for about a day work . This costly mistake taught her how to cash in",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/35-old-actor-licenses-her-161500000.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bfa04d29548549a1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Wall Street wobbles under the weight of big technology companies following a two - day sell - off",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/wall-street-wobbles-under-the-weight-of-big-technology-companies-following-a-two-day-sell/article_53e6a3a3-7e26-5a1e-bf79-ba9b33c6d254.html",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6889b7152e28d89c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "1059therock.iheart.com",
+      "domain": "1059therock.iheart.com",
+      "url": "https://1059therock.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-599a8c0484fa798e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Dubai Unveils Comprehensive Patient Data View , Unified Patient Record to Eliminate Duplicate Tests and Enhance Care",
+      "summary": "",
+      "source": "gulfnews.com",
+      "domain": "gulfnews.com",
+      "url": "https://gulfnews.com/uae/no-more-duplicate-tests-and-treatments-in-dubai-as-dha-puts-patients-health-journey-in-one-record-1.500775860",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United Arab Emirates",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-03ad4615e19e974a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Hold That Thought : On AI in the classroom",
+      "summary": "",
+      "source": "michigandaily.com",
+      "domain": "michigandaily.com",
+      "url": "https://www.michigandaily.com/opinion/columns/hold-that-thought-on-ai-in-the-classroom",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72c2e28898fa5fa3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . Charges Chinese Executive with Helping Megaspeed Divert Nvidia Chips to China",
+      "summary": "",
+      "source": "breitbart.com",
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/economy/2026/12/08/ap-chinese-executive-accused-of-helping-megaspeed-divert-nvidia-chips-to-china",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e1c95ab95fa8d709",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "New York Times Sues Elon Musk AI Company Over Grok Copyright Claims",
+      "summary": "",
+      "source": "wiod.iheart.com",
+      "domain": "wiod.iheart.com",
+      "url": "https://wiod.iheart.com/content/2026-12-08-new-york-times-sues-elon-musks-ai-company-over-grok-copyright-claims",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e884503dacdfa2c1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | Grubhub and Instacart Vets Launch Food Delivery Firm Bites",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/startups/2026/grubhub-and-instacart-vets-launch-food-delivery-firm-bites",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-914e43d8211b5fbd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Murder Convict Escapes Prison By Swapping Places With Her 15 - Year - Old Daughter",
+      "summary": "",
+      "source": "wiod.iheart.com",
+      "domain": "wiod.iheart.com",
+      "url": "https://wiod.iheart.com/content/2026-12-08-murder-convict-escapes-prison-by-swapping-places-with-her-15-year-old-daughter",
+      "published_at": "2026-12-08T17:15:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-304fa6f3a74b0866",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T07:55:55+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4de71e58e8cf7709",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T10:33:42+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6a1a50f2d4c25553",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T09:49:37+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-26067bad6793f0c0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T05:54:58+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cdfadfa9bcded6fa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T11:01:36+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cbc6a0530bfb3e6b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T09:31:05+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0452146731e10a02",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T16:34:44+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3409c22403d09e85",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T02:05:35+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d06cd22e8ad973c8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What AOC's Senate run could mean for her political future",
+      "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T21:24:03+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-658cc0996d09f2b0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T22:09:55+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dace0f46a64f270c",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+      "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists in New York on Tuesday, briefing from the country’s capital Mogadishu.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6c3a419faab720c8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "RSF warns 20-year low in journalist deaths hides growing global risks",
+      "summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+      "published_at": "2026-12-09T10:49:38+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b18baa7566738240",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+      "summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+      "published_at": "2026-12-09T10:46:41+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aaf35dac8665ac66",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+      "summary": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+      "published_at": "2026-12-09T10:38:43+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5ce362631e00a21a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+      "summary": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+      "published_at": "2026-12-09T10:33:41+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-beec016b7179f897",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
+      "summary": "Cricket Australia chief admits Smith, Warner and Bancroft 'paid an enormous price' in the aftermath of the scandal.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/cricket-australia-will-consider-apologising-for-sandpapergate-punishments?traffic_source=rss",
+      "published_at": "2026-12-09T10:31:46+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e272f4f4b3596681",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thousands protest AfD’s historic rise to power in German state",
+      "summary": "Thousands took to the streets across Germany to protest the far-right AfD’s rise to power in Saxony-Anhalt.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss",
+      "published_at": "2026-12-09T10:26:34+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aabf539e8e589e52",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why Pakistan is battling a wheat crisis despite being a major producer",
+      "summary": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
+      "published_at": "2026-12-09T10:03:46+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f98c5c36c9a327cc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+      "summary": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+      "published_at": "2026-12-09T09:51:31+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9edf8e80261e7465",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+      "summary": "The mathematical, machine-only language is beyond human understanding, making oversight extremely tricky.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+      "published_at": "2026-12-09T09:33:43+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-172a79f22bcd5800",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Manchester City financial rule breaches: The 10 most interesting findings",
+      "summary": "Man City were found guilty on all but one of 115 charges of breaching the Premier League’s financial rules.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
+      "published_at": "2026-12-09T09:31:37+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a9003e563d59b557",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Novak Djokovic won’t break all-time tennis Grand Slam record: Rafael Nadal",
+      "summary": "'He's taken care of his body at the highest level but he has been a privileged guy,' Nadal said of his longtime rival.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/novak-djokovic-wont-break-all-time-tennis-grand-slam-record-rafael-nadal?traffic_source=rss",
+      "published_at": "2026-12-09T09:23:38+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9648f3af9a7d8049",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+      "summary": "Hezbollah has shut down the capital in its latest show of force against the political leadership.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+      "published_at": "2026-12-09T09:23:10+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b7e109f39b0ad19a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+      "summary": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+      "published_at": "2026-12-09T09:15:54+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-eaaaf5936a65fb4e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+      "summary": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
+      "published_at": "2026-12-09T09:06:06+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e963458094c1cdc9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "India quarantines over 400 people after Nipah outbreak deaths",
+      "summary": "Health officials in southern India have stepped up testing and sanitation drives after the virus killed four people.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
+      "published_at": "2026-12-09T08:35:14+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5ad7abeb7fd174fe",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Netanyahu’s toxic legacy will haunt Israel for years to come",
+      "summary": "From the rise of the far right to the genocide inflicted on Gaza, Netanyahu leaves behind a country profoundly changed",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+      "published_at": "2026-12-09T08:26:31+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-99485b2510d9702d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+      "summary": "British Palestinian filmmaker Said Zagha dedicated the Best British Short Film award for Coyotes at the BIFA.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+      "published_at": "2026-12-09T08:09:37+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-505fd00ef660886a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+      "summary": "Woolworths shuts online shopping after hackers breached a customer database with 14 million customer records.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+      "published_at": "2026-12-09T07:58:31+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f7d7b6a395e79867",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "North Korea fires multiple short-range ballistic missiles",
+      "summary": "South Korea's military says projectiles were launched from the Pyongyang area towards the Sea of Japan.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+      "published_at": "2026-12-09T07:43:46+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ba752d28db39640f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+      "summary": "Roads in Beirut paralysed as the group protests against judicial scrutiny, prompting fears of wider unrest in Lebanon.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+      "published_at": "2026-12-09T07:37:51+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6f96392c8220cd80",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mamdani unveils plan to tax the super rich",
+      "summary": "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+      "published_at": "2026-12-09T07:36:09+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a5c48f946aa6aa61",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Deaf Pakistani squash player aiming to be world number one",
+      "summary": "Sana Bahadar, who has been entirely deaf and speech-impaired since birth, reached a career-high world ranking of 151.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
+      "published_at": "2026-12-09T07:30:38+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ce4e372dc790a79e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot vows to establish October 7 inquiry commission",
+      "summary": "Gadi Eisenkot, Israel’s likely next prime minister, says he will establish an inquiry into the October 7 attacks next we",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
+      "published_at": "2026-12-09T07:24:14+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-72d9253e65412912",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Syrians mark second anniversary of revolution, but huge challenges remain",
+      "summary": "People celebrated two years since former President Bashar al-Assad fled Syria, but major hurdles remain.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
+      "published_at": "2026-12-09T07:21:34+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-26a3a74ad90217e9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
+      "summary": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
+      "published_at": "2026-12-09T07:15:33+00:00",
+      "collected_at": "2026-12-09T11:16:43+00:00",
+      "metadata": {}
     }
   ]
 }
