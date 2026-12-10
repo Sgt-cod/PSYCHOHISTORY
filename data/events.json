@@ -23499,6 +23499,2151 @@
       "published_at": "2026-12-09T07:15:33+00:00",
       "collected_at": "2026-12-09T11:16:43+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-05c28f7c96060bb7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "What Next for Mortgage Rates in 2027 After Latest Fed Hike ? | Homes",
+      "summary": "",
+      "source": "homenewshere.com",
+      "domain": "homenewshere.com",
+      "url": "https://homenewshere.com/national/homes/article_8364361c-4ea1-5cf9-b12f-83ff512677ea.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b19bc6840339361f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Letters : call for a safer crossing on Alexandrina Drive | The Canberra Times",
+      "summary": "",
+      "source": "canberratimes.com.au",
+      "domain": "canberratimes.com.au",
+      "url": "https://www.canberratimes.com.au/story/9406075/letters-call-for-a-safer-crossing-on-alexandrina-drive",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af72cc79d768c34d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
+      "summary": "",
+      "source": "hotair.com",
+      "domain": "hotair.com",
+      "url": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4cf18ecca3d019e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/article_847eab5e-33ea-5d75-b2ab-3785849fabea.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-719ca25d622cdf05",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Raises Rates Amid Inflation Concerns | KFYR 550 AM / 99 . 7 FM",
+      "summary": "",
+      "source": "kfyr.iheart.com",
+      "domain": "kfyr.iheart.com",
+      "url": "https://kfyr.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb50f4d7f60332b7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
+      "summary": "",
+      "source": "commercialobserver.com",
+      "domain": "commercialobserver.com",
+      "url": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b19ca2c12327e603",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "LA wants 2028 Olympic organizers to disclose financial records – NBC Los Angeles",
+      "summary": "",
+      "source": "nbclosangeles.com",
+      "domain": "nbclosangeles.com",
+      "url": "https://www.nbclosangeles.com/news/local/la28-los-angeles-olympics-2028/3980612",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef46a2f468a884ca",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Jane Austen Christmas celebrations included tongue - filled mince pies , dangerous games and endless visitors - 10 - Dec - 2026",
+      "summary": "",
+      "source": "home.nzcity.co.nz",
+      "domain": "home.nzcity.co.nz",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459612&fm=psp%2Ctst",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27975f43659772c6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "NTD Evening News Full Broadcast ( Dec . 9 )",
+      "summary": "",
+      "source": "theepochtimes.com",
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/epochtv/ntd-evening-news-full-broadcast-dec-9-4-post-6134857",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a5cac05af45198d6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Billions of robots by 2041 ? Elon Musk predicts AI will surpass all human intelligence",
+      "summary": "",
+      "source": "americanbazaaronline.com",
+      "domain": "americanbazaaronline.com",
+      "url": "https://americanbazaaronline.com/2026/12/09/billions-of-robots-by-2041-elon-musk-predicts-ai-will-surpass-all-human-intelligence-494239",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5f8aeefd42a98675",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Sri Lanka Quiet Drift towards the US and Israel – Sri Lanka Guardian",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/sri-lankas-quiet-drift-towards-the-us-and-israel",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a65bf840d43e03b4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "8 Things a Vehicle History Report Wont Necessarily Tell You About a Used Car",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/8-things-vehicle-history-report-224224000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3140405348471ec4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "ASML warns of unintended consequence if US passes tighter export controls Dutch officials vow whatever it take to kill US - proposed DUV and servicing bans",
+      "summary": "",
+      "source": "tomshardware.com",
+      "domain": "tomshardware.com",
+      "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c9643ab64abd3d0d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Spain offers to help Pakistan develop its olive sector",
+      "summary": "",
+      "source": "pakistantimes.com",
+      "domain": "pakistantimes.com",
+      "url": "https://www.pakistantimes.com/spain-offers-to-help-pakistan-develop-its-olive-sector-18192",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a57a1b87bd51b99",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Home sales lowest since 2010 as Realtors push tax break",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/home-sales-lowest-since-2010-215100000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7505efe22a9f7485",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Six Auckland local boards set to introduce a new flat charge for ratepayers",
+      "summary": "",
+      "source": "nzherald.co.nz",
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/nz/six-auckland-local-boards-set-to-introduce-a-new-flat-charge-for-ratepayers/AIQR7WXGN5HQLF5EG2FCAG7URM",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb31f2d4cf48aebd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "summary": "",
+      "source": "kasu.org",
+      "domain": "kasu.org",
+      "url": "https://www.kasu.org/business-economy/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62499c4f2b1c3d5e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Pakistan and united kingdom agree to establish Joint Economic and Trade Committee as trade reaches £6 billion",
+      "summary": "",
+      "source": "pakistantimes.com",
+      "domain": "pakistantimes.com",
+      "url": "https://www.pakistantimes.com/pakistan-uk-joint-economic-trade-committee-2026-18229",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-213ee2f1c729ced6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Falcons sign S Sydney Brown to two - year extension",
+      "summary": "",
+      "source": "thefan1075.com",
+      "domain": "thefan1075.com",
+      "url": "https://www.thefan1075.com/2026/12/09/falcons-sign-s-sydney-brown-to-two-year-extension",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cb891e8b1892ac08",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Update : U . S . Fed hikes interest rate to tame persistent inflation",
+      "summary": "",
+      "source": "heraldglobe.com",
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279493907/update-us-fed-hikes-interest-rate-to-tame-persistent-inflation",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a30ed80f008f3eee",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US Fed raises interest rates by 25 bps to 4 - 4 . 25 per cent , says inflation remains elevated",
+      "summary": "",
+      "source": "newzealandstar.com",
+      "domain": "newzealandstar.com",
+      "url": "http://www.newzealandstar.com/news/279493754/us-fed-raises-interest-rates-by-25-bps-to-4-425-per-cent-says-inflation-remains-elevated",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e94dd11552e267f4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Live updates : Federal Reserve lifts key interest rate , signals more hikes despite Trump pressure | National & World",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/live-updates-federal-reserve-lifts-key-interest-rate-signals-more-hikes-despite-trump-s-pressure/article_577e31ff-9202-5028-92a1-554ea4efe118.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c11491bfe445f8f8",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed rate hike will hit those with credit card debt hardest – NBC Los Angeles",
+      "summary": "",
+      "source": "nbclosangeles.com",
+      "domain": "nbclosangeles.com",
+      "url": "https://www.nbclosangeles.com/news/national-international/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/3980601",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-37272f4bd3a0fce0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Mag Mile Capital Reports Third Quarter 2026 Revenue Growth of 221 % and Return to Profitability ; Announces Investment in Next - Generation AI Platform , OrigynAI",
+      "summary": "",
+      "source": "nugget.ca",
+      "domain": "nugget.ca",
+      "url": "https://www.nugget.ca/press-releases/newsfile/mag-mile-capital-reports-third-quarter-2026-revenue-growth-of-221-and-return-to-profitability-announces-investment-in-next-generation-ai-platform-origynai",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2042ae16afb062f4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Jane Austen Christmas celebrations included tongue - filled mince pies , dangerous games and endless visitors - 10 - Dec - 2026",
+      "summary": "",
+      "source": "home.nzcity.co.nz",
+      "domain": "home.nzcity.co.nz",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459612&fm=psp%2Ctsf",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9453f61fb3f9250b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Dynacor Adopts Shareholder Rights Plan to Protect Against Creeping Bids and Unequal Treatment of Shareholders",
+      "summary": "",
+      "source": "chathamdailynews.ca",
+      "domain": "chathamdailynews.ca",
+      "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/dynacor-adopts-shareholder-rights-plan-to-protect-against-creeping-bids-and-unequal-treatment-of-shareholders",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8947904cd4e7ef2c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Warren Buffett Dies At 96 - Fulton County News",
+      "summary": "",
+      "source": "fultoncountynews.com",
+      "domain": "fultoncountynews.com",
+      "url": "https://www.fultoncountynews.com/articles/warren-buffett-dies-at-96",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df46a0b279070377",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Pakistan signs $500 million ADB loan for climate and disaster resilience",
+      "summary": "",
+      "source": "pakistantimes.com",
+      "domain": "pakistantimes.com",
+      "url": "https://www.pakistantimes.com/pakistan-signs-500-million-adb-loan-for-climate-and-disaster-resilience-18228",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f10300895fadf138",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Pan - African Franchise Leaders Converge in Johannesburg to Chart a Continental Blueprint at the FASA",
+      "summary": "",
+      "source": "businessghana.com",
+      "domain": "businessghana.com",
+      "url": "http://www.businessghana.com/site/news/general/361197/Pan-African-Franchise-Leaders-Converge-in-Johannesburg-to-Chart-a-Continental-Blueprint-at-the-FASA-",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4cb0240512698f3d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Not scheduled to announce trade deal with India at G20 in Miami : U . S . State Secretary Rubio",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b1b4101b26dfe3f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Raises Rates Amid Inflation Concerns | News Radio 1400 WRAK",
+      "summary": "",
+      "source": "wrak.iheart.com",
+      "domain": "wrak.iheart.com",
+      "url": "https://wrak.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3e2961f1700ea7e1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US Fed raises interest rates by 25 bps to 4 - 4 . 25 per cent , says inflation remains elevated",
+      "summary": "",
+      "source": "myanmarnews.net",
+      "domain": "myanmarnews.net",
+      "url": "http://www.myanmarnews.net/news/279493754/us-fed-raises-interest-rates-by-25-bps-to-4-425-per-cent-says-inflation-remains-elevated",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Myanmar",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-adbdf6e287878126",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed raises rates , predicts additional increases despite pressure to lower rates by Trump",
+      "summary": "",
+      "source": "ktxs.com",
+      "domain": "ktxs.com",
+      "url": "https://ktxs.com/news/nation-world/fed-raises-rates-predicts-additional-increases-despite-pressure-to-lower-rates-by-trump-intrerest-kevin-warsh-federal-reserve-economy-borrowing-tariffs-central-bank",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf4076fdcf65226f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "DIFC becomes the region largest Chinese financial services cluster as more than 200 Chinese firms scale from Dubai",
+      "summary": "",
+      "source": "beijingbulletin.com",
+      "domain": "beijingbulletin.com",
+      "url": "http://www.beijingbulletin.com/news/279493348/difc-becomes-the-region-largest-chinese-financial-services-cluster-as-more-than-200-chinese-firms-scale-from-dubai",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a3ce1a280da49d0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed raises interest rates : What it could mean for your mortgage or car loan",
+      "summary": "",
+      "source": "foxla.com",
+      "domain": "foxla.com",
+      "url": "https://www.foxla.com/news/fed-rate-decision-interest-hike",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6dd120481ac77f01",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Dynacor Adopts Shareholder Rights Plan to Protect Against Creeping Bids and Unequal Treatment of Shareholders",
+      "summary": "",
+      "source": "simcoereformer.ca",
+      "domain": "simcoereformer.ca",
+      "url": "https://www.simcoereformer.ca/press-releases/globe-newswire/dynacor-adopts-shareholder-rights-plan-to-protect-against-creeping-bids-and-unequal-treatment-of-shareholders",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae2fcc35addd65fe",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed rate hike will impact credit card users , but you can get proactive",
+      "summary": "",
+      "source": "paradisepost.com",
+      "domain": "paradisepost.com",
+      "url": "https://www.paradisepost.com/2026/12/09/fed-rate-hike-credit-cards",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-51db3a7250f98495",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "summary": "",
+      "source": "wfdd.org",
+      "domain": "wfdd.org",
+      "url": "https://www.wfdd.org/national/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-89c96a4f00c2a6de",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Insiders fret Trump repeating adversarial mistakes with Fed chief after rate hike",
+      "summary": "",
+      "source": "rawstory.com",
+      "domain": "rawstory.com",
+      "url": "https://www.rawstory.com/trump-federal-reserve-2678676659",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5fdf0d3a1d66bd19",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Iran imposes public - sector shutdown amid gas shortages as US ramps up economic pressure",
+      "summary": "",
+      "source": "kesq.com",
+      "domain": "kesq.com",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-40a945580d045275",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Playing an Aussie conman made this actor unbearable",
+      "summary": "",
+      "source": "centralwesterndaily.com.au",
+      "domain": "centralwesterndaily.com.au",
+      "url": "https://www.centralwesterndaily.com.au/story/9406420/playing-an-aussie-conman-made-this-actor-unbearable",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab385ab07426da4f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Federal Reserve lifts key interest rate , signals more hikes to come",
+      "summary": "",
+      "source": "1011now.com",
+      "domain": "1011now.com",
+      "url": "https://www.1011now.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8af4d29f232fcc3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US , Pakistan discuss opportunities to enhance trade , investment",
+      "summary": "",
+      "source": "dunyanews.tv",
+      "domain": "dunyanews.tv",
+      "url": "https://dunyanews.tv/en/Business/987446-us-pakistan-discuss-opportunities-to-enhance-trade-investment",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-223b7c2abd17757e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "What Next for Mortgage Rates in 2027 After Latest Fed Hike ? | News",
+      "summary": "",
+      "source": "bryantimes.com",
+      "domain": "bryantimes.com",
+      "url": "https://www.bryantimes.com/news/what-s-next-for-mortgage-rates-in-2027-after-latest-fed-hike/article_5b7d1bec-6202-5181-bc23-dc15cc2c68ec.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b658792b696c8649",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Forgive Someone This Christmas and Be Truly Free ! - Escondido Times - Advocate",
+      "summary": "",
+      "source": "times-advocate.com",
+      "domain": "times-advocate.com",
+      "url": "https://www.times-advocate.com/articles/forgive-someone-this-christmas-and-be-truly-free",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-00debd8c8a1f775d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The 7 Greatest Fantasy Books Released Since Harry Potter",
+      "summary": "",
+      "source": "collider.com",
+      "domain": "collider.com",
+      "url": "https://collider.com/best-fantasy-books-released-since-harry-potter",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ca864574dcbf259e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Government sets 29 January for National Budget",
+      "summary": "",
+      "source": "nowgrenada.com",
+      "domain": "nowgrenada.com",
+      "url": "https://nowgrenada.com/2026/12/government-sets-29-january-for-national-budget",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Grenada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-236f6d600f2a49a6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "CIDAN Market Research for the WE 03 - 12 - 26",
+      "summary": "",
+      "source": "businessghana.com",
+      "domain": "businessghana.com",
+      "url": "http://www.businessghana.com/site/news/business/361213/CIDAN-Market-Research-for-the-WE-03-12-26",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-954e1f1ee0d20a21",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "BAAJA Could Reshape Energy and Mining Innovation",
+      "summary": "",
+      "source": "natlawreview.com",
+      "domain": "natlawreview.com",
+      "url": "https://natlawreview.com/article/beyond-permitting-reform-how-baaja-could-reshape-energy-and-mining-innovation",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0c4f98d55df6a915",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Brazil holds rates steady again , keeps cautious tone",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/brazil-holds-rates-steady-again-221636000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d44fd0150dd7ed88",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+      "summary": "",
+      "source": "winknews.com",
+      "domain": "winknews.com",
+      "url": "https://www.winknews.com/news/international/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/article_66aaec48-0d07-579a-ac33-0c8e3c7d5eb3.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3373e75e0c58fad",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Dow Jones Futures : Nvidia Files 10 - Q , Broadcom Earnings Strong After Stocks Erase Fed Losses",
+      "summary": "",
+      "source": "investors.com",
+      "domain": "investors.com",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52e09610f7324244",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Raises Rates Amid Inflation Concerns | News Radio 920 AM & 104 . 7 FM",
+      "summary": "",
+      "source": "newsradiori.iheart.com",
+      "domain": "newsradiori.iheart.com",
+      "url": "https://newsradiori.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-40c449e1483623a5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Warren Buffett Wrote That Widespread Fear Is Your Friend as an Investor . History Says What the Stock Market Did After Its Other 24 Corrections Since 1950 .",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/warren-buffett-wrote-widespread-fear-224301000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5129b3578c7c8a82",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "China ships first gallium to US since 2023",
+      "summary": "",
+      "source": "mining.com",
+      "domain": "mining.com",
+      "url": "https://www.mining.com/china-ships-first-gallium-to-us-since-2023",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2be8aabc5d51f64d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Dylan Larkin , Canadiens out to reverse course against Ducks",
+      "summary": "",
+      "source": "1075thegame.com",
+      "domain": "1075thegame.com",
+      "url": "https://www.1075thegame.com/2026/12/09/dylan-larkin-canadiens-out-to-reverse-course-against-ducks",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-55535c9cc5eea539",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed raises rates again as inflation concerns outweigh job market risks",
+      "summary": "",
+      "source": "wxyz.com",
+      "domain": "wxyz.com",
+      "url": "https://www.wxyz.com/life/money/fed-raises-rates-again-as-inflation-concerns-outweigh-job-market-risks",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5446fdf9c4ba6020",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "🎥Bad news for borrowers on interest rates",
+      "summary": "",
+      "source": "greatbendpost.com",
+      "domain": "greatbendpost.com",
+      "url": "https://greatbendpost.com/posts/b82c56d2-fe5f-458b-8230-6e376f60ddd4",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae0964025a121e15",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Baldwin urges Congress to include Farm Bill in funding package",
+      "summary": "",
+      "source": "whsm.com",
+      "domain": "whsm.com",
+      "url": "https://whsm.com/news/2026/12/09/baldwin-urges-congress-to-include-farm-bill-in-funding-package",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-276e245889013ed5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Update : U . S . Fed hikes interest rate to tame persistent inflation",
+      "summary": "",
+      "source": "newzealandstar.com",
+      "domain": "newzealandstar.com",
+      "url": "http://www.newzealandstar.com/news/279493907/update-us-fed-hikes-interest-rate-to-tame-persistent-inflation",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-240c06eb8cb67613",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Anita Anand unveils Canada new North Star foreign policy ; seeks to deepen ties with India",
+      "summary": "",
+      "source": "heraldglobe.com",
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279493748/anita-anand-unveils-canada-new-north-star-foreign-policy-seeks-to-deepen-ties-with-india",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6a2ae0843f307bb",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Southeast Asia Aviation Hubs : Kuala Lumpur Challenges Rivals",
+      "summary": "",
+      "source": "eturbonews.com",
+      "domain": "eturbonews.com",
+      "url": "https://eturbonews.com/southeast-asia-aviation-hubs-kuala-lumpur-bangkok-singapore",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-570226d1b9629921",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+      "summary": "",
+      "source": "newzealandstar.com",
+      "domain": "newzealandstar.com",
+      "url": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c89b2b2da44c6674",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "At ICSC New York , Healthy Consumer Spending Has Everyone on Edge",
+      "summary": "",
+      "source": "commercialobserver.com",
+      "domain": "commercialobserver.com",
+      "url": "https://commercialobserver.com/2026/12/icsc-new-york-consumer-spending-retail",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-57263054e866fb02",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Where is the snow ? Wisconsin sees unusually warm temperatures heading into winter",
+      "summary": "",
+      "source": "wuwm.com",
+      "domain": "wuwm.com",
+      "url": "https://www.wuwm.com/no-snow-wisconsin-sees-unusually-warm-temperatures-heading-into-winter",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9331acf43550d464",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Oura faces U . S . patent setback in smart ring battle with Ultrahuman",
+      "summary": "",
+      "source": "techcrunch.com",
+      "domain": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b43eaf81f687577c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Maryland Lt . Gov . Aruna Miller to lead trade mission to India , target Indian investment",
+      "summary": "",
+      "source": "americanbazaaronline.com",
+      "domain": "americanbazaaronline.com",
+      "url": "https://americanbazaaronline.com/2026/12/09/maryland-lt-gov-aruna-miller-to-lead-trade-mission-to-india-target-indian-investment-494228",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3e190f9780150343",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Raises Rates Amid Inflation Concerns",
+      "summary": "",
+      "source": "newstalk1230.iheart.com",
+      "domain": "newstalk1230.iheart.com",
+      "url": "https://newstalk1230.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9beec00b3dfaab65",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US Federal Reserve raises benchmark rate to 4 %– 4 . 25 % as inflation stays high",
+      "summary": "",
+      "source": "pakistantimes.com",
+      "domain": "pakistantimes.com",
+      "url": "https://www.pakistantimes.com/us-federal-reserve-raises-benchmark-rate-to-4-4-25-as-inflation-stays-high-18255",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9235341480e620ae",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The 7 Most Financially Costly NBA Injuries of the Past Decade",
+      "summary": "",
+      "source": "bleacherreport.com",
+      "domain": "bleacherreport.com",
+      "url": "https://bleacherreport.com/articles/25543215-7-most-financially-costly-nba-injuries-past-decade",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72be8acd9a12257b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "DiversifyEU : European retailers and wholesalers urge market opening , not new trade barriers - EUbusiness . com",
+      "summary": "",
+      "source": "eubusiness.com",
+      "domain": "eubusiness.com",
+      "url": "https://www.eubusiness.com/sme/diversifyeu-european-retailers-and-wholesalers-urge-market-opening-not-new-trade-barriers",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e752f676c6445126",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+      "summary": "",
+      "source": "wsls.com",
+      "domain": "wsls.com",
+      "url": "https://www.wsls.com/business/2026/12/09/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da7b2f0ad92c86d2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Pakistan and Kazakhstan prepare trade roadmap targeting $1 billion by 2030",
+      "summary": "",
+      "source": "pakistantimes.com",
+      "domain": "pakistantimes.com",
+      "url": "https://www.pakistantimes.com/pakistan-kazakhstan-trade-roadmap-1-billion-2030-18320",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e185245284ad2c8f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Bears Belong In Chicago - Fulton County News",
+      "summary": "",
+      "source": "fultoncountynews.com",
+      "domain": "fultoncountynews.com",
+      "url": "https://www.fultoncountynews.com/articles/the-bears-belong-in-chicago",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f63748377c5381a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Raises Rates Amid Inflation Concerns",
+      "summary": "",
+      "source": "powertalk967.iheart.com",
+      "domain": "powertalk967.iheart.com",
+      "url": "https://powertalk967.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25f885bf4aeb72a3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Here Are My Top ETFs to Buy in 2027 and Hold for Decades",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fbbb31292f066395",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nigeria , Benin , Cameroon Agree To Integrate Border Operations , Cut Trade Delays",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/nigeria-benin-cameroon-agree-to-integrate-border-operations-cut-trade-delays",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ffd1a865a27f4c9a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Raises Rates Amid Inflation Concerns",
+      "summary": "",
+      "source": "kprcradio.iheart.com",
+      "domain": "kprcradio.iheart.com",
+      "url": "https://kprcradio.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-37a4fc0a75d4971c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Federal Reserve raises interest rates",
+      "summary": "",
+      "source": "kasu.org",
+      "domain": "kasu.org",
+      "url": "https://www.kasu.org/business-economy/2026-12-09/federal-reserve-raises-interest-rates",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-12684014678275fd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Casey ( CASY ) Q2 2027 Earnings Call Transcript",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e4832daee5902274",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "What the Fed interest rate hike really means for Black households",
+      "summary": "",
+      "source": "thegrio.com",
+      "domain": "thegrio.com",
+      "url": "https://thegrio.com/2026/12/09/what-the-feds-interest-rate-hike-really-means-for-black-households",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6323dc3d80acd67f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Shetland councillors approve next stage of Yell tunnel",
+      "summary": "",
+      "source": "thenational.scot",
+      "domain": "thenational.scot",
+      "url": "https://www.thenational.scot/news/26804723.shetland-councillors-approve-next-stage-yell-tunnel",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-83a0841dc92e820f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed raises interest rates despite Trump pressure - Economy",
+      "summary": "",
+      "source": "thejakartapost.com",
+      "domain": "thejakartapost.com",
+      "url": "http://www.thejakartapost.com/business/2026/12/10/fed-raises-interest-rates-despite-trump-pressure",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Indonesia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62a644414ec2b677",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Mag Mile Capital Reports Third Quarter 2026 Revenue Growth of 221 % and Return to Profitability ; Announces Investment in Next - Generation AI Platform , OrigynAI",
+      "summary": "",
+      "source": "chathamdailynews.ca",
+      "domain": "chathamdailynews.ca",
+      "url": "https://www.chathamdailynews.ca/press-releases/newsfile/mag-mile-capital-reports-third-quarter-2026-revenue-growth-of-221-and-return-to-profitability-announces-investment-in-next-generation-ai-platform-origynai",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52d223771c3061f3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Americans expect inflation to ease , but worries about job security grow",
+      "summary": "",
+      "source": "kktv.com",
+      "domain": "kktv.com",
+      "url": "https://www.kktv.com/life/money/americans-expect-inflation-to-ease-but-worries-about-job-security-grow",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b6ec9d38cf23748e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Chris Rufo Uncovers Another Case of Fraud in California",
+      "summary": "",
+      "source": "hotair.com",
+      "domain": "hotair.com",
+      "url": "https://hotair.com/john-s-2/2026/12/09/chris-rufo-uncovers-another-case-of-fraud-in-california-n3821760",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4513d7101e4089a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Sikh separatist group alleges India surveilling Canadians , including sitting MP , on eve of Modi visit",
+      "summary": "",
+      "source": "cbc.ca",
+      "domain": "cbc.ca",
+      "url": "https://www.cbc.ca/news/politics/india-surveillance-100-canadians-sukh-dhaliwal-sikhs-for-justice-9.7454821",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd8182cc466909b7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Cost to Build a House in Lafayette Parish",
+      "summary": "",
+      "source": "kpel965.com",
+      "domain": "kpel965.com",
+      "url": "https://kpel965.com/real-cost-building-house-lafayette-2027",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c5c73cd2823f2df",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Devin Booker Says Dejounte Murray Can Help Him Unlock NBA MVP - Caliber Potential with Suns",
+      "summary": "",
+      "source": "bleacherreport.com",
+      "domain": "bleacherreport.com",
+      "url": "https://bleacherreport.com/articles/25543478-devin-booker-says-dejounte-murray-can-help-him-unlock-nba-mvp-caliber-potential-suns",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b1899327678a5994",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Samawat & HT Partner to Offer Full Logistics Services Between Italy & Libya",
+      "summary": "",
+      "source": "maritime-executive.com",
+      "domain": "maritime-executive.com",
+      "url": "https://maritime-executive.com/corporate/samawat-ht-partner-to-offer-full-logistics-services-between-italy-libya",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5a11689bc4ba302",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "INVESTOR ALERT : Pomerantz Law Firm Investigates Claims On Behalf of ...",
+      "summary": "",
+      "source": "pr-inside.com",
+      "domain": "pr-inside.com",
+      "url": "https://www.pr-inside.com/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-r5252316.htm",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d4772ba54b88033b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rebound on Wall Street dampened by Fed rate hike",
+      "summary": "",
+      "source": "australiannews.net",
+      "domain": "australiannews.net",
+      "url": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-773998af7de6ab12",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "UN Security Council prepares 11th vote to choose Guterre successor as divisions persist",
+      "summary": "",
+      "source": "americanbazaaronline.com",
+      "domain": "americanbazaaronline.com",
+      "url": "https://americanbazaaronline.com/2026/12/09/un-security-council-prepares-11th-vote-to-choose-guterres-successor-as-divisions-persist-494264",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3bedc9a75f2def2b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed rate hike will impact credit card users , but you can get proactive",
+      "summary": "",
+      "source": "orlandosentinel.com",
+      "domain": "orlandosentinel.com",
+      "url": "https://www.orlandosentinel.com/2026/12/09/fed-rate-hike-credit-cards",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2a87b8e4b3d17272",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "summary": "",
+      "source": "ypradio.org",
+      "domain": "ypradio.org",
+      "url": "https://www.ypradio.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b988e9ef12a7d636",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rubio says US pressure on Iran will continue",
+      "summary": "",
+      "source": "newzealandstar.com",
+      "domain": "newzealandstar.com",
+      "url": "http://www.newzealandstar.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52851539be0e2c0c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "JCB considering legal response over claims it supplied machines to Russia",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/jcb-considering-legal-response-over-225743000.html",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-474e3eb5d73dbca8",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "One - game wonder from Brewer World Series - winning season inks minor league deal with Blue Jays",
+      "summary": "",
+      "source": "reviewingthebrew.com",
+      "domain": "reviewingthebrew.com",
+      "url": "https://reviewingthebrew.com/one-game-wonder-from-brewers-world-series-winning-season-inks-minor-league-deal-with-blue-jays-01m9e2zbmm70",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b5014292775e3c90",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "SF Seeks $300 Million In Budget Cuts as Mayor Pushes Tax Breaks for Multimillion - Dollar Property Deals",
+      "summary": "",
+      "source": "sfist.com",
+      "domain": "sfist.com",
+      "url": "https://sfist.com/2026/12/09/sf-seeks-300-million-in-budget-cuts-as-mayor-pushes-tax-breaks-for-million-dollar-property-deals",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fe76317bb2fe2308",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "A Five - Year Old German Luxury Coupe Offers Rolls - Royce Luxury For Less Than $50 , 000",
+      "summary": "",
+      "source": "topspeed.com",
+      "domain": "topspeed.com",
+      "url": "https://www.topspeed.com/five-year-old-mercedes-s-class-rolls-royce-luxury",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-125b5318b833e080",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T21:41:34+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c0b016d990264084",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T19:25:51+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1724b988b0ff69b7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T21:02:37+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-63dae143137062ab",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T19:29:10+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a5eacf5163ec772e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T15:45:58+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-afc36c8b62df8410",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T16:15:16+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-27d5bb279437459e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T14:14:29+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-408832cf60d1b0f9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+      "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T16:55:04+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5034ccfa69d0115c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T13:41:24+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ec1afb277b055a5d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T12:16:54+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e97dcdc809d90e79",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+      "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a972d7d997e4968c",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a0d5b4d95c76d803",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d1e70aa4c8aff72c",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+      "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-37744dcccb06888b",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+      "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a4a9d47d802d6b9",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+      "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-928d250245934cce",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5af99cb0fe1d7c0a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq bans Grand Theft Auto VI",
+      "summary": "The country's media regulator says society and children must be protected from 'harmful' content.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+      "published_at": "2026-12-10T02:36:28+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7943b0135dbd6cda",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+      "summary": "Chip giant releases latest quarterly earnings after missing deadline over 'weaknesses' in internal controls.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+      "published_at": "2026-12-10T02:21:22+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3f33f1f1a598aad0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "summary": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face 'significant challenges'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "published_at": "2026-12-10T02:05:53+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-768dcb2db1be8c16",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "published_at": "2026-12-10T02:00:56+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c794e5f3c7431296",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "summary": "Hezbollah supporters clashed overnight with riot police near Beirut's Grand Serail, the official HQ of Lebanon's PM.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+      "published_at": "2026-12-10T01:16:11+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-459d28678789192f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+      "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+      "published_at": "2026-12-10T01:15:44+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bec987457df3081d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+      "summary": "Critics have questioned why certain opposition figures have been excluded and the power the US has over the talks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
+      "published_at": "2026-12-10T01:01:13+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8dd5b671887c927c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Serbia’s students pick medical doctor as PM candidate",
+      "summary": "Serbia’s students have picked 48-year-old doctor and first-time MP Jugoslav Gasic as their PM nominee.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
+      "published_at": "2026-12-10T00:44:31+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a1b7513a0df935f6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who are the foreign military contractors operating in eastern DRC?",
+      "summary": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+      "published_at": "2026-12-10T00:06:18+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ec47763fd5fe12a6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+      "summary": "US President Trump says US is \"winning the war with Iran\" and cannot \"bring home the troops and quit\".",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a65049fa218bf80a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Canada PM Mark Carney to skip Modi rally in Toronto",
+      "summary": "The visit by Modi marks a thaw in relations ahead of a new trade agreement as many in Canada's Sikh community object.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
+      "published_at": "2026-12-09T23:55:30+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-65fd1d8969bdf52d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
+      "summary": "Porto's Pepe and Borja Sainz turn the Champions League game at Anfield after Florian Wirtz gave Liverpool the lead.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
+      "published_at": "2026-12-09T23:29:19+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b78ce52acc7b15b9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "One year on, has Australia’s social media ban for under-16s worked?",
+      "summary": "In a world-first social media ban, countries globally pattern after Australia's move.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+      "published_at": "2026-12-09T22:59:20+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-95c6691b96034f7b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "One killed in drone attack that Colombian president says targeted him",
+      "summary": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "published_at": "2026-12-09T22:26:58+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1b3db5faf720e58e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France deports pro-Palestine Swedish academic",
+      "summary": "Swedish academic and pro-Palestine activist Andreas Malm was deported from France ahead of a planned seminar.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+      "published_at": "2026-12-09T22:24:55+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3bc8c376ad0a3bc8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+      "summary": "Princess Diana's black silk 'revenge dress' has sold at auction for just under $7.2m, including fees.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+      "published_at": "2026-12-09T22:18:06+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-89a74a7a3cd66264",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+      "summary": "Real Madrid beat Arsenal 4-2 to book their place in the last-16 of the Champions League as Kylian Mbappe scores twice.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+      "published_at": "2026-12-09T22:10:15+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4081372122fd97ae",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Haiti gang violence drives families from their homes in Carrefour",
+      "summary": "Gang attacks and clashes with security forces have driven residents out of Carrefour, near Haiti’s capital.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+      "published_at": "2026-12-09T22:10:12+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-236ede26aa57a701",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France’s last two captive orcas are stuck at an abandoned marine park",
+      "summary": "Wikie and Keijo, France's last captive orcas, remain in an abandoned marine park with ageing pools.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
+      "published_at": "2026-12-09T21:51:24+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1d217e86e6cd4442",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+      "summary": "US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+      "published_at": "2026-12-09T21:00:51+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-392643fba3318727",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+      "summary": "US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro's abduction via Polymarket.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+      "published_at": "2026-12-09T20:37:18+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dfa32f502039d442",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+      "published_at": "2026-12-09T20:02:41+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6d6355fb378f4754",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+      "summary": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+      "published_at": "2026-12-09T19:48:54+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c61286beeae75996",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+      "summary": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+      "published_at": "2026-12-09T19:40:20+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cf8bbbd3b6d96ea8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+      "summary": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+      "published_at": "2026-12-09T19:33:19+00:00",
+      "collected_at": "2026-12-10T02:58:38+00:00",
+      "metadata": {}
     }
   ]
 }

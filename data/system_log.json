@@ -1208,6 +1208,39 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-10T03:04:28+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124782,
+        "collected": 192,
+        "new_events": 142,
+        "sources_ok": 51,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "worldbank:SL.UEM.TOTL.ZS:WLD",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-10T03:04:29+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 1729,
+        "clusters": 1488,
+        "new_or_rebuilt": 1488,
+        "duplicates_merged": 241,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
