@@ -1447,6 +1447,144 @@
       "base_rate": 0.3,
       "base_rate_reasoning": "Ataques cibernéticos graves ocorrem com frequência em grandes empresas, e o relato explícito do emprego de IA vem crescendo de maneira sustentada.",
       "baseline_probability": 0.3
+    },
+    {
+      "id": "FC-20261211-2565a8",
+      "type": "ai_analysis",
+      "created_at": "2026-12-11T00:43:32+00:00",
+      "description": "O Departamento de Justiça ou de Comércio dos EUA anunciará sanções formais ou acusações criminais contra pelo menos uma rede/entidade internacional por contornar restrições de exportação de chips de IA nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.4851,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-09",
+      "resolution_criteria": "SIM se houver anúncio público oficial pelo DOJ, BIS ou Tesouro dos EUA notificando acusações formais ou inclusão na Entidade List de empresa/agente por desvio ilícito de semicondutores de IA até a data de verificação.",
+      "indicators": [
+        "Ações judiciais formais e indiciamentos anunciados nos EUA",
+        "Atualizações da Entity List do BIS",
+        "Relatórios de apreensão de hardware e investigações de contrabando"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-6142d1c79c466629",
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "relevance": 0.313
+        },
+        {
+          "cluster_id": "CLU-0121577ef38bb5eb",
+          "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "relevance": 0.291
+        },
+        {
+          "cluster_id": "CLU-8b2f16c35d33624f",
+          "title": "India Promising Role in Global Semiconductor Supply Chains : Insights from Dutch Envoy Marisa Gerards , ETTelecom",
+          "relevance": 0.349
+        }
+      ],
+      "sources": [
+        {
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "url": "https://www.hppr.org/npr-news/2026-12-08/how-chatgpt-helped-canadian-school-shooter-plan-an-attack-and-avoid-detection",
+          "domain": "hppr.org"
+        },
+        {
+          "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "India Promising Role in Global Semiconductor Supply Chains : Insights from Dutch Envoy Marisa Gerards , ETTelecom",
+          "url": "https://telecom.economictimes.indiatimes.com/news/policy/very-promising-role-dutch-envoy-marisa-gerards-on-indias-growing-role-in-global-semiconductor-supply-chains/136446893",
+          "domain": "telecom.economictimes.indiatimes.com"
+        }
+      ],
+      "assumptions": [
+        "EUA manterão fiscalização rigorosa sobre redes intermediárias de tecnologia de IA",
+        "Investigações correntes sobre contrabando resultarão em medidas coercitivas públicas no semestre"
+      ],
+      "invalidating_factors": [
+        "Alteração de diretrizes políticas nos EUA afrouxando os controles de exportação",
+        "Atrasos processuais que posterguem o anúncio para além de 180 dias"
+      ],
+      "alternative_scenarios": [
+        "Investigações prosseguem sob sigilo sem anúncios públicos no prazo",
+        "Resolução administrativa direta com países intermediários sem sanções a empresas"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.52,
+      "p_ai_shrunk": 0.4851,
+      "rarity": "common",
+      "resolution_source": "Press releases oficiais do Departamento de Justiça dos EUA (DOJ) e do Bureau of Industry and Security (BIS).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Em cenários de fortes restrições comerciais e tecnológicas, ações públicas de aplicação da lei contra redes clandestinas ocorrem com frequência moderada a alta.",
+      "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261211-7f7005",
+      "type": "ai_analysis",
+      "created_at": "2026-12-11T00:43:32+00:00",
+      "description": "O Federal Open Market Committee (FOMC) do Federal Reserve anunciará ao menos um corte na taxa meta dos Federal Funds em reunião oficial nos próximos 180 dias.",
+      "category": "economy",
+      "probability": 0.2509,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-09",
+      "resolution_criteria": "SIM se o FOMC anunciar redução da meta da taxa de fundos federais em reunião até a data de verificação.",
+      "indicators": [
+        "Índices de inflação mensais nos EUA (CPI e PCE)",
+        "Atas das reuniões do FOMC e discursos de membros do Fed",
+        "Dados de desemprego e criação de vagas de trabalho nos EUA"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-1b1b4101b26dfe3f",
+          "title": "Fed Raises Rates Amid Inflation Concerns | News Radio 1400 WRAK",
+          "relevance": 0.422
+        },
+        {
+          "cluster_id": "CLU-9cf49e3898e03f6c",
+          "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
+          "relevance": 0.42
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fed Raises Rates Amid Inflation Concerns | News Radio 1400 WRAK",
+          "url": "https://wrak.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns",
+          "domain": "wrak.iheart.com"
+        },
+        {
+          "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A inflação nos EUA permanecerá acima da meta de 2%, mantendo o tom cauteloso do Fed",
+        "O aperto monetário continuará vigente sem necessidade urgente de estímulo de curto prazo"
+      ],
+      "invalidating_factors": [
+        "Desaceleração econômica acentuada ou crise financeira imprevista forçando cortes de emergência"
+      ],
+      "alternative_scenarios": [
+        "Fed mantém as taxas inalteradas ao longo de todo o período",
+        "Fed eleva juros caso ocorra repique inflacionário significativo"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.4 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.22,
+      "p_ai_shrunk": 0.2509,
+      "rarity": "common",
+      "resolution_source": "Comunicados oficiais e declarações de política monetária do Federal Reserve (FOMC).",
+      "base_rate": 0.4,
+      "base_rate_reasoning": "A taxa histórica de início de cortes de juros em ciclos avançados é de cerca de 40% em horizontes semestrais, mas a pressão inflacionária persistente relatada reduz a probabilidade atual.",
+      "watch_id": "fed_rate_cut",
+      "baseline_probability": 0.4
     }
   ]
 }
