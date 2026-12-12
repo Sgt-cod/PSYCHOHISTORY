@@ -1585,6 +1585,68 @@
       "base_rate_reasoning": "A taxa histórica de início de cortes de juros em ciclos avançados é de cerca de 40% em horizontes semestrais, mas a pressão inflacionária persistente relatada reduz a probabilidade atual.",
       "watch_id": "fed_rate_cut",
       "baseline_probability": 0.4
+    },
+    {
+      "id": "FC-20261212-517002",
+      "type": "ai_analysis",
+      "created_at": "2026-12-12T23:23:17+00:00",
+      "description": "O governo do Reino Unido ou dos Estados Unidos promulgará ao menos uma nova legislação ou regulamentação vinculante estabelecendo requisitos obrigatórios de avaliação de segurança para desenvolvedores de modelos de IA de grande porte nos próximos 365 dias.",
+      "category": "technology",
+      "probability": 0.4851,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-12",
+      "resolution_criteria": "SIM se, até 12 de dezembro de 2027, o Congresso dos EUA ou o Parlamento do Reino Unido aprovar lei, ou autoridade executiva/regulatória correspondente publicar norma vinculante, impondo testes compulsórios de segurança cibernética e mitigação de riscos catastróficos para modelos de inteligência artificial de uso geral acima de determinado limiar computacional.",
+      "indicators": [
+        "Avanço de projetos de lei sobre governança de IA nos comitês do Congresso dos EUA e Parlamento do RU",
+        "Publicação de diretrizes técnicas compulsórias por agências de segurança de IA"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-08b23528301c7b37",
+          "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+          "relevance": 0.428
+        },
+        {
+          "cluster_id": "CLU-64d187f393b7bbcf",
+          "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+          "relevance": 0.318
+        }
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors",
+          "url": "http://www.haitisun.com/news/279492187/microsoft-ceo-satya-nadella-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors",
+          "domain": "haitisun.com"
+        },
+        {
+          "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+          "url": "https://www.news4jax.com/news/politics/2026/12/08/the-latest-rep-alexandria-ocasio-cortez-announces-2028-campaign-to-replace-sen-schumer",
+          "domain": "news4jax.com"
+        }
+      ],
+      "assumptions": [
+        "Persistência de preocupações estatais com uso malicioso de IA em infraestruturas críticas e ciberataques",
+        "Vontade política dos poderes executivos em transformar compromissos voluntários em regras mandatórias"
+      ],
+      "invalidating_factors": [
+        "Impasse legislativo que impeça a votação final de propostas regulatórias sobre tecnologia",
+        "Decisão judicial ou veto executivo barrando a aplicação de requisitos obrigatórios"
+      ],
+      "alternative_scenarios": [
+        "Manutenção de autorregulação e diretrizes estritamente voluntárias sem força coercitiva formal"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.52,
+      "p_ai_shrunk": 0.4851,
+      "rarity": "common",
+      "resolution_source": "Registros legislativos formais do Congresso dos EUA (congress.gov), do Parlamento do Reino Unido (parliament.uk) ou do diário oficial do órgão regulador competente.",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Iniciativas legislativas sobre novas tecnologias frequentemente levam de 1 a 2 anos para tramitar e serem promulgadas em democracias ocidentais.",
+      "baseline_probability": 0.35
     }
   ]
 }
