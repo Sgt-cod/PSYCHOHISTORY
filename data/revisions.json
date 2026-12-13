@@ -104,6 +104,20 @@
         }
       ],
       "justification": "Revisão para cima baseada na necessidade de ajuste monetário diante da deterioração das condições de negócios globais, apesar da inflação persistente."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-13T23:11:09+00:00",
+      "previous_probability": 0.3598,
+      "new_probability": 0.2509,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-1724b988b0ff69b7",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "relevance": 0.39
+        }
+      ],
+      "justification": "Evidências recentes no agrupamento CLU-1724b988b0ff69b7 apontam para a continuidade do aperto monetário com novas elevações da taxa de juros pelo Federal Reserve e projeções de altas adicionais para conter inflação, tornando um corte de juros nos próximos 180 dias consideravelmente menos provável."
     }
   ]
 }

@@ -4704,6 +4704,520 @@
         "CLU-f390f8f47f967118"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-13-economy",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13T23:08:36+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "No cenário em andamento de 2026, a economia global é caracterizada por iniciativas de facilitação de comércio e acordos bilaterais, enquanto enfrenta pressões derivadas de aperto monetário e sanções geopolíticas. O Canadá e a Índia avançam para cortar ou eliminar a maioria de suas tarifas bilaterais, e os EUA sinalizam a extensão da trégua comercial com a China. No entanto, o aperto monetário persiste com a elevação das taxas de juros pelo Federal Reserve dos EUA e previsões de novos aumentos para 2027, somando-se a novas sanções sobre o petróleo iraniano, deteriorating business conditions na Austrália, aumento da pobreza na Argentina e perturbações econômicas severas causadas pela guerra no Sudão.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-b18baa7566738240",
+          "why_relevant": "Novas sanções dos EUA ao comércio de petróleo do Irã impactam fluxos de energia e comércio internacional."
+        },
+        {
+          "cluster_id": "CLU-0bc138824fdbaac1",
+          "why_relevant": "Canadá e Índia concordam em cortar ou eliminar a maioria das tarifas bilaterais em um esforço de reaproximação comercial."
+        },
+        {
+          "cluster_id": "CLU-d9c32c21055ed887",
+          "why_relevant": "Os EUA anunciam a extensão da trégua comercial com a China, reduzindo incertezas tarifárias imediatas."
+        },
+        {
+          "cluster_id": "CLU-1724b988b0ff69b7",
+          "why_relevant": "O Federal Reserve aumenta a taxa de juros dos EUA e indica a probabilidade de novas altas para 2027."
+        },
+        {
+          "cluster_id": "CLU-81021cdc11f028d5",
+          "why_relevant": "As condições de negócios na Austrália apresentam forte queda em meio a receios de recessão."
+        },
+        {
+          "cluster_id": "CLU-63cd5768ea9a71fb",
+          "why_relevant": "A pobreza registra novo aumento na Argentina, refletindo fragilidade socioeconômica."
+        },
+        {
+          "cluster_id": "CLU-fbbb31292f066395",
+          "why_relevant": "Nigéria, Benim e Camarões concordam em integrar operações de fronteira para cortar atrasos comerciais."
+        },
+        {
+          "cluster_id": "CLU-091d808fe48a5b79",
+          "why_relevant": "A guerra em curso no Sudão remodela negociações, comércio e a infraestrutura econômica local."
+        }
+      ],
+      "emerging_trends": [
+        "Criação de acordos comerciais bilaterais e redução tarifária para fortalecer laços econômicos globais (CLU-0bc138824fdbaac1, CLU-bf0e984289c47d28).",
+        "Manutenção do aperto monetário em grandes economias para conter pressões inflacionárias (CLU-1724b988b0ff69b7).",
+        "Adoção de tréguas tarifárias temporárias entre grandes potências para manter estabilidade operacional (CLU-d9c32c21055ed887).",
+        "Integração operacional de fronteiras regionais para otimização de fluxos de comércio local (CLU-fbbb31292f066395)."
+      ],
+      "stability_factors": [
+        "Anúncio da extensão da trégua comercial entre EUA e China (CLU-d9c32c21055ed887).",
+        "Acordo comercial para eliminação tarifária entre Canadá e Índia (CLU-0bc138824fdbaac1).",
+        "Acordo de integração de operações de fronteira entre Nigéria, Benim e Camarões (CLU-fbbb31292f066395).",
+        "Discussões entre EUA e Paquistão para fomento do comércio e investimentos (CLU-c8af4d29f232fcc3)."
+      ],
+      "instability_factors": [
+        "Aumento da taxa de juros pelo Federal Reserve nos EUA e projeção de novas altas (CLU-1724b988b0ff69b7).",
+        "Novas sanções impostas pelos EUA ao comércio de petróleo do Irã (CLU-b18baa7566738240).",
+        "Deterioração das condições de negócios e ameaça de recessão na Austrália (CLU-81021cdc11f028d5).",
+        "Elevação dos níveis de pobreza na Argentina (CLU-63cd5768ea9a71fb).",
+        "Impactos econômicos decorrentes da guerra no Sudão (CLU-091d808fe48a5b79)."
+      ],
+      "possible_consequences": [
+        "Aumento dos custos de crédito globalmente devido à taxa de juros elevada nos EUA (CLU-1724b988b0ff69b7).",
+        "Crescimento no volume de trocas comerciais bilaterais entre Índia e Canadá com a remoção de barreiras tarifárias (CLU-0bc138824fdbaac1, CLU-bf0e984289c47d28).",
+        "Redirecionamento de rotas e agentes no comércio internacional de energia em razão das sanções ao petróleo iraniano (CLU-b18baa7566738240)."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica e Economia: sanções econômicas utilizadas como instrumento de pressão sobre o comércio de energia iraniano (CLU-b18baa7566738240).",
+        "Segurança e Economia: conflitos armados desestruturando o ecossistema de negócios e comércio regional no Sudão (CLU-091d808fe48a5b79).",
+        "Política Interna e Economia: reformas e ambiente econômico na Argentina impactando diretamente os índices sociais de pobreza (CLU-63cd5768ea9a71fb)."
+      ],
+      "uncertainties": [
+        "O impacto definitivo e a extensão dos aumentos de juros projetados pelos EUA até 2027 sobre economias emergentes (CLU-1724b988b0ff69b7).",
+        "A sustentabilidade da tréguas comerciais entre grandes potências no longo prazo (CLU-d9c32c21055ed887).",
+        "A escassez de dados consolidados do ano corrente em andamento (2026) para os indicadores globais de PIB, inflação e desemprego."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-091d808fe48a5b79",
+        "CLU-0bc138824fdbaac1",
+        "CLU-1724b988b0ff69b7",
+        "CLU-24148ee09a995cb4",
+        "CLU-3bfacee2ffb0426d",
+        "CLU-4b3c601fdb37a103",
+        "CLU-63cd5768ea9a71fb",
+        "CLU-7286ae51ab580c84",
+        "CLU-81021cdc11f028d5",
+        "CLU-b18baa7566738240",
+        "CLU-b7e109f39b0ad19a",
+        "CLU-bf0e984289c47d28",
+        "CLU-c8af4d29f232fcc3",
+        "CLU-d9c32c21055ed887",
+        "CLU-fbbb31292f066395"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-13-geopolitics",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13T23:08:36+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em dezembro de 2026, a conjuntura geopolítica e das relações internacionais é marcada por iniciativas diplomáticas e a continuidade de conflitos regionais no Oriente Médio, na Europa Oriental e na África. No Oriente Médio, a imposição de novas sanções dos EUA ao comércio de petróleo iraniano [CLU-b18baa7566738240] ocorre em paralelo a perdas orçamentárias no Catar [CLU-2881615b015bab1c] e à escalada do conflito envolvendo ataques de mísseis Houthi contra Riade [CLU-9740d2ec2de2507d]. Na Europa Oriental, discutem-se cenários para negociações de paz entre Ucrânia e Rússia [CLU-5eee20d2fed9ae44, CLU-3f33f1f1a598aad0], enquanto membros da NATO rejeitam exigências russas de retirada militar [CLU-b6943af55df4e12e]. No Sudão, a diplomacia norte-americana solicita um cessar-fogo de 90 dias [CLU-768dcb2db1be8c16].",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-b18baa7566738240",
+          "why_relevant": "Adoção de novas sanções dos EUA ao comércio de petróleo do Irã, intensificando a pressão geopolítica na região."
+        },
+        {
+          "cluster_id": "CLU-2881615b015bab1c",
+          "why_relevant": "Previsão de déficit orçamentário de US$ 5,4 bilhões no Catar devido aos impactos econômicos dos conflitos ligados ao Irã."
+        },
+        {
+          "cluster_id": "CLU-9740d2ec2de2507d",
+          "why_relevant": "Escalada militar com disparos de mísseis Houthi visando Riade no contexto do conflito no Iêmen."
+        },
+        {
+          "cluster_id": "CLU-5eee20d2fed9ae44",
+          "why_relevant": "Pressão dos EUA sobre a liderança ucraniana para considerar negociações visando o fim da guerra."
+        },
+        {
+          "cluster_id": "CLU-3f33f1f1a598aad0",
+          "why_relevant": "Avaliação por Ucrânia, EUA e países europeus de possíveis conversas de paz com a Rússia."
+        },
+        {
+          "cluster_id": "CLU-b6943af55df4e12e",
+          "why_relevant": "Recusa da Romênia diante das demandas da Rússia para remoção de tropas da NATO do Leste Europeu."
+        },
+        {
+          "cluster_id": "CLU-768dcb2db1be8c16",
+          "why_relevant": "Iniciativa diplomática dos EUA propondo cessar-fogo de 90 dias no Sudão."
+        },
+        {
+          "cluster_id": "CLU-7cb75d14ab5158e8",
+          "why_relevant": "Acompanhamento pelo Conselho de Segurança da ONU do frágil progresso político na Síria."
+        }
+      ],
+      "emerging_trends": [
+        "Crescimento das ponderações multilaterais e bilaterais para acordos de paz na Ucrânia e cessar-fogo no Sudão [CLU-5eee20d2fed9ae44, CLU-3f33f1f1a598aad0, CLU-768dcb2db1be8c16].",
+        "Endurecimento das medidas coercitivas e sanções petroleiras contra o Irã pelos EUA [CLU-b18baa7566738240].",
+        "Manutenção do alinhamento defensivo de aliados da NATO na Europa Oriental em resposta às exibições de força da Rússia [CLU-b6943af55df4e12e].",
+        "Transbordamento de tensões militares do Oriente Médio para o equilíbrio fiscal de Estados produtores do Golfo [CLU-2881615b015bab1c]."
+      ],
+      "stability_factors": [
+        "Abertura para debates e sondagens sobre termos para negociações de paz na Ucrânia [CLU-3f33f1f1a598aad0, CLU-5eee20d2fed9ae44].",
+        "Apelos internacionais organizados para interrupção de hostilidades no Sudão [CLU-768dcb2db1be8c16].",
+        "Esforços das economias do Golfo em sinalizar estabilidade operacional apesar da volatilidade regional [CLU-fd4e8a1a23b90ec2]."
+      ],
+      "instability_factors": [
+        "Ataques com mísseis Houthi contra alvos na Arábia Saudita e intensificação dos combates no Iêmen [CLU-9740d2ec2de2507d].",
+        "Aumento das restrições e sanções sobre o setor petroleiro do Irã [CLU-b18baa7566738240].",
+        "Divergências persistentes entre a Rússia e a NATO sobre a postura militar no Leste Europeu [CLU-b6943af55df4e12e]."
+      ],
+      "possible_consequences": [
+        "Eventual estabelecimento de mesa de negociação diplomática para o conflito russo-ucraniano caso os atores cheguem a consensos prévios [CLU-3f33f1f1a598aad0].",
+        "Aprofundamento de déficits fiscais em governos do Golfo caso tensões regionais continuem a afetar receitas do setor de energia [CLU-2881615b015bab1c].",
+        "Agravamento da crise socioeconômica e humanitária caso propostas de cessar-fogo não sejam aceitas no Sudão [CLU-768dcb2db1be8c16, CLU-091d808fe48a5b79]."
+      ],
+      "cross_dimension_links": [
+        "Dimensão Econômica: Impactos diretos de sanções e conflitos armados sobre as receitas públicas e o comércio no Golfo e no Sudão [CLU-2881615b015bab1c, CLU-091d808fe48a5b79].",
+        "Dimensão Humanitária: Efeitos colaterais das guerras e instabilidades em áreas como Darfur, Iêmen e Gaza [CLU-4da9ec6289151d07, CLU-2af3f264848a9714]."
+      ],
+      "uncertainties": [
+        "Limitação da base de evidências fornecida, composta majoritariamente por cobertura de imprensa de curto prazo.",
+        "Incerteza quanto à disposição efetiva das partes envolvidas na guerra da Ucrânia em aceitar os termos de paz debatidos pelos parceiros internacionais [CLU-3f33f1f1a598aad0, CLU-5eee20d2fed9ae44].",
+        "Efetividade da proposta de cessar-fogo de 90 dias no Sudão sem confirmação do aceite dos grupos combatentes [CLU-768dcb2db1be8c16]."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-091d808fe48a5b79",
+        "CLU-0c6ebfd92e0c7ee0",
+        "CLU-2881615b015bab1c",
+        "CLU-2af3f264848a9714",
+        "CLU-3f33f1f1a598aad0",
+        "CLU-4da9ec6289151d07",
+        "CLU-5eee20d2fed9ae44",
+        "CLU-66826358e6999601",
+        "CLU-768dcb2db1be8c16",
+        "CLU-7cb75d14ab5158e8",
+        "CLU-9740d2ec2de2507d",
+        "CLU-b18baa7566738240",
+        "CLU-b6943af55df4e12e",
+        "CLU-dfa32f502039d442",
+        "CLU-fd4e8a1a23b90ec2"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-13-technology",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13T23:08:36+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de tecnologia, inteligência artificial e automação apresenta desdobramentos focados em salvaguardas de IA, cibercrimes e segurança de infraestrutura tecnológica. Notificam-se apelos de líderes da indústria e ações governamentais nos EUA para conter riscos associados ao avanço da IA, enquanto relatórios apontam a utilização de modelos generativos na facilitação de atos ilícitos. Paralelamente, persistem vulnerabilidades cibernéticas em órgãos estatais e corporações, motivando governos a ampliarem investimentos em capacidades cibernéticas ofensivas e defensivas, ao mesmo tempo em que investigações apontam tentativas de contornar restrições ao comércio global de chips de IA.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-08b23528301c7b37",
+          "why_relevant": "Destaca a proposta do CEO da Microsoft por salvaguardas no desenvolvimento de IA inspiradas nos setores nuclear e aeroespacial."
+        },
+        {
+          "cluster_id": "CLU-45ae94d5a6a1d1e5",
+          "why_relevant": "Registra a reação do governo dos EUA em relação aos receios de catástrofes associados a empresas de IA."
+        },
+        {
+          "cluster_id": "CLU-64d187f393b7bbcf",
+          "why_relevant": "Refere-se ao indiciamento nos EUA alegando facilitação do contrabando de chips de IA da Nvidia para a China."
+        },
+        {
+          "cluster_id": "CLU-6142d1c79c466629",
+          "why_relevant": "Evidencia o uso do ChatGPT no planejamento de um ataque no Canadá para burlar mecanismos de detecção."
+        },
+        {
+          "cluster_id": "CLU-50903109113e0202",
+          "why_relevant": "Informa o investimento de 2,5 bilhões de libras pelo Reino Unido para reforçar suas capacidades cibernéticas ofensivas."
+        },
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "why_relevant": "Relata incidente de segurança cibernética sofrido pela Autoridade de Energia Atômica do Reino Unido."
+        },
+        {
+          "cluster_id": "CLU-4aaa88e16c46b70f",
+          "why_relevant": "Demonstra o impacto do boom da IA no crescimento de ativos e receitas de grupos empresariais em Taiwan."
+        },
+        {
+          "cluster_id": "CLU-0a9e06f00690115d",
+          "why_relevant": "Aborda como ciberataques impulsionados por IA expõem vulnerabilidades em grandes empresas."
+        }
+      ],
+      "emerging_trends": [
+        "Crescimento das pressões e iniciativas para estabelecimento de marcos regulatórios e salvaguardas rigorosas para a IA (CLU-08b23528301c7b37, CLU-45ae94d5a6a1d1e5).",
+        "Uso de ferramentas de IA generativa por atores maliciosos para auxiliar no planejamento de atos criminosos (CLU-6142d1c79c466629).",
+        "Tentativas de burlar sanções e controles de exportação no mercado global de semicondutores de IA (CLU-64d187f393b7bbcf).",
+        "Elevação de investimentos estatais diretos em capacidades cibernéticas militares e ofensivas (CLU-50903109113e0202)."
+      ],
+      "stability_factors": [
+        "Iniciativas estatais e corporativas para propor padrões formais de segurança no desenvolvimento tecnológico (CLU-08b23528301c7b37, CLU-45ae94d5a6a1d1e5).",
+        "Aumento de aportes financeiros públicos voltados à proteção e infraestrutura de cibersegurança (CLU-50903109113e0202)."
+      ],
+      "instability_factors": [
+        "Incidentes de segurança cibernética em instalações estratégicas e órgãos de pesquisa atômica (CLU-6da7e0285c3e2055).",
+        "Emprego de tecnologias automatizadas e IA para potencializar ciberataques contra empresas (CLU-0a9e06f00690115d).",
+        "Redes clandestinas de distribuição e desvio de componentes de hardware avançado de IA (CLU-64d187f393b7bbcf)."
+      ],
+      "possible_consequences": [
+        "Adopção de regulações mais severas sobre o acesso publicamente disponível a modelos de linguagem avançados.",
+        "Endurecimento das fiscalizações e sanções sobre a cadeia de suprimentos de chips e infraestrutura de supercomputação.",
+        "Aumento das despesas públicas e privadas em tecnologias defensivas contra ataques cibernéticos aprimorados por IA."
+      ],
+      "cross_dimension_links": [
+        "Defesa e segurança internacional: incidentes cibernéticos em infraestruturas sensíveis (CLU-6da7e0285c3e2055) e ampliação de capacidade cibernética ofensiva (CLU-50903109113e0202).",
+        "Geopolítica e comércio internacional: investigações de contrabando de semicondutores entre potências econômicas (CLU-64d187f393b7bbcf)."
+      ],
+      "uncertainties": [
+        "Extensão dos impactos causados pelos incidentes de segurança cibernética relatados (CLU-6da7e0285c3e2055, CLU-5ad2a8270ca076bb).",
+        "Efetividade real dos novos aportes estatais e estruturas regulatórias em conter riscos de IA e ciberameaças (CLU-08b23528301c7b37, CLU-50903109113e0202)."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-049e5bb2937566b1",
+        "CLU-059a07b15b8cbb87",
+        "CLU-08b23528301c7b37",
+        "CLU-0a9e06f00690115d",
+        "CLU-0e8500e790a35c4f",
+        "CLU-22d31fc4e16f9732",
+        "CLU-45ae94d5a6a1d1e5",
+        "CLU-4aaa88e16c46b70f",
+        "CLU-50903109113e0202",
+        "CLU-53771f4c3439f166",
+        "CLU-5ad2a8270ca076bb",
+        "CLU-6142d1c79c466629",
+        "CLU-64d187f393b7bbcf",
+        "CLU-6da7e0285c3e2055",
+        "CLU-780274150a2eaf5b"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-13-demography",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13T23:08:36+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A análise da dimensão de Demografia e Migração indica a continuidade do crescimento da população mundial (atingindo 8,21 bilhões em 2025), contudo acompanhada de expressiva desaceleração demográfica em grandes economias, incluindo retração populacional na China (-2,39 milhões) e queda no crescimento nos Estados Unidos (0,52%) e Reino Unido (0,30%). No plano da migração e assistência humanitária, registram-se fluxos significativos de retorno populacional, como o regresso de quase 4 milhões de pessoas à Síria após transição política [CLU-f95daaa7986ef10c], além de esforços multilaterais para preservação de agências de apoio como a UNRWA [CLU-760a891d1d48fa0e] e expansão de oportunidades educacionais para refugiados [CLU-e1a2510facf11ee0].",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-f95daaa7986ef10c",
+          "why_relevant": "Informa o retorno de aproximadamente 4 milhões de sírios ao seu país de origem dois anos após a transição política."
+        },
+        {
+          "cluster_id": "CLU-760a891d1d48fa0e",
+          "why_relevant": "Destaca a reafirmação do apoio da Assembleia Geral da ONU à UNRWA e o alerta contra tentativas de desmantelar a agência."
+        },
+        {
+          "cluster_id": "CLU-e1a2510facf11ee0",
+          "why_relevant": "Reporta o impacto da iniciativa 'Aiming Higher' no aumento das oportunidades de educação para jovens refugiados."
+        }
+      ],
+      "emerging_trends": [
+        "Redução populacional absoluta e desaceleração da taxa de crescimento demográfico em economias centrais como China, EUA e Reino Unido.",
+        "Movimentos massivos de repatriamento e retorno espontâneo de refugiados em contextos de pós-transição política [CLU-f95daaa7986ef10c].",
+        "Foco em iniciativas institucionais globais voltadas ao acesso de refugiados à educação superior [CLU-e1a2510facf11ee0]."
+      ],
+      "stability_factors": [
+        "Continuidade das ações institucionais e programas multilaterais voltados à educação e integração social de refugiados [CLU-e1a2510facf11ee0].",
+        "Reafirmação do suporte diplomático e institucional à manutenção das operações da UNRWA [CLU-760a891d1d48fa0e]."
+      ],
+      "instability_factors": [
+        "Ameaças e pressões voltadas ao desmantelamento de estruturas de apoio assistencial a refugiados como a UNRWA [CLU-760a891d1d48fa0e].",
+        "Acentuada retração e desaceleração populacional em grandes potências econômicas (China, EUA, Reino Unido)."
+      ],
+      "possible_consequences": [
+        "Pressionamento da infraestrutura social e econômica interna na Síria para absorção de milhões de repatriados [CLU-f95daaa7986ef10c].",
+        "Mudanças estruturais nas políticas de mercado de trabalho e previdência em países afetados pelo declínio no crescimento populacional."
+      ],
+      "cross_dimension_links": [
+        "Interseção entre governança geopolítica e sustentabilidade das operações assistenciais para refugiados [CLU-760a891d1d48fa0e].",
+        "Relação entre processos de transição política e reconfiguração de fluxos migratórios internacionais [CLU-f95daaa7986ef10c]."
+      ],
+      "uncertainties": [
+        "Falta de indicadores populacionais e estatísticas migratórias para o ano em andamento (2026).",
+        "Capacidade de absorção e reintegração sustentável a longo prazo dos repatriados na Síria [CLU-f95daaa7986ef10c].",
+        "Efeitos operacionais de eventuais restrições ou desmantelamento parcial das atividades da UNRWA [CLU-760a891d1d48fa0e]."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-760a891d1d48fa0e",
+        "CLU-e1a2510facf11ee0",
+        "CLU-f95daaa7986ef10c"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-13-environment",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13T23:08:36+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de meio ambiente, energia e recursos naturais apresenta tensões severas no suprimento de energia e impactos crescentes de crises climáticas. O Irã enfrenta racionamento de energia com o fechamento de escolas e escritórios, sob pressão de novas sanções dos EUA ao comércio de petróleo. Por outro lado, países buscam a energia nuclear para soberania ou transição energética (França e Quênia), enquanto análises do setor privado na China indicam que a demanda por petróleo atingiu o pico. Em paralelo, eventos de seca extrema afetam regiões vulneráveis como Darfur, levando nações a buscarem financiamentos multilaterais para resiliência climática.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-729866a906ab8b55",
+          "why_relevant": "Demonstra o impacto direto do déficit energético com o fechamento de escolas e escritórios no Irã."
+        },
+        {
+          "cluster_id": "CLU-b18baa7566738240",
+          "why_relevant": "Novas sanções dos EUA afetam diretamente o comércio internacional e a logística de petróleo do Irã."
+        },
+        {
+          "cluster_id": "CLU-7a6321cafe551f6b",
+          "why_relevant": "Evidencia a aposta bilionária da França na energia nuclear para enfrentar a crise energética europeia."
+        },
+        {
+          "cluster_id": "CLU-179a1f50a3b2ed00",
+          "why_relevant": "Indica a projeção de pico na demanda por petróleo feita por refinaria chinesa, impactando produtores globais."
+        },
+        {
+          "cluster_id": "CLU-df46a0b279070377",
+          "why_relevant": "Assinatura de empréstimo de US$ 500 milhões pelo Paquistão com o ADB para enfrentar desastres e crise climática."
+        },
+        {
+          "cluster_id": "CLU-abf5f171220fc3e2",
+          "why_relevant": "Mostra a busca do Quênia por desenvolvimento do setor de energia nuclear com base em experiências internacionais."
+        },
+        {
+          "cluster_id": "CLU-4da9ec6289151d07",
+          "why_relevant": "Ilustra o impacto devastador da seca cumulativa e da escassez de recursos em zonas de conflito no Darfur."
+        },
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "why_relevant": "Aonta para vulnerabilidades na segurança cibernética de entidades de energia atômica no Reino Unido."
+        }
+      ],
+      "emerging_trends": [
+        "Crescente interesse e investimento na matriz de energia nuclear tanto em economias desenvolvidas quanto em emergentes.",
+        "Avaliações sobre a estagnação ou desaceleração da demanda de longo prazo por petróleo em grandes mercados consumidores.",
+        "Mobilização de recursos financeiros multilaterais voltados especificamente para mitigação e adaptação a desastres climáticos."
+      ],
+      "stability_factors": [
+        "Compromissos governamentais e aportes de organismos internacionais para o financiamento de resiliência climática em nações vulneráveis.",
+        "Projetos de expansão de capacidade energética de base estável, como a energia nuclear."
+      ],
+      "instability_factors": [
+        "Escassez de energia levando à interrupção do funcionamento de serviços essenciais e instituições públicas.",
+        "Sanções econômicas direcionadas às exportações e ao comércio global de hidrocarbonetos.",
+        "Vulnerabilidades cibernéticas em órgãos responsáveis por programas de energia atômica.",
+        "Agravamento de secas e fenômenos climáticos com efeitos severos sobre comunidades vulneráveis."
+      ],
+      "possible_consequences": [
+        "Reorganização dos planos de exportação de países produtores de petróleo caso o pico de demanda chinesa se confirme.",
+        "Aumento da dependência de empréstimos externos por países em desenvolvimento para reparar danos de eventos climáticos.",
+        "Fortalecimento das exigências de cibersegurança em instalações e autoridades do setor elétrico e nuclear."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica e Comércio Internacional: Sanções dos EUA impactando diretamente a receita e a oferta de energia no Irã.",
+        "Segurança Cibernética: Ataques cibernéticos atingindo infraestrutura estratégica de energia atômica.",
+        "Situação Humanitária: Eventos climáticos de seca intensa exacerbando crises de sobrevivência em cenários de conflito."
+      ],
+      "uncertainties": [
+        "Extensão dos danos e riscos decorrentes do incidente de cibersegurança na Autoridade de Energia Atômica do Reino Unido.",
+        "Duração da escassez energética interna e eficácia das medidas de racionamento no Irã.",
+        "Ausência de indicadores anuais consolidados no conjunto de dados fornecido para quantificar volumes e estoques."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-179a1f50a3b2ed00",
+        "CLU-226c2be00d80519d",
+        "CLU-4da9ec6289151d07",
+        "CLU-6da7e0285c3e2055",
+        "CLU-729866a906ab8b55",
+        "CLU-7a6321cafe551f6b",
+        "CLU-8039563b002eb8f1",
+        "CLU-954e1f1ee0d20a21",
+        "CLU-a2bfb68caebb4e6f",
+        "CLU-abf5f171220fc3e2",
+        "CLU-ae1f2a80d64b89f1",
+        "CLU-b18baa7566738240",
+        "CLU-ba41cdbc59e47138",
+        "CLU-c3e1043d6e545aeb",
+        "CLU-df46a0b279070377"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-13-society",
+      "date": "2026-12-13",
+      "created_at": "2026-12-13T23:08:36+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em dezembro de 2026, a dimensão de sociedade, instituições e comportamento coletivo é marcada por frequentes manifestações e confrontos públicos em diferentes regiões, como Roma, Israel, Indonésia e Alemanha (CLU-a8ce0bacc6cb56c1, CLU-dd26502f3bc881bc, CLU-60c33146560de07a, CLU-e272f4f4b3596681). Paralelamente, alertas institucionais internacionais destacam o encolhimento das liberdades civis, ataques a especialistas de direitos humanos e severos impactos socio-humanitários em populações civis decorrentes de violência e deslocamentos (CLU-d1e70aa4c8aff72c, CLU-80ba893bfda894e7, CLU-e97dcdc809d90e79).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-a8ce0bacc6cb56c1",
+          "why_relevant": "Erupção de confrontos entre manifestantes e a polícia italiana durante protesto em Roma com uso de canhões de água."
+        },
+        {
+          "cluster_id": "CLU-dd26502f3bc881bc",
+          "why_relevant": "Ação direta de protesto direcionada a autoridade governamental em Israel durante manifestação anti-Eisenkot."
+        },
+        {
+          "cluster_id": "CLU-60c33146560de07a",
+          "why_relevant": "Protestos de centenas de papuas na Indonésia reivindicando referendo de independência."
+        },
+        {
+          "cluster_id": "CLU-e272f4f4b3596681",
+          "why_relevant": "Protestos massivos na Alemanha contra a ascensão política do partido AfD em âmbito estadual."
+        },
+        {
+          "cluster_id": "CLU-d1e70aa4c8aff72c",
+          "why_relevant": "Alerta formal do chefe de direitos humanos da ONU sobre o agravamento de conflitos e a redução de liberdades civis."
+        },
+        {
+          "cluster_id": "CLU-80ba893bfda894e7",
+          "why_relevant": "Relato de escalada da violência no Haiti, desigualdades globais nos gastos com saúde e agressões a especialistas de direitos humanos da ONU."
+        },
+        {
+          "cluster_id": "CLU-10726f1fae49ed2e",
+          "why_relevant": "Realização da primeira assembleia comunitária de jovens na ONU e adoção de medida pelo Conselho de Segurança para resguardar a saúde em conflitos."
+        },
+        {
+          "cluster_id": "CLU-e97dcdc809d90e79",
+          "why_relevant": "Mobilização de recursos comunitários e humanitários diante do aumento do deslocamento interno e riscos a grupos vulneráveis em múltiplos países."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da frequência de manifestações de rua em resposta a dinâmicas políticas e reivindicações territoriais ou ideológicas (CLU-a8ce0bacc6cb56c1, CLU-dd26502f3bc881bc, CLU-60c33146560de07a, CLU-e272f4f4b3596681).",
+        "Agravamento da pressão institucional sobre garantias civis e ataques diretos a observadores de direitos humanos (CLU-d1e70aa4c8aff72c, CLU-80ba893bfda894e7).",
+        "Iniciativas multilaterais focadas na inclusão coletiva de jovens e proteção institucional de infraestruturas de saúde em zonas de guerra (CLU-10726f1fae49ed2e)."
+      ],
+      "stability_factors": [
+        "Implementação de instrumentos institucionais no Conselho de Segurança da ONU direcionados à proteção da saúde em guerras (CLU-10726f1fae49ed2e).",
+        "Iniciativas de engajamento público como a assembleia da juventude da ONU (CLU-10726f1fae49ed2e)."
+      ],
+      "instability_factors": [
+        "Confrontos violentos entre forças de ordem pública e manifestantes civis (CLU-a8ce0bacc6cb56c1).",
+        "Ataques e hostilidades direcionados a defensores e especialistas em direitos humanos (CLU-80ba893bfda894e7).",
+        "Deslocamento populacional crescente e desestruturação social decorrente de conflitos e violência regional (CLU-e97dcdc809d90e79, CLU-80ba893bfda894e7)."
+      ],
+      "possible_consequences": [
+        "Intensificação de polarizações sociais e novos episódios de atrito entre populações e forças de segurança públicas (CLU-a8ce0bacc6cb56c1, CLU-e272f4f4b3596681).",
+        "Dificuldades crescentes para atuação de organizações comunitárias e de direitos civis em locais com restrição de liberdades (CLU-d1e70aa4c8aff72c, CLU-80ba893bfda894e7)."
+      ],
+      "cross_dimension_links": [
+        "Conexão com a dimensão política e ideológica internacional frente a retóricas sobre o encerramento da era do globalismo (CLU-9b785661ea619e1b).",
+        "Intersecção com a dimensão de saúde pública devido a disparidades globais de investimentos e impactos diretos de conflitos armados sobre a população (CLU-80ba893bfda894e7, CLU-f93a781746e16819)."
+      ],
+      "uncertainties": [
+        "Ausência de detalhamento nos dados fornecidos sobre a extensão exata das vítimas em confrontos ocorridos nos protestos citados.",
+        "Duração e alcance factual dos impactos das resoluções do Conselho de Segurança na proteção efetiva de civis e de saúde pública (CLU-10726f1fae49ed2e)."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-10726f1fae49ed2e",
+        "CLU-3ba3953d161d9d7d",
+        "CLU-60c33146560de07a",
+        "CLU-6c779179c9c1bf78",
+        "CLU-793222b5987107f2",
+        "CLU-80ba893bfda894e7",
+        "CLU-9b785661ea619e1b",
+        "CLU-a8ce0bacc6cb56c1",
+        "CLU-d1e70aa4c8aff72c",
+        "CLU-d412e806f34c2b8f",
+        "CLU-dd26502f3bc881bc",
+        "CLU-e272f4f4b3596681",
+        "CLU-e97dcdc809d90e79",
+        "CLU-f93a781746e16819",
+        "CLU-fe207e5cdc24899a"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }

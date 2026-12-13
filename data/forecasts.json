@@ -1647,6 +1647,106 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Iniciativas legislativas sobre novas tecnologias frequentemente levam de 1 a 2 anos para tramitar e serem promulgadas em democracias ocidentais.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261213-227e34",
+      "type": "ai_analysis",
+      "created_at": "2026-12-13T23:10:32+00:00",
+      "description": "O governo dos Estados Unidos anunciará a imposição de novas sanções formais contra ao menos 3 embarcações ou empresas de transporte marítimo ligadas à exportação de petróleo do Irã nos próximos 180 dias.",
+      "category": "geopolitics",
+      "probability": 0.6213,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-11",
+      "resolution_criteria": "SIM se o Departamento do Tesouro dos EUA (OFAC) ou o Departamento de Estado publicarem comunicados oficiais designando sanções a pelo menos 3 novas entidades ou embarcações ligadas ao comércio petroleiro iraniano até a data de verificação.",
+      "indicators": [
+        "Designações de sanções publicadas no site da OFAC",
+        "Anúncios do Departamento de Estado dos EUA sobre restrições ao comércio de energia do Irã"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-b18baa7566738240",
+          "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+          "relevance": 0.724
+        }
+      ],
+      "sources": [
+        {
+          "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Os EUA continuarão a reforçar medidas coercitivas contra a infraestrutura de exportação de petróleo do Irã."
+      ],
+      "invalidating_factors": [
+        "Assinatura de um acordo diplomático abrangente entre EUA e Irã suspendendo as sanções petroleiras."
+      ],
+      "alternative_scenarios": [
+        "Foco exclusivo em sanções bancárias sem novas designações de entidades marítimas ou petroleiras."
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.5 (heurística a calibrar na Etapa 7)",
+      "data_quality": "high",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.6213,
+      "rarity": "common",
+      "resolution_source": "Comunicados de imprensa oficiais do Departamento do Tesouro dos EUA (OFAC) e Departamento de Estado dos EUA.",
+      "base_rate": 0.5,
+      "base_rate_reasoning": "A inclusão frequente de petroleiros e operadoras na lista de sanções da OFAC é uma prática recorrente em períodos de pressão econômica ostensiva sobre o Irã.",
+      "baseline_probability": 0.5
+    },
+    {
+      "id": "FC-20261213-a30cd8",
+      "type": "ai_analysis",
+      "created_at": "2026-12-13T23:10:32+00:00",
+      "description": "O governo da Arábia Saudita confirmará oficialmente o abate ou a intercepção de pelo menos um míssil ou drone lançado a partir do Iêmen contra o território saudita nos próximos 90 dias.",
+      "category": "geopolitics",
+      "probability": 0.5336,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-13",
+      "resolution_criteria": "SIM se o Ministério da Defesa da Arábia Saudita ou a Agência de Imprensa Saudita (SPA) confirmarem a intercepção de mísseis ou drones direcionados ao território saudita vindos do Iêmen até a data de verificação.",
+      "indicators": [
+        "Comunicados da Coalizão liderada pela Arábia Saudita",
+        "Declarações do Ministério da Defesa saudita sobre defesa aérea"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-9740d2ec2de2507d",
+          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+          "relevance": 0.614
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A intensidade dos ataques Houthi contra alvos estratégicos na Arábia Saudita se manterá presente no curto prazo."
+      ],
+      "invalidating_factors": [
+        "Estabelecimento imediato e formal de um cessar-fogo abrangente com verificação internacional entre os Houthis e a Arábia Saudita."
+      ],
+      "alternative_scenarios": [
+        "Redirecionamento total das operações Houthi apenas para embarcações em alto-mar sem disparos contra o solo saudita."
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.58,
+      "p_ai_shrunk": 0.5336,
+      "rarity": "common",
+      "resolution_source": "Comunicados oficiais do Ministério da Defesa da Arábia Saudita ou reportagens da Saudi Press Agency (SPA).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Ataques com mísseis balísticos e drones transfronteiriços ocorrem episodicamente quando as tensões regionais no Iêmen e no Oriente Médio se intensificam.",
+      "baseline_probability": 0.35
     }
   ]
 }
