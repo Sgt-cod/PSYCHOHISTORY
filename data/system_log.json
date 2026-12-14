@@ -1572,6 +1572,13 @@
         "ai_revised": 1,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-14T01:13:24+00:00",
+      "level": "INFO",
+      "module": "maintenance",
+      "message": "backup criado: backup_20261214.tar.gz",
+      "extra": {}
     }
   ]
 }
