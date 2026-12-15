@@ -54,6 +54,24 @@
       },
       "probability": 0.05,
       "market_errors": []
+    },
+    {
+      "id": "REQ-20261215-165940",
+      "created_at": "2026-12-15T16:59:40+00:00",
+      "text": "Brasil em recessão até o fim de 2027",
+      "horizon_days": 365,
+      "status": "created",
+      "forecast_id": "FC-20261215-bf4167",
+      "reason": "",
+      "interpretation": {
+        "verifiable": true,
+        "question_pt": "O IBGE divulgará dados indicando que o Brasil entrou em recessão técnica (dois trimestres consecutivos de queda do PIB em relação ao trimestre anterior) até 15 de dezembro de 2027?",
+        "category": "economy",
+        "rarity": "common",
+        "base_rate": 0.15
+      },
+      "probability": 0.15,
+      "market_errors": []
     }
   ]
 }

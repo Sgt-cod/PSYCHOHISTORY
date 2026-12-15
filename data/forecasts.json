@@ -1810,6 +1810,64 @@
       "base_rate": 0.4,
       "base_rate_reasoning": "Crises energéticas em países sob sanções severas frequentemente levam a medidas de racionamento recorrentes.",
       "baseline_probability": 0.4
+    },
+    {
+      "id": "FC-20261215-bf4167",
+      "type": "ai_analysis",
+      "created_at": "2026-12-15T16:59:40+00:00",
+      "description": "O IBGE divulgará dados indicando que o Brasil entrou em recessão técnica (dois trimestres consecutivos de queda do PIB em relação ao trimestre anterior) até 15 de dezembro de 2027?",
+      "category": "economy",
+      "probability": 0.15,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-15",
+      "resolution_criteria": "A pergunta será resolvida como SIM se, até 15 de dezembro de 2027, as Contas Nacionais Trimestrais divulgadas pelo IBGE mostrarem variação percentual negativa do PIB (em relação ao trimestre imediatamente anterior, ajustado sazonalmente) por pelo menos dois trimestres consecutivos cujos dados sejam publicados dentro desse período. Caso contrário, será resolvida como NÃO.",
+      "indicators": [],
+      "evidence": [
+        {
+          "cluster_id": "CLU-0c4f98d55df6a915",
+          "title": "Brazil holds rates steady again , keeps cautious tone",
+          "relevance": 0.226
+        }
+      ],
+      "sources": [
+        {
+          "title": "Brazil holds rates steady again , keeps cautious tone",
+          "url": "https://www.aol.com/articles/brazil-holds-rates-steady-again-221636000.html",
+          "domain": "aol.com"
+        }
+      ],
+      "assumptions": [
+        "A estimativa permanece ancorada na taxa de referência devido à escassez de dados econômicos específicos sobre o PIB nas evidências fornecidas"
+      ],
+      "invalidating_factors": [
+        "Publicação de relatórios trimestrais das Contas Nacionais pelo IBGE confirmando queda do PIB por dois trimestres consecutivos antes de 15 de dezembro de 2027"
+      ],
+      "alternative_scenarios": [
+        "O Brasil registra crescimento positivo ou variação nula do PIB, evitando a configuração de recessão técnica no período"
+      ],
+      "method": "manual_event v1 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.15",
+      "data_quality": "low",
+      "analysis_confidence": "low",
+      "status": "active",
+      "origin": "manual",
+      "request_id": "REQ-20261215-165940",
+      "request_text": "Brasil em recessão até o fim de 2027",
+      "rarity": "common",
+      "base_rate": 0.15,
+      "base_rate_reasoning": "Nas últimas três décadas, o Brasil enfrentou poucas recessões técnicas (como em 2008-2009, 2014-2016 e 2020), representando uma frequência aproximada de 15% para um intervalo arbitrário de 12 meses.",
+      "p_ai_raw": 0.15,
+      "p_ai_shrunk": 0.15,
+      "resolution_source": "Divulgações oficiais do Sistema de Contas Nacionais Trimestrais do IBGE (Instituto Brasileiro de Geografia e Estatística).",
+      "analysis_summary": "As evidências fornecidas contêm apenas notícias genéricas sobre a economia e política brasileira, sem dados específicos das Contas Nacionais Trimestrais do IBGE relativas ao desempenho do PIB. Na ausência de evidências concretas para alterar a estimativa, a probabilidade é mantida na taxa de referência de 15%.",
+      "supporting_factors": [
+        "A taxa de referência básica para a ocorrência do evento no horizonte de um ano é de 15%"
+      ],
+      "opposing_factors": [
+        "Não existem evidências nas fontes fornecidas mostrando retração do PIB brasileiro por dois trimestres consecutivos"
+      ],
+      "insufficient_evidence": true,
+      "baseline_probability": 0.15
     }
   ]
 }

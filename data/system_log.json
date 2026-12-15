@@ -1688,6 +1688,17 @@
         "duplicates_merged": 251,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-15T17:00:48+00:00",
+      "level": "INFO",
+      "module": "manual_event",
+      "message": "evento manual analisado",
+      "extra": {
+        "forecast": "FC-20261215-bf4167",
+        "p": 0.15,
+        "insufficient_evidence": true
+      }
     }
   ]
 }
