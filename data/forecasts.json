@@ -1747,6 +1747,69 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Ataques com mísseis balísticos e drones transfronteiriços ocorrem episodicamente quando as tensões regionais no Iêmen e no Oriente Médio se intensificam.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261215-524046",
+      "type": "ai_analysis",
+      "created_at": "2026-12-15T04:05:23+00:00",
+      "description": "O governo do Irã anunciará o fechamento temporário de instalações governamentais ou educacionais adicionais devido à crise energética até março de 2027.",
+      "category": "environment",
+      "probability": 0.6895,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-15",
+      "resolution_criteria": "SIM se agências de notícias internacionais confirmarem o fechamento de escolas ou escritórios governamentais no Irã por motivos de escassez de energia.",
+      "indicators": [
+        "Escassez crítica de energia no Irã",
+        "Sanções sobre o setor petrolífero"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-b18baa7566738240",
+          "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+          "relevance": 0.718
+        },
+        {
+          "cluster_id": "CLU-729866a906ab8b55",
+          "title": "Iran shuts down schools, offices as energy shortage bites",
+          "relevance": 0.415
+        }
+      ],
+      "sources": [
+        {
+          "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran shuts down schools, offices as energy shortage bites",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A infraestrutura energética do Irã não será recuperada no curto prazo.",
+        "As sanções dos EUA continuarão a limitar a receita e a capacidade de manutenção do setor."
+      ],
+      "invalidating_factors": [
+        "Acordo diplomático súbito que alivie sanções energéticas.",
+        "Condições climáticas excepcionalmente amenas que reduzam a demanda por energia."
+      ],
+      "alternative_scenarios": [
+        "Racionamento industrial em vez de fechamento de escolas.",
+        "Aumento da importação de energia de países vizinhos."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.4 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.75,
+      "p_ai_shrunk": 0.6895,
+      "rarity": "common",
+      "resolution_source": "Reuters, AP, ou comunicados oficiais do governo iraniano.",
+      "base_rate": 0.4,
+      "base_rate_reasoning": "Crises energéticas em países sob sanções severas frequentemente levam a medidas de racionamento recorrentes.",
+      "baseline_probability": 0.4
     }
   ]
 }

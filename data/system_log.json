@@ -1612,6 +1612,49 @@
         "duplicates_merged": 250,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-15T04:03:25+00:00",
+      "level": "INFO",
+      "module": "markets",
+      "message": "mercados atualizados",
+      "extra": {
+        "markets_scanned": 5552,
+        "matched": 46,
+        "errors": []
+      }
+    },
+    {
+      "time": "2026-12-15T04:05:23+00:00",
+      "level": "INFO",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 6,
+        "degraded": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "time": "2026-12-15T04:05:51+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "gemini-3.5-flash legacy=True: saída inválida None is not of type 'string'",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-15T04:05:54+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 0,
+        "indicator_revised": 0,
+        "market_revised": 0,
+        "ai_created": 1,
+        "ai_revised": 1,
+        "ai_rejected": 0
+      }
     }
   ]
 }
