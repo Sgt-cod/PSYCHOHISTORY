@@ -146,6 +146,20 @@
         }
       ],
       "justification": "Revisão para cima da probabilidade anterior (0.1871) para alinhar com a expectativa de que, em um horizonte de 180 dias, a pressão econômica pode forçar o Fed a iniciar um ciclo de flexibilização, apesar da retórica atual de juros altos."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-16T18:24:24+00:00",
+      "previous_probability": 0.3598,
+      "new_probability": 0.2509,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-1724b988b0ff69b7",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "relevance": 0.367
+        }
+      ],
+      "justification": "O cluster CLU-1724b988b0ff69b7 indica a manutenção e extensão do ciclo de aperto monetário e projeções de juros elevados nos EUA pelo Federal Reserve estendendo-se até 2027, reduzindo a probabilidade de um corte nas taxas nos próximos 180 dias."
     }
   ]
 }

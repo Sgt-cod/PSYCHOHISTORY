@@ -1868,6 +1868,66 @@
       ],
       "insufficient_evidence": true,
       "baseline_probability": 0.15
+    },
+    {
+      "id": "FC-20261216-3c980e",
+      "type": "ai_analysis",
+      "created_at": "2026-12-16T18:23:36+00:00",
+      "description": "Ao menos um país membro do G20 anunciará formalmente uma nova iniciativa estatal de financiamento ou incentivo regulatório para a expansão de energia nuclear nos próximos 180 dias.",
+      "category": "environment",
+      "probability": 0.3517,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-14",
+      "resolution_criteria": "SIM se o governo ou ministério da energia/meio ambiente de um país do G20 publicar anúncio oficial, legislação ou plano executivo aprovando incentivos ou fundos públicos dedicados à matriz nuclear até a data de verificação.",
+      "indicators": [
+        "Anúncios de incentivos fiscais para energia nuclear",
+        "Aprovação de orçamentos para reatores nucleares de nova geração"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-ae1f2a80d64b89f1",
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "relevance": 0.321
+        },
+        {
+          "cluster_id": "CLU-df46a0b279070377",
+          "title": "Pakistan signs $500 million ADB loan for climate and disaster resilience",
+          "relevance": 0.317
+        }
+      ],
+      "sources": [
+        {
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "Pakistan signs $500 million ADB loan for climate and disaster resilience",
+          "url": "https://www.pakistantimes.com/pakistan-signs-500-million-adb-loan-for-climate-and-disaster-resilience-18228",
+          "domain": "pakistantimes.com"
+        }
+      ],
+      "assumptions": [
+        "Governos buscam diversificação energética para garantir segurança do suprimento e transição de baixo carbono."
+      ],
+      "invalidating_factors": [
+        "Moratória global ou novos acidentes graves em centrais nucleares que paralisem incentivos do setor."
+      ],
+      "alternative_scenarios": [
+        "Foco exclusivo de investimento em energias renováveis como solar e eólica, sem anúncios no setor nuclear."
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.25 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.38,
+      "p_ai_shrunk": 0.3517,
+      "rarity": "common",
+      "resolution_source": "Comunicados oficiais de imprensa governamentais e publicações no diário oficial dos países membros do G20.",
+      "base_rate": 0.25,
+      "base_rate_reasoning": "Iniciativas e anúncios governamentais sobre a matriz nuclear em países do G20 ocorrem de forma periódica, com taxa de frequência em torno de 25% em horizontes semestrais.",
+      "baseline_probability": 0.25
     }
   ]
 }
