@@ -1759,6 +1759,49 @@
         "ai_revised": 1,
         "ai_rejected": 1
       }
+    },
+    {
+      "time": "2026-12-16T03:52:01+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124818,
+        "collected": 186,
+        "new_events": 157,
+        "sources_ok": 49,
+        "sources_failed": 3,
+        "failures": [
+          {
+            "source": "worldbank:NY.GDP.MKTP.KD.ZG:CHN",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          },
+          {
+            "source": "worldbank:SL.UEM.TOTL.ZS:GBR",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          },
+          {
+            "source": "worldbank:GC.DOD.TOTL.GD.ZS:GBR",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-16T03:52:03+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 2203,
+        "clusters": 1942,
+        "new_or_rebuilt": 1942,
+        "duplicates_merged": 261,
+        "indicator_alerts": 3
+      }
     }
   ]
 }

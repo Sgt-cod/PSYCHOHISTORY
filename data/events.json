@@ -29765,6 +29765,2344 @@
       "published_at": "2026-12-14T21:47:25+00:00",
       "collected_at": "2026-12-15T05:03:08+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-e76039f7049b176f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Firm Targets 40m MSMEs With Digital Shopfronts , Payments",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/firm-targets-40m-msmes-with-digital-shopfronts-payments",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9536fd5f7c35ee26",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4ade38db8c692772",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Iowa Developer Accused of Stealing Millions Arrested in Thailand",
+      "summary": "",
+      "source": "kdat.com",
+      "domain": "kdat.com",
+      "url": "https://kdat.com/ixp/675/p/pettit-arrested-thailand-extradition",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d666c2970583d55",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Kathryn Lopez : Remember the meaning and roots of Christmas",
+      "summary": "",
+      "source": "troyrecord.com",
+      "domain": "troyrecord.com",
+      "url": "https://www.troyrecord.com/2026/12/15/kathryn-lopez-remember-the-meaning-and-roots-of-christmas",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-88b9563d4dc07b1d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Brain - health supplements promise sharper memories , but do they deliver lasting benefits ?",
+      "summary": "",
+      "source": "bdnews24.com",
+      "domain": "bdnews24.com",
+      "url": "https://bdnews24.com/health/nsm2or4sdi",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8ed8a3fd4cb739d5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The next Congress inherits a looming Social Security crisis . And the clock is ticking",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/the-next-congress-inherits-a-looming-social-security-crisis-and-the-clock-is-ticking/article_b80db764-67d2-57c1-ba22-878701bf2326.html",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6da937093e55156b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US trade pact , FPI return to support manufacturing and MSMEs in 2027 : Kotak Neo Shripal Shah",
+      "summary": "",
+      "source": "southeastasiapost.com",
+      "domain": "southeastasiapost.com",
+      "url": "http://www.southeastasiapost.com/news/279505205/us-trade-pact-fpi-return-to-support-manufacturing-and-msmes-in-2027-kotak-neo-shripal-shah",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20ff8a942ff37415",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Icy roads : Shortage of gritters looming due to night shifts , inconsistent winters",
+      "summary": "",
+      "source": "nltimes.nl",
+      "domain": "nltimes.nl",
+      "url": "https://nltimes.nl/2026/12/15/icy-roads-shortage-gritters-looming-due-night-shifts-inconsistent-winters",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Netherlands",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dba59e1a8280f06a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "summary": "",
+      "source": "wypr.org",
+      "domain": "wypr.org",
+      "url": "https://www.wypr.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-86ebf25f1d5cfc87",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Apple loses Supreme Court bid in Masimo blood - oxygen patent fight",
+      "summary": "",
+      "source": "taiwansun.com",
+      "domain": "taiwansun.com",
+      "url": "http://www.taiwansun.com/news/279503387/apple-loses-supreme-court-bid-in-masimo-blood-oxygen-patent-fight",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02370d1a7e47267a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Pakistan : Hyderabad residents frustrated as gas supply cuts , soaring LPG prices hit households",
+      "summary": "",
+      "source": "vietnamtribune.com",
+      "domain": "vietnamtribune.com",
+      "url": "http://www.vietnamtribune.com/news/279504920/pakistan-hyderabad-residents-frustrated-as-gas-supply-cuts-soaring-lpg-prices-hit-households",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Vietnam",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd82245c3155674b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
+      "summary": "",
+      "source": "kenyastar.com",
+      "domain": "kenyastar.com",
+      "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ffbcbc06db579ab",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6f7a62cada8804a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Midterm wins for Democrats raise prospects of fewer book bans in Texas and other red states",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/ade/ap/lifestyles/midterm-wins-for-democrats-raise-prospects-of-fewer-book-bans-in-texas-and-other-red/article_fa3429d6-773d-52ad-8b84-3a834c8c7e34.html",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fddd50cc78a1c178",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Bega Cheese Shares Drop 3 % On Heavy Volume As Vegemite Maker Pulls Back From Near 52 - Week High Before Results",
+      "summary": "",
+      "source": "ibtimes.com.au",
+      "domain": "ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/bega-cheese-shares-fall-no-clear-catalyst-1880520",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9cd8b6cfb5ef3d40",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Peggie legal team urges RCN to act over board failure on single sex policy",
+      "summary": "",
+      "source": "islingtongazette.co.uk",
+      "domain": "islingtongazette.co.uk",
+      "url": "https://www.islingtongazette.co.uk/news/national/26818955.peggies-legal-team-urges-rcn-act-boards-failure-single-sex-policy",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f37557f889eb942",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Stephen Bayley on the psychology of Grand Theft Auto success",
+      "summary": "",
+      "source": "carmagazine.co.uk",
+      "domain": "carmagazine.co.uk",
+      "url": "https://www.carmagazine.co.uk/features/opinion/stephen-bayley/grand-theft-auto-psychology",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-66bbce3c26c6e8d2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ghana : Ga Community Bank PLC Crosses Gh¢200 Million in Assets",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612150351.html",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dbcbc1ebe2c67cc2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Inflation in Azerbaijan Nakhchivan exceeds national average at 8 . 8 %",
+      "summary": "",
+      "source": "trend.az",
+      "domain": "trend.az",
+      "url": "https://www.trend.az/azerbaijan/4258020.html",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d0fc259db9d21e08",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India , US Seal Interim Trade Pact ; Modi Calls It a New Chapter in Bilateral Ties – The Indian Awaaz",
+      "summary": "",
+      "source": "theindianawaaz.com",
+      "domain": "theindianawaaz.com",
+      "url": "https://theindianawaaz.com/india-us-seal-interim-trade-pact-modi-calls-it-a-new-chapter-in-bilateral-ties",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2674b943731d7837",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Latest Sotheby accounts reveal details of $909m Abu Dhabi investment",
+      "summary": "",
+      "source": "theartnewspaper.com",
+      "domain": "theartnewspaper.com",
+      "url": "https://www.theartnewspaper.com/2026/12/15/latest-sothebys-accounts-reveals-details-of-909m-investment-by-abu-dhabi",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0ee2fcc424c4427c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ramkrishna Forgings shares hit fresh 52 - week high ; here the key trigger",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/markets/ramkrishna-forgings-shares-hit-fresh-52-week-high-here-s-the-key-trigger-14104549.html",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-449e4491aa66a2b9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "PM Modi visit marks new milestone in Belgium - India relations , says Brussels",
+      "summary": "",
+      "source": "ianslive.in",
+      "domain": "ianslive.in",
+      "url": "https://ianslive.in/pm-modis-visit-marks-new-milestone-in-belgium-india-relations-says-brussels--20261215163954",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8b8f26791f6a5cc4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Netlist Returns to Nasdaq After Deals Fuel Stock Surge - Orange County Business Journal",
+      "summary": "",
+      "source": "ocbj.com",
+      "domain": "ocbj.com",
+      "url": "https://www.ocbj.com/oc-homepage/netlist-returns-to-nasdaq-after-deals-fuel-stock-surge",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2994e668eee19cae",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US trade deal could open Rs 39 lakh crore market for MSMEs , Rs 20 lakh crore for farmers : Vaishnaw",
+      "summary": "",
+      "source": "russiaherald.com",
+      "domain": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279504928/india-us-trade-deal-could-open-rs-39-lakh-crore-market-for-msmes-rs-20-lakh-crore-for-farmers-vaishnaw",
+      "published_at": "2026-12-15T11:45:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0fbc8e3266b2c6b3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Iran UN envoy : Economic blockades and unilateral sanctions are crimes against humanity",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/15/783206/iran-slams-economic-blockades-unilateral-sanctions-as-crimes-against-humanity",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a95b9298de8ef0ce",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b355d2350ce864d5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Tiverton town seal redesign sent back for further changes",
+      "summary": "",
+      "source": "midweekherald.co.uk",
+      "domain": "midweekherald.co.uk",
+      "url": "https://www.midweekherald.co.uk/news/26817251.tiverton-town-seal-redesign-sent-back-changes",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21a3f8ba9faa0580",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "John Harbaugh : J . J . McCarthy still picking it up after 7 starts with Giants | 95 . 3 The Score",
+      "summary": "",
+      "source": "953thescore.com",
+      "domain": "953thescore.com",
+      "url": "https://www.953thescore.com/2026/12/14/john-harbaugh-j-j-mccarthy-still-picking-it-up-after-7-starts-with-giants",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2f9e3f5b3acac74f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "summary": "",
+      "source": "bakersfieldnow.com",
+      "domain": "bakersfieldnow.com",
+      "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ffe1ac4409e1d901",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Silvio Rodríguez Suggests Limited Influence of Fidel Castro on Soviet Model in Cuba",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348115",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28e5bc821323dadc",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "summary": "",
+      "source": "cbs6albany.com",
+      "domain": "cbs6albany.com",
+      "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e40a65c588786d6b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Japan to delay replacing Aegis destroyers as budget pressures bite",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e3f60c9474fe3d32",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+      "summary": "",
+      "source": "orovillemr.com",
+      "domain": "orovillemr.com",
+      "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9347b9f1b934e49d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Hackers exploited Microsoft flaw to target federal , state and local agencies , security firms say",
+      "summary": "",
+      "source": "ktvo.com",
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/article_72711245-4ad0-54ca-b0fc-928a78e650c8.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9cdc050de57baa02",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Patience , maturity give Anthony Richardson different look as the Colt starting QB",
+      "summary": "",
+      "source": "abcnews.com",
+      "domain": "abcnews.com",
+      "url": "https://abcnews.com/Politics/wireStory/patience-maturity-anthony-richardson-colts-starting-qb-138924346",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9d24015e289da83b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump and To Lam sign",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279504157/trump-and-to-lam-sign-gold-standard-us-vietnam-trade-deal-vowing-tariff-cuts-and-major-purchases",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-609867d08f630567",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Economist Suggests Chibás Clause to Prevent Regime Officials from Seizing State Assets",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348137",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-55ce538a28bebd8f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "$300K fine , no ban : how Noumi ex - CEO walked from a $20M reporting failure",
+      "summary": "",
+      "source": "insurancebusinessmag.com",
+      "domain": "insurancebusinessmag.com",
+      "url": "https://www.insurancebusinessmag.com/au/news/legal-insights/300k-fine-no-ban-how-noumis-exceo-walked-from-a-20m-reporting-failure-600996.aspx",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-090106f090134b28",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Melania Trump , Brigitte Macron and more first ladies at the 2026 G20 Summit in Miami",
+      "summary": "",
+      "source": "hola.com",
+      "domain": "hola.com",
+      "url": "https://www.hola.com/us/celebrities/20261214940919/melania-trump-brigitte-macron-first-ladies-g20-summit-miami-photos",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e4d3e132df317dc1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
+      "summary": "",
+      "source": "farmweekly.com.au",
+      "domain": "farmweekly.com.au",
+      "url": "https://www.farmweekly.com.au/story/9409340/ampol-sick-of-waiting-for-certainty-3b-biofuel-refinery-paused",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d5713b4dc51c82ea",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/the_recorder/ap/business/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_6a2fefaa-ef24-5b2c-ae82-d69660cdd1b4.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-446bd8b0a8a9ea04",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trade Gap Yawns to Just Shy of $50 billion",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/epaper/delhicapital/2026/dec/15/et-front/trade-gap-yawns-to-just-shy-of-50b/articleshow/136740459.cms",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-07620327e820e851",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c70052425ce96bb8",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump says trust in PM Modi never wavered",
+      "summary": "",
+      "source": "timesofoman.com",
+      "domain": "timesofoman.com",
+      "url": "https://timesofoman.com/article/180386-trump-says-trust-in-pm-modi-never-wavered",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Oman",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8b940b6fad778acc",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US interim trade agreement : India - US trade pact : Key milestones leading to its conclusion",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/chronology-of-events-leading-to-substantial-conclusion-of-india-us-interim-trade-pact/articleshow/136745995.cms",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bdd638496e7a508c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India , US reach substantial conclusion in interim trade pact talks",
+      "summary": "",
+      "source": "timesofoman.com",
+      "domain": "timesofoman.com",
+      "url": "https://timesofoman.com/article/180383-india-us-reach-substantial-conclusion-in-interim-trade-pact-talks",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Oman",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-450105b23aa802bd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US trade deal could create 10 lakh jobs , benefit USD 30 billion exports : CTI",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279504470/india-us-trade-deal-could-create-10-lakh-jobs-benefit-usd-30-billion-exports-cti",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-560c7471c75acee9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "FBI shuts down $400 million ransomware operation",
+      "summary": "",
+      "source": "fox13now.com",
+      "domain": "fox13now.com",
+      "url": "https://www.fox13now.com/science-and-tech/data-privacy-and-cybersecurity/fbi-shuts-down-400-million-akira-ransomware-operation",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-882b8f20a9c99625",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+      "summary": "",
+      "source": "ironmountaindailynews.com",
+      "domain": "ironmountaindailynews.com",
+      "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e33ff585d4a51a7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Equinix - backed Amogy aims to deliver ammonia - based hydrogen power in Singapore by 2028",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/singapore/equinix-backed-amogy-aims-deliver-ammonia-based-hydrogen-power-singapore-2028",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ac2aed6857dadc50",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "NYSE Warns Townsquare Media Of Market Cap Compliance | Radio & Television Business Report",
+      "summary": "",
+      "source": "rbr.com",
+      "domain": "rbr.com",
+      "url": "https://rbr.com/nyse-warns-townsquare-media-of-market-cap-compliance",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc832bdac53f58d7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "G20 : Trump offers 2029 endorsement for Modi as U . S . and India sign trade deal",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/newsroom/g20-trump-offers-2029-endorsement-for-modi-as-u-s-and-india-sign-trade-deal",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9b488da0f6e98e1f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Geely Pivots to Canada as North American Entry Point via EX5 Flagship",
+      "summary": "",
+      "source": "pravdareport.com",
+      "domain": "pravdareport.com",
+      "url": "https://pravdareport.com/news/auto/176997-geely-ex5-canada-market-entry",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ab9cca5c94048ee",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Herat Residents Worry as Drug Sales Spread and Teen Addicts Rise",
+      "summary": "",
+      "source": "aopnews.com",
+      "domain": "aopnews.com",
+      "url": "https://www.aopnews.com/health/herat-residents-worry-as-drug-sales-spread-and-teen-addicts-rise",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Afghanistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e8a7319828da7b54",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rupee climbs to two - week high on US - India trade deal boost",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/article71816496.ece",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25141ea7f11cbb58",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rupee opens 19 paise stronger against greenback after India - US trade deal",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1ad7629eeb6266ba",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US , Vietnam sign trade deal that includes purchase of Boeing planes",
+      "summary": "",
+      "source": "wsbradio.com",
+      "domain": "wsbradio.com",
+      "url": "https://www.wsbradio.com/news/politics/us-vietnam-sign/6ID72HLAD44EBHSTSNTBNOVR2A",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d155d5898b9bc84f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+      "summary": "",
+      "source": "ktvo.com",
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_a9e4814a-2a11-5e9f-9dfa-1ee0ecb5e390.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d503bf85d769b23e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "China , UNCTAD release G20 - themed reports on trade , investment - Xinhua",
+      "summary": "",
+      "source": "english.news.cn",
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20261215/c68485fcfcb6428f84cd587a715a4cbb/c.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9c7cf1b22238e9c9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump media firm shifts focus to nuclear fusion after drop in stock",
+      "summary": "",
+      "source": "wjcl.com",
+      "domain": "wjcl.com",
+      "url": "https://www.wjcl.com/article/trumps-media-focus-nuclear-fusion-stock-market/74702810",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e8f8e6a68169684e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Net Julius Randle scores 25 , hits game - winner against Pistons | 95 . 3 The Score",
+      "summary": "",
+      "source": "953thescore.com",
+      "domain": "953thescore.com",
+      "url": "https://www.953thescore.com/2026/12/14/nets-julius-randle-scores-25-hits-game-winner-against-pistons",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4714de01aa19e077",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "summary": "",
+      "source": "bbc.co.uk",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2f856f6c58bb1463",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Modi - Trump camaraderie on full display at bilateral meeting",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/news/world/modi-trump-camaraderie-on-full-display-at-bilateral-meeting/article71816358.ece",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1895fc4ecc9f1480",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Fed Musalem Expects Further Rate Hikes Through Spring to Curb Inflation",
+      "summary": "",
+      "source": "actionforex.com",
+      "domain": "actionforex.com",
+      "url": "https://www.actionforex.com/live-comments/664164-feds-musalem-expects-further-rate-hikes-through-spring-to-curb-inflation",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3651bee574bb41f4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump , Vietnam Tô Lâm sign trade pact slashing tariffs , locking in $2 . 6B in U . S . farm goods and 20 Boeing jets – One America News Network",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/newsroom/trump-vietnams-to-lam-sign-trade-pact-slashing-tariffs-locking-in-2-6b-in-u-s-farm-goods-and-20-boeing-jets",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5311026ab77758f3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Riverhaven Estate restaurant lease case : Couple urged to settle with Noel Edmonds",
+      "summary": "",
+      "source": "nzherald.co.nz",
+      "domain": "nzherald.co.nz",
+      "url": "https://www.nzherald.co.nz/nz/riverhaven-estate-restaurant-lease-case-couple-urged-to-settle-with-noel-edmonds/OG3E46V5F5CLFC7ZK6YTYHACNA",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-97c4002d8fe5dbfb",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Rupee climbs to two - week high on US - India trade deal boost",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/articleshow/136745695.cms",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d8727bb0303ebde5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "World leaders pose for traditional G20 family photo at Mar - a - Lago",
+      "summary": "",
+      "source": "timesofoman.com",
+      "domain": "timesofoman.com",
+      "url": "https://timesofoman.com/article/180382-world-leaders-pose-for-traditional-g20-family-photo-at-mar-a-lago",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Oman",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de01f6f2450436ea",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US pact cuts tariff burden for key export sectors , protects sensitive farm products : Goyal",
+      "summary": "",
+      "source": "timesofoman.com",
+      "domain": "timesofoman.com",
+      "url": "https://timesofoman.com/article/180384-india-us-pact-cuts-tariff-burden-for-key-export-sectors-protects-sensitive-farm-products-goyal",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Oman",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2dc6488763e33449",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Musbury farm barn wedding venue approved for Kit & Kee",
+      "summary": "",
+      "source": "midweekherald.co.uk",
+      "domain": "midweekherald.co.uk",
+      "url": "https://www.midweekherald.co.uk/news/26815090.musbury-farm-barn-wedding-venue-approved-kit-kee",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aafa6547db603670",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "summary": "",
+      "source": "wgxa.tv",
+      "domain": "wgxa.tv",
+      "url": "https://wgxa.tv/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8826f061ac8de9f3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "China surveyed urban unemployment rate remains unchanged at 5 . 1 pct in November - Xinhua",
+      "summary": "",
+      "source": "english.news.cn",
+      "domain": "english.news.cn",
+      "url": "https://english.news.cn/20261215/4ff567cc99494730bfe504ccf5e14b05/c.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6e44b9a7b8d72678",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Pharma , textiles , leather , jewellery to gain significantly from India - US trade deal : Goyal",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/economy/pharma-textiles-leather-jewellery-to-gain-significantly-from-india-us-trade-deal-goyal/article71816404.ece",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dcfaeef3f8296e94",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Polymarket Operators Pay CA$825 , 000 in Ontario Settlement",
+      "summary": "",
+      "source": "insidebitcoins.com",
+      "domain": "insidebitcoins.com",
+      "url": "https://insidebitcoins.com/news/polymarket-operators-pay-ca825000-over-ontario-marketing-breaches",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b30fc1f76c8e155e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India , Hungary discuss expanding bilateral ties , new areas of cooperation at 12th FOC",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279504115/india-hungary-discuss-expanding-bilateral-ties-new-areas-of-cooperation-at-12th-foc",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d199d7ed3bdfc5ed",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Hackers exploited Microsoft flaw to target federal , state and local agencies , security firms say",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/the_recorder/ap/business/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/article_db578993-d2aa-59bd-ac98-6901ecb33aeb.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-339a5e678e727a8e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Australia Westpac Consumer Sentiment Rebounds 6 . 7 % as Rate Fears Ease but Job Concerns Mount",
+      "summary": "",
+      "source": "actionforex.com",
+      "domain": "actionforex.com",
+      "url": "https://www.actionforex.com/live-comments/664166-australia-westpac-consumer-sentiment-rebounds-6-7-as-rate-fears-ease-but-job-concerns-mount",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f686ff8aa8b24ac7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "We have not heard the last of the 301 : Piyush Goyal on India tariff edge over Pakistan , Sri Lanka",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/we-have-not-heard-the-last-of-the-301s-piyush-goyal-on-indias-tariff-edge-over-pakistan-sri-lanka/articleshow/136745618.cms",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f81378e6db7b0a1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trade Deal done , India secures tariff gains on $30 bn exports",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279504192/trade-deal-done-india-secures-tariff-gains-on-30-bn-exports",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0fdafbee5ec5b849",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US government agencies targeted in AI - driven attacks exploiting Microsoft flaw",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/us-government-agencies-targeted-in-ai-driven-cyberattacks-exploiting-microsoft-vulnerability/article71816361.ece",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-77728117b25fb99e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+      "summary": "",
+      "source": "klcc.org",
+      "domain": "klcc.org",
+      "url": "https://www.klcc.org/npr-politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-721a8854aa394fa4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Promises Without Price Tags",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/promises-without-price-tags",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76f112b5e5efca75",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Report : Nine clubs combined for record luxury tax bill in 26",
+      "summary": "",
+      "source": "atlantaleader.com",
+      "domain": "atlantaleader.com",
+      "url": "http://www.atlantaleader.com/news/279503769/report-nine-clubs-combined-for-record-luxury-tax-bill-in-26",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-35d67b5cadb5b9f6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Las Cruces minimum wage to rise to $13 . 47 an hour in 2027",
+      "summary": "",
+      "source": "abqjournal.com",
+      "domain": "abqjournal.com",
+      "url": "https://www.abqjournal.com/news/las-cruces-minimum-wage-to-increase-in-2027/3180854",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a46f23dda49a7b7f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump rolls out red carpet for G20 leaders at Mar - a - Lago dinner , military band adds pomp , pageantry",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279504189/trump-rolls-out-red-carpet-for-g20-leaders-at-mar-a-lago-dinner-military-band-adds-pomp-pageantry",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8af499f4306a46e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Hackers exploited Microsoft flaw to target federal , state and local agencies , security firms say",
+      "summary": "",
+      "source": "orovillemr.com",
+      "domain": "orovillemr.com",
+      "url": "https://www.orovillemr.com/2026/12/14/cyberattacks-government-agencies",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-59e7ae8447ca157f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump and To Lam sign",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279504157/trump-and-to-lam-sign-gold-standard-us-vietnam-trade-deal-vowing-tariff-cuts-and-major-purchases",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc3ed7fab5a7241f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Contributor : Why the Trump administration is trying to dethrone the American Bar Association",
+      "summary": "",
+      "source": "latimes.com",
+      "domain": "latimes.com",
+      "url": "https://www.latimes.com/opinion/story/2026-12-14/why-trump-administration-is-trying-to-dethrone-american-bar-association",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dbb20f683df0a02d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "BBB warns personal loan scams have increased 500 % in 3 years",
+      "summary": "",
+      "source": "ktvo.com",
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/local/bbb-warns-personal-loan-scams-have-increased-500-in-3-years/article_f7e7351b-671d-45a4-890e-808269566998.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb4ccb2932e1bb61",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Iron ore price hits four - year low as Rio Tinto Simandou mine ramps up and China demand falls",
+      "summary": "",
+      "source": "afr.com",
+      "domain": "afr.com",
+      "url": "https://www.afr.com/markets/commodities/iron-ore-hits-four-year-low-as-oversupply-plagues-the-market-20261215-p61mhf",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-021e592eebad6ae3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Australian safety regulators announce recall for 7300 Omoda C5 units over chassis cracking risk",
+      "summary": "",
+      "source": "pravdareport.com",
+      "domain": "pravdareport.com",
+      "url": "https://pravdareport.com/news/auto/176996-chery-omoda-global-recall-axle-defect",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b13e3b011943be6e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Burnham - On - Sea Old Pier Tavern set to reopen this week with new landlord",
+      "summary": "",
+      "source": "burnham-on-sea.com",
+      "domain": "burnham-on-sea.com",
+      "url": "https://www.burnham-on-sea.com/news/burnham-on-seas-old-pier-tavern-set-to-reopen-this-week-under-new-management",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d88210db79ed8a14",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Moment to remember : Piyush Goyal echoes PM Modi We Dream , We Deliver after India - US trade deal",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279504472/moment-to-remember-piyush-goyal-echoes-pm-modi-we-dream-we-deliver-after-india-us-trade-deal",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b12067a2f08ba8f9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Chinese cuisine UNESCO inscription celebrates a culinary experience shaped by the land and generations of domestic wisdom -- Beijing Review",
+      "summary": "",
+      "source": "bjreview.com.cn",
+      "domain": "bjreview.com.cn",
+      "url": "http://www.bjreview.com.cn/China/202612/t20261214_800453777.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bbe679c8bf8f911c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Bitcoin weakens as macro headwinds compound security concerns",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d29b21050d62272a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "India - US trade deal to boost textile exports , improve competitiveness against Vietnam , Bangladesh",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-to-boost-textile-exports-improve-competitiveness-against-vietnam-bangladesh/article71816444.ece",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ab61c2085a1a877",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "We go inside Myer new multimillion - dollar Beauty Hall : Retailer opens new floor after weeks of construction delays - and it features spa - style rooms and Champagne while you shop",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/lifestyle/article-16369721/Myer-multimillion-dollar-Beauty-Hall.html",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-531e05a3d3a1c4ff",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump eyes US oil exports to China for first time in two years",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/international/trump-eyes-us-oil-exports-china-first-time-two-years",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-18a97a00cda901af",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump Faces Questions on Potential Turkish Asylum for Cuban Leaders",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348169",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ebfee5e362f47169",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T02:34:59+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-18242001953d5662",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T01:44:27+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b3385468a2e1d701",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T21:32:38+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5071823acf5ef54b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T18:02:43+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e0e525b01b7915fe",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:02:38+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8f398f48518fe2f2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T19:32:53+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6b3f8160f404266e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T18:22:58+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-61d3b91c29c14bc5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T14:46:47+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b7180a615aba456d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:00:17+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f47096f70d5453e2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T16:49:01+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-29a24bb76c79f96e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T16:49:17+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b8fdabad16be1061",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:32:52+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9ec7779a1974ead0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T12:51:18+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9d24481e0852133f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:32:27+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-47f4c6aa21b580cd",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:29:12+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ef4a3a05d1c34c7a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:21:45+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bf0395659af2c576",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:08:09+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c0fbe7b11ab721cf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T07:53:08+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a719bbfc16ac9763",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:19:06+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-374ad1c338cf1fb3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:42:03+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3dd5851abd482402",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T11:15:07+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e4e5061d0711e699",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T07:42:28+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3694c72bbd354861",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T08:47:52+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1e86fa7cd6341dc3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T00:23:55+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d947f011812207a6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T00:25:42+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fb7a80f0f79d54a3",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+      "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-78e4c841f965c6b6",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Cuba facing its ‘most difficult year’ in decades",
+      "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b7578e2583969d7e",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7989503265fddccb",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+      "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0707ddef85d89692",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-17e16517abd10283",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fea75f1925efcc49",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Child homicide rates in Latin America and Caribbean triple global average",
+      "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e18cdc17ee0d1fe0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+      "summary": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
+      "published_at": "2026-12-16T03:06:25+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1839f463cb11a737",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Border Patrol agent charged with murder of Alex Pretti",
+      "summary": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+      "published_at": "2026-12-16T02:56:01+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-67be05da677bb5c4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Barcelona team bus attacked by Zaragoza fans",
+      "summary": "Real Zaragoza fans pelted FC Barcelona’s team bus with bottles and cans ahead of a Copa del Rey clash in Spain.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
+      "published_at": "2026-12-16T02:37:15+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b34c32b1a3797d28",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+      "summary": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+      "published_at": "2026-12-16T02:09:22+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-95cf9e94f01b4ecb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+      "summary": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
+      "published_at": "2026-12-16T02:07:14+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-25e32c3d61dafefa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+      "summary": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+      "published_at": "2026-12-16T01:56:16+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2a0a1da410ccc53",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+      "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+      "published_at": "2026-12-16T01:35:40+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-53f28d5bcbda8bef",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+      "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+      "published_at": "2026-12-16T00:55:37+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b9afa9cfcba1d502",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
+      "summary": "Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+      "published_at": "2026-12-16T00:32:03+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-41ac14bf10ee4a51",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How is Sudan’s war testing regional alliances?",
+      "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+      "published_at": "2026-12-16T00:11:02+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1cb31bbef157dfab",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Apartment evictions spark violent clashes in Berlin",
+      "summary": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+      "published_at": "2026-12-16T00:02:33+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-92d787f66c7865a7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+      "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e3667b2c987dde05",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Protesters target British company with links to Israeli arms firm",
+      "summary": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+      "published_at": "2026-12-15T23:38:09+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f9042e025da83e9b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "published_at": "2026-12-15T23:29:56+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b419fb7c4f0331fc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+      "published_at": "2026-12-15T23:24:19+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c6fc2f88f6f69e7b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "summary": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+      "published_at": "2026-12-15T23:22:31+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9d238c6b2a63cf2b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+      "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+      "published_at": "2026-12-15T22:40:47+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ccf0d22153c85df0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+      "summary": "Reversing a decision from his first term, Trump says at the G20 that Ankara will get F-35s and F-16s 'quickly'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+      "published_at": "2026-12-15T22:23:41+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-903165c11ce0ef61",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+      "summary": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+      "published_at": "2026-12-15T22:03:24+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4a69a7612ef62839",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+      "summary": "Residents of Baric, Serbia returned to shattered homes after a factory explosion killed at least 14 people.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+      "published_at": "2026-12-15T22:00:42+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0f5437af4e7038df",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+      "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+      "published_at": "2026-12-15T21:45:45+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9a44930583e208fb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who’s in control of the Strait of Hormuz?",
+      "summary": "Both Iran and the US say they are in charge of the strategic waterway.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+      "published_at": "2026-12-15T21:36:53+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-41466da8dacc45de",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+      "summary": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+      "published_at": "2026-12-15T21:24:55+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f7531b4b168ac4e2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
+      "summary": "Newly released surveillance footage shows the moments before a fatal attack on Chinese immigrant chef Jie Cai Liang.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
+      "published_at": "2026-12-15T20:53:54+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-57261d9501e896f9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+      "published_at": "2026-12-15T20:04:26+00:00",
+      "collected_at": "2026-12-16T03:43:28+00:00",
+      "metadata": {}
     }
   ]
 }
