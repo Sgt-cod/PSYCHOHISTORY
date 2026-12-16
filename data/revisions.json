@@ -132,6 +132,20 @@
         }
       ],
       "justification": "A análise de dezembro de 2026 reforça a manutenção do aperto monetário pelo Federal Reserve com perspectiva de continuidade até 2027, reduzindo a probabilidade de cortes no curto prazo."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-16T03:15:49+00:00",
+      "previous_probability": 0.1871,
+      "new_probability": 0.3598,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-1724b988b0ff69b7",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "relevance": 0.376
+        }
+      ],
+      "justification": "Revisão para cima da probabilidade anterior (0.1871) para alinhar com a expectativa de que, em um horizonte de 180 dias, a pressão econômica pode forçar o Fed a iniciar um ciclo de flexibilização, apesar da retórica atual de juros altos."
     }
   ]
 }
