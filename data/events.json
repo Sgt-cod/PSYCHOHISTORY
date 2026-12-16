@@ -32597,6 +32597,2113 @@
       "published_at": "2026-12-16T08:17:07+00:00",
       "collected_at": "2026-12-16T15:22:44+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-421993ba7b5e85a2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Luxembourg Announces 10 Innovation Projects Selected for Co - Funding",
+      "summary": "",
+      "source": "chronicle.lu",
+      "domain": "chronicle.lu",
+      "url": "https://www.chronicle.lu/category/innovation/65298",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Luxembourg",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7c0d197e2a9848a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reform MP 30p Lee Anderson branded scrounger for refusing to pay BBC licence fee",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/reform-mp-30p-lee-anderson-202536000.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a905c6491105d915",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prof Opoku - Agyemang calls for sanctions against health facilities over unauthorised NHIS charges – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/prof-opoku-agyemang-calls-for-sanctions-against-health-facilities-over-unauthorised-nhis-charges-4",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a476535637c5c246",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pirro Details Probe Into Possible Banking Bias",
+      "summary": "",
+      "source": "kste.iheart.com",
+      "domain": "kste.iheart.com",
+      "url": "https://kste.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b462eefcfd6afe57",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Task force recommends reparations for displaced Emory Grove residents",
+      "summary": "",
+      "source": "fox5dc.com",
+      "domain": "fox5dc.com",
+      "url": "https://www.fox5dc.com/news/task-force-recommends-reparations-historic-emory-grove-montgomery-county",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd4eb9f463088755",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "National Park Service to allow firearms in public areas of park buildings",
+      "summary": "",
+      "source": "fox5dc.com",
+      "domain": "fox5dc.com",
+      "url": "https://www.fox5dc.com/news/national-park-service-allow-firearms-public-areas-park-buildings",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ca8ded54384be66",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Google must allow Chicago schools and other districts to use search without AI under new settlement",
+      "summary": "",
+      "source": "chicago.suntimes.com",
+      "domain": "chicago.suntimes.com",
+      "url": "https://chicago.suntimes.com/education/2026/12/16/google-must-allow-chicago-schools-and-other-districts-to-use-search-without-ai-under-new-settlement",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e8730ed4968410e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "After 22 years , FRCOG Kat Allen moves from youth advocacy to public school engagement",
+      "summary": "",
+      "source": "recorder.com",
+      "domain": "recorder.com",
+      "url": "https://recorder.com/2026/12/16/communities-care-coalition-youth-health",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da81a52b7d5c300a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "In Ghana politics , hate kills trust first – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/in-ghanas-politics-hate-kills-trust-first-154",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d847207c8e776d93",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tragedy Strikes as 23 - Year - Old Cuban Mother is Murdered in Holguín",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348317",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b32f43cead1c17c0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "School proprietress calls for greater support for children with developmental disabilities – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/school-proprietress-calls-for-greater-support-for-children-with-developmental-disabilities-5",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47c4ea340e1bb146",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Emmanuel : Why the Nativity Story Holds the Answer to a Divided World This Christmas",
+      "summary": "",
+      "source": "newstalkflorida.com",
+      "domain": "newstalkflorida.com",
+      "url": "https://www.newstalkflorida.com/featured/why-nativity-story-holds-true",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ece4b6e5c1be6db8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "PM Modi joins EU Leaders for family photo after landmark FTA signing",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261217/4533823.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0520e52b01e1755",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Transgender activists protest HBO Harry Potter premiere over JK Rowling",
+      "summary": "",
+      "source": "foxnews.com",
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/media/transgender-activists-target-hbo-harry-potter-series-premiere-over-jk-rowlings-views",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc6eb401be201efe",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Keith Wilson War : Mayor gave OR business leaders a strikingly hopeful , popular and anti - homeless plan for remaking central Portland",
+      "summary": "",
+      "source": "streetroots.org",
+      "domain": "streetroots.org",
+      "url": "https://www.streetroots.org/news-stories/2026/12/16/keith-wilsons-war-mayor-gave-or-business-leaders-a-strikingly-hopeful-popular-and-anti-homeless-plan-for-remaking-central-portland",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bab60a8b7e1af731",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pirro Details Probe Into Possible Banking Bias",
+      "summary": "",
+      "source": "kfyi.iheart.com",
+      "domain": "kfyi.iheart.com",
+      "url": "https://kfyi.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a9fb7db8496eac1e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Wu announces new plan to build thousands of affordable homes in Boston",
+      "summary": "",
+      "source": "wgbh.org",
+      "domain": "wgbh.org",
+      "url": "https://www.wgbh.org/news/local/2026-12-16/wu-announces-new-plan-to-build-thousands-of-affordable-homes-in-boston",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6d45135d20e8bfcb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Zenith Bank Ghana Partners No Limit Foundation To Provide Financial Literacy To Persons With Disabilities – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/zenith-bank-ghana-partners-no-limit-foundation-to-provide-financial-literacy-to-persons-with-disabilities-27",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0eb5136465856bff",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Modi Visit to the North American Continent : Exploring New Possibilities",
+      "summary": "",
+      "source": "thenorthlines.com",
+      "domain": "thenorthlines.com",
+      "url": "https://thenorthlines.com/modis-visit-to-the-north-american-continent-exploring-new-possibilities",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e9b12a4e5b44fb84",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Luxembourg Announces 10 Innovation Projects Selected for Co - Funding",
+      "summary": "",
+      "source": "chronicle.lu",
+      "domain": "chronicle.lu",
+      "url": "https://www.chronicle.lu/category/working-in-luxembourg/65298",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Luxembourg",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d811aa4a1a470a7a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-139",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a400816cd70d36eb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Democrats Block House Staff Background Checks In 220 - 202 Vote",
+      "summary": "",
+      "source": "worthynews.com",
+      "domain": "worthynews.com",
+      "url": "https://www.worthynews.com/119804-democrats-block-house-staff-background-checks",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1c45980b0edd3873",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "LightOn Suite for enterprise document AI",
+      "summary": "",
+      "source": "dynamicbusiness.com",
+      "domain": "dynamicbusiness.com",
+      "url": "https://dynamicbusiness.com/ai-tools/lighton-suite-for-enterprise-document-ai.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-308500e7b0f5d709",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "PM Modi joins EU Leaders for family photo after landmark FTA signing",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279508342/pm-modi-joins-eu-leaders-for-family-photo-after-landmark-fta-signing",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c4eabcc223c6614",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Gov .- elect Pingree names nominee for DHHS commissioner",
+      "summary": "",
+      "source": "wgme.com",
+      "domain": "wgme.com",
+      "url": "https://wgme.com/news/local/gov-elect-pingree-names-nominee-for-dhhs-commissioner",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-07deff694fead9bb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pirro Details Probe Into Possible Banking Bias",
+      "summary": "",
+      "source": "newsradio1470.iheart.com",
+      "domain": "newsradio1470.iheart.com",
+      "url": "https://newsradio1470.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3fa4b2cbcd5ac256",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Parading mediation will always fail when leaders label others scum – Bryant",
+      "summary": "",
+      "source": "basingstokegazette.co.uk",
+      "domain": "basingstokegazette.co.uk",
+      "url": "https://www.basingstokegazette.co.uk/news/national/26822686.parading-mediation-will-always-fail-leaders-label-others-scum---bryant",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9aba07598916f408",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Child Taken From Canadian Family Seeking Medical Help in Idaho",
+      "summary": "",
+      "source": "983thesnake.com",
+      "domain": "983thesnake.com",
+      "url": "https://983thesnake.com/ixp/96/p/canadian-family-child-taken-idaho-fundraiser",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fe215569c887bd16",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "My Turn : Who belongs in a college town ? - Greenfield Recorder",
+      "summary": "",
+      "source": "recorder.com",
+      "domain": "recorder.com",
+      "url": "https://recorder.com/2026/12/16/guest-columnist-pohling-tan-who-belongs-in-a-college-town",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b5d4f9f87577ee4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c3ceae35bd17e139",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "States sue AI companies to block out - of - control models | Business",
+      "summary": "",
+      "source": "kten.com",
+      "domain": "kten.com",
+      "url": "https://www.kten.com/news/business/states-sue-ai-companies-to-block-out-of-control-models/article_162261cc-8772-596f-acfc-2a96ba09f60c.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3792457746b5b96b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Hepatitis C is curable , seek early treatment – Dr Dodzi - Antwi – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/hepatitis-c-is-curable-seek-early-treatment-dr-dodzi-antwi-3",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bed69b143a3d79ff",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pre - planned operations could be cancelled due to critically low blood stocks",
+      "summary": "",
+      "source": "swindonadvertiser.co.uk",
+      "domain": "swindonadvertiser.co.uk",
+      "url": "https://www.swindonadvertiser.co.uk/news/national/26823033.pre-planned-operations-cancelled-due-critically-low-blood-stocks",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b32871e44ea442c4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Community rocked by reported ICE arrests in City of Grayling - Crawford County Avalanche",
+      "summary": "",
+      "source": "crawfordcountyavalanche.com",
+      "domain": "crawfordcountyavalanche.com",
+      "url": "https://www.crawfordcountyavalanche.com/articles/featured-stories/community-rocked-by-reported-ice-arrests-in-city-of-grayling",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9afa5a131e0fe161",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "I will kill you !: Newly - released dash cam footage shows disturbing threats made by educator fatally shot by off - duty CBP officer",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/newsroom/i-will-kill-you-newly-released-dash-cam-footage-shows-disturbing-threats-made-by-educator-fatally-shot-by-off-duty-cbp-officer",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-83a5dc5c1e841e21",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vermont lawmakers consider sending incarcerated women to Maine",
+      "summary": "",
+      "source": "capeandislands.org",
+      "domain": "capeandislands.org",
+      "url": "https://www.capeandislands.org/2026-12-16/vermont-lawmakers-consider-sending-incarcerated-women-out-of-state",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-56c6a6c574999965",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Allied Bank under Fire after Blind Oxford PhD Scholar alleges Discrimination",
+      "summary": "",
+      "source": "pakobserver.net",
+      "domain": "pakobserver.net",
+      "url": "https://pakobserver.net/allied-bank-under-fire-after-blind-oxford-phd-scholar-alleges-discrimination",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2229533d3102c0f8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-151",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-650a17dfbb68d5be",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Parading mediation will always fail when leaders label others scum – Bryant",
+      "summary": "",
+      "source": "westerntelegraph.co.uk",
+      "domain": "westerntelegraph.co.uk",
+      "url": "https://www.westerntelegraph.co.uk/news/national/26822686.parading-mediation-will-always-fail-leaders-label-others-scum---bryant",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c632a5a593de55d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The divider in chief revisits the good old days",
+      "summary": "",
+      "source": "americanthinker.com",
+      "domain": "americanthinker.com",
+      "url": "https://www.americanthinker.com/blog/2026/12/the-divider-in-chief-revisits-the-good-old-days",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b8e1f59bb7595112",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Executive Director – The Argyros Performing Arts Center via TOC Arts Partners",
+      "summary": "",
+      "source": "artsjournal.com",
+      "domain": "artsjournal.com",
+      "url": "https://www.artsjournal.com/2026/12/executive-director-the-argyros-performing-arts-center-via-toc-arts-partners.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-46e3cae56407e1d0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Aluminum fragments in loaves of bread triggers a recall in 12 states",
+      "summary": "",
+      "source": "lowellsun.com",
+      "domain": "lowellsun.com",
+      "url": "https://www.lowellsun.com/2026/12/16/recall-aluminum-fragments-in-bread",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7924c4d03b007064",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pirro Details Probe Into Possible Banking Bias | The Patriot KEIB AM 1150",
+      "summary": "",
+      "source": "patriotla.iheart.com",
+      "domain": "patriotla.iheart.com",
+      "url": "https://patriotla.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-db61ed09fbc8cd05",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pirro Details Probe Into Possible Banking Bias",
+      "summary": "",
+      "source": "talkradio1080.iheart.com",
+      "domain": "talkradio1080.iheart.com",
+      "url": "https://talkradio1080.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c866d99e9cc227ed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Sam George gives government agencies December 31 deadline to migrate websites to . gov . gh – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/sam-george-gives-government-agencies-december-31-deadline-to-migrate-websites-to-gov-gh-4",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7d29d30176c15d8e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Mahama warns public sector leaders : Deliver or face board dissolution – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/mahama-warns-public-sector-leaders-deliver-or-face-board-dissolution-2",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-371bb0176229f758",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Lions S Chuck Clark loses appeal , suspended for Sunday",
+      "summary": "",
+      "source": "640wxsm.com",
+      "domain": "640wxsm.com",
+      "url": "https://www.640wxsm.com/2026/12/16/lions-s-chuck-clark-loses-appeal-suspended-for-sunday",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-15c12218d06e7299",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/canada-spy-chief-says-iran-204809000.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-015e17039ba90c32",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-95",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4c9231a019c453f0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NY Hochul commits $350 million to expand modern subway fare gates , safety concerns loom",
+      "summary": "",
+      "source": "katu.com",
+      "domain": "katu.com",
+      "url": "https://katu.com/news/nation-world/nys-hochul-commits-350-million-to-expand-modern-subway-fare-gates-safety-concerns-loom-mta-jessica-tisch",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bd190fe181523230",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Duterte critics , supporters mobilize ahead of verdict",
+      "summary": "",
+      "source": "manilatimes.net",
+      "domain": "manilatimes.net",
+      "url": "https://www.manilatimes.net/2026/12/16/news/national/duterte-critics-supporters-mobilize-ahead-of-verdict/2491131",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87ef98f186dca0d5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Layer up your protection for cold and flu season - Oakdale Leader",
+      "summary": "",
+      "source": "oakdaleleader.com",
+      "domain": "oakdaleleader.com",
+      "url": "https://www.oakdaleleader.com/news/layer-up-your-protection-for-cold-and-flu-season",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b9f0465df0944e79",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tis the Season to Get Your Flu , COVID Shots | South Asian Post | Indo Canadian newspaper - Vancouver , Surrey , Calgary , Toronto , Brampton , Edmonton , Winnipeg , Montreal",
+      "summary": "",
+      "source": "southasianpost.com",
+      "domain": "southasianpost.com",
+      "url": "https://www.southasianpost.com/article/9001-%E2%80%99tis-season-get-your-flu-covid-shots.html",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7b2794f6b3c8e7f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NY Hochul commits $350 million to expand modern subway fare gates , safety concerns loom",
+      "summary": "",
+      "source": "wwmt.com",
+      "domain": "wwmt.com",
+      "url": "https://wwmt.com/news/nation-world/nys-hochul-commits-350-million-to-expand-modern-subway-fare-gates-safety-concerns-loom-mta-jessica-tisch",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1ee93138fe3f0c3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Uzbekistan , Amazon Web eye expanding cooperation in cloud computing and AI",
+      "summary": "",
+      "source": "trend.az",
+      "domain": "trend.az",
+      "url": "https://www.trend.az/casia/uzbekistan/4258353.html",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-850fe8980a2b84fd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "BJP govt responsible for Chhattisgarh unrest : SP chief Akhilesh Yadav on tribal people protest",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279506612/bjp-govt-responsible-for-chhattisgarh-unrest-sp-chief-akhilesh-yadav-on-tribal-people-protest",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e184e27fc23b909c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Mahama warns underperforming public officials could face dismissal – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/mahama-warns-underperforming-public-officials-could-face-dismissal-19",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-83283e7428666543",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "We are too obsessed with politics , we never get down to governance – Prof Abotsi – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/we-are-too-obsessed-with-politics-we-never-get-down-to-governance-prof-abotsi-96",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-39ac8b023ca71fd9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UP moves SC against High Court order quashing NSA detention of journalist Satyam Verma",
+      "summary": "",
+      "source": "scroll.in",
+      "domain": "scroll.in",
+      "url": "https://scroll.in/latest/1097782/up-moves-sc-against-high-court-order-quashing-nsa-detention-of-journalist-satyam-verma",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-079864edfa92087b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NY Hochul commits $350 million to expand modern subway fare gates , safety concerns loom",
+      "summary": "",
+      "source": "nebraska.tv",
+      "domain": "nebraska.tv",
+      "url": "https://nebraska.tv/news/nation-world/nys-hochul-commits-350-million-to-expand-modern-subway-fare-gates-safety-concerns-loom-mta-jessica-tisch",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec0413ffacb932cf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Moody opens GIFT City office , targets Indian and offshore issuers for global ratings",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/moodys-opens-gift-city-office-targets-indian-and-offshore-issuers-for-global-ratings/article71821228.ece",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a94451ecd8c6c6ad",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Access Bank And Development Bank Ghana Partner On US$100 Million Green Financing Programme – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/access-bank-and-development-bank-ghana-partner-on-us100-million-green-financing-programme-51",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7bf41ba8a7e22af9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Canada immigration screening system in crisis | South Asian Post | Indo Canadian newspaper - Vancouver , Surrey , Calgary , Toronto , Brampton , Edmonton , Winnipeg , Montreal",
+      "summary": "",
+      "source": "southasianpost.com",
+      "domain": "southasianpost.com",
+      "url": "https://www.southasianpost.com/article/8999-canadas-immigration-screening-system-crisis.html",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b03a4d8ec93eca2c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Police demolish Israeli homestead in Samaria",
+      "summary": "",
+      "source": "israelnationalnews.com",
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/flashes/700566",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08ee5b6643dec27e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Turkmen commodity exchange records urea , polypropylene , nitric acid deals",
+      "summary": "",
+      "source": "trend.az",
+      "domain": "trend.az",
+      "url": "https://www.trend.az/casia/turkmenistan/4258384.html",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90dd19fab1b312af",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Police demolish Israeli homestead in Samaria",
+      "summary": "",
+      "source": "israelnationalnews.com",
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/438783",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4a3f153d52eafde5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Former Goldman Sachs banker Asante Berko sentenced to 10 years in jail , $50 , 000 fine and $2 . 5 million in forfeiture for bribing Ghanaian officials – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/former-goldman-sachs-banker-asante-berko-sentenced-to-10-years-in-jail-50000-fine-and-2-5-million-in-forfeiture-for-bribing-ghanaian-officials-3",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8783692dcd3601d7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "No room for favouritism in JP appointments , GG warns",
+      "summary": "",
+      "source": "jamaica-gleaner.com",
+      "domain": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/news/20261216/no-room-favouritism-jp-appointments-gg-warns",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d4d5587e41ba4a6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Stakeholders Call For Stronger Collaboration To Address Child Labour – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/stakeholders-call-for-stronger-collaboration-to-address-child-labour-77",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e17f85643a11befc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Parliament committees do not need ministerial approval to summon agencies – Speaker rules – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/parliament-committees-do-not-need-ministerial-approval-to-summon-agencies-speaker-rules-40",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9886623a27069d40",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Two Chattooga County Food Service Establishments Earn Perfect Health Inspection Scores",
+      "summary": "",
+      "source": "chattooga1180.com",
+      "domain": "chattooga1180.com",
+      "url": "https://chattooga1180.com/two-chattooga-county-food-service-establishments-earn-perfect-health-inspection-scores",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0be486b8d5277d7e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "One choice now linked to 7 . 3million deaths a year - not smoking or drinking",
+      "summary": "",
+      "source": "cambridge-news.co.uk",
+      "domain": "cambridge-news.co.uk",
+      "url": "https://www.cambridge-news.co.uk/news/health/one-choice-now-linked-73million-35061356",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0c6bebaaf5891e75",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pulsar Helium Reviews a Transformational 2026",
+      "summary": "",
+      "source": "financialpost.com",
+      "domain": "financialpost.com",
+      "url": "https://financialpost.com/press-releases/globe-newswire/pulsar-helium-reviews-a-transformational-2026",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e091e751add67cf7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "J - K : Baba Ghulam Shah Badshah University hosts three - day youth festival in Rajouri",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279506570/j-k-baba-ghulam-shah-badshah-university-hosts-three-day-youth-festival-in-rajouri",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a06c3d6c3337675d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tribal unrest in Chhattisgarh over State Govt . indifference poses a growing challenge for BJP",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/tribal-unrest-in-chhattisgarh-over-state-govts-indifference-poses-a-growing-challenge-for-bjp/article71821245.ece",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-18801f08c66ada1a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Andy Burnham confirms BBC licence fee shake - up for every united kingdom household",
+      "summary": "",
+      "source": "mirror.co.uk",
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/news/politics/andy-burnham-confirms-bbc-licence-37982115",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93ac80477abb64e1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prime Minister Philip Davis National Address in Response to the Charges Against Former Commissioner of Police Clayton Fernander",
+      "summary": "",
+      "source": "bahamaspress.com",
+      "domain": "bahamaspress.com",
+      "url": "https://www.bahamaspress.com/prime-minister-philip-daviss-national-address-in-response-to-the-charges-against-former-commissioner-of-police-clayton-fernander",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Bahamas",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25129a40afd4c9f8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cypriot businesses face increasing fraud risks during holiday shopping season",
+      "summary": "",
+      "source": "cyprus-mail.com",
+      "domain": "cyprus-mail.com",
+      "url": "https://cyprus-mail.com/2026/12/16/cypriot-businesses-face-increasing-fraud-risks-during-holiday-shopping-season",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Cyprus",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2a3e13eaac4952ee",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "EQT broadens access to some of Europe most innovative tech companies for individual investors , with new vehicle investing alongside Scaleup Europe Fund",
+      "summary": "",
+      "source": "finanznachrichten.de",
+      "domain": "finanznachrichten.de",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398383-eqt-broadens-access-to-some-of-europe-s-most-innovative-tech-companies-for-individual-investors-with-new-vehicle-investing-alongside-scaleup-europe-f-008.htm",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Germany",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d6d8040c337b0dc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Prasaditya ARC files papers with SEBI for ₹500 - cr IPO - The HinduBusinessLine",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/prasaditya-arc-files-papers-with-sebi-for-500-cr-ipo/article71821094.ece",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c362ea2bc145ab38",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Why Malawi Police want to purchase belts , uniforms from local suppliers in dollars amid forex crisis ?",
+      "summary": "",
+      "source": "maravipost.com",
+      "domain": "maravipost.com",
+      "url": "https://www.maravipost.com/why-malawi-police-want-to-purchase-belts-uniforms-from-local-suppliers-in-dollars-amid-forex-crisis",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Malawi",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ecb41de45cfd999",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "BBC licence fee latest : Every united kingdom home to pay £150 a year , Andy Burnham reveals",
+      "summary": "",
+      "source": "mirror.co.uk",
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/news/uk-news/bbc-licence-fee-andy-burnham-37982162",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9a5844633e2f7aed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "CARB - X supports BioVersys with US$1 . 06 million to evaluate a clinical - stage antibiotic combination against new bacterial targets",
+      "summary": "",
+      "source": "financialpost.com",
+      "domain": "financialpost.com",
+      "url": "https://financialpost.com/press-releases/pr-newswire/carb-x-supports-bioversys-with-us1-06-million-to-evaluate-a-clinical-stage-antibiotic-combination-against-new-bacterial-targets",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9cf3c9d10105c2ea",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Mahama Warns Underperforming Public Sector Heads : Meet Targets Or Lose Your Job – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/mahama-warns-underperforming-public-sector-heads-meet-targets-or-lose-your-job-31",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5f0a46c4cf4bd248",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Senate Committee Posts Over 1 , 000 Pages of Fauci - Aide Messages While Asking Whether NIH Records Were Erased",
+      "summary": "",
+      "source": "medicaldaily.com",
+      "domain": "medicaldaily.com",
+      "url": "https://www.medicaldaily.com/senate-fauci-aide-messages-records-probe-482411",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d7ff88c5519d3944",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-97",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f769b99a4c86d207",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Security tightened around Chhattisgarh Assembly after tribal protest , vandalism",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279506573/security-tightened-around-chhattisgarh-assembly-after-tribal-protest-vandalism",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-616565ad9514fe51",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Draghi : the EU must act to stop the decline , the world has changed",
+      "summary": "",
+      "source": "odnako.org",
+      "domain": "odnako.org",
+      "url": "https://www.odnako.org/draghi-the-eu-must-act-to-stop-the-decline-the-world-has-changed",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e96a9f5484edcb1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Children Commissioner has fallen into a dangerous trap",
+      "summary": "",
+      "source": "heraldscotland.com",
+      "domain": "heraldscotland.com",
+      "url": "https://www.heraldscotland.com/politics/viewpoint/26819867.childrens-commissioner-fallen-dangerous-trap",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f74e08a164a36bf9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Kashmir cold wave is driving a heart attack surge : What doctors want you to know",
+      "summary": "",
+      "source": "timesofindia.indiatimes.com",
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/health/kashmirs-cold-wave-is-driving-a-heart-attack-surge-what-doctors-want-you-to-know/articleshow/136780810.cms",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4803ca13c377b797",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NY Hochul commits $350 million to expand modern subway fare gates , safety concerns loom",
+      "summary": "",
+      "source": "fox17.com",
+      "domain": "fox17.com",
+      "url": "https://fox17.com/news/nation-world/nys-hochul-commits-350-million-to-expand-modern-subway-fare-gates-safety-concerns-loom-mta-jessica-tisch",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f6ed61713dabeacc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Liberia , The Gambia Explore Digital Reforms to Boost Revenue Mobilization , Trade",
+      "summary": "",
+      "source": "liberianobserver.com",
+      "domain": "liberianobserver.com",
+      "url": "https://www.liberianobserver.com/business/liberia-the-gambia-explore-digital-reforms-to-boost-revenue-mobilization-trade/article_f20c645f-c199-4101-a667-d0988144523b.html",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Liberia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf4482d03d403012",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "In Ghana politics , hate kills trust first – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/in-ghanas-politics-hate-kills-trust-first-100",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c1f3b7288d58906",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "AI adoption could cut bank profits by 10 %, says McKinsey - The HinduBusinessLine",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/banks-risk-losing-10-of-profit-pools-as-ai-adoption-intensifies-mckinsey/article71821227.ece",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-662abd581acb7113",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Philips launches regional alliance to advance cardiovascular ultrasound imaging across Asia Pacific",
+      "summary": "",
+      "source": "asiabulletin.com",
+      "domain": "asiabulletin.com",
+      "url": "http://www.asiabulletin.com/news/279506617/philips-launches-regional-alliance-to-advance-cardiovascular-ultrasound-imaging-across-asia-pacific",
+      "published_at": "2026-12-16T07:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ff040e9e67e66414",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Mahama Warns Underperforming Public Sector Heads : Meet Targets Or Lose Your Job – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/16/mahama-warns-underperforming-public-sector-heads-meet-targets-or-lose-your-job-23",
+      "published_at": "2026-12-16T05:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3c97c2531bf15e2d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NY Hochul commits $350 million to expand modern subway fare gates , safety concerns loom",
+      "summary": "",
+      "source": "komonews.com",
+      "domain": "komonews.com",
+      "url": "https://komonews.com/news/nation-world/nys-hochul-commits-350-million-to-expand-modern-subway-fare-gates-safety-concerns-loom-mta-jessica-tisch",
+      "published_at": "2026-12-16T05:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e1677286eb0343ad",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Nigeria : Ebola - Cases Surpass 13 , 000 , Deaths Hit 6 , 602 Across Five Countries",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612160130.html",
+      "published_at": "2026-12-16T05:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c10f677ad716b24",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tanzania Debt Remains Sustainable , Says Finance Minister",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612160115.html",
+      "published_at": "2026-12-16T05:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cfec45ac928a1b0d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "US lawmakers condemn anti - Muslim remarks by colleagues",
+      "summary": "",
+      "source": "pajhwok.com",
+      "domain": "pajhwok.com",
+      "url": "https://pajhwok.com/2026/12/16/us-lawmakers-condemn-anti-muslim-remarks-by-colleagues",
+      "published_at": "2026-12-16T05:30:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {
+        "source_country": "Afghanistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-85d62c0eb5e45ba7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T20:46:34+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-570e49bd132b1d4f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T19:26:16+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2d578212f7cb3232",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T17:45:34+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f8602e6922912738",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T22:15:30+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9acffaa3ea7bd166",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T18:10:29+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7d5ef4754f871bf3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T15:46:04+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-078d750e68e0137d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T16:02:12+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ba4cff18bd901b15",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:19:43+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-65696aa5cec55ae6",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e86688279da3b0ba",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "summary": "Two Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces, UN Secretary-General António Guterres told journalists attending his final official press conference.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aa322cce08a4c0c7",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7bf1f1e530038889",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e6a43f039dc092de",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-395b207edafeadd4",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Ukraine: War and cold forced nearly 4 million to flee",
+      "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-13d33dac64fe31ed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "published_at": "2026-12-16T22:38:57+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-62d4b83197d58161",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "published_at": "2026-12-16T22:32:00+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9bbf9464092ceb82",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "published_at": "2026-12-16T21:48:39+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-12a18afebfb0d40a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "published_at": "2026-12-16T21:04:10+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-477bd7c8778fe3ba",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "published_at": "2026-12-16T20:59:38+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2c6b93fc48f523cc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+      "summary": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+      "published_at": "2026-12-16T20:50:26+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3a8ffdef2e403b35",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Alaska says no criminality in same-name US Senate race investigation",
+      "summary": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+      "published_at": "2026-12-16T20:35:55+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-75a52138830eb45b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+      "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-16T20:08:52+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-645bc4b778b42926",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+      "summary": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+      "published_at": "2026-12-16T20:04:59+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-510d12afe1d24249",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+      "summary": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+      "published_at": "2026-12-16T19:53:55+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-15c4b74230eb4b13",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New York AG probes Nvidia board on CEO’s affair",
+      "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+      "published_at": "2026-12-16T19:24:52+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-611fb4bbe864c4be",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+      "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "published_at": "2026-12-16T18:53:17+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9b68b840747f020d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+      "summary": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+      "published_at": "2026-12-16T18:46:44+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7b96f502d1051089",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+      "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+      "published_at": "2026-12-16T18:31:27+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e36fae9cf0ce0212",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+      "summary": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+      "published_at": "2026-12-16T18:30:20+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3517e31fd7f5bf4d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+      "summary": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+      "published_at": "2026-12-16T18:23:42+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-281c29c89b902a90",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+      "summary": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+      "published_at": "2026-12-16T18:22:32+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-436aa59f40604c35",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+      "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+      "published_at": "2026-12-16T17:52:13+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1706736af8201b26",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+      "summary": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+      "published_at": "2026-12-16T16:20:50+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9d4c579ec03233db",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "published_at": "2026-12-16T16:15:23+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aad7830d080d4120",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "International coalition appeals to church leaders to act on Palestine",
+      "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+      "published_at": "2026-12-16T16:14:11+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d0972c5a9ed11506",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli forces raid school, detain students in occupied West Bank",
+      "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-16T16:07:43+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1a9100c66d8deea4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US states seek moratorium on AI development without safeguards",
+      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "published_at": "2026-12-16T15:55:41+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4f826ba784b34ea8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Beyond politics: Viral moments from this year’s G20 summit",
+      "summary": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+      "published_at": "2026-12-16T15:47:14+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b42b4b187bd12404",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "summary": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+      "published_at": "2026-12-16T15:42:52+00:00",
+      "collected_at": "2026-12-16T23:03:07+00:00",
+      "metadata": {}
     }
   ]
 }
