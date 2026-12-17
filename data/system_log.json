@@ -1975,6 +1975,39 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-17T15:05:32+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124827,
+        "collected": 81,
+        "new_events": 43,
+        "sources_ok": 3,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "gdelt:demography",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28population+OR+migration+OR+refugees+OR+%22birth+rate%22+OR+aging%29+sourcelang%3Aenglish&mode=artlist&"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-17T15:05:35+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 2543,
+        "clusters": 2244,
+        "new_or_rebuilt": 2244,
+        "duplicates_merged": 299,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
