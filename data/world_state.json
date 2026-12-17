@@ -3,7 +3,7 @@
   "status": "observing",
   "last_update": "2026-12-17T05:50:41+00:00",
   "events_monitored": 2500,
-  "active_forecasts": 31,
+  "active_forecasts": 33,
   "closed_forecasts": 0,
   "clusters": 2201,
   "indicator_alerts": [
@@ -38,7 +38,7 @@
       "zscore": -4.57
     }
   ],
-  "last_analysis": "2026-12-16T18:24:24+00:00",
+  "last_analysis": "2026-12-17T14:44:35+00:00",
   "last_evaluation": "2026-12-05T14:38:14+00:00",
   "integrity_ok": true,
   "last_maintenance": "2026-12-14T01:13:24+00:00"

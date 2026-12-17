@@ -1928,6 +1928,144 @@
       "base_rate": 0.25,
       "base_rate_reasoning": "Iniciativas e anúncios governamentais sobre a matriz nuclear em países do G20 ocorrem de forma periódica, com taxa de frequência em torno de 25% em horizontes semestrais.",
       "baseline_probability": 0.25
+    },
+    {
+      "id": "FC-20261217-509b3b",
+      "type": "ai_analysis",
+      "created_at": "2026-12-17T14:43:17+00:00",
+      "description": "O Governo do Reino Unido ou o National Cyber Security Centre (NCSC) confirmará publicamente um novo incidente de segurança cibernética ou violação de dados afetando a Autoridade de Energia Atômica do Reino Unido (UKAEA) ou instituições de pesquisa energética no Reino Unido nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.2931,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-15",
+      "resolution_criteria": "SIM se o governo do Reino Unido, o NCSC ou a UKAEA publicarem comunicado ou relatório oficial confirmando um novo ataque cibernético ou violação de dados de sistemas de pesquisa energética até a data de verificação.",
+      "indicators": [
+        "Alertas de segurança cibernética emitidos pelo NCSC para o setor de energia",
+        "Notificações oficiais da UKAEA sobre interrupções de sistemas",
+        "Relatórios de ameaças direcionadas a instalações nucleares e energéticas"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "relevance": 0.522
+        },
+        {
+          "cluster_id": "CLU-18a3c28a90b1bea3",
+          "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "relevance": 0.61
+        }
+      ],
+      "sources": [
+        {
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Instituições de pesquisa energética e atômica continuarão sendo alvos prioritários de ciberataques",
+        "O nível de divulgação pública sobre ataques cibernéticos em infraestrutura crítica manterá o padrão atual de transparência"
+      ],
+      "invalidating_factors": [
+        "Implementação de defesas cibernéticas avançadas que mitiguem totalmente tentativas de intrusão",
+        "Mudança na política de comunicação do governo britânico para sigilo estrito sobre incidentes cibernéticos"
+      ],
+      "alternative_scenarios": [
+        "Ataques cibernéticos ocorrem, mas são contidos sem causar violação confirmada nem notificação pública",
+        "Nenhum novo incidente relevante é registrado no período"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.2 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.32,
+      "p_ai_shrunk": 0.2931,
+      "rarity": "common",
+      "resolution_source": "Declarações oficiais do Governo do Reino Unido, NCSC (National Cyber Security Centre) ou UKAEA.",
+      "base_rate": 0.2,
+      "base_rate_reasoning": "Incidentes cibernéticos direcionados a órgãos de pesquisa de alta tecnologia e infraestrutura estratégica ocorrem periodicamente.",
+      "baseline_probability": 0.2
+    },
+    {
+      "id": "FC-20261217-0a1290",
+      "type": "ai_analysis",
+      "created_at": "2026-12-17T14:43:17+00:00",
+      "description": "A Assembleia Geral da Organização das Nações Unidas (ONU) aprovará uma resolução formal propondo diretrizes globais ou o estabelecimento de um mecanismo multilateral para regulação e governança da inteligência artificial nos próximos 365 dias.",
+      "category": "technology",
+      "probability": 0.3517,
+      "horizon_days": 365,
+      "horizon_label": "1 ano",
+      "verification_date": "2027-12-17",
+      "resolution_criteria": "SIM se o sistema de documentos das Nações Unidas registrar a aprovação de uma resolução da Assembleia Geral contendo diretrizes ou mecanismos formais de governança da IA até 17 de dezembro de 2027.",
+      "indicators": [
+        "Encaminhamento de propostas de resolução por comitês de governança tecnológica na ONU",
+        "Declarações conjuntas de blocos de países em favor de governança vinculante de IA",
+        "Relatórios do Secretariado da ONU recomendando normas multilaterais para IA"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-17e16517abd10283",
+          "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+          "relevance": 0.42
+        },
+        {
+          "cluster_id": "CLU-aa322cce08a4c0c7",
+          "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+          "relevance": 0.397
+        },
+        {
+          "cluster_id": "CLU-fb7a80f0f79d54a3",
+          "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+          "relevance": 0.37
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "A pressão pelo controle de riscos de segurança da IA impulsionará consenso diplomático mínimo",
+        "Grandes potências tecnológicas não vetarão ou bloquearão totalmente debates normativos na Assembleia Geral"
+      ],
+      "invalidating_factors": [
+        "Impasses geopolíticos que impeçam a formação de consenso na Assembleia Geral",
+        "Priorização de acordos bilaterais ou regionais em detrimento do âmbito multilateral da ONU"
+      ],
+      "alternative_scenarios": [
+        "A ONU publica apenas relatórios consultivos ou declarações não vinculantes sem aprovação de resolução formal",
+        "As discussões estagnam devido a divergências sobre a soberania tecnológica"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.25 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.38,
+      "p_ai_shrunk": 0.3517,
+      "rarity": "common",
+      "resolution_source": "Biblioteca Digital e Sistema de Documentos das Nações Unidas (UN Official Document System - ODS).",
+      "base_rate": 0.25,
+      "base_rate_reasoning": "A ONU frequentemente vota resoluções em resposta a novas tecnologias e desafios globais emergentes.",
+      "baseline_probability": 0.25
     }
   ]
 }
