@@ -34704,6 +34704,1833 @@
       "published_at": "2026-12-16T15:42:52+00:00",
       "collected_at": "2026-12-16T23:03:07+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-f9514bdc86a05ec0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "House ethics panel recommends censure or $600 , 000 fine for Rep . Henry Cuellar over impermissible gifts",
+      "summary": "",
+      "source": "nbcnews.com",
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/politics/congress/house-ethics-panel-recommends-censure-fine-henry-cuellar-rcna615007",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61b919322ffe7499",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pope in call with Israel president raises humanitarian crisis in Gaza",
+      "summary": "",
+      "source": "sandiegouniontribune.com",
+      "domain": "sandiegouniontribune.com",
+      "url": "https://www.sandiegouniontribune.com/2026/12/16/pope-israel-president-call",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-deb1b9478bff8eb2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Empowering Blue Cities in Formerly Red States - The American Prospect",
+      "summary": "",
+      "source": "prospect.org",
+      "domain": "prospect.org",
+      "url": "https://prospect.org/2026/12/16/empowering-blue-cities-in-formerly-red-states",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-01480c588c929a68",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Former Labour MP guilty of sexually assaulting Parliament staff member",
+      "summary": "",
+      "source": "swindonadvertiser.co.uk",
+      "domain": "swindonadvertiser.co.uk",
+      "url": "https://www.swindonadvertiser.co.uk/news/national/26824975.former-labour-mp-guilty-sexually-assaulting-parliament-staff-member",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-088c8e5b9692a4ef",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Noseda and the LSO show fine form in Prokofiev and Shostakovich – Seen and Heard International",
+      "summary": "",
+      "source": "seenandheard-international.com",
+      "domain": "seenandheard-international.com",
+      "url": "https://seenandheard-international.com/2026/12/noseda-and-the-lso-show-fine-form-in-prokofiev-and-shostakovich",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21850460addf7dd6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "summary": "",
+      "source": "wgme.com",
+      "domain": "wgme.com",
+      "url": "https://wgme.com/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-610753e876347fb9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
+      "summary": "",
+      "source": "nakedcapitalism.com",
+      "domain": "nakedcapitalism.com",
+      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-472cc313b527306d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Chuck Grassley notches 300th judicial confirmation under Donald Trump",
+      "summary": "",
+      "source": "foxnews.com",
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/opinion/mike-davis-chuck-grassley-reaches-300-judicial-confirmations-trump-senate-races-finish",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e794ab6bb0053750",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Report : Nvidia Huang admits to affairs with additional foreign nationals – One America News Network",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/newsroom/report-nvidias-huang-admits-to-affairs-with-additional-foreign-women",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f360169420467d8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+      "summary": "",
+      "source": "khqa.com",
+      "domain": "khqa.com",
+      "url": "https://www.khqa.com/news/nation-world/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/article_73a85da4-8c64-5e66-b175-20978b97d38b.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-32f477a6a67c800e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Building amnesty , there is an agreement in the government : the sale of the house with self - certification and 12 months for checks",
+      "summary": "",
+      "source": "thevermilion.com",
+      "domain": "thevermilion.com",
+      "url": "https://www.thevermilion.com/building-amnesty-there-is-an-agreement-in-the-government-the-sale-of-the-house-with-self-certification-and-12-months-for-checks/article_23996",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7073558b3323d1ae",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-68d129b9a7c6cd67",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump praises Putin at G20 summit : Letters",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/16/opinion/trump-praises-putin-at-g20-summit-letters",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f39a96ae2d6459fa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "WATCH Russian strategic nuclear forces maneuver in Siberia",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279508326/watch-russian-strategic-nuclear-forces-maneuver-in-siberia",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd6e30f2b8102df0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Would - be lone wolf terrorist who wanted to behead royal family jailed",
+      "summary": "",
+      "source": "messengernewspapers.co.uk",
+      "domain": "messengernewspapers.co.uk",
+      "url": "https://www.messengernewspapers.co.uk/news/national/26824794.would-be-lone-wolf-terrorist-wanted-behead-royal-family-jailed",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90316b22b197efb2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pentagon sees decade - long slip in aircraft readiness rates : GAO",
+      "summary": "",
+      "source": "breakingdefense.com",
+      "domain": "breakingdefense.com",
+      "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da90a3a6b226a3e2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "My Turn : Consider a Tower of Flower - Greenfield Recorder",
+      "summary": "",
+      "source": "recorder.com",
+      "domain": "recorder.com",
+      "url": "https://recorder.com/2026/12/16/my-turn-consider-a-tower-of-flowers",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6ede6bfa7520ae6a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Former Labour MP guilty of sexually assaulting Parliament staff member",
+      "summary": "",
+      "source": "thurrockgazette.co.uk",
+      "domain": "thurrockgazette.co.uk",
+      "url": "https://www.thurrockgazette.co.uk/news/national/26824975.former-labour-mp-guilty-sexually-assaulting-parliament-staff-member",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52b4df933b09805c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "HYSACAM Taps Military Expertise to Improve Waste Collection Capacity",
+      "summary": "",
+      "source": "businessincameroon.com",
+      "domain": "businessincameroon.com",
+      "url": "https://www.businessincameroon.com/public-management/1612-17410-hysacam-taps-military-expertise-to-improve-waste-collection-capacity",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Cameroon",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f7f3cf4305822a1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Serbia , explosion in an explosives factory : 11 dead and over 1 , 700 injured . Mattarella condolences",
+      "summary": "",
+      "source": "odnako.org",
+      "domain": "odnako.org",
+      "url": "https://www.odnako.org/serbia-explosion-in-an-explosives-factory-11-dead-and-over-1700-injured-mattarellas-condolences",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8d29be721ca16ca7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "How La Bola Negra Built an Epic , History - Spanning Story",
+      "summary": "",
+      "source": "thewrap.com",
+      "domain": "thewrap.com",
+      "url": "https://www.thewrap.com/industry-news/awards/la-bola-negra-creative-team-how-i-did-it",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73ee751e04ee4f22",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Zelenskyy refuses to resign despite Trump request",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/europe/zelenskyy-refuses-to-resign-despite-trumps-request-542770",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8de30858596a4e5e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Meloni challenges Putin on Ukraine at the G20 , but the message is also for Trump",
+      "summary": "",
+      "source": "thevermilion.com",
+      "domain": "thevermilion.com",
+      "url": "https://www.thevermilion.com/meloni-challenges-putin-on-ukraine-at-the-g20-but-the-message-is-also-for-trump/article_23999",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-38ca37f9806cb5d3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "LT Nelson Interview : Built for Bare Knuckle Ahead of BKB 63",
+      "summary": "",
+      "source": "combatpress.com",
+      "domain": "combatpress.com",
+      "url": "https://combatpress.com/2026/12/lt-smash-nelson-found-his-home-in-bkb-bare-knuckle",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e26a2846c6f40b0f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Matchroom Hangs a For Sale Sign in the Middle of a Promoter War",
+      "summary": "",
+      "source": "boxinginsider.com",
+      "domain": "boxinginsider.com",
+      "url": "https://www.boxinginsider.com/headlines/matchroom-hangs-a-for-sale-sign-in-the-middle-of-a-promoter-war",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e6bc55096e227a11",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Two LaGuardia air traffic controllers fired after leaving early before deadly crash",
+      "summary": "",
+      "source": "abc23.com",
+      "domain": "abc23.com",
+      "url": "https://abc23.com/news/nation-world/2-laguardia-air-traffic-controllers-fired-after-leaving-early-before-deadly-crash",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d9516e7fc17f839a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Over 300 Journalists Are Imprisoned Worldwide With More Than Half on Anti - State Charges , New Report Finds",
+      "summary": "",
+      "source": "thewrap.com",
+      "domain": "thewrap.com",
+      "url": "https://www.thewrap.com/media-platforms/journalism/china-israel-journalists-imprisoned-worldwide-cpj-report-2026",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9800fb70fdbe129e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Cuban Government Signals Readiness for U . S . Military Threat , Yet Open to Dialogue",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348336",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0f006cdb5b1a74b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Would - be lone wolf terrorist who wanted to behead royal family jailed",
+      "summary": "",
+      "source": "westerntelegraph.co.uk",
+      "domain": "westerntelegraph.co.uk",
+      "url": "https://www.westerntelegraph.co.uk/news/national/26824794.would-be-lone-wolf-terrorist-wanted-behead-royal-family-jailed",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-802e24cd434c3e45",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "summary": "",
+      "source": "fox11online.com",
+      "domain": "fox11online.com",
+      "url": "https://fox11online.com/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47214faa9f4bcb07",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "How Congress is tackling the right to repair issue",
+      "summary": "",
+      "source": "breakingdefense.com",
+      "domain": "breakingdefense.com",
+      "url": "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3853c440dd0f0071",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "ICE Resumes Forced Transfers of Iranian Asylum Seekers - The American Prospect",
+      "summary": "",
+      "source": "prospect.org",
+      "domain": "prospect.org",
+      "url": "https://prospect.org/2026/12/16/ice-resumes-forced-transfers-of-iranian-asylum-seekers",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47b7432b72ba9a65",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Avengers : Doomsday review : Marvel has fun collapsing its multiverse – Lowell Sun",
+      "summary": "",
+      "source": "lowellsun.com",
+      "domain": "lowellsun.com",
+      "url": "https://www.lowellsun.com/2026/12/16/avengers-doomsday-review-marvel-has-fun-collapsing-its-multiverse",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cfaa36bfd52da3f4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "11 years later , Star Citizen spin - off Squadron 42 gets a release date , but it struggling to hide its age",
+      "summary": "",
+      "source": "eurogamer.net",
+      "domain": "eurogamer.net",
+      "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-feb5df38e4add06a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "New Morgan Hill City Councilmembers sworn in Dec . 9 | Morgan Hill Times",
+      "summary": "",
+      "source": "morganhilltimes.com",
+      "domain": "morganhilltimes.com",
+      "url": "https://morganhilltimes.com/new-morgan-hill-city-councilmembers-sworn-in-dec-9",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f450b26bba866e4c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Beatrix Potter The Tailor of Gloucester rocks for an exuberant family Christmas – Seen and Heard International",
+      "summary": "",
+      "source": "seenandheard-international.com",
+      "domain": "seenandheard-international.com",
+      "url": "https://seenandheard-international.com/2026/12/beatrix-potters-the-tailor-of-gloucester-rocks-for-an-exuberant-family-christmas",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6401a28eaed5f87f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Would - be lone wolf terrorist who wanted to behead royal family jailed",
+      "summary": "",
+      "source": "hertsad.co.uk",
+      "domain": "hertsad.co.uk",
+      "url": "https://www.hertsad.co.uk/news/national/26824794.would-be-lone-wolf-terrorist-wanted-behead-royal-family-jailed",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b65a33cb015b1324",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Lower gasoline prices curb US retail sales in November , but other spending strong",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/business/lower-gasoline-prices-curb-us-retail-sales-in-november-but-other-spending-strong",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1efdcaccb3276ff8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What can a Democrat - controlled Congress do with Trump in the White House ?",
+      "summary": "",
+      "source": "capeandislands.org",
+      "domain": "capeandislands.org",
+      "url": "https://www.capeandislands.org/2026-12-16/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8333adfcfae7bbbc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "City Council reallocates Respite Center funding ; Ennis sworn in ; Stachowicz retires",
+      "summary": "",
+      "source": "davisenterprise.com",
+      "domain": "davisenterprise.com",
+      "url": "https://www.davisenterprise.com/news/city-council-reallocates-respite-center-funding-ennis-sworn-in-stachowicz-retires/article_1683379f-2061-4c04-a647-a1b4921ab84c.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-244f329c8b07a335",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Morning Edition hosts revisit their favorite interviews of 2026",
+      "summary": "",
+      "source": "wwno.org",
+      "domain": "wwno.org",
+      "url": "https://www.wwno.org/npr-news/2026-12-16/morning-edition-hosts-revisit-their-favorite-interviews-of-2026",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62f64dd1510c1df4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Nearly 100 mayors , municipal leaders gather at NYC forum in fight against antisemitism",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/16/us-news/nearly-100-mayors-municipal-leaders-gather-at-nyc-forum-in-fight-against-antisemitism",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f8518c04be8a2323",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Death toll from Israeli strike on UN post in Syria rises to four",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/asia/death-toll-from-israeli-strike-on-un-post-in-syria-rises-to-four-updated-542727",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7d92d50d48b4115b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Exegesis Of 63 NT Works That Save By Grace Thru Faith",
+      "summary": "",
+      "source": "patheos.com",
+      "domain": "patheos.com",
+      "url": "https://www.patheos.com/blogs/davearmstrong/2026/12/exegesis-of-63-nt-works-that-save-by-grace-thru-faith.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7947a5ae1a2a88a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Lone wolf who plotted to behead King given 20 years",
+      "summary": "",
+      "source": "illawarramercury.com.au",
+      "domain": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9410804/lone-wolf-who-plotted-to-behead-king-given-20-years",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3bdf537bce737d1c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "High - tech future requires spade and shovel",
+      "summary": "",
+      "source": "mtairynews.com",
+      "domain": "mtairynews.com",
+      "url": "https://www.mtairynews.com/opinion/columnists/high-tech-future-requires-spade-and-shovel/article_bac8f58e-47ba-4763-b506-bcc9d4043967.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6fd34c7d16c6c55e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pakistan economic growth fails to keep pace with population : IMF",
+      "summary": "",
+      "source": "pakobserver.net",
+      "domain": "pakobserver.net",
+      "url": "https://pakobserver.net/pakistans-economic-growth-fails-to-keep-pace-with-population-imf",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c010a7dcadbab553",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Iranian Foreign Ministry : Any party involved in US intervention against Iran will face a response",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/asia/iranian-foreign-ministry-any-party-involved-in-us-intervention-against-iran-will-face-a-response-542741",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2423ab04ad2737ab",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "How a logistics genius helped turn back the Nazi offensive in the Battle of the Bulge",
+      "summary": "",
+      "source": "marinecorpstimes.com",
+      "domain": "marinecorpstimes.com",
+      "url": "https://www.marinecorpstimes.com/veterans/military-history/2026/12/16/how-a-logistics-genius-helped-turn-back-the-nazi-offensive-in-the-battle-of-the-bulge",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f64cbd58249c5aae",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "AWS Greenlight for Agents enforces policy governance",
+      "summary": "",
+      "source": "dynamicbusiness.com",
+      "domain": "dynamicbusiness.com",
+      "url": "https://dynamicbusiness.com/ai-tools/aws-greenlight-for-agents-enforces-policy-governance.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2182ae840806269f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Would - be lone wolf terrorist who wanted to behead royal family jailed",
+      "summary": "",
+      "source": "swindonadvertiser.co.uk",
+      "domain": "swindonadvertiser.co.uk",
+      "url": "https://www.swindonadvertiser.co.uk/news/national/26824794.would-be-lone-wolf-terrorist-wanted-behead-royal-family-jailed",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7c5fade2dc84507",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Kushner : US is not putting pressure on either Ukraine or Russia in peace talks",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/america/kushner-us-is-not-putting-pressure-on-either-ukraine-or-russia-in-peace-talks-542750",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e7e464aebef6977",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Witkoff , Kushner oversee Russia - Ukraine prisoner exchange in Belarus",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/newsroom/witkoff-kushner-oversee-russia-ukraine-prisoner-exchange-in-belarus",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-962fc70ec237fcae",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "summary": "",
+      "source": "abc23.com",
+      "domain": "abc23.com",
+      "url": "https://abc23.com/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af17aac3dfd72b6a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Would - be lone wolf terrorist who wanted to behead royal family jailed",
+      "summary": "",
+      "source": "thurrockgazette.co.uk",
+      "domain": "thurrockgazette.co.uk",
+      "url": "https://www.thurrockgazette.co.uk/news/national/26824794.would-be-lone-wolf-terrorist-wanted-behead-royal-family-jailed",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-68d2835580708057",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Guest editorial : Nvidia board must stiffen spine and ignore Trump then dump Huang – Marin Independent Journal",
+      "summary": "",
+      "source": "marinij.com",
+      "domain": "marinij.com",
+      "url": "https://www.marinij.com/2026/12/16/editorial-nvidia-must-fire-ceo-jensen-huang",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a2cb542c8c0cd83f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What can a Democrat - controlled Congress do with Trump in the White House ?",
+      "summary": "",
+      "source": "publicradiotulsa.org",
+      "domain": "publicradiotulsa.org",
+      "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-16/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f98511d79f97eaff",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What happens if Georgia agriculture commissioner - elect doesnt take office ?",
+      "summary": "",
+      "source": "walb.com",
+      "domain": "walb.com",
+      "url": "https://www.walb.com/2026/12/16/what-happens-if-georgias-agriculture-commissioner-elect-doesnt-take-office",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b6725685544385a2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "summary": "",
+      "source": "nebraska.tv",
+      "domain": "nebraska.tv",
+      "url": "https://nebraska.tv/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-04d9d966ab3f8ded",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Former Labour MP guilty of sexually assaulting Parliament staff member",
+      "summary": "",
+      "source": "basingstokegazette.co.uk",
+      "domain": "basingstokegazette.co.uk",
+      "url": "https://www.basingstokegazette.co.uk/news/national/26824975.former-labour-mp-guilty-sexually-assaulting-parliament-staff-member",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-429bdb099458c160",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Film Review Dune : Part Three - SLUG Magazine",
+      "summary": "",
+      "source": "slugmag.com",
+      "domain": "slugmag.com",
+      "url": "https://www.slugmag.com/arts/film/film-reviews/film-review-dune-part-three",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5e2fda30a15e450",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Morning Edition hosts revisit their favorite interviews of 2026",
+      "summary": "",
+      "source": "publicradiotulsa.org",
+      "domain": "publicradiotulsa.org",
+      "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-16/morning-edition-hosts-revisit-their-favorite-interviews-of-2026",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3c863d66f35a645e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "U . S . Approves $18 Million Investment in Cuban Gold Mine : Key Conditions Unveiled",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348344",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e00f26ab2bdef455",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Leadership And Character : What Should We Expect Of Leaders ?",
+      "summary": "",
+      "source": "patheos.com",
+      "domain": "patheos.com",
+      "url": "https://www.patheos.com/blogs/myjourney/2026/12/leadership-and-character-what-should-we-expect-of-leaders",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e2ceb69586ddfe96",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Terms of Service | Tyler Morning Telegraph",
+      "summary": "",
+      "source": "tylerpaper.com",
+      "domain": "tylerpaper.com",
+      "url": "https://tylerpaper.com/terms-of-service",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a451928e914d9823",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "USDA $8 billion diesel aid for farmers to come in February , farm chief says | 104 . 1 WIKY",
+      "summary": "",
+      "source": "wiky.com",
+      "domain": "wiky.com",
+      "url": "https://wiky.com/2026/12/16/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f7d335985ee563b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Letters Delivered by Alen Simonyan Reach Armenian Prisoners Held in Baku • MassisPost",
+      "summary": "",
+      "source": "massispost.com",
+      "domain": "massispost.com",
+      "url": "https://massispost.com/2026/12/letters-delivered-by-alen-simonyan-reach-armenian-prisoners-held-in-baku",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Armenia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54fd8046b0cdb118",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Never trust the media and expert when it comes to economic analyses and reports",
+      "summary": "",
+      "source": "americanthinker.com",
+      "domain": "americanthinker.com",
+      "url": "https://www.americanthinker.com/blog/2026/12/never-trust-the-media-and-experts-when-it-comes-to-economic-analyses-and-reports",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a9e311e34361be2f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Air Force officer gets discharged as a conscientious objector to war in Iran",
+      "summary": "",
+      "source": "news3lv.com",
+      "domain": "news3lv.com",
+      "url": "https://news3lv.com/news/nation-world/air-force-officer-gets-discharged-as-a-conscientious-objector-to-war-in-iran-jd-vance-dan-crenshaw-texas-oklahoma-rrt",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02b625fba3575f79",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Asean News Headlines at 10pm on Wednesday ( Dec 16 , 2026 )",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/asean-news-headlines-at-10pm-on-wednesday-dec-16-2026",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2c4c17ec24c7161d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+      "summary": "",
+      "source": "wiky.com",
+      "domain": "wiky.com",
+      "url": "https://wiky.com/2026/12/16/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2cd28458cedfed1d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ukraine , Russia complete 2nd stage of prisoner exchange ; 502 Ukrainian soldiers return home",
+      "summary": "",
+      "source": "newzealandstar.com",
+      "domain": "newzealandstar.com",
+      "url": "http://www.newzealandstar.com/news/279507951/ukraine-russia-complete-2nd-stage-of-prisoner-exchange-502-ukrainian-soldiers-return-home",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd1076d7cfb60dbf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pope voices Gaza , W Bank concerns to Israel president",
+      "summary": "",
+      "source": "illawarramercury.com.au",
+      "domain": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9410807/pope-voices-gaza-w-bank-concerns-to-israel-president",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b58976f7eb4ae34a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Avengers : Doomsday review : Ambitious and at times overstuffed",
+      "summary": "",
+      "source": "cp24.com",
+      "domain": "cp24.com",
+      "url": "https://www.cp24.com/news/entertainment/2026/12/16/richard-crouse-avengers-doomsday-an-overstuffed-story-of-unintended-consequences",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aad34debe9936c1b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "USDA $8 billion diesel aid for farmers to come in February , farm chief says | 92 . 7 FM WHTC",
+      "summary": "",
+      "source": "whtc.com",
+      "domain": "whtc.com",
+      "url": "https://whtc.com/2026/12/16/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e628fb816fa3ccf5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Would - be lone wolf terrorist who wanted to behead royal family jailed",
+      "summary": "",
+      "source": "newsshopper.co.uk",
+      "domain": "newsshopper.co.uk",
+      "url": "https://www.newsshopper.co.uk/news/national/26824794.would-be-lone-wolf-terrorist-wanted-behead-royal-family-jailed",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-98efd64c8b58c8bb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "It been an honor to serve : Wondolowski reflects on time on Greenfield City Council , outlines priorities for work as legislator",
+      "summary": "",
+      "source": "recorder.com",
+      "domain": "recorder.com",
+      "url": "https://recorder.com/2026/12/16/lora-wondolowski-state-representative",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e72b9ce13084c1b5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Maxton Hall Season 3 episode 3 - 4 recap & ending explained : Do James and Ruby break up and does Cyril tell the truth ?",
+      "summary": "",
+      "source": "indiatimes.com",
+      "domain": "indiatimes.com",
+      "url": "https://www.indiatimes.com/trending/maxton-hall-season-3-episode-3-4-recap-ending-explained-do-james-and-ruby-break-up-and-does-cyril-tell-the-truth/articleshow/136798166.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-701b271141b3130f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Scotcast - Is sectarianism back in Scottish football ?",
+      "summary": "",
+      "source": "bbc.co.uk",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/sounds/play/m0035h5h",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd6906825c478436",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "He lost his girlfriend to a woman . So he turned to murder",
+      "summary": "",
+      "source": "capjournal.com",
+      "domain": "capjournal.com",
+      "url": "https://www.capjournal.com/news/the-vault/he-lost-his-girlfriend-to-a-woman-so-he-turned-to-murder",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0f1df8168731116b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Worthplaying | No Rest for the Wicked Open Beta Begins Tomorrow , Includes Overhauled Class System and Numerous Other Gameplay Updates",
+      "summary": "",
+      "source": "worthplaying.com",
+      "domain": "worthplaying.com",
+      "url": "https://worthplaying.com/article/2026/12/16/news/151672-no-rest-for-the-wicked-open-beta-begins-tomorrow-includes-overhauled-class-system-and-numerous-other-gameplay-updates-trailer",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47c1169e7e1932b1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Le Pen legal dilemma : Clear her name or smooth her path to the Elysée – POLITICO",
+      "summary": "",
+      "source": "politico.eu",
+      "domain": "politico.eu",
+      "url": "https://www.politico.eu/article/le-pen-legal-dilemma-clear-her-name-or-smooth-her-path-to-the-elysee",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0b1a6b3dcbcc060",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD",
+      "summary": "",
+      "source": "mortgagenewsdaily.com",
+      "domain": "mortgagenewsdaily.com:443",
+      "url": "https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d449f5e5d69c3a03",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Argentina suspends presidential primaries , handing Milei a key win before his reelection bid – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/16/argentina-suspends-presidential-primaries-handing-milei-a-key-win-before-his-reelection-bid",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e0a3bb460fbc979c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong",
+      "summary": "",
+      "source": "newzealandstar.com",
+      "domain": "newzealandstar.com",
+      "url": "http://www.newzealandstar.com/news/279508188/china-supports-aalco-role-in-global-governance-calls-for-stronger-asia-africa-cooperation-chinese-envoy-to-india-feihong",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e89575e8e9b8c75e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ed Fast Eddie Vrdolyak , Chicago political icon who thwarted Harold Washington ambitions , dies",
+      "summary": "",
+      "source": "chicago.suntimes.com",
+      "domain": "chicago.suntimes.com",
+      "url": "https://chicago.suntimes.com/city-hall/2026/12/16/ed-vrdolyak-chicago-city-council-harold-washington-obit",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b0f626d9705a543a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The united kingdom plans to charge every household to fund the BBC",
+      "summary": "",
+      "source": "lowellsun.com",
+      "domain": "lowellsun.com",
+      "url": "https://www.lowellsun.com/2026/12/16/uk-bbc-funding",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-544ae8e40e6d6c55",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "DC $25 Minimum Wage Initiative Is Officially Headed to the Ballot",
+      "summary": "",
+      "source": "washingtonian.com",
+      "domain": "washingtonian.com",
+      "url": "https://washingtonian.com/2026/12/16/dcs-25-minimum-wage-initiative-is-officially-headed-to-the-ballot",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-994355fb710b2a37",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pete Hoekstra donates U . S . liquor to Canadian auction",
+      "summary": "",
+      "source": "cp24.com",
+      "domain": "cp24.com",
+      "url": "https://www.cp24.com/news/world/2026/12/16/hoekstra-donates-prohibition-collection-of-american-booze-to-canadian-auction",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-10ec5b10369a0144",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T05:07:15+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ea69d7ea08ff136a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aab60c6ea2abfb6d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T02:00:49+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8b00d0c0113d1c8b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:51:07+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-052280b27011f780",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T21:30:21+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-830f88c8ad293fbb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:28:36+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-769fcad1af30ddfc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T01:42:43+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e9db133c913bb94d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T00:30:57+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6580e2b8d40c09ee",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+      "summary": "Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+      "published_at": "2026-12-17T05:31:23+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7d42ae9da33517f3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+      "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+      "published_at": "2026-12-17T05:09:15+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9f350dc20889aa35",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+      "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+      "published_at": "2026-12-17T05:01:19+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bdd0dea68a4dd0fe",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Former marine extradited to US over China pilot training allegations",
+      "summary": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+      "published_at": "2026-12-17T04:47:38+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e5c4f0aa5bf66d59",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+      "summary": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+      "published_at": "2026-12-17T04:29:46+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6441d155ca2d077d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Arabs bear the brunt of anti-govt protests in Israel",
+      "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "published_at": "2026-12-17T04:17:18+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bdf2cf67b7404143",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+      "summary": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+      "published_at": "2026-12-17T03:48:46+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0b67cd8fd441e2ca",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "India and EU sign trade deal covering 2 billion people",
+      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "published_at": "2026-12-17T03:35:09+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9fd9c982169fb7ff",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "BBC to be funded by all UK households under reduced TV licence fee",
+      "summary": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+      "published_at": "2026-12-17T03:20:44+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ea8605098811b6ca",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+      "summary": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+      "published_at": "2026-12-17T02:50:50+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-366d682c428db30b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
+      "summary": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+      "published_at": "2026-12-17T02:30:51+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bfdf70d4c1a8acdc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Far-right Tommy Robinson avoids jail for harassing journalists",
+      "summary": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+      "published_at": "2026-12-17T02:20:35+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fafcac350167fe4a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Security Council fails to break deadlock over next UN secretary-general",
+      "summary": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+      "published_at": "2026-12-17T01:48:50+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-427dd5a052d2b977",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+      "summary": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+      "published_at": "2026-12-17T01:24:52+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4f7505bf77117b74",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "published_at": "2026-12-17T01:02:48+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c21e82b35801fefc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli attack on UN troops raises questions over Syria mission",
+      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "published_at": "2026-12-17T00:24:27+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cf614d8c39a0075e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+      "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+      "published_at": "2026-12-17T00:24:05+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f63375f613cd1697",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+      "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+      "published_at": "2026-12-17T00:21:08+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f7abb1d037a511d2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Another miserable night in Gaza",
+      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-17T00:07:52+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c7567ca667566c23",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d84130de5c02da66",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
+      "summary": "The vice president is accused of amassing unexplained wealth, and a conviction could end her presidential ambitions.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+      "published_at": "2026-12-16T23:58:38+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1a060f2aa0171f7c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "published_at": "2026-12-16T23:57:32+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6032a1f5196031bf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+      "summary": "Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+      "published_at": "2026-12-16T23:52:44+00:00",
+      "collected_at": "2026-12-17T05:49:09+00:00",
+      "metadata": {}
     }
   ]
 }
