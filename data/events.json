@@ -37090,6 +37090,1640 @@
       "published_at": "2026-12-17T09:59:35+00:00",
       "collected_at": "2026-12-17T15:04:01+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-fe5f6ec53c739caf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "In The Mailbox : 12 . 15 . 26 ( Evening Edition ) : The Other McCain",
+      "summary": "",
+      "source": "theothermccain.com",
+      "domain": "theothermccain.com",
+      "url": "https://theothermccain.com/2026/12/16/in-the-mailbox-12-15-26-evening-edition",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e10fae0ab38aa4a2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-201",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d982335da99213d5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NSFAS on student funding for 2027 academic year | South African Government",
+      "summary": "",
+      "source": "gov.za",
+      "domain": "gov.za",
+      "url": "https://www.gov.za/news/media-statements/nsfas-student-funding-2027-academic-year-17-dec-2026",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-767be2408b3173c3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+      "summary": "",
+      "source": "naturalnews.com",
+      "domain": "naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2337a3f2fac69a13",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Police faced major allegations in 2026 . One expert says it the tip of the iceberg – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/canada/2026/12/17/police-faced-major-allegations-in-2026-one-expert-says-its-the-tip-of-the-iceberg",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d5398099a928b530",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Gun Law in the dock - Court ruling raises questions over prosecution of licensed firearm holders",
+      "summary": "",
+      "source": "jamaica-gleaner.com",
+      "domain": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/news/20261217/gun-law-dock-court-ruling-raises-questions-over-prosecution-licensed-firearm",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-74fd831e2092d52d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Muslim Preachers Reject Tinubu 2027 Endorsement Linked to Yari – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/muslim-preachers-reject-tinubus-2027-endorsement-linked-to-yari",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c81538c076a39a80",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Chhattisgarh Police File Attempt to Murder , Dacoity Charges Against Tribal Protesters After Assembly Vandalism",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/india/chhattisgarh-police-book-tribal-protesters-for-attempt-to-murder-dacoity-after-assembly-vandalism",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-50cbaa80d666fe00",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
+      "summary": "",
+      "source": "kpcw.org",
+      "domain": "kpcw.org",
+      "url": "https://www.kpcw.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e03d48883305d08",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Agoda Partners Pusan National University to Explore Urban Research and AI - Powered Local Discovery in Busan",
+      "summary": "",
+      "source": "brazilsun.com",
+      "domain": "brazilsun.com",
+      "url": "http://www.brazilsun.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae486df80bb282ec",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Official social media accounts belong to institutions , not officers – Sam George – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/official-social-media-accounts-belong-to-institutions-not-officers-sam-george-15",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52ac8f116d45a10b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Harry Potter stars gather for premiere as transgender rights activists protest",
+      "summary": "",
+      "source": "nbcnews.com",
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-stars-gather-premiere-transgender-rights-activists-rcna615105",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93f7760b40ccd906",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UI VC Unveils 5 - year Transformation Agenda for Global Competitiveness – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/ui-vc-unveils-5-year-transformation-agenda-for-global-competitiveness",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ded8c38915c1942",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Much work remains in Israel - The Mining Journal",
+      "summary": "",
+      "source": "miningjournal.net",
+      "domain": "miningjournal.net",
+      "url": "https://www.miningjournal.net/opinion/letters-to-the-editor/2026/12/much-work-remains-in-israel",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc454e956b8f4d80",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Nurturing Young Minds for Viksit Bharat : Delhi CM Unveils Nimaansh Ramans Debut Book",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261217/4534023.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3aa7283e090101fe",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Assam to tighten government land allotment rules , 1951 residence proof to be mandatory",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/india/assam-to-tighten-government-land-allotment-rules-1951-residence-proof-to-be-mandatory",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b7061690439c26d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "You cannot ask for GH¢4bn and fail to spend it – Amin Adam challenges Finance Ministry – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/you-cannot-ask-for-gh%C2%A24bn-and-fail-to-spend-it-amin-adam-challenges-finance-ministry-5",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e647c7d33fc9bdc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MET & HTS 2026 - International Exhibition and Conference on Materials Engineering Technology and Heat Treatment Show Opened in Navi Mumbai on 16 December 2026",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261217/4534033.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-10bfe600af401b5d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "BSF foils infiltration bid along India - Pak border in Punjab , neutralizes armed intruder",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/India/20261217/4534031.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7c0c64389c231db2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7b07a7b15080cb7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
+      "summary": "",
+      "source": "ktep.org",
+      "domain": "ktep.org",
+      "url": "https://www.ktep.org/politics/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2d5a47a720cfebc3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Wisconsin Recall Election Threat Prompts State Republicans To Rush Agenda",
+      "summary": "",
+      "source": "mykeystrokes.com",
+      "domain": "mykeystrokes.com",
+      "url": "https://mykeystrokes.com/2011/05/08/wisconsin-recall-election-threat-prompts-state-republicans-to-rush-agenda",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-79039c83cea2d090",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "portstephensexaminer.com.au",
+      "domain": "portstephensexaminer.com.au",
+      "url": "https://www.portstephensexaminer.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-097b8d9bd8e51d5e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Africa Digitising its Borders , but Crossing Them Remains a Challenge",
+      "summary": "",
+      "source": "thevillager.com.na",
+      "domain": "thevillager.com.na",
+      "url": "https://www.thevillager.com.na/africa/2026/africa-digitising-its-borders-but-crossing-them-remains-a-challenge",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Namibia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f92daad878655ba",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "LRA Reports US$1 . 255 Billion Revenue Collection as of December 15",
+      "summary": "",
+      "source": "liberianobserver.com",
+      "domain": "liberianobserver.com",
+      "url": "https://www.liberianobserver.com/business/lra-reports-us-1-255-billion-revenue-collection-as-of-december-15/article_caad91b1-6898-45dc-98ce-cb2f7a9fb806.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Liberia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3e61bd6fc4b3c097",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+      "summary": "",
+      "source": "argentinastar.com",
+      "domain": "argentinastar.com",
+      "url": "http://www.argentinastar.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Argentina",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5b3334190ce8a0bc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "An Incredibly Attractive Environment : How Trump Policies Have Changed the Manufacturing Landscape",
+      "summary": "",
+      "source": "townhall.com",
+      "domain": "townhall.com",
+      "url": "https://townhall.com/columnists/henrypayne/2026/12/17/an-incredibly-attractive-environment-how-trump-policies-have-changed-the-manufacturing-landscape-n2688165",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54102033977ed611",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Defenders Coalition decries arrest and badge seizure of 14 human ‑ rights activists at Nairobi IGF forum",
+      "summary": "",
+      "source": "kenya-today.com",
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-defenders-coalition-decries-arrest-and-badge-seizure-of-14-humanrights-activists-at-nairobi-igf-forum-44327",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9116457219530d92",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Agoda Partners Pusan National University to Explore Urban Research and AI - Powered Local Discovery in Busan",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-314a7962d723db4f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Dag Heward - Mill Lighthouse Chapel asks court for the third time to jail Manasseh – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/dag-heward-mills-lighthouse-chapel-asks-court-for-the-third-time-to-jail-manasseh-3",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d0049d6aa0bedaf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel December Dance Calendar : A Market in Tel Aviv , a Curated Independent Showcase in Jerusalem",
+      "summary": "",
+      "source": "intelligencer.ca",
+      "domain": "intelligencer.ca",
+      "url": "https://www.intelligencer.ca/press-releases/newsfile/israels-december-dance-calendar-a-market-in-tel-aviv-a-curated-independent-showcase-in-jerusalem",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f5c4528ad0a5a43b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Enough is enough : community rails against youth crime",
+      "summary": "",
+      "source": "therural.com.au",
+      "domain": "therural.com.au",
+      "url": "https://www.therural.com.au/story/9411488/enough-is-enough-community-rails-against-youth-crime",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0c021258dc26fe8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Police faced major allegations in 2026 . One expert says it the tip of the iceberg",
+      "summary": "",
+      "source": "kelownadailycourier.ca",
+      "domain": "kelownadailycourier.ca",
+      "url": "https://www.kelownadailycourier.ca/news/national_news/article_48a2c460-ff56-5321-b46b-6a995419630f.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16adc6b7db235a52",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Enough is enough : community rails against youth crime",
+      "summary": "",
+      "source": "oberonreview.com.au",
+      "domain": "oberonreview.com.au",
+      "url": "https://www.oberonreview.com.au/story/9411488/enough-is-enough-community-rails-against-youth-crime",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d4bba4e0eb7da7b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "United Liberian Women of Delaware , Women of Substance Support Four Orphanages",
+      "summary": "",
+      "source": "liberianobserver.com",
+      "domain": "liberianobserver.com",
+      "url": "https://www.liberianobserver.com/news/united-liberian-women-of-delaware-women-of-substance-support-four-orphanages/article_f4288f9f-01c9-4a21-a066-b18a693b04d5.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Liberia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0e6770ea85f3dee",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Museveni son calls for repeal of Uganda draconian anti - gay laws | Global development",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f5f26864f199f5e8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "ITAK tells Swiss ambassador Sri Lankan government is diverting attention from Tamil grievances",
+      "summary": "",
+      "source": "tamilguardian.com",
+      "domain": "tamilguardian.com",
+      "url": "https://www.tamilguardian.com/content/itak-tells-swiss-ambassador-sri-lankan-government-diverting-attention-tamil-grievances",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-db27ce5978627fe6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "US Court Summons PM Modi , Amit Shah , and Taranjit Singh Sandhu in Civil Lawsuit Backed by Sikhs for Justice",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/india/us-court-summons-modi-amit-shah-taranjit-singh-sandhu-civil-lawsuit",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3048860e8664ba2b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cyber risk belongs in Ghana bank boardrooms – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/cyber-risk-belongs-in-ghanas-bank-boardrooms-24",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d267c923e886c575",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+      "summary": "",
+      "source": "brazilsun.com",
+      "domain": "brazilsun.com",
+      "url": "http://www.brazilsun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-444d5399db06905f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Parliament must exercise its constitutional powers without fear – Afenyo - Markin – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/parliament-must-exercise-its-constitutional-powers-without-fear-afenyo-markin-4",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0366e2aebc8df2dd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "westernadvocate.com.au",
+      "domain": "westernadvocate.com.au",
+      "url": "https://www.westernadvocate.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1af64f3b5e365566",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Between Court Orders and the Public Purse : What the Ghana Water – EOCO Clash Demands of Our Democracy – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/between-court-orders-and-the-public-purse-what-the-ghana-water-eoco-clash-demands-of-our-democracy-28",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-79458b75a10c55e0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Azerbaijan sets proposed distances between pedestrian crossings in populated areas",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/infrastructure/azerbaijan-sets-proposed-distances-between-pedestrian-crossings-in-populated-areas-542845",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5080644c82ced175",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Consumer Forum targets implementation of Service Termination Sub - Code early next year",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/consumer-forum-targets-implementation-of-service-termination-sub-code-early-next-year",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a594f1c437743286",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Young scholars bring China lesser - known disciplines to light",
+      "summary": "",
+      "source": "globaltimes.cn",
+      "domain": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202612/1376430.shtml",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-50793cfdc9621271",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Exclusive : Incheon ambassador eyes closer China - South Korea ties , proposes greater Yellow Sea economic connectivity",
+      "summary": "",
+      "source": "globaltimes.cn",
+      "domain": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202612/1376433.shtml",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a62e02e2078b90d0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "oberonreview.com.au",
+      "domain": "oberonreview.com.au",
+      "url": "https://www.oberonreview.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f03e5eafb81980d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UTJ Yakov Asher defends Gadi Eisenkot coalition ties , cites Shas rift with Deri",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-918483",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ecc9a8d72b473240",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Work - Related Stress Identified as Key Predictor of Poor Sleep Quality in Older Workers , University of Edinburgh Study Finds – NaturalNews . com",
+      "summary": "",
+      "source": "naturalnews.com",
+      "domain": "naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-16-work-related-stress-poor-sleep-older-workers.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-730c67aaafaabec1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Agoda Partners Pusan National University to Explore Urban Research and AI - Powered Local Discovery in Busan",
+      "summary": "",
+      "source": "londonmercury.com",
+      "domain": "londonmercury.com",
+      "url": "http://www.londonmercury.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0a61347599a638b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "PH ranks 3rd in Asean , 15th globally in open data",
+      "summary": "",
+      "source": "newsbytes.ph",
+      "domain": "newsbytes.ph",
+      "url": "https://newsbytes.ph/2026/12/17/ph-ranks-3rd-in-asean-15th-globally-in-open-data",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c82b336556687107",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-db94737eb215dc35",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-190",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d537907a7efb77a2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Agoda Partners Pusan National University to Explore Urban Research and AI - Powered Local Discovery in Busan",
+      "summary": "",
+      "source": "argentinastar.com",
+      "domain": "argentinastar.com",
+      "url": "http://www.argentinastar.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Argentina",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ed7b3be30a4ab5b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Nigeria Gas Flare Paradox : Fiscal Incentives as Licence to Burn – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/nigerias-gas-flare-paradox-fiscal-incentives-as-licence-to-burn",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-97a00b832ea44190",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "therural.com.au",
+      "domain": "therural.com.au",
+      "url": "https://www.therural.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-03666aa65f747d31",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Third Forum of Religious Figures holds final panel session in Azerbaijan",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/religion/third-forum-of-religious-figures-holds-final-panel-session-in-azerbaijan-photo-542847",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-488eea8e14adc95d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Medicare Must Ensure Cancer Screening Dollars Deliver Value",
+      "summary": "",
+      "source": "townhall.com",
+      "domain": "townhall.com",
+      "url": "https://townhall.com/columnists/frederick-mcgrath/2026/12/17/medicare-must-ensure-cancer-screening-dollars-deliver-value-n2688148",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-71d11f5d77c12e02",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Followers of Nishad Raj , devotees of Lord Ram cannot be separated : BJP Sidharth Nath Singh visits protest site , meets Sanjay Nishad",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/India/20261217/4534039.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87764328a0b0df74",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Nigeria E - Waste Crisis : X - raying the Environmental and Human Cost of the Digital Revolution – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/nigerias-e-waste-crisis-x-raying-the-environmental-and-human-cost-of-the-digital-revolution",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b5ff2f7da2f264e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "standard.net.au",
+      "domain": "standard.net.au",
+      "url": "https://www.standard.net.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1a8430871824023d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Philippine VP Sara Duterte ousted from office after impeachment conviction",
+      "summary": "",
+      "source": "nbcnews.com",
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/world/phillipines/philippine-vp-sara-duterte-ousted-office-impeachment-conviction-rcna615109",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ed1f26c7f76a2f6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Viet Nam investigators strengthen response in a new era of financial crime",
+      "summary": "",
+      "source": "philippinetimes.com",
+      "domain": "philippinetimes.com",
+      "url": "http://www.philippinetimes.com/news/279508650/viet-nam-investigators-strengthen-response-in-a-new-era-of-financial-crime",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-597db4889fa9a662",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Agoda Partners Pusan National University to Explore Urban Research and AI - Powered Local Discovery in Busan",
+      "summary": "",
+      "source": "singaporestar.com",
+      "domain": "singaporestar.com",
+      "url": "http://www.singaporestar.com/news/279508918/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8945ad229ed2075",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "In Ghana politics , hate kills trust first – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/in-ghanas-politics-hate-kills-trust-first-205",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4a5f9be22f140b64",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Amnesty warns EU against Israel reset without end to genocide",
+      "summary": "",
+      "source": "tamilguardian.com",
+      "domain": "tamilguardian.com",
+      "url": "https://www.tamilguardian.com/content/amnesty-warns-eu-against-israel-reset-without-end-genocide",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ae762ba8e0e67d5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Enough is enough : community rails against youth crime",
+      "summary": "",
+      "source": "maitlandmercury.com.au",
+      "domain": "maitlandmercury.com.au",
+      "url": "https://www.maitlandmercury.com.au/story/9411488/enough-is-enough-community-rails-against-youth-crime",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d93b6b84788630f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Kenyan Parliament Calls for Robust AI Laws and Oversight",
+      "summary": "",
+      "source": "kenya-today.com",
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-kenyan-parliament-calls-for-robust-ai-laws-and-oversight-44297",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b2a5f9128524d5f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Budget underspending undermines public service delivery – Amin Adam – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/budget-underspending-undermines-public-service-delivery-amin-adam-4",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fcecbf6fe5977e38",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Enough is enough : community rails against youth crime",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9411488/enough-is-enough-community-rails-against-youth-crime",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-889ab119b4062827",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+      "summary": "",
+      "source": "londonmercury.com",
+      "domain": "londonmercury.com",
+      "url": "http://www.londonmercury.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b2e22a69921b6f73",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Raymond Pryce | Disaster planning must go beyond dates",
+      "summary": "",
+      "source": "jamaica-gleaner.com",
+      "domain": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/commentary/20261217/raymond-pryce-disaster-planning-must-go-beyond-dates",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-45fbcf2e35cd6374",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Agoda Partners Pusan National University to Explore Urban Research and AI - Powered Local Discovery in Busan",
+      "summary": "",
+      "source": "taiwansun.com",
+      "domain": "taiwansun.com",
+      "url": "http://www.taiwansun.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dca3b0e77b8ae738",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "LERC Receives US$174 , 430 in World Bank Equipment to Strengthen Power Sector Oversight",
+      "summary": "",
+      "source": "liberianobserver.com",
+      "domain": "liberianobserver.com",
+      "url": "https://www.liberianobserver.com/news/lerc-receives-us-174-430-in-world-bank-equipment-to-strengthen-power-sector-oversight/article_311f35b5-4a64-4548-a9e8-2c30c17dd022.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Liberia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5320927aa108904",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Basil Jarrett | Has Campion College cracked the boy code ?",
+      "summary": "",
+      "source": "jamaica-gleaner.com",
+      "domain": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/commentary/20261217/basil-jarrett-has-campion-college-cracked-boy-code",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-34c4bda95177b7cf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NALDA Targets Higher Food Production through Strategic CGIAR Partnership – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/nalda-targets-higher-food-production-through-strategic-cgiar-partnership",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d960abf22f99d2f1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Targeting of commercial shipping must end : India condemns attack off Djibouti coast as 2 nationals go missing",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/targeting-of-commercial-shipping-must-end-india-condemns-attack-off-djibouti-coast-as-2-nationals-go-missing-mt-lilac-101797498220926.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e20842b28b6c7c3c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Timber workers hit the streets for logging protest",
+      "summary": "",
+      "source": "maitlandmercury.com.au",
+      "domain": "maitlandmercury.com.au",
+      "url": "https://www.maitlandmercury.com.au/story/9411501/timber-workers-hit-the-streets-for-logging-protest",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5fde1f60818cb2d1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Clover Mama Afrika receives top recognition for its contribution to communities - The Home Of Great South African News",
+      "summary": "",
+      "source": "sagoodnews.co.za",
+      "domain": "sagoodnews.co.za",
+      "url": "https://www.sagoodnews.co.za/clover-mama-afrika-receives-top-recognition-for-its-contribution-to-communities",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-480a8ea3620dc785",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The Price of Telling the Truth : Ghana cannot fight corruption while abandoning those who expose it – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/the-price-of-telling-the-truth-ghana-cannot-fight-corruption-while-abandoning-those-who-expose-it-2",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-40c3cf6b0ec3305f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T19:29:17+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5e5f07106023cc06",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T15:54:00+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1c3f7530ff2941a4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T16:38:34+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-645b9fe0ef5f7463",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T18:26:09+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b12835d6726af31d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+      "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+      "published_at": "2026-12-17T20:21:47+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-de2a2c1dd04ecf0c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iranian FM visits western Africa to build trade and security relations",
+      "summary": "Sahel region countries are changing their alliances with Western powers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+      "published_at": "2026-12-17T20:20:31+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0bf6ee9b0f26222e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+      "summary": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+      "published_at": "2026-12-17T20:11:10+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7553a9ad8ca77703",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran attacks most tankers in single day since start of war",
+      "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+      "published_at": "2026-12-17T19:44:09+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-74618b0433273c1f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+      "summary": "UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
+      "published_at": "2026-12-17T19:37:13+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cac19b110408075a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+      "summary": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-17T19:22:09+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f00687d0dd1e7973",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US House votes to approve Chinese car ban, sends to Trump",
+      "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+      "published_at": "2026-12-17T19:16:08+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-799db1da92491364",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+      "summary": "Protesters denounce political repression, rising living costs and deteriorating public services.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+      "published_at": "2026-12-17T18:28:15+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3f8ce03a83ae7694",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+      "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+      "published_at": "2026-12-17T18:17:15+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-68f145be4c337513",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+      "published_at": "2026-12-17T18:09:44+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c9bdc5eadc82da1b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+      "published_at": "2026-12-17T18:07:28+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-010770001882187b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "published_at": "2026-12-17T17:37:09+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-70d3da0da36ada4c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+      "published_at": "2026-12-17T16:51:48+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f4682d590ba58bcf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+      "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+      "published_at": "2026-12-17T16:50:34+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-caea8ba69d7c69f4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Landslide in Peru’s Andean region kills at least 13",
+      "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+      "published_at": "2026-12-17T16:43:08+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9299ace97d276a40",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+      "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+      "published_at": "2026-12-17T16:42:17+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4e8fcfb5ffa8c95a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+      "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+      "published_at": "2026-12-17T16:27:32+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9399397fdf268840",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+      "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+      "published_at": "2026-12-17T16:16:57+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-44d7f2abc7dd59ac",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+      "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+      "published_at": "2026-12-17T15:43:36+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b95c9d076cbf1a07",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+      "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+      "published_at": "2026-12-17T15:30:49+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-485baeac2605ce25",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+      "summary": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+      "published_at": "2026-12-17T14:57:21+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-803c706f1c024430",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Air Force officer first to be discharged for opposing Iran war",
+      "summary": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+      "published_at": "2026-12-17T14:47:50+00:00",
+      "collected_at": "2026-12-17T20:33:53+00:00",
+      "metadata": {}
     }
   ]
 }
