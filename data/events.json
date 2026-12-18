@@ -38724,6 +38724,1757 @@
       "published_at": "2026-12-17T14:47:50+00:00",
       "collected_at": "2026-12-17T20:33:53+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-ce91ca75cfe4c553",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
+      "summary": "",
+      "source": "philippinetimes.com",
+      "domain": "philippinetimes.com",
+      "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bcd6bc8dfef0455d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
+      "summary": "",
+      "source": "thedailybeast.com",
+      "domain": "thedailybeast.com",
+      "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a5973e206e888a3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/philippine-senate-convicts-sara-duterte-092910000.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0939e4ffbf0bb58",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Shivers down the spine : ex - pilot extradition panned",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9411179/shivers-down-the-spine-ex-pilots-extradition-panned",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c6ff8b3198b1ff1b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump has lengthy holiday in Florida . White House says it no vacation – NBC Bay Area",
+      "summary": "",
+      "source": "nbcbayarea.com",
+      "domain": "nbcbayarea.com",
+      "url": "https://www.nbcbayarea.com/news/national-international/trump-lengthy-holiday-stay-florida-white-house-says-no-vacation/4192407",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0b931781014e2ff",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+      "summary": "",
+      "source": "nbcbayarea.com",
+      "domain": "nbcbayarea.com",
+      "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e1977cade099e220",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Avigdor Liberman names Shaked to replace Baram as Defense Ministry director - general",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a92cc7a6c8288ea6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Shivers down the spine : ex - pilot extradition panned",
+      "summary": "",
+      "source": "standard.net.au",
+      "domain": "standard.net.au",
+      "url": "https://www.standard.net.au/story/9411179/shivers-down-the-spine-ex-pilots-extradition-panned",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec459083ab876e4c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Panda twins leave France for China",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/panda-twins-leave-france-for-china",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-258af7513aaa67f9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+      "summary": "",
+      "source": "townhall.com",
+      "domain": "townhall.com",
+      "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4c1445c33d053fe9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Abhishek Banerjee raises suspicion after massive fire at West Bengal CEO office",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/India/20261217/4534036.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4470c56f4762ffc6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Philippine VP Sara Duterte impeached by Senate",
+      "summary": "",
+      "source": "dw.com",
+      "domain": "dw.com",
+      "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Germany",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a7d33a44a657792e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Business Women to Mobilise 3m Votes for Tinubu , Shettima – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/business-women-to-mobilise-3m-votes-for-tinubu-shettima",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52c46a396eff04a7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Brazil Indigenous leader Chief Raoni laid to rest in Amazon rainforest – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/17/brazils-indigenous-leader-chief-raoni-laid-to-rest-in-amazon-rainforest-16",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5be09eab91aadf39",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Diego Garcia holds its own and then some in annual Navy awards",
+      "summary": "",
+      "source": "stripes.com",
+      "domain": "stripes.com",
+      "url": "https://www.stripes.com/branches/navy/2026-12-17/navy-awards-diego-garcia-guam-23783660.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-58393178e5d6fc43",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israel eases defense export licenses to Ukraine",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/defense-and-tech/article-918497",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0a59375efd174291",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Energy , geopolitics , and the transatlantic divergence",
+      "summary": "",
+      "source": "wattsupwiththat.com",
+      "domain": "wattsupwiththat.com",
+      "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6d7ebed6fd9bc654",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Malaysia PM says bid to topple government on hold",
+      "summary": "",
+      "source": "maitlandmercury.com.au",
+      "domain": "maitlandmercury.com.au",
+      "url": "https://www.maitlandmercury.com.au/story/9411524/malaysia-pm-says-bid-to-topple-government-on-hold",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae5dfc21533bf01b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "What does six - seven mean ? The story behind the 6 - 7 meme | The Armidale Express",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9411499/what-does-six-seven-mean-the-story-behind-the-6-7-meme",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0fc0e1d95e4e5eb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "A day at the Council of Europe with Swiss delegates",
+      "summary": "",
+      "source": "swissinfo.ch",
+      "domain": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/swiss-democracy/a-day-at-the-council-of-europe-with-swiss-delegates/76878481",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Switzerland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-75f94e1296ed12c0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "GB News issues terrible and disgusting migrant update | TV & Radio | Showbiz & TV",
+      "summary": "",
+      "source": "express.co.uk",
+      "domain": "express.co.uk",
+      "url": "https://www.express.co.uk/showbiz/tv-radio/2274925/gb-news-issues-terrible-disgusting-migrant-update",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8de81d639dc03fa7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The Right Needs More Than Another Election Postmortem",
+      "summary": "",
+      "source": "townhall.com",
+      "domain": "townhall.com",
+      "url": "https://townhall.com/columnists/ajrice/2026/12/17/the-right-needs-more-than-another-election-postmortem-n2688164",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f1bfb7ca693567d1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Andy Burnham Brexit deal opens puppy smuggling loophole , Tories warn",
+      "summary": "",
+      "source": "express.co.uk",
+      "domain": "express.co.uk",
+      "url": "https://www.express.co.uk/news/politics/2274916/brexit-deal-puppy-smuggling",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e8476514a3250ab9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Abiodun mobilises Nigerians for Tinubu 2027 re - election as Shettima unveils crowdfunding app",
+      "summary": "",
+      "source": "dailypost.ng",
+      "domain": "dailypost.ng",
+      "url": "https://dailypost.ng/2026/12/17/abiodun-mobilises-nigerians-for-tinubu-2027-re-election-as-shettima-unveils-crowdfunding-app",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60c15af26972fcae",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "IDF Northern Command suspends artillery fire pending deadly UN strike probe",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/israel-news/defense-news/article-918487",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab7b00e3411bf8e9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "UN chief voices concern over possible spillover of Sudan war",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-231fc4dc5aa03ea4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Four Nepalese UN peacekeepers killed in Israeli fire on Golan position",
+      "summary": "",
+      "source": "kenya-today.com",
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-four-nepalese-un-peacekeepers-killed-in-israeli-fire-on-golan-position-44234",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a619c183cee77d55",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Open trial urged in Indonesia student murder case in Malang",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/open-trial-urged-in-indonesia-student-murder-case-in-malang",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9efded8f2bed4d66",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Victorian Labor Reduced to Minor Party Status",
+      "summary": "",
+      "source": "singhstation.net",
+      "domain": "singhstation.net",
+      "url": "https://singhstation.net/victorian-labor-minor-party-status",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bdf7057a09d80fed",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israel advances plans for more than 4 , 000 West Bank homes",
+      "summary": "",
+      "source": "argentinastar.com",
+      "domain": "argentinastar.com",
+      "url": "http://www.argentinastar.com/news/279508912/israel-advances-plans-for-more-than-4-000-west-bank-homes",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Argentina",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5f66bc4b9710ce6f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The Highly Questionable Case for New Low - Yield Options",
+      "summary": "",
+      "source": "armscontrolwonk.com",
+      "domain": "armscontrolwonk.com",
+      "url": "https://www.armscontrolwonk.com/archive/1206289/the-highly-questionable-case-for-new-low-yield-options",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-464d206351a6c8c2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "summary": "",
+      "source": "intelligencer.ca",
+      "domain": "intelligencer.ca",
+      "url": "https://www.intelligencer.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-829851abe82129b8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israel advances plans for more than 4 , 000 West Bank homes",
+      "summary": "",
+      "source": "brazilsun.com",
+      "domain": "brazilsun.com",
+      "url": "http://www.brazilsun.com/news/279508912/israel-advances-plans-for-more-than-4-000-west-bank-homes",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c24b94ff2f4b9b7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Swiss Watch Exports Surged in November , Highlighting Luxury Divide",
+      "summary": "",
+      "source": "morningstar.com",
+      "domain": "morningstar.com",
+      "url": "https://www.morningstar.com/news/dow-jones/202612171740/swiss-watch-exports-surged-in-november-highlighting-luxury-divide",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc48540d55f295a2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Were focused on volume in housing - at the expense of design",
+      "summary": "",
+      "source": "thejournal.ie",
+      "domain": "thejournal.ie",
+      "url": "https://www.thejournal.ie/new-housing-developments-standard-7260384-Dec2026",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Ireland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aaf14574f92d585b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Cliffhanger vote set to oust Philippines VP Duterte",
+      "summary": "",
+      "source": "westernadvocate.com.au",
+      "domain": "westernadvocate.com.au",
+      "url": "https://www.westernadvocate.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-56da1a950095f365",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ukraine game changer : Rapid decision - making , breaking records on the battlefied",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "http://www.jpost.com/defense-and-tech/article-918485",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a288f1cd78514885",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israel advances plans for more than 4 , 000 West Bank homes",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279508912/israel-advances-plans-for-more-than-4-000-west-bank-homes",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1eeda7f4e4027f30",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Asian stocks rally as AI trades roar back , central banks loom",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cec7caf0fad8cd0e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Imee Marcos votes to acquit Sara Duterte in impeachment trial : Evidence insufficient",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/imee-marcos-votes-to-acquit-sara-duterte-in-impeachment-trial-evidence-insufficient",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6aa4dd9501aa9a5a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Nvidia , China and the Cost of Broken Trust",
+      "summary": "",
+      "source": "townhall.com",
+      "domain": "townhall.com",
+      "url": "https://townhall.com/columnists/armstrongwilliams/2026/12/17/nvidia-china-and-the-cost-of-broken-trust-n2688201",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b0d1a214b18dc37",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Durbin bill would let US prosecute crimes against humanity",
+      "summary": "",
+      "source": "tamilguardian.com",
+      "domain": "tamilguardian.com",
+      "url": "https://www.tamilguardian.com/content/durbin-bill-would-let-us-prosecute-crimes-against-humanity",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-792ba93f39b477cb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Death and Resurrection",
+      "summary": "",
+      "source": "armscontrolwonk.com",
+      "domain": "armscontrolwonk.com",
+      "url": "https://www.armscontrolwonk.com/archive/402568/death-and-resurrection",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3afa2cc3be3229d1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "£100 energy payment Government letters arriving this week",
+      "summary": "",
+      "source": "theargus.co.uk",
+      "domain": "theargus.co.uk",
+      "url": "https://www.theargus.co.uk/news/26825765.100-energy-payment-government-letters-arriving-week",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f2d942eb02f21a73",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Letters : Unvarnished history is the best teacher",
+      "summary": "",
+      "source": "theadvocate.com",
+      "domain": "theadvocate.com",
+      "url": "https://www.theadvocate.com/baton_rouge/opinion/letters-rewrite-history-japan/article_e1442bb3-18f2-5981-b202-c82e0e0d2278.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72f18a1e943a908a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
+      "summary": "",
+      "source": "i24news.tv",
+      "domain": "i24news.tv",
+      "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0d309bfaa0b5829",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PM Modi hails",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-528cc93172c9ae78",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The world oldest gunmaker marks 500 years under the same family",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/italy-family-run-beretta-marks-194000000.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-84db70b71b8689e0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Former Marine accused of training Chinese military pilots has been extradited to the US",
+      "summary": "",
+      "source": "kvia.com",
+      "domain": "kvia.com",
+      "url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f9209c45c5385632",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Women First : Lieberman Taps Fmr . Justice Minister Ayelet Shaked As Defense Ministry Director - general",
+      "summary": "",
+      "source": "i24news.tv",
+      "domain": "i24news.tv",
+      "url": "https://www.i24news.tv/en/news/israel/politics/artc-women-s-first-lieberman-taps-fmr-justice-minister-ayelet-shaked-as-defense-ministry-director-general",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b519e04d65556aa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "House rejects defense policy bill , raising concern it may fail for the first time",
+      "summary": "",
+      "source": "nbcnews.com",
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/politics/congress/house-rejects-defense-policy-bill-raising-concern-may-fail-first-time-rcna615102",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3380aa7978136371",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "From pages to motion picture , country doctor legacy shines bright",
+      "summary": "",
+      "source": "marshallindependent.com",
+      "domain": "marshallindependent.com",
+      "url": "https://www.marshallindependent.com/news/local-news/2026/12/from-pages-to-motion-picture-country-doctors-legacy-shines-bright",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1552ff31e535bcab",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ukraine : Analyst Bortnik Says , Trump Might Try to Oust Zelensky from the Presidency • Vivere San Benedetto",
+      "summary": "",
+      "source": "viveresanbenedetto.it",
+      "domain": "viveresanbenedetto.it",
+      "url": "https://www.viveresanbenedetto.it/altrigiornali/7/233175-2026",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Italy",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-661090e7e9104b57",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Inner Ear : The Best Central and Eastern European Music of 2026",
+      "summary": "",
+      "source": "thequietus.com",
+      "domain": "thequietus.com",
+      "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bdf7a0d86cd15178",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "House sinks defense spending bill for the 3rd time",
+      "summary": "",
+      "source": "stripes.com",
+      "domain": "stripes.com",
+      "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a859ced4ae3d2dd2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "ICRC Supplies Hospitals in Three Afghan Provinces",
+      "summary": "",
+      "source": "khaama.com",
+      "domain": "khaama.com",
+      "url": "https://www.khaama.com/icrc-medical-supplies-afghanistan-winter-hospitals",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Afghanistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-186917d77d36e1a6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Cliffhanger vote set to oust Philippines VP Duterte",
+      "summary": "",
+      "source": "standard.net.au",
+      "domain": "standard.net.au",
+      "url": "https://www.standard.net.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-523d3215f770fd88",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The Housing Market Is Warning Us About 2027 | Armstrong Economics",
+      "summary": "",
+      "source": "armstrongeconomics.com",
+      "domain": "armstrongeconomics.com",
+      "url": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-housing-market-is-warning-us-about-2027",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3535746db2f49e8f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PRESS RELEASE : UNMISS documents increase in civilian harm in South Sudan",
+      "summary": "",
+      "source": "unmiss.unmissions.org",
+      "domain": "unmiss.unmissions.org",
+      "url": "https://unmiss.unmissions.org/en/press-releases/press-release-unmiss-documents-increase-in-civilian-harm-in-south-sudan",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "South Sudan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87da8f0d75ff92ec",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Switzerland can boost trade with China without becoming dependent",
+      "summary": "",
+      "source": "swissinfo.ch",
+      "domain": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Switzerland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ac2714369a080b5b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Cornyn Chairs Hearing on Bolstering America Defense Industrial Base , Addressing Workforce Shortage",
+      "summary": "",
+      "source": "texasgopvote.com",
+      "domain": "texasgopvote.com",
+      "url": "https://www.texasgopvote.com/security/cornyn-chairs-hearing-bolstering-america-s-defense-industrial-base-addressing-0017301",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-314bc3fce24c06c4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ed Miliband just sabotaged Andy Burnham big plan - PM must get rid | Personal Finance | Finance",
+      "summary": "",
+      "source": "express.co.uk",
+      "domain": "express.co.uk",
+      "url": "https://www.express.co.uk/finance/personalfinance/2274924/ed-miliband-just-sabotaged-andy-burnhams-10-year-plan-pm-must-get-rid-now",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e233a0d6b8958d5c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israel advances plans for more than 4 , 000 West Bank homes",
+      "summary": "",
+      "source": "londonmercury.com",
+      "domain": "londonmercury.com",
+      "url": "http://www.londonmercury.com/news/279508912/israel-advances-plans-for-more-than-4-000-west-bank-homes",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d479f2f872aed25",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "My angels did nothing wrong : A Tunisian grandmother fight to bring her grandchildren home",
+      "summary": "",
+      "source": "middleeasteye.net",
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/tunisia-grandmother-fight-bring-back-family-syria",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-671526ef5aecf80d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump Spills on Jaw - Dropping Bid to Steal Mini White House",
+      "summary": "",
+      "source": "thedailybeast.com",
+      "domain": "thedailybeast.com",
+      "url": "https://www.thedailybeast.com/trump-spills-on-jaw-dropping-bid-to-steal-mini-white-house",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7dcb3c1aaf53c140",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf0bfce640e1f9fa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PM Modi hails",
+      "summary": "",
+      "source": "taiwansun.com",
+      "domain": "taiwansun.com",
+      "url": "http://www.taiwansun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7da2c1fdca760596",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Malaysia PM says bid to topple government on hold",
+      "summary": "",
+      "source": "standard.net.au",
+      "domain": "standard.net.au",
+      "url": "https://www.standard.net.au/story/9411524/malaysia-pm-says-bid-to-topple-government-on-hold",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d2ff52982326ed53",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Explosive backstage maneuvering : Secret Mitsotakis machinations to change the electoral law at the eleventh hour for the second ballot",
+      "summary": "",
+      "source": "bankingnews.gr",
+      "domain": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/politiki/articles/917653/explosive-backstage-maneuvering-secret-mitsotakis-machinations-to-change-the-electoral-law-at-the-eleventh-hour-for-the-second-ballot",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e952f39f9041576e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0d6da9ad94a04779",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Look forward to fostering ties with India : Bangladesh FM Rahman",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261217/4534001.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e7f26d1a8f526eb3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "BBC board to meet to discuss funding after household levy announcement",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/bbc-board-meet-discuss-funding-090122000.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a3bc03701243465",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Unusual UN : five curiosities at the Palais des Nations in Geneva",
+      "summary": "",
+      "source": "swissinfo.ch",
+      "domain": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/international-geneva/unusual-un-five-curiosities-at-the-palais-des-nations-in-geneva/92513918",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Switzerland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a45be1286d24fa29",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Coalition likely to tap One Nation in upper house",
+      "summary": "",
+      "source": "portstephensexaminer.com.au",
+      "domain": "portstephensexaminer.com.au",
+      "url": "https://www.portstephensexaminer.com.au/story/9411113/coalition-likely-to-tap-one-nation-in-upper-house",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-249eae5766dc0fa7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Embakasi East MP Babu Owino Gives Sh300 , 000 to Gilgil Aspirant Abigael Gikonyo",
+      "summary": "",
+      "source": "kenya-today.com",
+      "domain": "kenya-today.com",
+      "url": "https://kenya-today.com/report-embakasi-east-mp-babu-owino-gives-sh300000-to-gilgil-aspirant-abigael-gikonyo-44341",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0201a29c40a0bbe8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Jacky Liang funeral on December 18 , slain Brooklyn chef to be laid to rest at Staten Island cemetery",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/us-news/jacky-liangs-funeral-on-december-18-slain-brooklyn-chef-to-be-laid-to-rest-at-staten-island-cemetery-101797498818611.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6af31146750da44f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "BSO - Azad urges UN to recognise Balochistan as non - self - governing territory , seeks intervention for self - determination",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261217/4534042.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d5b293c124a69de",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ministry : Process of lifting CAATSA sanctions on Türkiye and procuring F - 35 fighter jets to begin after S - 400 transfer",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/asia/ministry-process-of-lifting-caatsa-sanctions-on-turkiye-and-procuring-f-35-fighter-jets-to-begin-after-s-400-transfer-542876",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e5d5bf54d8c33bb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Priyank Kharge urges caution over overseas jobs after AI - enabled Russian recruitment operation exposed",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279508945/priyank-kharge-urges-caution-over-overseas-jobs-after-ai-enabled-russian-recruitment-operation-exposed",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fc90991eb7cdcb3a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Kaduna : Sani Campaign Rallies and Development Message to Communities – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/17/kaduna-sanis-campaign-rallies-and-development-message-to-communities",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-499f1a9127bad109",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Philippine Senate votes to oust VP Duterte",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/philippine-senate-votes-to-oust-vp-duterte",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e53ffe2366d71eb6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T23:57:19+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f860cf4db07c6662",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T02:02:10+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-03c63dd3fbdcdbed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:32:48+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-79686bb36987e269",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T22:13:02+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8da0d7688135502e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T20:51:07+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b5b4a1442e6feae8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:34:48+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-808f45b522c0962c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:02:50+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-96bff36a43523b9c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T00:17:57+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-058e5c74f397cb26",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live meeting coverage below.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0e5d80d0ac1f6469",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-77ff1b60b1d6367c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Europe’s far-right movements are gaining power. Can they work together?",
+      "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+      "published_at": "2026-12-18T05:06:11+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2a8f6c518cd7737f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+      "summary": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+      "published_at": "2026-12-18T04:54:09+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0ab5dc8257789297",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israelis block roads in violent anti-government protests",
+      "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+      "published_at": "2026-12-18T03:53:14+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e947a187dbedac0b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba strengthens defences as US military pressure mounts",
+      "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+      "published_at": "2026-12-18T03:46:28+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-da283c3cb8571146",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "summary": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+      "published_at": "2026-12-18T03:39:16+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-70b91d7aa5f1a9ae",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "summary": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+      "published_at": "2026-12-18T03:11:46+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-320adb5a8ffa87aa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+      "summary": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+      "published_at": "2026-12-18T02:37:58+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-576dd8f94429d2bc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rescue teams search for survivors after deadly landslide in Peru",
+      "summary": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+      "published_at": "2026-12-18T02:33:21+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3f736ff2a1f24154",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "summary": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+      "published_at": "2026-12-18T02:01:52+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-18a695fb61bdd471",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+      "published_at": "2026-12-18T01:28:51+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-efef23f7a2940777",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+      "published_at": "2026-12-18T01:20:38+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-32ba06920a51fb6a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+      "published_at": "2026-12-18T01:01:40+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8f53b3ec6aa2623f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+      "published_at": "2026-12-18T00:21:30+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2766e05234a5056c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "published_at": "2026-12-18T00:07:56+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3b7adc77c943949f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dfac54dfc10a0734",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "published_at": "2026-12-17T23:59:52+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2ff195514452ab10",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "published_at": "2026-12-17T23:28:08+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4e1e4b04a5ec13d0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "published_at": "2026-12-17T22:40:03+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f4261a80829141c5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "published_at": "2026-12-17T22:31:11+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c4e9e528913ee201",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "published_at": "2026-12-17T22:16:29+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e9f54a5dd115d7d6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "published_at": "2026-12-17T21:46:18+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ef68c3cb1cccb121",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "published_at": "2026-12-17T21:18:33+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ecc2693decd4b590",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "published_at": "2026-12-17T20:44:18+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f2af1bbb1067f3ce",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "published_at": "2026-12-17T20:39:15+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c66bfe60f30548a3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "published_at": "2026-12-17T20:27:04+00:00",
+      "collected_at": "2026-12-18T05:18:26+00:00",
+      "metadata": {}
     }
   ]
 }
