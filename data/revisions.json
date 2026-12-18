@@ -160,6 +160,48 @@
         }
       ],
       "justification": "O cluster CLU-1724b988b0ff69b7 indica a manutenção e extensão do ciclo de aperto monetário e projeções de juros elevados nos EUA pelo Federal Reserve estendendo-se até 2027, reduzindo a probabilidade de um corte nas taxas nos próximos 180 dias."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-18T14:33:53+00:00",
+      "previous_probability": 0.2509,
+      "new_probability": 0.3069,
+      "new_evidence": [
+        {
+          "type": "market_update",
+          "markets": [
+            {
+              "source": "polymarket",
+              "title": "Will no Fed rate cuts happen in 2027?",
+              "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
+              "probability": 0.605,
+              "p_adjusted": 0.3443,
+              "volume": 72161.606748,
+              "close_time": "2028-01-01T04:59:00Z"
+            }
+          ]
+        }
+      ],
+      "justification": "Atualização do preço dos mercados preditivos de referência."
+    },
+    {
+      "forecast_id": "FC-20261213-a30cd8",
+      "date": "2026-12-18T14:35:55+00:00",
+      "previous_probability": 0.5336,
+      "new_probability": 0.5918,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "relevance": 0.685
+        },
+        {
+          "cluster_id": "CLU-c7567ca667566c23",
+          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+          "relevance": 0.623
+        }
+      ],
+      "justification": "O agravamento das tensões no Golfo Pérsico e o aumento de ações milicianas na região elevam a probabilidade de incidentes de segurança envolvendo mísseis ou drones."
     }
   ]
 }

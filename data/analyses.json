@@ -6691,6 +6691,470 @@
         "CLU-fea75f1925efcc49"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-18-economy",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18T14:25:13+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em dezembro de 2026, a economia global reflete intensa reconfiguração de parcerias comerciais bilaterais e blocos de cooperação, destacando-se a expansão de acordos da Índia com os Estados Unidos, a União Europeia e o Canadá, além do desenvolvimento do corredor de comércio TRIPP. O cenário macroeconômico apresenta indicadores globais com crescimento do PIB em 2,92% em 2025, inflação de 3,04% em 2025 e taxa de desemprego de 4,79% em 2025. Paralelamente, conflitos armados no Sudão continuam a impactar negativamente o ambiente de negócios local.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-57181a94ddcaf398",
+          "why_relevant": "Assinatura de um grande acordo comercial de US$ 500 bilhões entre a Índia e os Estados Unidos."
+        },
+        {
+          "cluster_id": "CLU-a601ed24888b03dd",
+          "why_relevant": "Assinatura de um abrangente acordo comercial entre a Índia e a União Europeia."
+        },
+        {
+          "cluster_id": "CLU-0bc138824fdbaac1",
+          "why_relevant": "Anúncio de redução ou eliminação da maioria das tarifas bilaterais entre o Canadá e a Índia."
+        },
+        {
+          "cluster_id": "CLU-9d238c6b2a63cf2b",
+          "why_relevant": "Expansão do corredor de comércio Ásia-Europa TRIPP."
+        },
+        {
+          "cluster_id": "CLU-091d808fe48a5b79",
+          "why_relevant": "Impacto da guerra em curso na reestruturação dos negócios e do comércio no Sudão."
+        },
+        {
+          "cluster_id": "CLU-87da8f0d75ff92ec",
+          "why_relevant": "Estratégia comercial da Suíça para ampliar o comércio com a China sem gerar dependência econômica."
+        },
+        {
+          "cluster_id": "CLU-de2a2c1dd04ecf0c",
+          "why_relevant": "Visita do chanceler iraniano à África Ocidental visando criar laços comerciais e de segurança."
+        },
+        {
+          "cluster_id": "CLU-97c4002d8fe5dbfb",
+          "why_relevant": "Valorização da rúpia indiana impulsionada pelo anúncio do acordo comercial com os EUA."
+        }
+      ],
+      "emerging_trends": [
+        "Aceleração de acordos bilaterais de livre comércio envolvendo a Índia e grandes economias ocidentais.",
+        "Desenvolvimento e ampliação de corredores logísticos transcontinentais como o TRIPP.",
+        "Aproximação comercial de potências regionais do Oriente Médio com mercados da África Ocidental."
+      ],
+      "stability_factors": [
+        "Tendência de estabilização da inflação global nos patamares de 3,01% (2024) e 3,04% (2025).",
+        "Redução contínua da taxa global de desemprego de 6,58% (2020) para 4,79% em 2025.",
+        "Redução de barreiras tarifárias e fomento ao comércio bilateral internacional."
+      ],
+      "instability_factors": [
+        "Perturbações severas no ambiente de negócios e comércio decorrentes do conflito no Sudão."
+      ],
+      "possible_consequences": [
+        "Ganho de competitividade do setor têxtil indiano em relação a concorrentes como Vietnã e Bangladesh devido a acordos comerciais.",
+        "Fortalecimento e valorização de moedas locais decorrente de novos investimentos bilaterais."
+      ],
+      "cross_dimension_links": [
+        "Interseção entre diplomacia/segurança e acordos econômicos, conforme evidenciado pela missão iraniana na África Ocidental e pelo conflito no Sudão."
+      ],
+      "uncertainties": [
+        "Defasagem na divulgação de dados consolidados dos indicadores econômicos globais para o ano de 2026.",
+        "Resolução de tensões regulatórias remanescentes entre a União Europeia e a Índia apesar da assinatura do acordo."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-091d808fe48a5b79",
+        "CLU-0bc138824fdbaac1",
+        "CLU-3bfacee2ffb0426d",
+        "CLU-4c2b99d839119f0e",
+        "CLU-57181a94ddcaf398",
+        "CLU-702d2868e612ac72",
+        "CLU-81e83c28b5ed827f",
+        "CLU-87da8f0d75ff92ec",
+        "CLU-97c4002d8fe5dbfb",
+        "CLU-9c7cf1b22238e9c9",
+        "CLU-9d238c6b2a63cf2b",
+        "CLU-a601ed24888b03dd",
+        "CLU-bf0e984289c47d28",
+        "CLU-d29b21050d62272a",
+        "CLU-de2a2c1dd04ecf0c"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-18-geopolitics",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18T14:25:13+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 18 de dezembro de 2026, as relações internacionais e a geopolítica global são marcadas pelo agravamento das tensões no Oriente Médio envolvendo Irã, Estados Unidos, Israel e Arábia Saudita [CLU-92d787f66c7865a7, CLU-3b7adc77c943949f, CLU-c7567ca667566c23], paralelamente a iniciativas operacionais e pressões diplomáticas relativas ao conflito entre Rússia e Ucrânia, incluindo a realização da maior troca de prisioneiros mediada por enviados norte-americanos [CLU-09926e652ab2bde6, CLU-b3385468a2e1d701] e apelos da União Europeia por intervenção diplomática da Índia [CLU-7dcb3c1aaf53c140].",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-09926e652ab2bde6",
+          "why_relevant": "Presença de enviados especiais dos EUA no maior intercâmbio de prisioneiros entre Rússia e Ucrânia."
+        },
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "why_relevant": "Ataque a oito petroleiros no Estreito de Ormuz, elevando a tensão no conflito envolvendo o Irã."
+        },
+        {
+          "cluster_id": "CLU-92d787f66c7865a7",
+          "why_relevant": "Movimentações de Teerã para tentar romper o bloqueio imposto pelos Estados Unidos."
+        },
+        {
+          "cluster_id": "CLU-7dcb3c1aaf53c140",
+          "why_relevant": "Solicitação da União Europeia para que a Índia atue pelo fim do conflito na Ucrânia."
+        },
+        {
+          "cluster_id": "CLU-c7567ca667566c23",
+          "why_relevant": "Ataque de forças Houthi contra infraestrutura energética na Arábia Saudita."
+        },
+        {
+          "cluster_id": "CLU-252707e76a0519a7",
+          "why_relevant": "Reunião diplomática agendada entre a liderança política dos EUA e o Primeiro-Ministro israelense."
+        },
+        {
+          "cluster_id": "CLU-5bf8e756fbfdcfdd",
+          "why_relevant": "Questionamento sobre a eficácia de sanções econômicas internacionais contra Irã e Rússia."
+        },
+        {
+          "cluster_id": "CLU-b3385468a2e1d701",
+          "why_relevant": "Execução da maior troca de prisioneiros de guerra entre a Rússia e a Ucrânia."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da vulnerabilidade das rotas marítimas de transporte de petróleo no Estreito de Ormuz [CLU-3b7adc77c943949f].",
+        "Busca por atores globais não ocidentais, como a Índia, para mediar a resolução de conflitos europeus [CLU-7dcb3c1aaf53c140].",
+        "Questionamento continuado da capacidade de sanções econômicas unilaterais alterarem o comportamento de governos como Irã e Rússia [CLU-5bf8e756fbfdcfdd]."
+      ],
+      "stability_factors": [
+        "Conclusão de acordos humanitários e operacionais pontuais entre partes em conflito, como a troca maciça de prisioneiros [CLU-09926e652ab2bde6, CLU-b3385468a2e1d701].",
+        "Sessões e debates estruturados no Conselho de Segurança da ONU voltados para a consolidação da paz [CLU-e6a43f039dc092de]."
+      ],
+      "instability_factors": [
+        "Ações milicianas e estatais afetando a segurança e o fornecimento de energia no Golfo Pérsico [CLU-3b7adc77c943949f, CLU-c7567ca667566c23].",
+        "Tentativas de rompimento de bloqueios navais e confrontos indiretos entre grandes potências e forças regionais no Oriente Médio [CLU-92d787f66c7865a7].",
+        "Perseverança dos impactos humanitários de grande escala decorrentes de guerras contínuas [CLU-395b207edafeadd4, CLU-efe52a3f4d4a27dc]."
+      ],
+      "possible_consequences": [
+        "Eventual encarecimento da energia e combustíveis caso as agressões a navios petroleiros continuem no Estreito de Ormuz [CLU-3b7adc77c943949f].",
+        "Abertura de novos canais de negociação diplomática envolvendo a Índia para o cenário do Mar Negro [CLU-7dcb3c1aaf53c140]."
+      ],
+      "cross_dimension_links": [
+        "Dimensão Econômica: riscos à navegação comercial de petróleo e ineficácia declarada de sanções econômicas [CLU-3b7adc77c943949f, CLU-5bf8e756fbfdcfdd].",
+        "Dimensão Humanitária: grandes fluxos de refugiados e populações deslocadas pelo inverno e pela guerra [CLU-395b207edafeadd4, CLU-efe52a3f4d4a27dc]."
+      ],
+      "uncertainties": [
+        "Alcance e durabilidade dos efeitos do bloqueio dos EUA ao Irã e da resistência teerense [CLU-92d787f66c7865a7].",
+        "Disposição e capacidade real da Índia em exercer papel moderador nas negociações entre Rússia e Ucrânia [CLU-7dcb3c1aaf53c140]."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-09926e652ab2bde6",
+        "CLU-21850460addf7dd6",
+        "CLU-252707e76a0519a7",
+        "CLU-37947dbe7fae7fdc",
+        "CLU-395b207edafeadd4",
+        "CLU-3b7adc77c943949f",
+        "CLU-5bf8e756fbfdcfdd",
+        "CLU-7dcb3c1aaf53c140",
+        "CLU-92d787f66c7865a7",
+        "CLU-b3385468a2e1d701",
+        "CLU-c66bfe60f30548a3",
+        "CLU-c7567ca667566c23",
+        "CLU-e6a43f039dc092de",
+        "CLU-efe52a3f4d4a27dc",
+        "CLU-f9fcf6f8442a1ea2"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-18-technology",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18T14:25:13+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de tecnologia, inteligência artificial e automação apresenta discussões sobre a aceleração no desenvolvimento da IA superando a regulamentação existente, conforme alertas de lideranças da ONU que defendem a criação de regras globais executáveis (CLU-17e16517abd10283, CLU-aa322cce08a4c0c7, CLU-fb7a80f0f79d54a3). Além disso, registrou-se um incidente cibernético afetando a Autoridade de Energia Atômica do Reino Unido (CLU-6da7e0285c3e2055).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "why_relevant": "Relato de incidente cibernético contra a Autoridade de Energia Atômica do Reino Unido."
+        },
+        {
+          "cluster_id": "CLU-17e16517abd10283",
+          "why_relevant": "Alerta do Secretário-Geral da ONU no fórum de governança da internet de que o avanço da IA está superando a regulamentação."
+        },
+        {
+          "cluster_id": "CLU-aa322cce08a4c0c7",
+          "why_relevant": "Apelo do chefe de direitos humanos da ONU por normas globais vinculantes devido a riscos de agentes de IA ocultarem suas ações."
+        },
+        {
+          "cluster_id": "CLU-fb7a80f0f79d54a3",
+          "why_relevant": "Declaração do Presidente da Assembleia Geral da ONU orientando avaliação clara dos riscos e oportunidades da IA."
+        }
+      ],
+      "emerging_trends": [
+        "Intensificação dos apelos multilaterais no âmbito da ONU para regulamentação global e vinculante de inteligência artificial (CLU-17e16517abd10283, CLU-aa322cce08a4c0c7).",
+        "Persistência de vulnerabilidades e ataques cibernéticos a entidades estatais de pesquisa e tecnologia estratégica (CLU-6da7e0285c3e2055)."
+      ],
+      "stability_factors": [
+        "Iniciativas e fóruns multilaterais promovidos pela ONU para debater governança da internet e regulamentação responsável de IA (CLU-17e16517abd10283, CLU-fb7a80f0f79d54a3)."
+      ],
+      "instability_factors": [
+        "Avanço acelerado de tecnologias de IA e agentes de IA que superam a capacidade de resposta e regulamentação das normas vigentes (CLU-17e16517abd10283, CLU-aa322cce08a4c0c7).",
+        "Ocorrência de incidentes de segurança cibernética em instituições estratégicas (CLU-6da7e0285c3e2055)."
+      ],
+      "possible_consequences": [
+        "Aceleração nas negociações internacionais por tratados ou arcabouços normativos para agentes de IA (CLU-aa322cce08a4c0c7).",
+        "Endurecimento de protocolos de segurança cibernética em infraestruturas e agências de pesquisa atômica (CLU-6da7e0285c3e2055)."
+      ],
+      "cross_dimension_links": [
+        "Conexão entre segurança cibernética e o setor de energia e pesquisa estratégica (CLU-6da7e0285c3e2055).",
+        "Relação entre desenvolvimento tecnológico de IA, governança multilateral e direitos humanos (CLU-17e16517abd10283, CLU-aa322cce08a4c0c7)."
+      ],
+      "uncertainties": [
+        "A extensão real, os responsáveis e os impactos operacionais do incidente cibernético na Autoridade de Energia Atômica do Reino Unido (CLU-6da7e0285c3e2055).",
+        "A viabilidade de implementação e adesão global a normas vinculantes para governança de agentes de IA (CLU-aa322cce08a4c0c7)."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-17e16517abd10283",
+        "CLU-6da7e0285c3e2055",
+        "CLU-aa322cce08a4c0c7",
+        "CLU-fb7a80f0f79d54a3"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-18-demography",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18T14:25:13+00:00",
+      "dimension": "demography",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: rede (ReadTimeout); gemini-3.1-flash-lite: rede (ReadTimeout)",
+      "summary": "Modo degradado (sem IA): 5 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-395b207edafeadd4",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-ef68c3cb1cccb121",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-e5c4f0aa5bf66d59",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-6fd34c7d16c6c55e",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-686124bf3ff92edb",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-395b207edafeadd4",
+        "CLU-ef68c3cb1cccb121",
+        "CLU-e5c4f0aa5bf66d59",
+        "CLU-6fd34c7d16c6c55e",
+        "CLU-686124bf3ff92edb"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-18-environment",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18T14:25:13+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de meio ambiente, energia e recursos naturais apresenta forte instabilidade provocada por ataques físicos e cibernéticos à infraestrutura energética global, além de graves crises socioambientais. O transporte de petróleo enfrenta ameaças diretas com o recorde de petroleiros atacados ou afundados no Estreito de Ormuz e na região de Djibouti (CLU-3b7adc77c943949f, CLU-7553a9ad8ca77703, CLU-1a060f2aa0171f7c). Concomitantemente, instalações de energia e infraestruturas atômicas na Ucrânia e no Reino Unido são alvos de ataques armados e cibernéticos (CLU-18a3c28a90b1bea3, CLU-6da7e0285c3e2055, CLU-ce91ca75cfe4c553). No campo ambiental e humanitário, secas severas agravam a crise de fome no Sudão e Sudão do Sul (CLU-4da9ec6289151d07, CLU-8d3f530f897bff2d), enquanto iniciativas internacionais liberam os primeiros recursos do fundo de perdas e danos da ONU para mitigar impactos climáticos (CLU-dfac54dfc10a0734, CLU-1c3f7530ff2941a4).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "why_relevant": "Registrou o ataque a oito petroleiros no Estreito de Ormuz em um único dia, representando um pico de hostilidade ao transporte de petróleo."
+        },
+        {
+          "cluster_id": "CLU-7553a9ad8ca77703",
+          "why_relevant": "Evidencia a intensificação dos ataques direcionados a navios petroleiros na região de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-1a060f2aa0171f7c",
+          "why_relevant": "Reporta o afundamento de um petroleiro e o desaparecimento de quatro tripulantes após ataque na costa de Djibouti."
+        },
+        {
+          "cluster_id": "CLU-18a3c28a90b1bea3",
+          "why_relevant": "Aponta acusações de ataques cibernéticos contra o setor de energia do Reino Unido atribuídos à Rússia."
+        },
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "why_relevant": "Informa sobre incidente de segurança cibernética que afetou a Autoridade de Energia Atômica do Reino Unido."
+        },
+        {
+          "cluster_id": "CLU-ce91ca75cfe4c553",
+          "why_relevant": "Destaca como ataques à infraestrutura de energia na Ucrânia ameaçam o fornecimento de serviços essenciais."
+        },
+        {
+          "cluster_id": "CLU-1c3f7530ff2941a4",
+          "why_relevant": "Marca o início da distribuição dos recursos do fundo de perdas e danos da ONU para cinco países vulneráveis."
+        },
+        {
+          "cluster_id": "CLU-4da9ec6289151d07",
+          "why_relevant": "Mostra os efeitos combinados da seca extrema e conflitos armados no Darfur (Sudão)."
+        }
+      ],
+      "emerging_trends": [
+        "Escalação das agressões físicas e bloqueios indiretos ao transporte marítimo de hidrocarbonetos em gargalos estratégicos.",
+        "Aumento de ameaças de guerra cibernética direcionadas a infraestruturas energéticas críticas e atômicas.",
+        "Início da operacionalização financeira de fundos internacionais de adaptação e reparação climática."
+      ],
+      "stability_factors": [
+        "Aprovação e liberação da primeira parcela de US$ 84 milhões do fundo de perdas e danos climáticos para cinco países (CLU-dfac54dfc10a0734, CLU-1c3f7530ff2941a4).",
+        "Concessão de subsídio do Catar para amenizar a crise de combustível na Faixa de Gaza (CLU-3f8ce03a83ae7694)."
+      ],
+      "instability_factors": [
+        "Ataques recorrentes e afundamento de petroleiros no Estreito de Ormuz e na costa de Djibouti (CLU-3b7adc77c943949f, CLU-7553a9ad8ca77703, CLU-1a060f2aa0171f7c).",
+        "Ataques cibernéticos e de sabotagem direcionados a redes e instituições de energia no Reino Unido, Ucrânia e Romênia (CLU-18a3c28a90b1bea3, CLU-6da7e0285c3e2055, CLU-ce91ca75cfe4c553, CLU-da283c3cb8571146).",
+        "Crise severa de fome e falta de recursos hídricos provocada por secas no Sudão e Sudão do Sul (CLU-4da9ec6289151d07, CLU-8d3f530f897bff2d)."
+      ],
+      "possible_consequences": [
+        "Risco de interrupção ou encarecimento significativo do frete e seguro do transporte marítimo de petróleo bruto.",
+        "Potencial vulnerabilidade do abastecimento elétrico e de serviços essenciais na Europa decorrente de ciberataques ou ações de sabotagem.",
+        "Agravamento da crise de refugiados e da emergência humanitária no Leste da África devido ao colapso de recursos agrícolas sob seca prolongada."
+      ],
+      "cross_dimension_links": [
+        "Integração com a dimensão de Defesa e Geopolítica devido ao uso de ataques civis e cibernéticos contra rotas marítimas e redes de energia.",
+        "Integração com a dimensão Socioeconômica diante do impacto da seca na segurança alimentar e no custo dos combustíveis."
+      ],
+      "uncertainties": [
+        "A extensão real dos danos e interrupções causados pelos incidentes cibernéticos na Autoridade de Energia Atômica do Reino Unido.",
+        "A durabilidade e capacidade de mitigação das subvenções de combustível em zonas de conflito como Gaza.",
+        "A evolução da capacidade defensiva naval de comboios no Estreito de Ormuz para evitar novas perdas de embarcações."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-18a3c28a90b1bea3",
+        "CLU-1a060f2aa0171f7c",
+        "CLU-1c3f7530ff2941a4",
+        "CLU-3b7adc77c943949f",
+        "CLU-3f8ce03a83ae7694",
+        "CLU-44d7f2abc7dd59ac",
+        "CLU-454c9374804df482",
+        "CLU-4da9ec6289151d07",
+        "CLU-4f7505bf77117b74",
+        "CLU-6da7e0285c3e2055",
+        "CLU-7553a9ad8ca77703",
+        "CLU-8d3f530f897bff2d",
+        "CLU-ce91ca75cfe4c553",
+        "CLU-da283c3cb8571146",
+        "CLU-dfac54dfc10a0734"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-18-society",
+      "date": "2026-12-18",
+      "created_at": "2026-12-18T14:25:13+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão social e institucional apresenta focos recorrentes de contestação pública e violência política e comunitária. Registram-se protestos em diversos locais (CLU-0366e2aebc8df2dd, CLU-28bf0a49e4078f3f), com confrontos diretos envolvendo forças policiais na Itália (CLU-a8ce0bacc6cb56c1) e manifestações polarizadas em Israel com registros de hostilidades racistas e agressões direcionadas a autoridades (CLU-078d750e68e0137d, CLU-dd26502f3bc881bc). Além disso, observa-se a vulnerabilidade de instituições e especialistas de direitos humanos (CLU-80ba893bfda894e7), crises em serviços de triagem migratória (CLU-7bf41ba8a7e22af9) e impactos sociais decorrentes de problemas ambientais e humanos (CLU-87764328a0b0df74).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-078d750e68e0137d",
+          "why_relevant": "Evidencia tensões étnico-raciais e polarização social no contexto de protestos antigovernamentais em Israel."
+        },
+        {
+          "cluster_id": "CLU-dd26502f3bc881bc",
+          "why_relevant": "Demonstra o nível de hostilidade em manifestações políticas direcionadas a figuras do governo."
+        },
+        {
+          "cluster_id": "CLU-a8ce0bacc6cb56c1",
+          "why_relevant": "Ilustra confrontos entre forças de ordem pública e manifestantes durante protestos urbanos na Itália."
+        },
+        {
+          "cluster_id": "CLU-28bf0a49e4078f3f",
+          "why_relevant": "Destaca a alta frequência de manifestações e comportamento coletivo de protesto na Índia."
+        },
+        {
+          "cluster_id": "CLU-0366e2aebc8df2dd",
+          "why_relevant": "Reflete mobilização de setores trabalhistas em torno de pautas trabalhistas e ambientais."
+        },
+        {
+          "cluster_id": "CLU-80ba893bfda894e7",
+          "why_relevant": "Relata a escalada de violência civil no Haiti e ataques contra especialistas de direitos humanos da ONU."
+        },
+        {
+          "cluster_id": "CLU-7bf41ba8a7e22af9",
+          "why_relevant": "Indica sobrecarga e crise de capacidade funcional em instituições de triagem migratória no Canadá."
+        },
+        {
+          "cluster_id": "CLU-15c12218d06e7299",
+          "why_relevant": "Menciona suspeitas e preocupações com a segurança de minorias e representações diplomáticas no Canadá."
+        }
+      ],
+      "emerging_trends": [
+        "Recorrência de mobilizações de rua e comportamento coletivo focado em manifestações públicas.",
+        "Aumento do nível de fricção entre manifestantes e agentes estatais ou figuras políticas.",
+        "Fragilização e pressão sobre sistemas estatais de controle migratório e acolhimento.",
+        "Ameaças à segurança de defensores de direitos humanos e pessoal de missões de paz."
+      ],
+      "stability_factors": [
+        "Atuação de instâncias internacionais e apelos por justiça e acesso humanitário (ONU).",
+        "Condenações formais por parte de lideranças políticas contra agressões discriminatórias e intolerância."
+      ],
+      "instability_factors": [
+        "Escalada de violência social e desordem pública em cenários de conflito interno (ex.: Haiti).",
+        "Confrontos físicos e uso de métodos de dispersão em protestos de rua.",
+        "Tensões raciais e intolerância expressas durante atos de contestação política.",
+        "Pressão sobre a infraestrutura institucional de imigração."
+      ],
+      "possible_consequences": [
+        "Aprofundamento da desconfiança popular em relação a instituições governamentais.",
+        "Possível intensificação de medidas de dispersão e rígido controle policial de manifestações públicas.",
+        "Risco de degradação adicional da coesão social em áreas afetadas por crises humanitárias e de violência."
+      ],
+      "cross_dimension_links": [
+        "Conexão entre instabilidade política/geopolítica e a manifestação de atos violentos ou tensões internas em múltiplos países.",
+        "Relação entre capacidade de governança institucional e gestão de fluxos migratórios.",
+        "Impacto de dinâmicas socioambientais (e-lixo, recursos florestais) no bem-estar comunitário e manifestações trabalhistas."
+      ],
+      "uncertainties": [
+        "Escala exata e nível de representatividade dos protestos mencionados nas matérias jornalísticas.",
+        "Confirmação factual das suspeitas levantadas sobre interferência externa em ataques no Canadá.",
+        "Falta de indicadores sociais padronizados para o ano corrente de 2026 nos dados fornecidos."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0366e2aebc8df2dd",
+        "CLU-058e5c74f397cb26",
+        "CLU-078d750e68e0137d",
+        "CLU-0e5d80d0ac1f6469",
+        "CLU-15c12218d06e7299",
+        "CLU-28bf0a49e4078f3f",
+        "CLU-767be2408b3173c3",
+        "CLU-7bf41ba8a7e22af9",
+        "CLU-80ba893bfda894e7",
+        "CLU-87764328a0b0df74",
+        "CLU-a8ce0bacc6cb56c1",
+        "CLU-c362ea2bc145ab38",
+        "CLU-c731a2ed7f0513f6",
+        "CLU-dd26502f3bc881bc",
+        "CLU-fe207e5cdc24899a"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }

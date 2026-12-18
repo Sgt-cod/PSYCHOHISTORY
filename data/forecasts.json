@@ -2066,6 +2066,69 @@
       "base_rate": 0.25,
       "base_rate_reasoning": "A ONU frequentemente vota resoluções em resposta a novas tecnologias e desafios globais emergentes.",
       "baseline_probability": 0.25
+    },
+    {
+      "id": "FC-20261218-401289",
+      "type": "ai_analysis",
+      "created_at": "2026-12-18T14:33:53+00:00",
+      "description": "Ocorrerá ao menos um incidente confirmado de sabotagem ou ataque cibernético contra infraestrutura de energia ou atômica na Europa, reportado por agências oficiais (ex: NCSC ou AIEA) nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.4978,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-16",
+      "resolution_criteria": "SIM se houver confirmação oficial de incidente de cibersegurança ou sabotagem física em infraestrutura energética ou atômica na Europa por órgãos governamentais ou agências internacionais.",
+      "indicators": [
+        "Aumento de ataques cibernéticos a infraestruturas estratégicas",
+        "Instabilidade geopolítica na região"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "relevance": 0.515
+        },
+        {
+          "cluster_id": "CLU-18a3c28a90b1bea3",
+          "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "relevance": 0.583
+        }
+      ],
+      "sources": [
+        {
+          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A infraestrutura energética permanece um alvo estratégico de alto valor.",
+        "A capacidade de defesa cibernética não superará a sofisticação dos ataques."
+      ],
+      "invalidating_factors": [
+        "Aumento significativo na segurança cibernética das instalações.",
+        "Redução das tensões geopolíticas que motivam sabotagens."
+      ],
+      "alternative_scenarios": [
+        "Ataques ocorrem, mas não são confirmados publicamente.",
+        "Ataques são repelidos com sucesso sem danos à infraestrutura."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.3 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.55,
+      "p_ai_shrunk": 0.4978,
+      "rarity": "common",
+      "resolution_source": "Relatórios oficiais de agências de segurança cibernética ou AIEA.",
+      "base_rate": 0.3,
+      "base_rate_reasoning": "Ataques a infraestruturas críticas têm se tornado mais frequentes em cenários de conflito prolongado.",
+      "baseline_probability": 0.3
     }
   ]
 }
