@@ -41736,6 +41736,949 @@
       "published_at": "2026-12-18T20:53:31+00:00",
       "collected_at": "2026-12-19T05:07:28+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-0472a7c11fc08ef2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Eight ways that geothermal energy can make your life better",
+      "summary": "",
+      "source": "wmdt.com",
+      "domain": "wmdt.com",
+      "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-640fa55042f634bb",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Acton nominates JFS , aging directors",
+      "summary": "",
+      "source": "salemnews.net",
+      "domain": "salemnews.net",
+      "url": "https://www.salemnews.net/news/local-news/2026/12/acton-nominates-jfs-aging-directors",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e8d31f2c26188f17",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rubio lays groundwork to deport Somali refugees from US",
+      "summary": "",
+      "source": "businessday.co.za",
+      "domain": "businessday.co.za",
+      "url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fff9e06fd63a0dc0",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Acton nominates JFS , aging directors",
+      "summary": "",
+      "source": "reviewonline.com",
+      "domain": "reviewonline.com",
+      "url": "https://www.reviewonline.com/news/local-news/2026/12/acton-nominates-jfs-aging-directors",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-69141e08b608f965",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Aldi reveals 10 West Midlands areas where it wants new stores and will pay you to help find the land",
+      "summary": "",
+      "source": "birminghammail.co.uk",
+      "domain": "birminghammail.co.uk",
+      "url": "https://www.birminghammail.co.uk/whats-on/whats-on-news/aldi-reveals-10-west-midlands-35055986",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0023f1711d994fa9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Top 10 2026 Outbreaks : Number 10 , Greenwise Blueberries E . coli",
+      "summary": "",
+      "source": "foodpoisoningbulletin.com",
+      "domain": "foodpoisoningbulletin.com",
+      "url": "https://foodpoisoningbulletin.com/2026/top-10-2026-outbreaks-number-10-greenwise-blueberries-e-coli",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e3db094ea4c33671",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Every Marvel Character Held Captive By Doctor Doom In Avengers : Doomsday",
+      "summary": "",
+      "source": "slashfilm.com",
+      "domain": "slashfilm.com",
+      "url": "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e737830d07045b85",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Eye on the Past : Changes to Leaving Cert history incoherent - Life",
+      "summary": "",
+      "source": "kildare-nationalist.ie",
+      "domain": "kildare-nationalist.ie",
+      "url": "https://www.kildare-nationalist.ie/life/eye-on-the-past-changes-to-leaving-cert-history-incoherent_arid-20335141.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "Ireland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d00ce1f762cb08c5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fishermen say sharks are stealing their catch . Is killing sharks the answer ? - WSVN 7News | Miami News , Weather , Sports",
+      "summary": "",
+      "source": "wsvn.com",
+      "domain": "wsvn.com",
+      "url": "https://wsvn.com/news/local/florida/noaa-proposes-higher-shark-limits",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-316ee4054a7542ed",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "EIB lends TIM €500m for Italy 5G and data centres – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/eib-lends-tim-e500m-for-italy-5g-and-data-centres-2",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb6558e80c203537",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Cheers and Jeers : Chestnuts Roasting FRIDAY !",
+      "summary": "",
+      "source": "dailykos.com",
+      "domain": "dailykos.com",
+      "url": "https://www.dailykos.com/stories/2026/12/18/800143265/community/cheers-and-jeers-chestnuts-roasting-friday",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f7afeb00fc5de209",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "NBC exec likens Mike Tirico versatility to Shohei Ohtani",
+      "summary": "",
+      "source": "awfulannouncing.com",
+      "domain": "awfulannouncing.com",
+      "url": "https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3580d55437c73070",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rare 1891 $50 Treasury Note headlines Heritage FUN US currency auction",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204237/Rare-1891--50-Treasury-Note-headlines-Heritage-s-FUN-US-currency-auction",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-48ef320ebdc31ae2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Eisenkot says Israel wont leave Gaza for foreseeable future",
+      "summary": "",
+      "source": "channelnewsasia.com",
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-797d3d4f610f722f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Completed wastewater study : $2 . 43 billion in infrastructure work needed in growing Northwest Arkansas | The Arkansas Democrat - Gazette",
+      "summary": "",
+      "source": "arkansasonline.com",
+      "domain": "arkansasonline.com",
+      "url": "https://www.arkansasonline.com/news/2026/dec/18/completed-wastewater-study-243-billion-in",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-231db1b4e3169054",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Senate Passes Massive Farm Bill in Year - End Rush",
+      "summary": "",
+      "source": "thefiscaltimes.com",
+      "domain": "thefiscaltimes.com:443",
+      "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8cfa47218b50f30a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Air Raid Alarm in Guantánamo Sparks Panic Among Residents",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348584",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1896917ed2678f8e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Katie Holme boyfriend offers birthday wishes and rare look at their relationship",
+      "summary": "",
+      "source": "newschannel9.com",
+      "domain": "newschannel9.com",
+      "url": "https://newschannel9.com/news/entertainment/katie-holmes-boyfriend-offers-birthday-wishes-and-rare-look-at-their-relationship",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65952df9f7365ae5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "UMaine Students Get 4 Options To Finish Finals After Bomb Scare",
+      "summary": "",
+      "source": "q1065.fm",
+      "domain": "q1065.fm",
+      "url": "https://q1065.fm/ixp/543/p/umaine-final-exam-alternatives",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0e03d140877e7b6e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Shezad Dawood headlines Seo - Seoul Museum of Art inaugural new media exhibition",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204204/Shezad-Dawood-headlines-Seo-Seoul-Museum-of-Art-s-inaugural-new-media-exhibition",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e9e7ade154ef3eff",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "More People Moved to Bulgaria Than Left in 2025 , but Population Still Shrunk - Novinite . com",
+      "summary": "",
+      "source": "novinite.com",
+      "domain": "novinite.com",
+      "url": "https://www.novinite.com/view_news.php?id=242126",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "Bulgaria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4a6def93df24df7b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "THE SHELL LEAKS FILES 18 DECEMBER 2026 – Royal Dutch Shell Plc . com",
+      "summary": "",
+      "source": "royaldutchshellplc.com",
+      "domain": "royaldutchshellplc.com",
+      "url": "https://royaldutchshellplc.com/2026/12/18/the-shell-leaks-files-18-december-2026",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "Netherlands",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-338d2e09e26bf0e3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Gun Ownership in America",
+      "summary": "",
+      "source": "rand.org",
+      "domain": "rand.org",
+      "url": "https://www.rand.org/research/gun-policy/gun-ownership.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-593ca2cc19978b73",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Well - being gains must reach people",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/19/well-being-gains-must-reach-people",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ba1634a38fce9234",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trio of legendary $4 stellas headlines Heritage Jan . 12 - 16 FUN US Coins Auction",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204238/Trio-of-legendary--4-stellas-headlines-Heritage-s-Jan--12-16-FUN-US-Coins-Auction",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7f30d1c38c9d24de",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "CS sets strategic roadmap for 5 - year District Vision Documents",
+      "summary": "",
+      "source": "kashmirreader.com",
+      "domain": "kashmirreader.com",
+      "url": "https://kashmirreader.com/2026/12/19/cs-sets-strategic-roadmap-for-5-year-district-vision-documents",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f9ceb81141882e65",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "FDA Alignment Is a Starting Point , Not a Rare Disease Strategy for the European Market",
+      "summary": "",
+      "source": "info.medcitynews.com",
+      "domain": "info.medcitynews.com",
+      "url": "https://info.medcitynews.com/fda-alignment-is-a-starting-point-not-a-rare-disease-strategy-for-the-european-market",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d12cebebc79c9d67",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Katie Holme boyfriend offers birthday wishes and rare look at their relationship",
+      "summary": "",
+      "source": "wpde.com",
+      "domain": "wpde.com",
+      "url": "https://wpde.com/news/entertainment/katie-holmes-boyfriend-offers-birthday-wishes-and-rare-look-at-their-relationship",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fdf865d16afd9826",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Katie Holme boyfriend offers birthday wishes and rare look at their relationship",
+      "summary": "",
+      "source": "cbs2iowa.com",
+      "domain": "cbs2iowa.com",
+      "url": "https://cbs2iowa.com/news/entertainment/katie-holmes-boyfriend-offers-birthday-wishes-and-rare-look-at-their-relationship",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a56d8d886a0968a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Hamilton County Sheriff Office adds 14 new Skydio drones to replace aging fleet",
+      "summary": "",
+      "source": "newschannel9.com",
+      "domain": "newschannel9.com",
+      "url": "https://newschannel9.com/news/local/hamilton-county-sheriffs-office-adds-14-new-skydio-drones-to-replace-aging-fleet",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a8f67d4ea14800b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nearly all Chicago School Board members say noncitizens should be able to vote in school board elections",
+      "summary": "",
+      "source": "wbez.org",
+      "domain": "wbez.org",
+      "url": "https://www.wbez.org/education/2026/12/18/nearly-all-chicago-school-board-members-say-noncitizens-should-be-able-to-vote-in-school-board-elections",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-afea3ef22991e0fa",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Comptroller - elect Sarah Eckhardt says shell undo Huffine rules and audit Operation Lone Star grants",
+      "summary": "",
+      "source": "ksat.com",
+      "domain": "ksat.com",
+      "url": "https://www.ksat.com/news/texas/2026/12/18/comptroller-elect-sarah-eckhardt-says-shell-undo-huffines-rules-and-audit-operation-lone-star-grants",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0dafd46ff95a2719",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas , Anne Truitt and Pacita Abad",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0acda432eda4491f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rubio determines Somali refugees without permanent residence can be deported",
+      "summary": "",
+      "source": "ksat.com",
+      "domain": "ksat.com",
+      "url": "https://www.ksat.com/news/politics/2026/12/19/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ee00845ad17d2a7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rubio determines Somali refugees without permanent residence can be deported",
+      "summary": "",
+      "source": "troyrecord.com",
+      "domain": "troyrecord.com",
+      "url": "https://www.troyrecord.com/2026/12/18/somalia-us",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-35a4d069bc24f9cb",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "$100 billion SpaceX project brings big promises for Louisiana future",
+      "summary": "",
+      "source": "knoe.com",
+      "domain": "knoe.com",
+      "url": "https://www.knoe.com/2026/12/17/100-billion-spacex-project-brings-big-promises-louisianas-future",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6cdce02eae434804",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Samuel L . Jackson stars in Taylor Sheridan new series Frisco King - WSVN 7News | Miami News , Weather , Sports",
+      "summary": "",
+      "source": "wsvn.com",
+      "domain": "wsvn.com",
+      "url": "https://wsvn.com/entertainment/deco-drive/samuel-l-jackson-frisco-king",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fe8e7746efa17524",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T12:37:58+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-309b41b52f865578",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T07:27:23+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-216b8a7700e7a0c4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+      "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+      "published_at": "2026-12-19T13:33:31+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-18572cb425c56db2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+      "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+      "published_at": "2026-12-19T13:29:43+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a42428ef5c951aa7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France deploys police nationwide ahead of cost-of-living protests",
+      "summary": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+      "published_at": "2026-12-19T13:26:57+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a18ac02f4d73a2e9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+      "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+      "published_at": "2026-12-19T13:21:25+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d649494d1d5d3cd5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+      "summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+      "published_at": "2026-12-19T12:58:43+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a1d7c21adfec1f5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+      "summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+      "published_at": "2026-12-19T12:35:33+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2ded4a5dae42cc88",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+      "summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+      "published_at": "2026-12-19T12:27:30+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4b2a872614793bfa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+      "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+      "published_at": "2026-12-19T12:10:09+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-094de4f376215f08",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+      "summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+      "published_at": "2026-12-19T11:55:53+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-57c8f2d7a1e935ef",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why is the world fighting over AI chips?",
+      "summary": "Governments are stopping shipments of advanced computer chips at borders.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+      "published_at": "2026-12-19T11:30:48+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-95f4249cd08eb95c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+      "published_at": "2026-12-19T11:20:58+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a04a12aec9573cb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+      "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+      "published_at": "2026-12-19T11:17:13+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ef9c316ab4fd4b64",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+      "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T11:08:04+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6941716178fd2e9f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Proposed $7bn US weapons deal for Israel: What we know",
+      "summary": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+      "published_at": "2026-12-19T11:03:33+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-513064e0a652b72f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "India’s food safety crisis: A growing threat to public health",
+      "summary": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b9ede1a9941214a0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "published_at": "2026-12-19T10:35:14+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5de8ed1904c6e02e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+      "published_at": "2026-12-19T10:17:20+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8b8480485e62239c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "published_at": "2026-12-19T08:55:02+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-eba9c2f456364536",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "published_at": "2026-12-19T08:53:59+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-38cd991c4d5a9b9b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T08:41:21+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-daec24ee5a6a3b37",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "summary": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T08:31:49+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-68181ab1376b9329",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Somali refugees in the US face deportation under new plans",
+      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "published_at": "2026-12-19T08:27:11+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d143750361500ba5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "published_at": "2026-12-19T08:11:10+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e20f122fef7c22a9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
+      "summary": "Senior Democrats say Trump administration waited until the holidays to push through nearly $7bn in weapons to Israel.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "published_at": "2026-12-19T07:49:57+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-58a9150dac01e04a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+      "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+      "published_at": "2026-12-19T07:24:33+00:00",
+      "collected_at": "2026-12-19T14:07:55+00:00",
+      "metadata": {}
     }
   ]
 }
