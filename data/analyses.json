@@ -7155,6 +7155,518 @@
         "CLU-fe207e5cdc24899a"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-19-economy",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T13:35:57+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A economia global em dezembro de 2026 é marcada por uma intensa reconfiguração de parcerias comerciais, com a Índia consolidando-se como um hub central através de múltiplos acordos bilaterais com EUA, União Europeia e Canadá. O cenário macroeconômico global mantém estabilidade moderada, com crescimento do PIB em 2,92%, inflação em 3,04% e desemprego em 4,79% conforme dados de 2025. Paralelamente, persistem focos de instabilidade regional devido a sanções, colapsos econômicos locais e conflitos armados.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-57181a94ddcaf398",
+          "why_relevant": "Acordo comercial de grande escala entre Índia e EUA, impactando fluxos globais de comércio."
+        },
+        {
+          "cluster_id": "CLU-a601ed24888b03dd",
+          "why_relevant": "Integração comercial significativa entre Índia e União Europeia."
+        },
+        {
+          "cluster_id": "CLU-bf0e984289c47d28",
+          "why_relevant": "Normalização e fortalecimento das relações comerciais entre Canadá e Índia."
+        },
+        {
+          "cluster_id": "CLU-9d238c6b2a63cf2b",
+          "why_relevant": "Expansão do corredor logístico TRIPP, alterando rotas de comércio transcontinental."
+        },
+        {
+          "cluster_id": "CLU-06e7d3c2ef452c30",
+          "why_relevant": "Colapso do PIB cubano e novas sanções dos EUA, ilustrando riscos de isolamento econômico."
+        },
+        {
+          "cluster_id": "CLU-091d808fe48a5b79",
+          "why_relevant": "Impacto de conflitos armados na estrutura econômica e comercial do Sudão."
+        },
+        {
+          "cluster_id": "CLU-5076528d686876e4",
+          "why_relevant": "Uso de listas negras comerciais pelos EUA como ferramenta de política externa."
+        },
+        {
+          "cluster_id": "CLU-de2a2c1dd04ecf0c",
+          "why_relevant": "Expansão da influência comercial iraniana na África Ocidental."
+        }
+      ],
+      "emerging_trends": [
+        "Centralização da Índia como eixo de novos acordos comerciais globais.",
+        "Desenvolvimento de corredores logísticos alternativos para contornar rotas tradicionais.",
+        "Uso intensivo de sanções e listas negras como instrumentos de regulação comercial.",
+        "Diversificação de parcerias comerciais por potências regionais em mercados emergentes."
+      ],
+      "stability_factors": [
+        "Crescimento global do PIB mantendo-se próximo a 2,9% em 2025.",
+        "Tendência de queda na taxa de desemprego global observada até 2025.",
+        "Estabilização da inflação global em patamares próximos a 3% em 2025."
+      ],
+      "instability_factors": [
+        "Conflitos armados regionais que desestruturam economias locais (ex: Sudão).",
+        "Colapso econômico em nações sob sanções severas (ex: Cuba).",
+        "Tensões geopolíticas que levam à exclusão de entidades de mercados globais."
+      ],
+      "possible_consequences": [
+        "Aumento da competitividade de produtos indianos em mercados ocidentais.",
+        "Reorganização das cadeias de suprimentos globais em torno do corredor TRIPP.",
+        "Possível fragmentação do comércio global devido a sanções e blocos de influência.",
+        "Pressão inflacionária localizada em regiões afetadas por instabilidade política."
+      ],
+      "cross_dimension_links": [
+        "Conflitos armados (Sudão) impactando diretamente a viabilidade econômica.",
+        "Diplomacia e acordos comerciais (G20) moldando a infraestrutura logística global."
+      ],
+      "uncertainties": [
+        "Ausência de dados consolidados para o ano de 2026, limitando a análise do momento atual.",
+        "Impacto real a longo prazo dos novos acordos comerciais indianos na economia global.",
+        "Eficácia das sanções dos EUA na alteração do comportamento de regimes sob pressão."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-06e7d3c2ef452c30",
+        "CLU-091d808fe48a5b79",
+        "CLU-0bc138824fdbaac1",
+        "CLU-3bfacee2ffb0426d",
+        "CLU-4c2b99d839119f0e",
+        "CLU-5076528d686876e4",
+        "CLU-57181a94ddcaf398",
+        "CLU-702d2868e612ac72",
+        "CLU-87da8f0d75ff92ec",
+        "CLU-97c4002d8fe5dbfb",
+        "CLU-9d238c6b2a63cf2b",
+        "CLU-a601ed24888b03dd",
+        "CLU-bf0e984289c47d28",
+        "CLU-d29b21050d62272a",
+        "CLU-de2a2c1dd04ecf0c"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-19-geopolitics",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T13:35:57+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "Em 19 de dezembro de 2026, o cenário geopolítico é dominado por tensões crescentes entre o Irã e os Estados Unidos, com relatos de bloqueios, apreensões de armas e ataques a petroleiros no Estreito de Ormuz. Paralelamente, o conflito Rússia-Ucrânia persiste, com trocas de prisioneiros mediadas pelos EUA e ataques a infraestruturas críticas, como a ponte da Crimeia. A eficácia das sanções econômicas contra Irã e Rússia continua sendo questionada, enquanto o Oriente Médio enfrenta instabilidade prolongada com a presença militar israelense em Gaza.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-92d787f66c7865a7",
+          "why_relevant": "Indica uma escalada direta entre Irã e EUA com tentativas de romper bloqueios navais."
+        },
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "why_relevant": "O ataque a oito petroleiros no Estreito de Ormuz representa um risco significativo à segurança energética global."
+        },
+        {
+          "cluster_id": "CLU-58c32d1bb870c03d",
+          "why_relevant": "Acusações mútuas de armamento de dissidentes aprofundam a desconfiança entre Teerã e Washington."
+        },
+        {
+          "cluster_id": "CLU-09926e652ab2bde6",
+          "why_relevant": "Demonstra a continuidade de canais diplomáticos entre EUA, Rússia e Ucrânia apesar do conflito armado."
+        },
+        {
+          "cluster_id": "CLU-5bf8e756fbfdcfdd",
+          "why_relevant": "Questiona a eficácia das sanções como ferramenta de política externa contra potências regionais."
+        },
+        {
+          "cluster_id": "CLU-d6bd0d573357fd44",
+          "why_relevant": "Reflete a persistência da guerra na Ucrânia e a vulnerabilidade de infraestruturas estratégicas russas."
+        },
+        {
+          "cluster_id": "CLU-95e3e9b94f1fdcfb",
+          "why_relevant": "A permanência militar israelense em Gaza sinaliza um conflito de longa duração na região."
+        },
+        {
+          "cluster_id": "CLU-06e7d3c2ef452c30",
+          "why_relevant": "O colapso econômico em Cuba e novas sanções dos EUA destacam a pressão contínua sobre regimes alinhados contra Washington."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da volatilidade no transporte marítimo de energia no Golfo Pérsico.",
+        "Desgaste da eficácia das sanções econômicas como mecanismo de dissuasão geopolítica.",
+        "Aprofundamento da presença militar de longo prazo em zonas de conflito ativas.",
+        "Uso de trocas de prisioneiros como canal diplomático residual em conflitos de alta intensidade."
+      ],
+      "stability_factors": [
+        "Manutenção de canais de comunicação diplomática para trocas de prisioneiros entre potências em conflito.",
+        "Envolvimento de mediadores internacionais em negociações de prisioneiros."
+      ],
+      "instability_factors": [
+        "Ataques a infraestruturas de transporte de petróleo no Estreito de Ormuz.",
+        "Acusações de armamento de grupos dissidentes por potências estrangeiras.",
+        "Colapso econômico em nações sob sanções, aumentando o risco de instabilidade interna.",
+        "Persistência de operações militares em Gaza e na Ucrânia."
+      ],
+      "possible_consequences": [
+        "Possível aumento nos preços globais de energia devido à insegurança no Estreito de Ormuz.",
+        "Escalada de conflitos assimétricos entre Irã e EUA.",
+        "Aprofundamento da crise humanitária em zonas de conflito como Afeganistão e Gaza.",
+        "Possível realinhamento de políticas externas de países sob sanções severas."
+      ],
+      "cross_dimension_links": [
+        "A dimensão econômica é afetada diretamente pela instabilidade geopolítica no Estreito de Ormuz e pelas sanções (CLU-3b7adc77c943949f, CLU-06e7d3c2ef452c30).",
+        "A dimensão humanitária é impactada pelo conflito na Ucrânia e pela instabilidade em Gaza (CLU-37947dbe7fae7fdc, CLU-95e3e9b94f1fdcfb)."
+      ],
+      "uncertainties": [
+        "A real extensão da capacidade de resistência econômica de Irã e Rússia frente às sanções.",
+        "O impacto de longo prazo da presença militar israelense em Gaza na estabilidade regional.",
+        "A natureza exata das ordens de 'quebra de bloqueio' emitidas pelo Irã."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-06e7d3c2ef452c30",
+        "CLU-09926e652ab2bde6",
+        "CLU-21850460addf7dd6",
+        "CLU-252707e76a0519a7",
+        "CLU-2cbdbba367767c5a",
+        "CLU-37947dbe7fae7fdc",
+        "CLU-3b7adc77c943949f",
+        "CLU-58c32d1bb870c03d",
+        "CLU-5bf8e756fbfdcfdd",
+        "CLU-8760d7e9a1263494",
+        "CLU-92d787f66c7865a7",
+        "CLU-95e3e9b94f1fdcfb",
+        "CLU-d6bd0d573357fd44",
+        "CLU-eee88a98d070e82f",
+        "CLU-f9fcf6f8442a1ea2"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-19-technology",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T13:35:57+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A dimensão tecnológica em 2026 é marcada por um descompasso entre o avanço acelerado da inteligência artificial e a capacidade de governança global. Lideranças da ONU reforçam a necessidade de regras vinculantes e inclusivas para mitigar riscos, enquanto a infraestrutura crítica permanece exposta a incidentes cibernéticos, conforme evidenciado por ataques a instituições de pesquisa estratégica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-11edabb3cee62544",
+          "why_relevant": "Demonstra o esforço institucional para promover a governança inclusiva e a responsabilidade no desenvolvimento de IA."
+        },
+        {
+          "cluster_id": "CLU-17e16517abd10283",
+          "why_relevant": "Destaca o risco sistêmico da IA evoluir mais rapidamente do que os marcos regulatórios atuais."
+        },
+        {
+          "cluster_id": "CLU-aa322cce08a4c0c7",
+          "why_relevant": "Aponta para a preocupação com a opacidade de agentes de IA e a necessidade de mecanismos de fiscalização."
+        },
+        {
+          "cluster_id": "CLU-fb7a80f0f79d54a3",
+          "why_relevant": "Reflete a postura diplomática de equilibrar a mitigação de riscos com a exploração de oportunidades tecnológicas."
+        },
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "why_relevant": "Ilustra a vulnerabilidade contínua de setores críticos, como a energia atômica, a incidentes cibernéticos."
+        }
+      ],
+      "emerging_trends": [
+        "Pressão por regulamentação global vinculante para sistemas de IA.",
+        "Foco em transparência e accountability para agentes autônomos.",
+        "Aumento da exposição de infraestruturas estratégicas a ameaças cibernéticas."
+      ],
+      "stability_factors": [
+        "Engajamento contínuo de fóruns internacionais (ONU/IGF) na busca por consensos normativos.",
+        "Reconhecimento global da necessidade de equilibrar inovação e segurança."
+      ],
+      "instability_factors": [
+        "Velocidade de desenvolvimento da IA superando a capacidade de resposta legislativa.",
+        "Dificuldade técnica em auditar e rastrear ações de agentes de IA complexos.",
+        "Vulnerabilidade de instituições de pesquisa e tecnologia a ataques cibernéticos."
+      ],
+      "possible_consequences": [
+        "Fragmentação regulatória caso não haja consenso global.",
+        "Aumento de incidentes de segurança em setores de alta tecnologia.",
+        "Implementação de protocolos de segurança mais rigorosos em infraestruturas críticas."
+      ],
+      "cross_dimension_links": [
+        "Segurança nacional e geopolítica: ataques a autoridades de energia atômica (CLU-6da7e0285c3e2055).",
+        "Governança global: papel da ONU na mediação de normas tecnológicas (CLU-11edabb3cee62544)."
+      ],
+      "uncertainties": [
+        "A eficácia prática de regras globais frente à soberania tecnológica de diferentes nações.",
+        "A capacidade real de implementar mecanismos de 'accountability' para agentes de IA autônomos."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-11edabb3cee62544",
+        "CLU-17e16517abd10283",
+        "CLU-6da7e0285c3e2055",
+        "CLU-aa322cce08a4c0c7",
+        "CLU-fb7a80f0f79d54a3"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-19-demography",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T13:35:57+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A demografia global em 2025 apresenta um crescimento contínuo, atingindo 8,21 bilhões de pessoas, embora com taxas de crescimento em desaceleração em economias desenvolvidas como EUA e Reino Unido. A China enfrenta uma contração populacional absoluta. O cenário migratório é marcado por deslocamentos forçados significativos devido a conflitos, como na Ucrânia, e um aumento global do sentimento anti-migratório, acompanhado por políticas de restrição migratória e deportação em países como os EUA.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-395b207edafeadd4",
+          "why_relevant": "Evidencia o impacto de conflitos armados e condições climáticas no deslocamento forçado de quase 4 milhões de pessoas na Ucrânia."
+        },
+        {
+          "cluster_id": "CLU-322b73e613d4a9ea",
+          "why_relevant": "Indica uma tendência global de crescimento do sentimento anti-migratório, conforme reportado pela OIM."
+        },
+        {
+          "cluster_id": "CLU-ef68c3cb1cccb121",
+          "why_relevant": "Relaciona a redução da taxa de migração nos EUA com políticas de deportação."
+        },
+        {
+          "cluster_id": "CLU-f5fa177c4d6163b1",
+          "why_relevant": "Demonstra mudanças legislativas que facilitam a deportação de refugiados sem residência permanente."
+        },
+        {
+          "cluster_id": "CLU-6fd34c7d16c6c55e",
+          "why_relevant": "Aponta para o descompasso entre o crescimento populacional e o desenvolvimento econômico no Paquistão."
+        }
+      ],
+      "emerging_trends": [
+        "Desaceleração acentuada do crescimento populacional em nações desenvolvidas.",
+        "Contração populacional absoluta em potências demográficas como a China.",
+        "Aumento do sentimento anti-migratório em escala global.",
+        "Endurecimento de políticas migratórias e de deportação em economias desenvolvidas."
+      ],
+      "stability_factors": [
+        "Crescimento populacional global sustentado, apesar da desaceleração em regiões específicas."
+      ],
+      "instability_factors": [
+        "Deslocamentos forçados em massa decorrentes de conflitos e crises climáticas.",
+        "Pressão econômica em países onde o crescimento populacional supera o crescimento do PIB.",
+        "Polarização social e política em torno da questão migratória."
+      ],
+      "possible_consequences": [
+        "Aumento da pressão sobre sistemas de asilo e infraestruturas de acolhimento.",
+        "Possível escassez de mão de obra em países com taxas de crescimento populacional em queda.",
+        "Aumento de tensões diplomáticas decorrentes de políticas de deportação e restrição de fronteiras."
+      ],
+      "cross_dimension_links": [
+        "Conexão entre instabilidade econômica e crescimento populacional (Paquistão).",
+        "Conexão entre conflitos armados e fluxos migratórios (Ucrânia).",
+        "Conexão entre políticas de deportação e indicadores de migração (EUA)."
+      ],
+      "uncertainties": [
+        "A extensão do impacto do sentimento anti-migratório nas políticas de longo prazo de outros países além dos citados.",
+        "A capacidade de adaptação econômica de países com declínio populacional absoluto.",
+        "A duração e a escala dos deslocamentos forçados em zonas de conflito ativas."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-322b73e613d4a9ea",
+        "CLU-395b207edafeadd4",
+        "CLU-686124bf3ff92edb",
+        "CLU-6fd34c7d16c6c55e",
+        "CLU-e5c4f0aa5bf66d59",
+        "CLU-e70b3b144013fc86",
+        "CLU-ef68c3cb1cccb121",
+        "CLU-f5fa177c4d6163b1"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-19-environment",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T13:35:57+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A dimensão de meio ambiente, energia e recursos naturais permanece sob alta pressão devido à combinação de conflitos geopolíticos que afetam o transporte de hidrocarbonetos e eventos climáticos extremos que exacerbam crises humanitárias. Ataques a petroleiros no Estreito de Ormuz e Djibouti, somados a incidentes cibernéticos contra infraestruturas energéticas no Reino Unido, indicam uma vulnerabilidade crescente dos sistemas de energia. Paralelamente, a escassez de recursos básicos, como combustível em Gaza e alimentos no Sudão do Sul, e secas severas em Fiji e Darfur, demonstram a fragilidade da segurança de recursos em regiões em conflito ou sob estresse climático, apesar da operacionalização inicial de fundos internacionais de perdas e danos climáticos.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "why_relevant": "Registra um recorde de ataques a petroleiros no Estreito de Ormuz, impactando a segurança do suprimento global de energia."
+        },
+        {
+          "cluster_id": "CLU-18a3c28a90b1bea3",
+          "why_relevant": "Evidencia a crescente ameaça de ataques cibernéticos contra infraestruturas energéticas críticas."
+        },
+        {
+          "cluster_id": "CLU-3f8ce03a83ae7694",
+          "why_relevant": "Demonstra a dependência de auxílio externo para a manutenção de recursos energéticos básicos em zonas de conflito."
+        },
+        {
+          "cluster_id": "CLU-1c3f7530ff2941a4",
+          "why_relevant": "Marca o início da implementação financeira de fundos globais para perdas e danos climáticos."
+        },
+        {
+          "cluster_id": "CLU-2a58502ed33d147c",
+          "why_relevant": "Ilustra o impacto de eventos climáticos extremos (El Niño) na segurança hídrica e estabilidade nacional."
+        },
+        {
+          "cluster_id": "CLU-1a060f2aa0171f7c",
+          "why_relevant": "Confirma a extensão da insegurança marítima para o transporte de petróleo na região de Djibouti."
+        },
+        {
+          "cluster_id": "CLU-4da9ec6289151d07",
+          "why_relevant": "Relaciona a degradação ambiental (seca) com a crise de sobrevivência humana em Darfur."
+        },
+        {
+          "cluster_id": "CLU-6da7e0285c3e2055",
+          "why_relevant": "Indica vulnerabilidade cibernética em infraestruturas atômicas, um setor de alta criticidade."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da vulnerabilidade de gargalos marítimos estratégicos para o transporte de petróleo.",
+        "Utilização de ataques cibernéticos como ferramenta de sabotagem contra infraestruturas energéticas e atômicas.",
+        "Institucionalização de mecanismos financeiros globais para reparação de danos climáticos.",
+        "Agravamento de crises humanitárias decorrentes da convergência entre conflitos armados e secas severas."
+      ],
+      "stability_factors": [
+        "Ativação de fundos internacionais para perdas e danos climáticos visando mitigação de impactos.",
+        "Esforços diplomáticos e de auxílio para garantir o suprimento de combustível em zonas de crise."
+      ],
+      "instability_factors": [
+        "Ataques físicos recorrentes a petroleiros em rotas comerciais vitais.",
+        "Ameaças cibernéticas a infraestruturas de energia e atômicas.",
+        "Déficit de recursos básicos (alimentos e combustível) em regiões afetadas por conflitos.",
+        "Eventos climáticos extremos, como secas prolongadas, desestabilizando a segurança de recursos."
+      ],
+      "possible_consequences": [
+        "Volatilidade acentuada nos preços globais de energia devido à insegurança no transporte.",
+        "Necessidade de aumento de investimentos em cibersegurança para infraestruturas críticas.",
+        "Aumento da dependência de ajuda humanitária internacional em regiões afetadas por secas e conflitos.",
+        "Possível reconfiguração das rotas de transporte marítimo para evitar zonas de conflito."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica: Conflitos armados impactando diretamente a segurança energética global.",
+        "Humanitária: Crises de fome e escassez de recursos exacerbadas por secas e guerras.",
+        "Tecnológica: Ameaças cibernéticas como vetor de instabilidade em infraestruturas físicas."
+      ],
+      "uncertainties": [
+        "A extensão real da capacidade de resposta dos fundos climáticos frente à escala das crises.",
+        "A eficácia das medidas de proteção cibernética contra atores estatais e não estatais.",
+        "A duração e a intensidade dos eventos climáticos extremos em curso."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-06e7d3c2ef452c30",
+        "CLU-18a3c28a90b1bea3",
+        "CLU-1a060f2aa0171f7c",
+        "CLU-1c3f7530ff2941a4",
+        "CLU-2a58502ed33d147c",
+        "CLU-3b7adc77c943949f",
+        "CLU-3f8ce03a83ae7694",
+        "CLU-454c9374804df482",
+        "CLU-4da9ec6289151d07",
+        "CLU-4f7505bf77117b74",
+        "CLU-6da7e0285c3e2055",
+        "CLU-7553a9ad8ca77703",
+        "CLU-8d3f530f897bff2d",
+        "CLU-da283c3cb8571146",
+        "CLU-dfac54dfc10a0734"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-19-society",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T13:35:57+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise da dimensão social e institucional em 19 de dezembro de 2026 revela um cenário global marcado por tensões persistentes, manifestações públicas frequentes e pressão sobre sistemas estatais. Observa-se uma polarização política acentuada, com episódios de violência em protestos e hostilidades direcionadas a figuras públicas. Instituições enfrentam desafios operacionais em contextos de crise, como a gestão de fluxos migratórios, a escassez de recursos para serviços básicos e a instabilidade em zonas de conflito, onde a segurança de pessoal humanitário e de paz permanece vulnerável.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-c731a2ed7f0513f6",
+          "why_relevant": "Evidencia a instabilidade geopolítica contínua e a pressão sobre mecanismos de segurança internacional no Oriente Médio."
+        },
+        {
+          "cluster_id": "CLU-078d750e68e0137d",
+          "why_relevant": "Demonstra a polarização social interna em Israel, com registros de ataques racistas durante manifestações."
+        },
+        {
+          "cluster_id": "CLU-dd26502f3bc881bc",
+          "why_relevant": "Ilustra a agressividade no comportamento coletivo contra autoridades políticas."
+        },
+        {
+          "cluster_id": "CLU-a8ce0bacc6cb56c1",
+          "why_relevant": "Reflete o uso de força estatal para conter distúrbios civis em contextos de protesto na Europa."
+        },
+        {
+          "cluster_id": "CLU-7bf41ba8a7e22af9",
+          "why_relevant": "Indica a fragilização de sistemas institucionais de controle migratório."
+        },
+        {
+          "cluster_id": "CLU-0b0feb42e54e95da",
+          "why_relevant": "Destaca o impacto humanitário severo da falência de serviços básicos em populações vulneráveis."
+        },
+        {
+          "cluster_id": "CLU-f871817fe13c648a",
+          "why_relevant": "Evidencia a gestão de crises políticas internas através da contenção de mobilizações populares."
+        },
+        {
+          "cluster_id": "CLU-0366e2aebc8df2dd",
+          "why_relevant": "Demonstra a recorrência de protestos setoriais como forma de pressão social."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da frequência de protestos como principal canal de expressão de descontentamento social.",
+        "Radicalização do comportamento coletivo em manifestações políticas.",
+        "Pressão crescente sobre a integridade de sistemas de triagem e controle migratório.",
+        "Degradação da segurança de pessoal humanitário e de missões de paz em zonas de conflito."
+      ],
+      "stability_factors": [
+        "Apelos de lideranças políticas para evitar a escalada de protestos.",
+        "Manutenção de canais diplomáticos e de segurança via Conselho de Segurança da ONU."
+      ],
+      "instability_factors": [
+        "Polarização política extrema em democracias consolidadas.",
+        "Crises econômicas e de divisas afetando a capacidade operacional de forças de segurança e serviços públicos.",
+        "Hostilidade crescente contra figuras públicas e minorias em contextos de protesto.",
+        "Colapso de infraestruturas de saúde e assistência em áreas de crise."
+      ],
+      "possible_consequences": [
+        "Possível endurecimento das leis de controle de manifestações públicas.",
+        "Aumento da desconfiança nas instituições estatais por parte da população.",
+        "Potencial redução da eficácia de missões humanitárias devido a riscos de segurança.",
+        "Aumento da instabilidade social em países com crises cambiais severas."
+      ],
+      "cross_dimension_links": [
+        "A crise econômica (dimensão econômica) impacta diretamente a capacidade de provisão de serviços públicos (dimensão social).",
+        "Tensões geopolíticas (dimensão internacional) alimentam a polarização social interna (dimensão social)."
+      ],
+      "uncertainties": [
+        "A extensão real da crise nos sistemas de triagem migratória em diferentes jurisdições.",
+        "A capacidade de resposta das instituições diante da recorrência de protestos violentos.",
+        "O impacto de longo prazo da escassez de recursos em países em desenvolvimento sobre a coesão social."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0366e2aebc8df2dd",
+        "CLU-058e5c74f397cb26",
+        "CLU-078d750e68e0137d",
+        "CLU-0b0feb42e54e95da",
+        "CLU-0e5d80d0ac1f6469",
+        "CLU-28bf0a49e4078f3f",
+        "CLU-767be2408b3173c3",
+        "CLU-7bf41ba8a7e22af9",
+        "CLU-87764328a0b0df74",
+        "CLU-a8ce0bacc6cb56c1",
+        "CLU-c362ea2bc145ab38",
+        "CLU-c731a2ed7f0513f6",
+        "CLU-dd26502f3bc881bc",
+        "CLU-f871817fe13c648a",
+        "CLU-fe207e5cdc24899a"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }
