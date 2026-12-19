@@ -42679,6 +42679,1836 @@
       "published_at": "2026-12-19T07:24:33+00:00",
       "collected_at": "2026-12-19T14:07:55+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-726bb1927c20ffee",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "First qualifier finals set at SaskTel Tankard , Bunge Prairie Pinnacle curling playdowns",
+      "summary": "",
+      "source": "620ckrm.com",
+      "domain": "620ckrm.com",
+      "url": "https://www.620ckrm.com/2026/12/18/first-qualifier-finals-set-at-sasktel-tankard-bunge-prairie-pinnacle-curling-playdowns",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bd2d9a9039980b3e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Baylor returns from break , begins final noncon stretch vs . Washington",
+      "summary": "",
+      "source": "kmjnow.com",
+      "domain": "kmjnow.com",
+      "url": "https://www.kmjnow.com/2026/12/18/baylor-returns-from-break-begins-final-noncon-stretch-vs-washington",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9bf7fdb4e5841297",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Arab News | Bahrain , Muslim World League condemn Houthi strike on Saudi power station",
+      "summary": "",
+      "source": "arabnews.com",
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/saudi-arabia/bahrain-muslim-world-league-condemn-houthi-strike-on-saudi-power-station-3017045",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Saudi Arabia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13b82868fba245ca",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Review : Yarm new Lotus Lounge is a must - try this Christmas",
+      "summary": "",
+      "source": "thenorthernecho.co.uk",
+      "domain": "thenorthernecho.co.uk",
+      "url": "https://www.thenorthernecho.co.uk/culture/26821970.review-yarms-new-lotus-lounge-must-try-christmas",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47b8c79f320c6bcd",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "French singer William Sheller , who blended pop and classical music , dies at 80 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/french-singer-william-sheller-who-blended-pop-and-classical-music-dies-at-80-23",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4ba2ab881f7a5284",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Today in History , 2006 : Bailey , Cass County drug - sniffing dog , retires - InForum | Fargo , Moorhead and West Fargo news , weather and sports",
+      "summary": "",
+      "source": "inforum.com",
+      "domain": "inforum.com",
+      "url": "https://www.inforum.com/community/today-in-history-2006-bailey-cass-countys-drug-sniffing-dog-retires",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1c922b00c5f06aee",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
+      "summary": "",
+      "source": "thereporterethiopia.com",
+      "domain": "thereporterethiopia.com",
+      "url": "https://www.thereporterethiopia.com/54103",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ethiopia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4273ff8136eaed12",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Powerful floods leave 11 dead , 12 missing in Ecuador",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/powerful-floods-leave-11-dead-12-missing-in-ecuador",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df36190f482c2c7a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Multi - stakeholder platform launched to promote transparency in fisheries sector – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/multi-stakeholder-platform-launched-to-promote-transparency-in-fisheries-sector-73",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-146809c58ff96bf0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "7m households must act now for new £100 energy payment - it not always automatic",
+      "summary": "",
+      "source": "mirror.co.uk",
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/money/7m-households-must-act-now-37985123",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fdf02e00b6b2c3b8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short - termism saps Old Firm",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/hearts-free-hit-ibrox-future-080031000.html",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c2882442e3a98fb",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Stock rules to tighten after year of fuel fears",
+      "summary": "",
+      "source": "centralwesterndaily.com.au",
+      "domain": "centralwesterndaily.com.au",
+      "url": "https://www.centralwesterndaily.com.au/story/9412233/stock-rules-to-tighten-after-year-of-fuel-fears",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-003acd5266680c2f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "UK bank holiday change as extra day added with Boxing Day moved",
+      "summary": "",
+      "source": "birminghammail.co.uk",
+      "domain": "birminghammail.co.uk",
+      "url": "https://www.birminghammail.co.uk/news/uk-news/uk-bank-holiday-change-extra-35076389",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-712892d7903b07ef",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Projectile Targets Saudi Electricity Station in Jazan , Limited Power Outages Reported",
+      "summary": "",
+      "source": "arabtimesonline.com",
+      "domain": "arabtimesonline.com",
+      "url": "https://www.arabtimesonline.com/news/projectile-targets-saudi-electricity-station-in-jazan-limited-power-outages-reported",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Kuwait",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90be6316f7f15b16",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Oil prices rise in global markets",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/bourse/oil-prices-rise-in-global-markets-543179",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d6e0450ca3ced81a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Over 100 countries to join 33 - hour global meditation for peace on December 21 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/over-100-countries-to-join-33-hour-global-meditation-for-peace-on-december-21-19",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-062e790b120ac259",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Aussies urged not to panic buy amid cyber crisis",
+      "summary": "",
+      "source": "odt.co.nz",
+      "domain": "odt.co.nz",
+      "url": "https://www.odt.co.nz/news/world/aussies-urged-not-to-panic-buy-amid-cyber-crisis-uqy2y70b",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ebc3689e521c07ba",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Avengers : Doomsday Owes Dune A Larger Debt Than Anyone Wants To Admit",
+      "summary": "",
+      "source": "slashfilm.com",
+      "domain": "slashfilm.com",
+      "url": "https://www.slashfilm.com/2349986/avengers-doomsday-dune-debt-influence",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fcee13230b4798b8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Conoil pursues strategic repositioning , targets growth , enhanced",
+      "summary": "",
+      "source": "thesun.ng",
+      "domain": "thesun.ng",
+      "url": "https://thesun.ng/conoil-pursues-strategic-repositioning-targets-growth-enhanced-shareholder-value",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-faf695f2afa4f9c3",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Panchang Today , December 19 , 2026 : Shukla Dashami under Revati Nakshatra",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/panchang-today-december-19-2026-101797588423772.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a72bda838246e675",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Pick up the phone says man whose Christmas call to Samaritans saved his life",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/pick-phone-says-man-whose-000100000.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5ef1cfe188107de",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Can AI Help Us Hear The Rivers ?",
+      "summary": "",
+      "source": "kashmirreader.com",
+      "domain": "kashmirreader.com",
+      "url": "https://kashmirreader.com/2026/12/19/can-ai-help-us-hear-the-rivers",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5959d5f04a830c68",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Data Centers Face Power Cuts To Prevent Blackouts | News Radio 105 . 5 WERC",
+      "summary": "",
+      "source": "wercfm.iheart.com",
+      "domain": "wercfm.iheart.com",
+      "url": "https://wercfm.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a692cbb82ff7b5b2",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "newburytoday.co.uk",
+      "domain": "newburytoday.co.uk",
+      "url": "https://www.newburytoday.co.uk/national/burnham-locked-in-dispute-with-the-king-over-abolishing-house-of-lords-175741",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1c6b1d17108619a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "hertsad.co.uk",
+      "domain": "hertsad.co.uk",
+      "url": "https://www.hertsad.co.uk/news/national/26831921.burnham-locked-dispute-king-abolishing-house-lords",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fe8fc219f2b7c0f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Numerology predictions for December 19 , 2026 : Moolank 1 , you do not need to announce your plans or seek anyone approval right now",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/numerology-predictions-for-december-19-2026-101797587862428.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6520a7920be4b0a5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ukraine Hits Crimean Bridge Rail Line Days Before Holiday Truce",
+      "summary": "",
+      "source": "hngn.com",
+      "domain": "hngn.com",
+      "url": "https://www.hngn.com/articles/274169/20261218/ukraine-hits-crimean-bridge-rail-line-days-before-holiday-truce.htm",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c2f7c181f818e301",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Capricorn astrological prediction for December 19 , 2026 : Neighborly contact and personal initiative may help",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/capricorn-astrological-prediction-for-december-19-2026-101797625148020.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-be1db54bbe41e6b1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Prescribed Pile Burning – South Yuba Rim Hazardous Fuels Reduction Project",
+      "summary": "",
+      "source": "yubanet.com",
+      "domain": "yubanet.com",
+      "url": "https://yubanet.com/regional/prescribed-pile-burning-south-yuba-rim-hazardous-fuels-reduction-project",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2bd67dfe4ae2db02",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Shell Offshore Oil Ambitions in Uruguay Hit Judicial Barrier as Court Orders Suspension of Exploration in Nation Whale and Dolphin Sanctuary – Royal Dutch Shell Plc . com",
+      "summary": "",
+      "source": "royaldutchshellplc.com",
+      "domain": "royaldutchshellplc.com",
+      "url": "https://royaldutchshellplc.com/2026/12/19/shells-offshore-oil-ambitions-in-uruguay-hit-judicial-barrier-as-court-orders-suspension-of-exploration-in-nations-whale-and-dolphin-sanctuary",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Netherlands",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c934b51fb741af3c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Genesee Co . Judge Jennie Barkey retires after 37 years of service",
+      "summary": "",
+      "source": "abc12.com",
+      "domain": "abc12.com",
+      "url": "https://www.abc12.com/news/regional/genesee-co-judge-jennie-barkey-retires-after-37-years-of-service/article_8b28140b-b11f-45df-9fbd-1296578644a5.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-131f75c8744f5c78",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Changes to Clean Energy Act could lead to increased BC Hydro Bills",
+      "summary": "",
+      "source": "nanaimobulletin.com",
+      "domain": "nanaimobulletin.com",
+      "url": "https://nanaimobulletin.com/2026/12/18/changes-to-clean-energy-act-could-lead-to-increased-bc-hydro-bills",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-46e817694cb34209",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Argentina advances sovereignty bill over disputed islands , but critics warn of political crackdown",
+      "summary": "",
+      "source": "theuknews.com",
+      "domain": "theuknews.com",
+      "url": "http://www.theuknews.com/news/279512037/argentina-advances-sovereignty-bill-over-disputed-islands-but-critics-warn-of-political-crackdown",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b67c466ae2fe678",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Hope is renewable - Greenpeace International",
+      "summary": "",
+      "source": "greenpeace.org",
+      "domain": "greenpeace.org",
+      "url": "https://www.greenpeace.org/international/story/87999/hopeisrenewable",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d90dbcd0a2edef35",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d07d20ba152158f9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Changes to Clean Energy Act could lead to increased BC Hydro Bills",
+      "summary": "",
+      "source": "vernonmorningstar.com",
+      "domain": "vernonmorningstar.com",
+      "url": "https://vernonmorningstar.com/2026/12/18/changes-to-clean-energy-act-could-lead-to-increased-bc-hydro-bills",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae4ea796a1b115da",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Dulwich Picture Gallery will present the first united kingdom museum exhibition dedicated to Jacqueline Marval",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204221/Dulwich-Picture-Gallery-will-present-the-first-UK-museum-exhibition-dedicated-to-Jacqueline-Marval",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8ad022340ab26450",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Data Centers Face Power Cuts To Prevent Blackouts | KOA 850 AM & 94 . 1 FM",
+      "summary": "",
+      "source": "koacolorado.iheart.com",
+      "domain": "koacolorado.iheart.com",
+      "url": "https://koacolorado.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02c03d751271a411",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ghana Banking Cyberattack Is a Wake - Up Call : Are We Prepared for the Dark Side of AI ? – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/ghanas-banking-cyberattack-is-a-wake-up-call-are-we-prepared-for-the-dark-side-of-ai-29",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-367fcc1136d57ffb",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal , sources say",
+      "summary": "",
+      "source": "bworldonline.com",
+      "domain": "bworldonline.com",
+      "url": "http://bworldonline.com/technology/2026/12/18/802253/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d3bb26dc2019158",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "LISTEN : No Tear Rain Keeps Falling ( From My Eyes ) Channels 60s and 70s Power Pop and Glam Rock",
+      "summary": "",
+      "source": "glidemagazine.com",
+      "domain": "glidemagazine.com",
+      "url": "https://glidemagazine.com/334031/listen-no-tears-rain-keeps-falling-from-my-eyes-channels-60s-and-70s-power-pop-and-glam-rock",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60e83a228c6f6cd0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "TRAFO Center for Contemporarty Art in Szczecin presents Katarzyna G ? rna : You No Longer Have to Turn Off the Light",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204212/TRAFO-Center-for-Contemporarty-Art-in-Szczecin-presents-Katarzyna-G-rna--You-No-Longer-Have-to-Turn-Off-the-Light",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8d9ab45f638dff8e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "IEA launches global platform to address AI growing energy demands",
+      "summary": "",
+      "source": "tradearabia.com",
+      "domain": "tradearabia.com:443",
+      "url": "https://tradearabia.com:443/News/491256/IEA-launches-global-platform-to-address-AI%E2%80%99s-growing-energy-demands",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Arab Emirates",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-714c8e4e16b24292",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Portugal acquires previously unknown painting by Baroque master Josefa de Óbidos for €100 , 000",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/news/204240/Portugal-acquires-previously-unknown-painting-by-Baroque-master-Josefa-de--bidos-for--euro-100-000",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd5ef9072ed0971e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/burnham-locked-dispute-king-over-000140000.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-290f5f9e0224a60c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Bulgaria Government Proposes 70 % Compensation for Energy - Intensive Industries - Novinite . com",
+      "summary": "",
+      "source": "novinite.com",
+      "domain": "novinite.com",
+      "url": "https://www.novinite.com/view_news.php?id=242151",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Bulgaria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7df202d2ee0d90b4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trump administration maintains oil , gas leasing ban near New Mexico Chaco Canyon | 100 . 7 MIX - FM | Today Hit Music",
+      "summary": "",
+      "source": "mymixfm.com",
+      "domain": "mymixfm.com",
+      "url": "https://mymixfm.com/2026/12/18/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0d0b3090232fb6c6",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Op - Ed : Software vs Bootware",
+      "summary": "",
+      "source": "mining.com",
+      "domain": "mining.com",
+      "url": "https://www.mining.com/op-ed-software-vs-bootware",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21de5439d00edf23",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "ECG , NEDCo workers petition President Mahama over private sector participation in retail end of electricity – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/ecg-nedco-workers-petition-president-mahama-over-private-sector-participation-in-retail-end-of-electricity-39",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-078b698bcc5a06a0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "ECG , NEDCo not for sale under private sector participation plan – Energy Ministry – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/ecg-nedco-not-for-sale-under-private-sector-participation-plan-energy-ministry-21",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20b8c34a3b4bc307",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ghana has lost a great patriot Tributes pour in for Alhaji Huudu Yahaya – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/ghana-has-lost-a-great-patriot-tributes-pour-in-for-alhaji-huudu-yahaya-41",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54a05db039c07478",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "U . S . Nuclear Operators Plan 1 , 049 MW Capacity Boost by 2034",
+      "summary": "",
+      "source": "smallbiztrends.com",
+      "domain": "smallbiztrends.com",
+      "url": "https://smallbiztrends.com/u-s-nuclear-operators-plan-1049-mw-capacity-boost-by-2034",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3bda63f5aacd042b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Aquarius astrological prediction for December 19 , 2026 : Determined effort and sibling support may bring direction to your day",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/aquarius-astrological-prediction-for-december-19-2026-101797624904224.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13f2258aa31b06fb",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "theargus.co.uk",
+      "domain": "theargus.co.uk",
+      "url": "https://www.theargus.co.uk/news/national/26831921.burnham-locked-dispute-king-abolishing-house-lords",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3577be2a70917a1c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Pisces astrological prediction for December 19 , 2026 : A direct approach may be favoured ; you may feel financially satisfied today",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/pisces-astrological-prediction-for-december-19-2026-101797607759667.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-84a8eedfa2f673d4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "echo-news.co.uk",
+      "domain": "echo-news.co.uk",
+      "url": "https://www.echo-news.co.uk/news/national/26831921.burnham-locked-dispute-king-abolishing-house-lords",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-99ec2aa9fc62b02e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "EPA revises heavy - duty truck emissions rule , projects savings of up to $6 , 000 per new truck",
+      "summary": "",
+      "source": "thetrucker.com",
+      "domain": "thetrucker.com",
+      "url": "https://www.thetrucker.com/trucking-news/equipment-tech/epa-revises-heavy-duty-truck-emissions-rule-projects-savings-of-up-to-6000-per-new-truck",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-51961f9044128c3c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "World News : Three Black Sea ships hit",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1416278",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-347dfc4b0fc8b0a4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Competitive industry central to unlocking trade deal potential",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/opinion/competitive-industry-central-to-unlocking-trade-deals-potential-101797623187753.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22bdd82ca4f88e11",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Congress passes farm bill with changes for gas , groceries and farmers",
+      "summary": "",
+      "source": "wmur.com",
+      "domain": "wmur.com",
+      "url": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-658f5d79faa1c4ac",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+      "summary": "",
+      "source": "700wlw.iheart.com",
+      "domain": "700wlw.iheart.com",
+      "url": "https://700wlw.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b53426b3ec2e68b9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "keighleynews.co.uk",
+      "domain": "keighleynews.co.uk",
+      "url": "https://www.keighleynews.co.uk/news/national/26831921.burnham-locked-dispute-king-abolishing-house-lords",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b6bd95bb061b64c8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "City hammers out operating budget",
+      "summary": "",
+      "source": "edmontonsun.com",
+      "domain": "edmontonsun.com",
+      "url": "https://edmontonsun.com/edmonton-news/night-economy-arts-and-public-safety-take-centre-stage-as-edmonton-hammers-out-operating-budget",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b07f89c78e9f7f8d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "World News : Call for safe passage of commercial ships",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1416263",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0c329b6092bac32c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1416277",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b5b0df9c899d548",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burke Law Group Clients Prevail as DEA Judge Rules Marijuana Remains a Schedule I Substance",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/burke-law-group-clients-prevail-as-dea-judge-rules-marijuana-remains-a-schedule-i-substance-302972101.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-145766ba09c59e31",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Men charged in connection with Wilton cooking oil theft",
+      "summary": "",
+      "source": "wmur.com",
+      "domain": "wmur.com",
+      "url": "https://www.wmur.com/article/men-charged-cooking-oil-theft-wilton/74745736",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e833cc32ca2862a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
+      "summary": "",
+      "source": "thejakartapost.com",
+      "domain": "thejakartapost.com",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Indonesia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43702e6670ac45b1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Tiny Tracks - Evanston",
+      "summary": "",
+      "source": "wbez.org",
+      "domain": "wbez.org",
+      "url": "https://www.wbez.org/event/tiny-tracks-evanston",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c2acc02d5d941071",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "World News : Zelenskiy presses for more US support",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1416276",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d4d0e8a40829d5e8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trump administration maintains oil , gas leasing ban near New Mexico Chaco Canyon | 104 . 1 WIKY",
+      "summary": "",
+      "source": "wiky.com",
+      "domain": "wiky.com",
+      "url": "https://wiky.com/2026/12/18/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-78a7b57d1f5bf6e1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Making of Bola Shagaya as first - ever Sarauniya of Ilorin Emirate",
+      "summary": "",
+      "source": "thesun.ng",
+      "domain": "thesun.ng",
+      "url": "https://thesun.ng/making-of-bola-shagaya-as-first-ever-sarauniya-of-ilorin-emirate",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16d88aa19c2d9b30",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Artdaily - The First Art Newspaper on the Net",
+      "summary": "",
+      "source": "artdaily.com",
+      "domain": "artdaily.com",
+      "url": "https://artdaily.com/?date=12%2F19%2F2026",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea6af4e35646bf33",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Texas farmers and ranchers relieved after Congress passes new farm bill",
+      "summary": "",
+      "source": "ksat.com",
+      "domain": "ksat.com",
+      "url": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d66a0ab42f75aff0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Cooper Heating & Cooling Donates $59 , 000 in Equipment to Three Denver - Area Trade Schools to Support the Future of Skilled Trades",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/cooper-heating--cooling-donates-59-000-in-equipment-to-three-denver-area-trade-schools-to-support-the-future-of-skilled-trades-302972105.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4477b40f1d3eedd5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-338",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-500ea5371e244123",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Carbondale Rebound School students build picnic table through SPARK 618 program",
+      "summary": "",
+      "source": "kfvs12.com",
+      "domain": "kfvs12.com",
+      "url": "https://www.kfvs12.com/2026/12/18/carbondale-rebound-school-students-build-picnic-table-through-spark-618-program",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f0a0c856ccd79c8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trump administration maintains oil , gas leasing ban near New Mexico Chaco Canyon",
+      "summary": "",
+      "source": "taylorvilledailynews.com",
+      "domain": "taylorvilledailynews.com",
+      "url": "https://www.taylorvilledailynews.com/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-42a2f5087cda7840",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Inertia Enterprises aims to complete fusion laser demonstrator by 2029",
+      "summary": "",
+      "source": "pleasantonweekly.com",
+      "domain": "pleasantonweekly.com",
+      "url": "https://www.pleasantonweekly.com/technology/2026/12/18/inertia-enterprises-aims-to-complete-fusion-laser-demonstrator-by-2029",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4ec5fbb2285e707a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Your day today , December 19 , 2026 : Taurus may feel proud of a milestone , while Pisces could find a fresh spark of inspiration",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/your-day-today-december-19-2026-101797626753699.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-192d1347da67293f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "NASA IMAP finds smoky ribbons protecting our solar system",
+      "summary": "",
+      "source": "wmur.com",
+      "domain": "wmur.com",
+      "url": "https://www.wmur.com/article/nasa-probe-finds-smoky-ribbons-protecting-our-solar-system/74736670",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8ab6a3f385b64dd9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trump wont get rid of buffer that blocks new oil and gas drilling around historic Chaco park",
+      "summary": "",
+      "source": "mymotherlode.com",
+      "domain": "mymotherlode.com",
+      "url": "https://mymotherlode.com/news/national/11401067/trump-wont-get-rid-of-buffer-that-blocks-new-oil-and-gas-drilling-around-historic-chaco-park.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e4c17904f9fc72d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trump wont get rid of buffer that blocks new oil and gas drilling around historic Chaco park | Associated Press National",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/trump-won-t-get-rid-of-buffer-that-blocks-new-oil-and-gas-drilling-around/article_cd07f4c2-1cec-5b32-8ff5-6351c754ee26.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60c1f792b0cb45e8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Closing the Quality - Affordability Gap in Workplace Mental Health",
+      "summary": "",
+      "source": "medcitynews.com",
+      "domain": "medcitynews.com",
+      "url": "https://medcitynews.com/2026/07/closing-the-quality-affordability-gap-in-workplace-mental-health",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c129a790452d9012",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "halesowennews.co.uk",
+      "domain": "halesowennews.co.uk",
+      "url": "https://www.halesowennews.co.uk/news/national/26831921.burnham-locked-dispute-king-abolishing-house-lords",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-30d58de7ff68275a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trump administration maintains oil , gas leasing ban near New Mexico Chaco Canyon | HOT 96 | The Tri State # 1 Hit Music Station",
+      "summary": "",
+      "source": "hot96.com",
+      "domain": "hot96.com",
+      "url": "https://hot96.com/2026/12/18/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ac88ff3144b461ed",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "US Department of Energy awards UTEP $2 . 5 million grant to fund master in mining",
+      "summary": "",
+      "source": "mining.com",
+      "domain": "mining.com",
+      "url": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0bd6d5afd52ab5af",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Farm bill passes , providing much - needed help to Texas farmers",
+      "summary": "",
+      "source": "texastribune.org",
+      "domain": "texastribune.org",
+      "url": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd1995ce1fe1076e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "COLUMN : Beyond energy - Community giving means investing where it matters",
+      "summary": "",
+      "source": "vernonmorningstar.com",
+      "domain": "vernonmorningstar.com",
+      "url": "https://vernonmorningstar.com/2026/12/18/column-beyond-energy-community-giving-means-investing-where-it-matters",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7aa10c73438364b4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "U . S . Masters Swimming Announces 2028 Pool National Championships",
+      "summary": "",
+      "source": "swimswam.com",
+      "domain": "swimswam.com",
+      "url": "https://swimswam.com/u-s-masters-swimming-announces-2028-pool-national-championships",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e440dbacc543637",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "COLUMN : Beyond energy - Community giving means investing where it matters",
+      "summary": "",
+      "source": "nanaimobulletin.com",
+      "domain": "nanaimobulletin.com",
+      "url": "https://nanaimobulletin.com/2026/12/18/column-beyond-energy-community-giving-means-investing-where-it-matters",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5e5c7b8aa69a796e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Solid Waste & Recycling News",
+      "summary": "",
+      "source": "wastedive.com",
+      "domain": "wastedive.com",
+      "url": "https://www.wastedive.com/?page=2&_sp=7c0a71ce-f3d8-4d72-afab-4025bd32faae",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1358f14462073c33",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Seasonal salmon showstopper",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/metro/metro-news/2026/12/19/seasonal-salmon-showstopper",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1631774d2ec141c1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Burnham locked in dispute with the King over abolishing House of Lords",
+      "summary": "",
+      "source": "thewestonmercury.co.uk",
+      "domain": "thewestonmercury.co.uk",
+      "url": "https://www.thewestonmercury.co.uk/news/national/26831921.burnham-locked-dispute-king-abolishing-house-lords",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2aa5162b32cac6dd",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Cadillac F1 opens huge new US headquarters as 2030 engine project gathers pace",
+      "summary": "",
+      "source": "planetf1.com",
+      "domain": "planetf1.com",
+      "url": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-19d5fb45d90ccc69",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T17:22:40+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bf895e4f045a0171",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T19:12:38+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0998784221946c15",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:59:59+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e38d62729d666d91",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T19:07:20+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-060af2479c815ae3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T13:01:23+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-95e8e3513bfdfe06",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T01:13:58+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e9e4a574636fdc65",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "published_at": "2026-12-19T12:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aa3605cad12537cd",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-63e8d607258fb591",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3a0d09363f14577a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
+      "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "published_at": "2026-12-19T19:33:09+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-27b77d257219629e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "published_at": "2026-12-19T19:28:57+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4e855f3141a5bc0e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+      "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "published_at": "2026-12-19T18:04:30+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-348eeb8d7e43b9a6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+      "published_at": "2026-12-19T17:52:54+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b117f0a8e69f5e3f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "published_at": "2026-12-19T17:22:24+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a37bd512ee04e07c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "published_at": "2026-12-19T17:20:20+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-82eec8b8e6621f92",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "published_at": "2026-12-19T17:19:35+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2e60650162eb86ee",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+      "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "published_at": "2026-12-19T16:46:55+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2216d25cb2c55370",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "published_at": "2026-12-19T15:45:05+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f2246d18e9e544bc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-19T15:11:58+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-87e469647a33500f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+      "published_at": "2026-12-19T15:11:18+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dc1e8b3588abedd0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
+      "summary": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+      "published_at": "2026-12-19T14:30:00+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3d7fc5c5c4c01cf6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+      "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+      "published_at": "2026-12-19T14:28:08+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2f0fd408457d211f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "published_at": "2026-12-19T14:07:34+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8baa9d08fa41d046",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "published_at": "2026-12-19T13:41:45+00:00",
+      "collected_at": "2026-12-19T19:50:18+00:00",
+      "metadata": {}
     }
   ]
 }
