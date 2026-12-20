@@ -47857,6 +47857,84 @@
       "published_at": "2026-12-20T14:51:39+00:00",
       "collected_at": "2026-12-20T20:03:02+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-42483f8405e51ef0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "published_at": "2026-12-20T22:28:58+00:00",
+      "collected_at": "2026-12-20T23:32:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-de89c6f608fb9d37",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "published_at": "2026-12-20T21:16:55+00:00",
+      "collected_at": "2026-12-20T23:32:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-757914606effb522",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "published_at": "2026-12-20T20:47:08+00:00",
+      "collected_at": "2026-12-20T23:32:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e0ed8673d540430d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "published_at": "2026-12-20T20:40:02+00:00",
+      "collected_at": "2026-12-20T23:32:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ece37fa2bf523aed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "published_at": "2026-12-20T20:19:08+00:00",
+      "collected_at": "2026-12-20T23:32:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3262a91c4288c34a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "published_at": "2026-12-20T20:01:23+00:00",
+      "collected_at": "2026-12-20T23:32:04+00:00",
+      "metadata": {}
     }
   ]
 }
