@@ -2129,6 +2129,70 @@
       "base_rate": 0.3,
       "base_rate_reasoning": "Ataques a infraestruturas críticas têm se tornado mais frequentes em cenários de conflito prolongado.",
       "baseline_probability": 0.3
+    },
+    {
+      "id": "FC-20261220-5adf7e",
+      "type": "ai_analysis",
+      "created_at": "2026-12-20T13:53:31+00:00",
+      "description": "Ocorrerá pelo menos um incidente confirmado de ataque armado ou abordagem hostil contra embarcações comerciais ou petroleiros na região marítima de Djibouti ou no Sul do Mar Vermelho nos próximos 180 dias.",
+      "category": "geopolitics",
+      "probability": 0.5918,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-18",
+      "resolution_criteria": "SIM se a Organização Marítima Internacional (IMO), a EUNAVFOR (Operação Atalanta/Aspides), a UKMTO ou ao menos duas agências internacionais de notícias reportarem ataque armado por mísseis, drones ou embarcações rápidas contra navio comercial/petroleiro no Mar Vermelho ou próximo a Djibouti até 18 de junho de 2027.",
+      "indicators": [
+        "Alertas emitidos pela UKMTO sobre atividade hostil perto de Djibouti",
+        "Aumento da presença militar naval na região do Bab el-Mandeb",
+        "Relatórios de inteligência sobre ataques a embarcações civis"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "relevance": 0.625
+        },
+        {
+          "cluster_id": "CLU-1a060f2aa0171f7c",
+          "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+          "relevance": 0.435
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+          "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "Manutenção do ambiente de instabilidade militar e fricção marítima no Oriente Médio e Chifre da África",
+        "Continuidade de ações hostis contra rotas navais estratégicas de energia"
+      ],
+      "invalidating_factors": [
+        "Assinatura de acordo formal de desescalada e segurança de navegação abrangendo todas as forças regionais",
+        "Neutralização completa de capacidades de ataque de grupos armados na zona costeira"
+      ],
+      "alternative_scenarios": [
+        "Desvio total das rotas marítimas comerciais contornando o continente africano",
+        "Escolta militar ostensiva contínua impedindo a aproximação de qualquer vetor de ataque"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.5918,
+      "rarity": "common",
+      "resolution_source": "Organização Marítima Internacional (IMO), UKMTO, EUNAVFOR, Reuters, Agence France-Presse (AFP).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Em momentos de elevada tensão geopolítica no Oriente Médio, a frequência semestral de ataques a embarcações em pontos de estrangulamento marítimo historicamente oscila entre 30% e 40%.",
+      "baseline_probability": 0.35
     }
   ]
 }
