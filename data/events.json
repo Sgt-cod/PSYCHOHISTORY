@@ -46127,6 +46127,1736 @@
       "published_at": "2026-12-20T07:43:34+00:00",
       "collected_at": "2026-12-20T14:31:14+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-f1e3ab98856893a0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Financial Services Lead CP Issuance As Corporate Bond Yields Climb To 21 . 50 %",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/financial-services-lead-cp-issuance-as-corporate-bond-yields-climb-to-21-50",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ceb46d38819768b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Driving too close is top cause of Sarawak road accidents",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/driving-too-close-is-top-causes-of-sarawak-road-accidents",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e0f17417eb30867",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "At major Beirut rally , Hezbollah chief says protest movement has no limits",
+      "summary": "",
+      "source": "al-monitor.com",
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7979f7acc5df68df",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-493",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4321f306f75b09ca",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli PM condemns violence at mass protest against his government",
+      "summary": "",
+      "source": "ludlowadvertiser.co.uk",
+      "domain": "ludlowadvertiser.co.uk",
+      "url": "https://www.ludlowadvertiser.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2faa49290645c957",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Treaty protest to overshadow parliament opening",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ce769dec24f9a523",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-454bad7d4aefe452",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "10 Bestselling Manga Of 2026",
+      "summary": "",
+      "source": "screenrant.com",
+      "domain": "screenrant.com",
+      "url": "https://screenrant.com/best-selling-manga-2026",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-be29e1ddb45509bd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "French FM urges Israel to withdraw troops from Lebanon , slams settlement expansion",
+      "summary": "",
+      "source": "al-monitor.com",
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b73f515b349cea7b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Divided by Party , United in Suffering : Ghana dilemma of blind partisan loyalty – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/divided-by-party-united-in-suffering-ghanas-dilemma-of-blind-partisan-loyalty-468",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-451435bfb79ff49d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tel Aviv , Israel protests news : Israel new prime minister Gadi Eisenkot condemns violence during pro - Benjamin Netanyahu protest",
+      "summary": "",
+      "source": "abc7ny.com",
+      "domain": "abc7ny.com",
+      "url": "https://abc7ny.com/post/tel-aviv-israel-protests-news-israels-new-prime-minister-gadi-eisenkot-condemns-violence-during-pro-benjamin-netanyahu-protest/20181693",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec99700c789ee411",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The Los Angeles City Council moves to shut down street - side RV rentals",
+      "summary": "",
+      "source": "westsidetoday.com",
+      "domain": "westsidetoday.com",
+      "url": "https://westsidetoday.com/2026/12/20/los-angeles-bans-street-side-rv-rentals-in-new-ordinance",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7b8e8819137307d8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UMaine Cooperative Extension faces budget challenges as counties cut funding",
+      "summary": "",
+      "source": "bangordailynews.com",
+      "domain": "bangordailynews.com",
+      "url": "https://www.bangordailynews.com/2026/12/20/penobscot/penobscot-government/umaine-cooperative-extension-budget-challenges-counties-cut-funding",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3939334af52d2ae",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A Taxing Proposition",
+      "summary": "",
+      "source": "brownpoliticalreview.org",
+      "domain": "brownpoliticalreview.org",
+      "url": "https://www.brownpoliticalreview.org/magazine/article/a-taxing-proposition",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c8336ec2364a7ed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "President Mahama urges NCA , telcos to extend 5G benefits to underserved communities – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities-15",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-46bb2e28038c0ca1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Banking system remains sound , says Bank Negara",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/banking-system-remains-sound-says-bank-negara",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3486772ce3ba9e4a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "TV Licencing rules say you cant be sent to prison - but there a catch",
+      "summary": "",
+      "source": "stokesentinel.co.uk",
+      "domain": "stokesentinel.co.uk",
+      "url": "https://www.stokesentinel.co.uk/news/uk-world-news/tv-licencing-rules-say-you-11287422",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20e7685413d8cd1f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The Church of Jesus Christ of Latter - day Saints extend Christmas outreach to seven institutions – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions-28",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-587e4f837c5261c6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "DEADLY FLU SURGE : Nearly 500 Dead , 18 , 000 Hospitalized As Influenza Sweeps California",
+      "summary": "",
+      "source": "theyeshivaworld.com",
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/general/2639178/deadly-flu-surge-nearly-500-dead-18000-hospitalized-as-influenza-sweeps-california.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-92fb7865c6822b2d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Safer motherhood is a shared responsibility – Gender Minister – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/safer-motherhood-is-a-shared-responsibility-gender-minister-15",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fba0a0bf846bc13a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Chief nursing officer , Margaret Kalina , is Minnesota Community Star Award winner",
+      "summary": "",
+      "source": "echopress.com",
+      "domain": "echopress.com",
+      "url": "https://www.echopress.com/news/local/chief-nursing-officer-margaret-kalina-is-minnesota-community-star-award-winner",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-313880eb75662aaa",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The antifa terrorism threat the Trump administration describes does not exist",
+      "summary": "",
+      "source": "mesabitribune.com",
+      "domain": "mesabitribune.com",
+      "url": "https://www.mesabitribune.com/around_the_web/news/the-antifa-terrorism-threat-the-trump-administration-describes-does-not-exist/article_c9e31808-791d-5601-b4d1-c11cfec75048.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-37c842a9ffab9218",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Treaty protest to overshadow parliament opening",
+      "summary": "",
+      "source": "portnews.com.au",
+      "domain": "portnews.com.au",
+      "url": "https://www.portnews.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6b457bf835788622",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Treaty protest to overshadow parliament opening",
+      "summary": "",
+      "source": "katherinetimes.com.au",
+      "domain": "katherinetimes.com.au",
+      "url": "https://www.katherinetimes.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ba5346f12fe7c440",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NDC Congress : Ewura Adams Karim , Sammy Ayeh elected Deputy Communications Officers – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ndc-congress-ewura-adams-karim-sammy-ayeh-elected-deputy-communications-officers-42",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0193fbd2c8a1dbd8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cinema Vérité 2026 : Iranian documentaries bring stories of war , resilience and humanity to light",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/16/783339/cinema-verit%C3%A9-announces-winners-honoring-documentaries-on-war-identity-and-human-resilience",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f42ebc7ccb548586",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "President al - Sharaa issues decree establishing Syria Higher Health Council",
+      "summary": "",
+      "source": "sana.sy",
+      "domain": "sana.sy",
+      "url": "https://sana.sy/en/syria/2370174",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9dd7c6e64453e899",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Estate planning : why a good will is only part of the job | Southern Highland News",
+      "summary": "",
+      "source": "southernhighlandnews.com.au",
+      "domain": "southernhighlandnews.com.au",
+      "url": "https://www.southernhighlandnews.com.au/story/9409453/estate-planning-why-a-good-will-is-only-part-of-the-job",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-edb90a5119771598",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Estate planning : why a good will is only part of the job | Katherine Times",
+      "summary": "",
+      "source": "katherinetimes.com.au",
+      "domain": "katherinetimes.com.au",
+      "url": "https://www.katherinetimes.com.au/story/9409453/estate-planning-why-a-good-will-is-only-part-of-the-job",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d9d7b62421534396",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "When wives turn against their husbands : Why is the home becoming a danger zone ?, by Olusola Fabiyi",
+      "summary": "",
+      "source": "theeagleonline.com.ng",
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/when-wives-turn-against-their-husbands-why-is-the-home-becoming-a-danger-zone-by-olusola-fabiyi",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ffe4741d1518fef",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Alleged Conflict Emerges Between Raúl Castro Son and Grandson Over U . S . Negotiations",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348754",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65a2fb941cdd841f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Emirate FM celebrates AIG Jimoh impact on community safety , crime prevention",
+      "summary": "",
+      "source": "theeagleonline.com.ng",
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/emirate-fm-celebrates-aig-jimohs-impact-on-community-safety-crime-prevention",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1d0d4ed685e80b8a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Understanding India through battlefields - The HinduBusinessLine",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/books/understanding-india-through-battlefields/article71644541.ece",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1619d5dde6f265f4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
+      "summary": "",
+      "source": "wboc.com",
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/international/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/article_6401044b-8f37-52b5-bf09-f86e1dd1eaa7.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5a6f52717f734272",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "High Cost Of Credit , Collateral Demands Choking Women - Led Businesses Egbesola",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/high-cost-of-credit-collateral-demands-choking-women-led-businesses-egbesola",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43a4035df5423a73",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli PM condemns violence at mass protest against his government",
+      "summary": "",
+      "source": "runcornandwidnesworld.co.uk",
+      "domain": "runcornandwidnesworld.co.uk",
+      "url": "https://www.runcornandwidnesworld.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e2a2b0782dd90ec",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Two teenagers arrested over arson attack on police car during anti - govt protests in Israel",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/two-teenagers-arrested-over-arson-attack-on-police-car-during-anti-govt-protests-in-israel-101797786981708.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5faa9c28509cfef",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Estate planning : why a good will is only part of the job | Port Macquarie News",
+      "summary": "",
+      "source": "portnews.com.au",
+      "domain": "portnews.com.au",
+      "url": "https://www.portnews.com.au/story/9409453/estate-planning-why-a-good-will-is-only-part-of-the-job",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20bf529a4abd7ef9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "French FM urges Israel to withdraw troops from Lebanon",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/french-fm-urges-israel-to-withdraw-troops-from-lebanon",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-818560ccc3a9010b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Treaty protest to overshadow parliament opening",
+      "summary": "",
+      "source": "areanews.com.au",
+      "domain": "areanews.com.au",
+      "url": "https://www.areanews.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f69bc5c43f94eaa3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "100 - year - old Sheikhpura Kothi gets Haryana farm stay licence : Why foreign tourists flock to this Hansi mansion",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/news/india/100yearold-sheikhpura-kothi-gets-haryana-farm-stay-licence-why-foreign-tourists-flock-to-this-hansi-mansion-11797784532210.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b85432cb74670a35",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NBE proposes tripling bank capital floor to 15 billion birr",
+      "summary": "",
+      "source": "capitalethiopia.com",
+      "domain": "capitalethiopia.com",
+      "url": "https://capitalethiopia.com/2026/12/20/nbe-proposes-tripling-bank-capital-floor-to-15-billion-birr",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ethiopia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9712a779bce78560",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "QNET to establish regional hub in 2027 to strengthen operations – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/qnet-to-establish-regional-hub-in-2027-to-strengthen-operations-26",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70488797978c8f3d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli PM condemns violence at mass protest against his government",
+      "summary": "",
+      "source": "edp24.co.uk",
+      "domain": "edp24.co.uk",
+      "url": "https://www.edp24.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7cbe06f5fb3bb0a7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Treaty protest to overshadow parliament opening",
+      "summary": "",
+      "source": "southernhighlandnews.com.au",
+      "domain": "southernhighlandnews.com.au",
+      "url": "https://www.southernhighlandnews.com.au/story/9412566/treaty-protest-to-overshadow-parliament-opening",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60a0db4d1a4b12c9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vance is jeered during speech at conservative conference",
+      "summary": "",
+      "source": "westhawaiitoday.com",
+      "domain": "westhawaiitoday.com",
+      "url": "https://www.westhawaiitoday.com/2026/12/20/nation-world-news/vance-is-jeered-during-speech-at-conservative-conference",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2b9bf63931bba4fb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel PM Gadi Eisenkot condemns violence at anti - government protest",
+      "summary": "",
+      "source": "wsbradio.com",
+      "domain": "wsbradio.com",
+      "url": "https://www.wsbradio.com/news/world/israels-prime/3QVY3GAAKA3VTJWC3ITDBWK3DM",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-33cdf1a3c05dcdd9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Estate planning : why a good will is only part of the job | The Area News",
+      "summary": "",
+      "source": "areanews.com.au",
+      "domain": "areanews.com.au",
+      "url": "https://www.areanews.com.au/story/9409453/estate-planning-why-a-good-will-is-only-part-of-the-job",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4aaa45f3e071a9bb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Face the Noise : An Interview with Erica Walker",
+      "summary": "",
+      "source": "brownpoliticalreview.org",
+      "domain": "brownpoliticalreview.org",
+      "url": "https://www.brownpoliticalreview.org/interviews/us-interviews/article/face-the-noise-an-interview-with-erica-walker",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43484f2b435a7f10",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SEBI board may scrap additional FPI disclosures , halve SME IPO entry size",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ee52abedc71733d4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Hundreds of thousands flood Beirut in massive show of support for Hezbollah",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/20/783650/thousands-rally-in-beirut-in-support-of-hezbollah-amid-tensions-with-government",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16e05139a495a876",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ithaca students demand answers after teacher arrest and death shake school community",
+      "summary": "",
+      "source": "fingerlakes1.com",
+      "domain": "fingerlakes1.com",
+      "url": "https://www.fingerlakes1.com/2026/12/20/ithaca-high-student-walkout-2026-12-20-desk",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7104573bd04fcfb3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Job discrimination forcing PwDs onto streets to beg – GFD – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/job-discrimination-forcing-pwds-onto-streets-to-beg-gfd-8",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6b49a69bde1f3de9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "WHO chief visits eastern Congo as fighting disrupts efforts to contain Ebola",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/world/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/article_618c07c0-5701-5d0b-b02e-ae984a53b35a.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9060f82d040a72a6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "summary": "",
+      "source": "wral.com",
+      "domain": "wral.com",
+      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d3901a8b17b238cd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-125",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73f5d0df528de5ca",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "WHO urges vigilance against disease outbreaks during festive season in South Sudan",
+      "summary": "",
+      "source": "eyeradio.org",
+      "domain": "eyeradio.org",
+      "url": "https://eyeradio.org/who-urges-vigilance-against-disease-outbreaks-during-festive-season-in-south-sudan",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "South Sudan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b5388bec98fe0ad4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Estate planning : why a good will is only part of the job | The Armidale Express",
+      "summary": "",
+      "source": "armidaleexpress.com.au",
+      "domain": "armidaleexpress.com.au",
+      "url": "https://www.armidaleexpress.com.au/story/9409453/estate-planning-why-a-good-will-is-only-part-of-the-job",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1eb7b2365f14c20c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Drum - Tidbit - Post Courier",
+      "summary": "",
+      "source": "postcourier.com.pg",
+      "domain": "postcourier.com.pg",
+      "url": "https://www.postcourier.com.pg/drum21-12-26",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Papua New Guinea",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-156251ef94bc72ef",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli government approves formation of committee to examine military service exemptions for ultra - Orthodox Jews",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/israeli-government-approves-formation-of-committee-to-examine-military-service-exemptions-for-ultra-orthodox-jews/4165329",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-12ec504e2df5bc5a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vance fights through jeers to give populist speech at Turning Point convention",
+      "summary": "",
+      "source": "irishtimes.com",
+      "domain": "irishtimes.com",
+      "url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ireland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e837fbb7a779d903",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "What to know about Trump Accounts and its $1 , 000 gift",
+      "summary": "",
+      "source": "wvasfm.org",
+      "domain": "wvasfm.org",
+      "url": "https://www.wvasfm.org/business/2026-12-20/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60b2cb681096bd32",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cuban Leader Vows Defense Against Potential U . S . Attack",
+      "summary": "",
+      "source": "newsradio540.iheart.com",
+      "domain": "newsradio540.iheart.com",
+      "url": "https://newsradio540.iheart.com/content/2026-12-20-cuban-leader-vows-defense-against-potential-us-attack",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ca7ab639d39bbf3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cuban Leader Vows Defense Against Potential U . S . Attack",
+      "summary": "",
+      "source": "wmrn.iheart.com",
+      "domain": "wmrn.iheart.com",
+      "url": "https://wmrn.iheart.com/content/2026-12-20-cuban-leader-vows-defense-against-potential-us-attack",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fbb260e22a2c38dd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM office – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pms-office-3",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fec1cd4797863025",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Eisenkot : Incitement to violence to advance political agendas very dangerou | JNS",
+      "summary": "",
+      "source": "clevelandjewishnews.com",
+      "domain": "clevelandjewishnews.com",
+      "url": "https://www.clevelandjewishnews.com/jns/eisenkot-incitement-to-violence-to-advance-political-agendas-very-dangerous/article_55ad2d82-7851-51bc-a043-3ba375275d4b.html",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f94fc7eaafa27e06",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Arab News | Makkah to host entrepreneurship forum on Dec . 28",
+      "summary": "",
+      "source": "arabnews.com",
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/saudi-arabia/makkah-to-host-entrepreneurship-forum-on-dec-28-3017153",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Saudi Arabia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef17f15128a1dfbc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "What to know about Trump Accounts and its $1 , 000 gift",
+      "summary": "",
+      "source": "krwg.org",
+      "domain": "krwg.org",
+      "url": "https://www.krwg.org/national-news/2026-12-20/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0389f6bb995e802a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Bangladesh deploys security personnel after protest deaths",
+      "summary": "",
+      "source": "hurriyetdailynews.com",
+      "domain": "hurriyetdailynews.com",
+      "url": "https://www.hurriyetdailynews.com/bangladesh-deploys-security-personnel-after-protest-deaths-230797",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-346bb7b14d2017b4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The Church of Jesus Christ of Latter - day Saints extend Christmas outreach to seven institutions – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions-6",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-527eb66b2b856cb8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Netanyahu Supports Protests Against New Israeli Government",
+      "summary": "",
+      "source": "newstalk1130.iheart.com",
+      "domain": "newstalk1130.iheart.com",
+      "url": "https://newstalk1130.iheart.com/content/2026-12-20-netanyahu-supports-protests-against-new-israeli-government",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c42b4c504507d2d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "What to know about Trump Accounts and its $1 , 000 gift",
+      "summary": "",
+      "source": "wwno.org",
+      "domain": "wwno.org",
+      "url": "https://www.wwno.org/npr-news/2026-12-20/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f16d07fdac58a343",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Hezbollah supporters set for show of force in major Beirut rally",
+      "summary": "",
+      "source": "naharnet.com",
+      "domain": "naharnet.com:443",
+      "url": "https://www.naharnet.com:443/stories/en/324569-hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ffb233758c248530",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-103",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-edd000fe114fd7b5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NDC elects Ewura Karim , Dr Ayeh as Deputy Communications Officers – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ndc-elects-ewura-karim-dr-ayeh-as-deputy-communications-officers-27",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2af671161cebf563",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Johan Lange faces nightmare Tottenham transfer task as De Zerbi problem looms",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/johan-lange-faces-nightmare-tottenham-114759000.html",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d85a42f9dcb0a56f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Arab News | How Egypt religious institutions are weighing the benefits and risks of AI",
+      "summary": "",
+      "source": "arabnews.com",
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/middle-east/how-egypts-religious-institutions-are-weighing-the-benefits-and-risks-of-ai-3017158",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Saudi Arabia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-450030073436a171",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "India and Pakistan summon diplomats over border gunfire incident",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7b8e50b93b6a5c08",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Top of the Week : What next for convicted Vice President .",
+      "summary": "",
+      "source": "sunstar.com.ph",
+      "domain": "sunstar.com.ph",
+      "url": "https://www.sunstar.com.ph/cebu/top-of-the-week-whats-next-for-convicted-vice-president-she-accepts-ruling-sees-no-more-legal-remedies-wont-encourage-protests-im-now-a-private-citizen-fighting-politicians",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a8c752074e5475ec",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Netanyahu Supports Protests Against New Israeli Government",
+      "summary": "",
+      "source": "newsradio540.iheart.com",
+      "domain": "newsradio540.iheart.com",
+      "url": "https://newsradio540.iheart.com/content/2026-12-20-netanyahu-supports-protests-against-new-israeli-government",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-788a23dc1f878cae",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana global image has improved under NDC Govt – President Mahama – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ghanas-global-image-has-improved-under-ndc-govt-president-mahama-5",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7b88b05667037782",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "India , Pakistan summon each other envoys over border incident",
+      "summary": "",
+      "source": "rediff.com",
+      "domain": "rediff.com",
+      "url": "https://www.rediff.com/news/report/india-pakistan-summon-each-others-envoys-over-border-incident/20261220.htm",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-90c9fc1c2bdaf233",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Eisenkot vows no surrender after violent anti - government protests",
+      "summary": "",
+      "source": "naharnet.com",
+      "domain": "naharnet.com:443",
+      "url": "https://www.naharnet.com:443/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ce03cef3862364ed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NDC Congress : Ewura Adams Karim , Sammy Ayeh elected Deputy Communications Officers – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ndc-congress-ewura-adams-karim-sammy-ayeh-elected-deputy-communications-officers-20",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-129abe9318a1cb78",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Drinks makers seek review of 2018 beverage tax impact - BusinessWorld Online",
+      "summary": "",
+      "source": "bworldonline.com",
+      "domain": "bworldonline.com",
+      "url": "https://bworldonline.com/editors-picks/2026/12/20/802417/drinks-makers-seek-review-of-2018-beverage-tax-impact",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0f9092bf66c615c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Arab News | Islamabad summons Indian diplomat to protest civilian killing in alleged cross - border firing",
+      "summary": "",
+      "source": "arabnews.com",
+      "domain": "arabnews.com",
+      "url": "https://www.arabnews.com/world/islamabad-summons-indian-diplomat-to-protest-civilians-killing-in-alleged-cross-border-firing-3017155",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Saudi Arabia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c79167b33e636f68",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "What to know about Trump Accounts and its $1 , 000 gift",
+      "summary": "",
+      "source": "kunr.org",
+      "domain": "kunr.org",
+      "url": "https://www.kunr.org/npr-news/2026-12-20/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87d58b3fe03e45c2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A look back at 26 years of Swissinfo reporting in Japanese",
+      "summary": "",
+      "source": "swissinfo.ch",
+      "domain": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/various/a-look-back-at-26-years-of-swissinfos-reporting-in-japanese/92552505",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {
+        "source_country": "Switzerland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-daffa6237b6b9bc5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T15:50:30+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-04c3d567025f7775",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T16:23:27+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e1ff6c3f9e19840b",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "The courage to speak out and defend human rights",
+      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4f50e7b151bda8f1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "published_at": "2026-12-20T19:32:57+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-37399e5f9fd45c64",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "published_at": "2026-12-20T18:37:44+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e557c029c0baf676",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "published_at": "2026-12-20T18:33:17+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-848450ad5b6c3df9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "published_at": "2026-12-20T18:25:29+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-24b6d212f272b887",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "published_at": "2026-12-20T18:09:55+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-edc75d46da8f9af6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "published_at": "2026-12-20T17:55:17+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c6b74a8689e1b335",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "published_at": "2026-12-20T17:46:07+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-28bf436d8f24c013",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "published_at": "2026-12-20T17:39:17+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f9af39432e2ae32c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "published_at": "2026-12-20T16:46:28+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dfeebc62dd3cce27",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "published_at": "2026-12-20T16:39:47+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-35e154b11af9c672",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "published_at": "2026-12-20T16:17:54+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ec5eaab00a119eca",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-20T16:02:09+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-28c248772199ee9c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hidden In Plain Sight | True Crime Reports",
+      "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+      "published_at": "2026-12-20T15:58:26+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f1e22db7224dd54b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+      "published_at": "2026-12-20T15:57:23+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f866bbab4f4e6986",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+      "published_at": "2026-12-20T15:55:49+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7762004fac659c94",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+      "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+      "published_at": "2026-12-20T15:40:39+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-75aff228b864646b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+      "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+      "published_at": "2026-12-20T15:38:12+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7b58fe4596c22070",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+      "published_at": "2026-12-20T15:29:28+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7e458e6d85a48ee6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+      "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+      "published_at": "2026-12-20T15:16:10+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-617052bdab416d3c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+      "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+      "published_at": "2026-12-20T15:03:17+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dc943bb425ef3246",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Explosion near Tehran kills two in suspected assassination",
+      "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+      "published_at": "2026-12-20T14:58:40+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8d1bfbcb26b886bb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nine Months of Lies",
+      "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+      "published_at": "2026-12-20T14:51:39+00:00",
+      "collected_at": "2026-12-20T20:03:02+00:00",
+      "metadata": {}
     }
   ]
 }
