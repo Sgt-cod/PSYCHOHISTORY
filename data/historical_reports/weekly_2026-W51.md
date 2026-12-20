@@ -1,66 +1,69 @@
 # PSYCHOHISTORY — Relatório semanal (2026-W51)
 
-Gerado em 2026-12-14T01:13:24+00:00 · janela: últimos 7 dias
+Gerado em 2026-12-20T15:23:14+00:00 · janela: últimos 7 dias
 
 > The future is not known. It is modeled.
 
 ## Resumo operacional
-- Eventos coletados na janela: 756
-- Novos agrupamentos na janela: 687
-- Previsões em aberto: 28
-- Previsões criadas na janela: 10
-- Revisões na janela: 3
+- Eventos coletados na janela: 1209
+- Novos agrupamentos na janela: 1079
+- Previsões em aberto: 35
+- Previsões criadas na janela: 9
+- Revisões na janela: 6
 
 ## Destaques por dimensão (maior relevância)
 ### Economia global
-- New US sanctions on Iran’s oil trade: What are they, whom do they target? (relevância 0.724; 1 fonte(s); cobertura jornalística, não confirmada)
-- How war is reshaping business, trade and the economy in Sudan (relevância 0.61; 1 fonte(s); cobertura jornalística, não confirmada)
-- Iran’s Araghchi visits Iraq amid US war: Why it matters (relevância 0.598; 1 fonte(s); cobertura jornalística, não confirmada)
+- Cuba’s GDP collapses, US imposes new sanctions: What we know (relevância 0.587; 1 fonte(s); cobertura jornalística, não confirmada)
+- Trump threatens to pull US troops from South Korea over trade deficit (relevância 0.472; 1 fonte(s); cobertura jornalística, não confirmada)
+- What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20? (relevância 0.47; 1 fonte(s); cobertura jornalística, não confirmada)
 ### Geopolítica
-- World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen (relevância 0.763; 1 fonte(s); institucional)
-- Qatar forecasts $5.4bn budget deficit as Iran war hits revenue (relevância 0.713; 1 fonte(s); cobertura jornalística, não confirmada)
-- Trump urges Zelenskyy to make deal to end Ukraine war (relevância 0.661; 1 fonte(s); cobertura jornalística, não confirmada)
+- World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship (relevância 0.804; 1 fonte(s); institucional)
+- Why Iran is demanding compensation from five Arab countries over Iran war (relevância 0.75; 1 fonte(s); cobertura jornalística, não confirmada)
+- Iran war live: Tehran moves to ‘break’ US blockade as orders go out (relevância 0.721; 1 fonte(s); cobertura jornalística, não confirmada)
 ### Tecnologia e IA
-- UK Atomic Energy Authority hit by ‘cybersecurity incident’ (relevância 0.586; 1 fonte(s); cobertura jornalística, não confirmada)
-- Microsoft CEO Satya Nadella calls for AI development safeguards modelled on aerospace , nuclear sectors (relevância 0.413; 7 fonte(s); cobertura jornalística, não confirmada)
-- American choir rendition of 500 - year - old Indian song in Swiss church racks up 5M views on YouTube (relevância 0.319; 1 fonte(s); cobertura jornalística, não confirmada)
+- Internet Governance Forum closes with call for inclusive, accountable AI (relevância 0.452; 1 fonte(s); institucional)
+- AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi (relevância 0.41; 1 fonte(s); institucional)
+- UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’ (relevância 0.368; 1 fonte(s); institucional)
 ### Demografia e migração
-- General Assembly reaffirms support for UNRWA and warns against dismantling agency (relevância 0.557; 1 fonte(s); institucional)
-- Nearly 4 million Syrians return home two years after political transition (relevância 0.389; 1 fonte(s); institucional)
-- Aiming Higher initiative increases education opportunities for young refugees (relevância 0.339; 1 fonte(s); institucional)
+- Rubio clears way to deport Somali refugees without permanent residence (relevância 0.482; 3 fonte(s); cobertura jornalística, não confirmada)
+- WHO Reports Escalating Casualties and Humanitarian Crisis in Yemen (relevância 0.47; 1 fonte(s); cobertura jornalística, não confirmada)
+- US says thousands of Somali refugees could be deported (relevância 0.462; 1 fonte(s); cobertura jornalística, não confirmada)
 ### Meio ambiente e energia
-- Cubans' mental health at breaking point as US blockade bites (relevância 0.733; 1 fonte(s); cobertura jornalística, não confirmada)
-- Why France is betting billions on nuclear power amid Europe’s energy crisis (relevância 0.669; 1 fonte(s); cobertura jornalística, não confirmada)
-- Drone strikes force children underground as Ukraine enters ‘deadliest winter’ (relevância 0.584; 1 fonte(s); institucional)
+- How severe is Iran’s energy crisis as winter sets in? (relevância 0.61; 1 fonte(s); cobertura jornalística, não confirmada)
+- Qatar grant aims to ease Gaza’s fuel crisis (relevância 0.563; 1 fonte(s); cobertura jornalística, não confirmada)
+- UK accuses Russia of cyberattack on energy: Are they on the rise? (relevância 0.55; 1 fonte(s); cobertura jornalística, não confirmada)
 ### Sociedade e instituições
-- Live: Myanmar crisis in the spotlight (relevância 0.452; 1 fonte(s); institucional)
-- Security Council LIVE: Updates on Iran’s nuclear programme (relevância 0.452; 1 fonte(s); institucional)
-- Italian police fire water cannon as clashes erupt at Rome protest (relevância 0.436; 1 fonte(s); cobertura jornalística, não confirmada)
+- Security Council LIVE: From Golan to Gaza, Middle East remains on edge (relevância 0.525; 1 fonte(s); institucional)
+- ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy (relevância 0.504; 1 fonte(s); cobertura jornalística, não confirmada)
+- India’s food safety crisis: A growing threat to public health (relevância 0.492; 1 fonte(s); cobertura jornalística, não confirmada)
 
 ## Tendências emergentes (análises mais recentes)
-- [Economia global] Criação de acordos comerciais bilaterais e redução tarifária para fortalecer laços econômicos globais  CLU-0bc138824fdbaac1, CLU-bf0e984289c47d28 .
-- [Economia global] Manutenção do aperto monetário em grandes economias para conter pressões inflacionárias  CLU-1724b988b0ff69b7 .
-- [Economia global] Adoção de tréguas tarifárias temporárias entre grandes potências para manter estabilidade operacional  CLU-d9c32c21055ed887 .
-- [Geopolítica] Crescimento das ponderações multilaterais e bilaterais para acordos de paz na Ucrânia e cessar-fogo no Sudão  CLU-5eee20d2fed9ae44, CLU-3f33f1f1a598aad0, CLU-768dcb2db1be8c16 .
-- [Geopolítica] Endurecimento das medidas coercitivas e sanções petroleiras contra o Irã pelos EUA  CLU-b18baa7566738240 .
-- [Geopolítica] Manutenção do alinhamento defensivo de aliados da NATO na Europa Oriental em resposta às exibições de força da Rússia  CLU-b6943af55df4e12e .
-- [Tecnologia e IA] Crescimento das pressões e iniciativas para estabelecimento de marcos regulatórios e salvaguardas rigorosas para a IA  CLU-08b23528301c7b37, CLU-45ae94d5a6a1d1e5 .
-- [Tecnologia e IA] Uso de ferramentas de IA generativa por atores maliciosos para auxiliar no planejamento de atos criminosos  CLU-6142d1c79c466629 .
-- [Tecnologia e IA] Tentativas de burlar sanções e controles de exportação no mercado global de semicondutores de IA  CLU-64d187f393b7bbcf .
-- [Demografia e migração] Redução populacional absoluta e desaceleração da taxa de crescimento demográfico em economias centrais como China, EUA e Reino Unido.
-- [Demografia e migração] Movimentos massivos de repatriamento e retorno espontâneo de refugiados em contextos de pós-transição política  CLU-f95daaa7986ef10c .
-- [Demografia e migração] Foco em iniciativas institucionais globais voltadas ao acesso de refugiados à educação superior  CLU-e1a2510facf11ee0 .
-- [Meio ambiente e energia] Crescente interesse e investimento na matriz de energia nuclear tanto em economias desenvolvidas quanto em emergentes.
-- [Meio ambiente e energia] Avaliações sobre a estagnação ou desaceleração da demanda de longo prazo por petróleo em grandes mercados consumidores.
-- [Meio ambiente e energia] Mobilização de recursos financeiros multilaterais voltados especificamente para mitigação e adaptação a desastres climáticos.
-- [Sociedade e instituições] Aumento da frequência de manifestações de rua em resposta a dinâmicas políticas e reivindicações territoriais ou ideológicas  CLU-a8ce0bacc6cb56c1, CLU-dd26502f3bc881bc, CLU-60c33146560de07a, CLU-e272
-- [Sociedade e instituições] Agravamento da pressão institucional sobre garantias civis e ataques diretos a observadores de direitos humanos  CLU-d1e70aa4c8aff72c, CLU-80ba893bfda894e7 .
-- [Sociedade e instituições] Iniciativas multilaterais focadas na inclusão coletiva de jovens e proteção institucional de infraestruturas de saúde em zonas de guerra  CLU-10726f1fae49ed2e .
+- [Economia global] Centralização da Índia como hub comercial global entre o Ocidente e o Sul Global.
+- [Economia global] Utilização de acordos comerciais de grande escala para redefinir alianças geopolíticas.
+- [Economia global] Aumento da fragmentação comercial via sanções e listas negras de entidades.
+- [Geopolítica] Intensificação de ações hostis e ataques diretos contra a infraestrutura de navegação energética no Golfo Pérsico.
+- [Geopolítica] Uso persistente de canais de negociação diplomática para trocas humanitárias de prisioneiros em meio à continuidade da guerra Rússia-Ucrânia.
+- [Geopolítica] Questionamento sobre a eficácia de regimes de sanções unilaterais como instrumento de dissuasão diplomática.
+- [Tecnologia e IA] Pressão institucional por regulamentações globais e aplicáveis para governança de IA.
+- [Tecnologia e IA] Foco na accountability e prevenção de comportamentos opacos por parte de agentes autônomos de IA.
+- [Tecnologia e IA] Debate internacional voltado para garantir a inclusão e a responsabilidade no uso de tecnologias emergentes.
+- [Demografia e migração] Desaceleração do crescimento populacional em economias desenvolvidas como EUA e Reino Unido.
+- [Demografia e migração] Declínio populacional absoluto em nações de grande porte demográfico, como a China.
+- [Demografia e migração] Intensificação de políticas de deportação e controle migratório em economias ocidentais.
+- [Meio ambiente e energia] Crescimento de agressões físicas e cibernéticas direcionadas à infraestrutura energética e de rotas de transporte de hidrocarbonetos.
+- [Meio ambiente e energia] Mobilização prática de fundos multilaterais para compensação de danos climáticos em países vulneráveis.
+- [Meio ambiente e energia] Aumento do uso de decisões judiciais e medidas de conservação ambiental para bloquear a expansão da exploração de petróleo.
+- [Sociedade e instituições] Aumento do emprego de força letal pelas autoridades estatais na contenção de protestos políticos.
+- [Sociedade e instituições] Resistência coletiva e organizada de grupos armados não estatais a ordens governamentais de desarmamento.
+- [Sociedade e instituições] Atuação de lideranças políticas no controle de manifestações populares para mitigar crises institucionais.
 
 ## Mudanças de probabilidade
-- FC-20261205-dd2a7b: 0.1409 → 0.0886 — Atualização do preço dos mercados preditivos de referência.
-- FC-20261211-7f7005: 0.2509 → 0.3598 — Revisão para cima baseada na necessidade de ajuste monetário diante da deterioração das condições de negócios globais, apesar da inflação persistente.
 - FC-20261211-7f7005: 0.3598 → 0.2509 — Evidências recentes no agrupamento CLU-1724b988b0ff69b7 apontam para a continuidade do aperto monetário com novas elevações da taxa de juros pelo Federal Reserv
+- FC-20261211-7f7005: 0.2509 → 0.1871 — A análise de dezembro de 2026 reforça a manutenção do aperto monetário pelo Federal Reserve com perspectiva de continuidade até 2027, reduzindo a probabilidade 
+- FC-20261211-7f7005: 0.1871 → 0.3598 — Revisão para cima da probabilidade anterior  0.1871  para alinhar com a expectativa de que, em um horizonte de 180 dias, a pressão econômica pode forçar o Fed a
+- FC-20261211-7f7005: 0.3598 → 0.2509 — O cluster CLU-1724b988b0ff69b7 indica a manutenção e extensão do ciclo de aperto monetário e projeções de juros elevados nos EUA pelo Federal Reserve estendendo
+- FC-20261211-7f7005: 0.2509 → 0.3069 — Atualização do preço dos mercados preditivos de referência.
+- FC-20261213-a30cd8: 0.5336 → 0.5918 — O agravamento das tensões no Golfo Pérsico e o aumento de ações milicianas na região elevam a probabilidade de incidentes de segurança envolvendo mísseis ou dro
 
 ## Alertas estatísticos de indicadores
 - População total (CHN, 2025): variação -2390000 (z=-2.6)
@@ -68,15 +71,15 @@ Gerado em 2026-12-14T01:13:24+00:00 · janela: últimos 7 dias
 - Crescimento populacional  % anual (GBR, 2025): variação -0.7988 (z=-4.57)
 
 ## Saúde do sistema
-- Avisos/erros na janela: 10
-  - 2026-12-08T19:52 [WARNING] ai_client: tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually tempo
-  - 2026-12-10T03:04 [WARNING] collector: coleta concluída
-  - 2026-12-10T19:41 [WARNING] collector: coleta concluída
-  - 2026-12-11T10:15 [WARNING] collector: coleta concluída
-  - 2026-12-12T00:54 [WARNING] ai_client: tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually tempo
-  - 2026-12-12T05:53 [WARNING] collector: coleta concluída
-  - 2026-12-13T00:07 [WARNING] collector: coleta concluída
-  - 2026-12-13T13:27 [WARNING] collector: coleta concluída
+- Avisos/erros na janela: 17
+  - 2026-12-17T15:05 [WARNING] collector: coleta concluída
+  - 2026-12-18T14:33 [WARNING] analyzer: análise concluída
+  - 2026-12-18T15:01 [WARNING] collector: coleta concluída
+  - 2026-12-18T20:32 [WARNING] collector: coleta concluída
+  - 2026-12-19T05:08 [WARNING] collector: coleta concluída
+  - 2026-12-19T13:44 [WARNING] ai_client: tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually tempo
+  - 2026-12-19T13:45 [WARNING] ai_client: tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually tempo
+  - 2026-12-19T23:01 [WARNING] collector: coleta concluída
 
 ## Limitações
 - Cobertura jornalística não é confirmação factual; relevância não é probabilidade.
