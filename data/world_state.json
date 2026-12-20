@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "observing",
-  "last_update": "2026-12-19T23:01:58+00:00",
-  "events_monitored": 3058,
+  "last_update": "2026-12-20T04:58:00+00:00",
+  "events_monitored": 3111,
   "active_forecasts": 34,
   "closed_forecasts": 0,
-  "clusters": 2690,
+  "clusters": 2738,
   "indicator_alerts": [
     {
       "indicator": "SP.POP.TOTL",

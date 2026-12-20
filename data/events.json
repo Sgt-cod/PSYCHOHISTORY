@@ -44665,6 +44665,782 @@
       "published_at": "2026-12-19T19:52:46+00:00",
       "collected_at": "2026-12-19T23:00:21+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-fa440bf18c5eb0ed",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2027 : Why Tinubu shouldnt be moving around to campaign – Yahaya Bello",
+      "summary": "",
+      "source": "theeagleonline.com.ng",
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/2027-why-tinubu-shouldnt-be-moving-around-to-campaign-yahaya-bello",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6e3e20fe361549d9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
+      "summary": "",
+      "source": "wsau.com",
+      "domain": "wsau.com",
+      "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ba7c3d7227eea6df",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tripura Launches Statewide Voter Verification Drive From December 26 Ahead of 2027 Roll Update",
+      "summary": "",
+      "source": "sentinelassam.com",
+      "domain": "sentinelassam.com",
+      "url": "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-launches-statewide-voter-verification-drive-from-december-26-ahead-of-2027-roll-update",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d00343d186f2bad0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "England pacer Baker looking to learnings from IPL after massive deal with Delhi Capitals",
+      "summary": "",
+      "source": "nigeriasun.com",
+      "domain": "nigeriasun.com",
+      "url": "http://www.nigeriasun.com/news/279512800/england-pacer-baker-looking-to-learnings-from-ipl-after-massive-deal-with-delhi-capitals",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-77542218f4a387c9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Shai Hope automatic fit for Travis Head at top : SRH bowling coach Aaron confirms Abhishek opening partner",
+      "summary": "",
+      "source": "jamaicantimes.com",
+      "domain": "jamaicantimes.com",
+      "url": "http://www.jamaicantimes.com/news/279512777/shai-hope-automatic-fit-for-travis-head-at-top-srh-bowling-coach-aaron-confirms-abhishek-opening-partner",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b6fe4de9ba145f0b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Coordinated by his stepdaughter , 99 - year - old veteran gets Korean War - era museum tour",
+      "summary": "",
+      "source": "wgxa.tv",
+      "domain": "wgxa.tv",
+      "url": "https://wgxa.tv/news/local/99-year-old-army-veteran-robert-fleming-tours-museum-of-aviation-in-korean-war-tribute-bib-anne-stepdaughter-seoul-north-carolina-state-university-textile-managment-era-american-proud-30-miles-1950-fired-remember-fantastic-us",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-baf30efb520bcfb3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US military strike on a boat in the Caribbean kills 3 people",
+      "summary": "",
+      "source": "mynbc5.com",
+      "domain": "mynbc5.com",
+      "url": "https://www.mynbc5.com/article/us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-3-people/74748420",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6b4f44baf26eacea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Revealed : How DSS , NIA tracked ex - minister Sylva to united kingdom",
+      "summary": "",
+      "source": "theeagleonline.com.ng",
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/revealed-how-dss-nia-tracked-ex-minister-sylva-to-uk",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3661debfacd93c4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Growing monetisation of Ghanaian politics weakens democratic institutions – Sarpong – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/19/growing-monetisation-of-ghanaian-politics-weakens-democratic-institutions-sarpong-375",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-210ca56917621741",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Theodore Ted L . Bates - Salem News",
+      "summary": "",
+      "source": "salemnews.net",
+      "domain": "salemnews.net",
+      "url": "https://www.salemnews.net/obituaries/2026/12/theodore-ted-l-bates",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-86a78a666fd4c5a5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "21 Years Later , No Batman Movie Has Ever Topped This Iconic Quote",
+      "summary": "",
+      "source": "collider.com",
+      "domain": "collider.com",
+      "url": "https://collider.com/batman-begins-michael-caine-alfred-best-quote",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-587f0c7916dd1717",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Avengers Doomsday roundup",
+      "summary": "",
+      "source": "ohnotheydidnt.livejournal.com",
+      "domain": "ohnotheydidnt.livejournal.com",
+      "url": "https://ohnotheydidnt.livejournal.com/133278499.html&nodraft=1",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f1d7cfe966ac4210",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Xbox XP is partnering with Skydance for Warcraft , Halo cinematic adaptations Our goal with every adaptation and expansion is to help our franchises reach more people , create deeper connections with players .",
+      "summary": "",
+      "source": "windowscentral.com",
+      "domain": "windowscentral.com",
+      "url": "https://www.windowscentral.com/gaming/xbox/xboxs-xp-is-partnering-with-skydance-for-warcraft-halo-cinematic-adaptations-our-goal-with-every-adaptation-and-expansion-is-to-help-our-franchises-reach-more-people-create-deeper-connections-with-players",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76d7bf5120d427e4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Kebbi NDC chairman , executives defect to APC",
+      "summary": "",
+      "source": "theeagleonline.com.ng",
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/kebbi-ndc-chairman-executives-defect-to-apc",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fa40a9a7d8175a60",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Aigner could become Germany first female president",
+      "summary": "",
+      "source": "en.apa.az",
+      "domain": "en.apa.az",
+      "url": "https://en.apa.az/europe/aigner-could-become-germanys-first-female-president-543176",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc67d91daf26ae35",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "From Coleridge Mount Abora To Ethiopia Wobera : A Historical Name Rediscovered",
+      "summary": "",
+      "source": "thereporterethiopia.com",
+      "domain": "thereporterethiopia.com",
+      "url": "https://www.thereporterethiopia.com/54115",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Ethiopia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9bccab44e41c2458",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The united kingdom House of Lords has been around for 700 years . Can it be abolished just like that ?",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/uk-house-lords-around-700-080030000.html",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ad75a6299393e8c5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Only God can stop Obi - Kwankwaso presidency - Galadima",
+      "summary": "",
+      "source": "theeagleonline.com.ng",
+      "domain": "theeagleonline.com.ng",
+      "url": "https://theeagleonline.com.ng/only-god-can-stop-obi-kwankwaso-presidency-galadima",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5205a2336ef9d0c9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+      "summary": "",
+      "source": "thereporterethiopia.com",
+      "domain": "thereporterethiopia.com",
+      "url": "https://www.thereporterethiopia.com/54105",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Ethiopia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c9716e1d1f66d264",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump Welcomes South Korean President To Mar - a - Lago",
+      "summary": "",
+      "source": "wccfradio.iheart.com",
+      "domain": "wccfradio.iheart.com",
+      "url": "https://wccfradio.iheart.com/content/2026-12-19-trump-welcomes-south-korean-president-to-mar-a-lago",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9aef57c16bd9fd57",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
+      "summary": "",
+      "source": "933thedrive.com",
+      "domain": "933thedrive.com",
+      "url": "https://www.933thedrive.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5463b1686357f169",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "A reel that refuses to die : Kerala politics caught in an escort vehicle storm",
+      "summary": "",
+      "source": "prokerala.com",
+      "domain": "prokerala.com",
+      "url": "https://www.prokerala.com/news/articles/a1850944.html",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bd81a0fbb791fada",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Motorway congestion hotspots for Christmas 2026 as M6 among worst - hit routes",
+      "summary": "",
+      "source": "birminghammail.co.uk",
+      "domain": "birminghammail.co.uk",
+      "url": "https://www.birminghammail.co.uk/news/midlands-news/motorway-congestion-hotspots-christmas-2026-35061956",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16a9a2982205ff97",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The clock is ticking - Tribune Chronicle",
+      "summary": "",
+      "source": "tribtoday.com",
+      "domain": "tribtoday.com",
+      "url": "https://www.tribtoday.com/news/business/2026/12/the-clock-is-ticking",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e5354ba548fd895",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Letters to the Editor - Tribune Chronicle",
+      "summary": "",
+      "source": "tribtoday.com",
+      "domain": "tribtoday.com",
+      "url": "https://www.tribtoday.com/opinion/letters-to-the-editor/2026/12/letters-to-the-editor-49",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d7c2dee089084a9a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "December 19th - 2026 Presidential Politics - Trump Administration Day 709",
+      "summary": "",
+      "source": "theconservativetreehouse.com",
+      "domain": "theconservativetreehouse.com",
+      "url": "https://theconservativetreehouse.com/blog/2026/12/19/december-19th-2026-presidential-politics-trump-administration-day-709/comment-page-1",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5802029159233870",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Funky Taurus Media - Music Photo Agency & Products - Funky Taurus & George Clinton - UFO Brooklyn",
+      "summary": "",
+      "source": "funkytaurusmedia.com",
+      "domain": "funkytaurusmedia.com",
+      "url": "https://www.funkytaurusmedia.com/product_info.php?info=p50_funky-taurus-----george-clinton-----ufo-brooklyn---------exclusiv.html&XTCsid=656ipilrakepr48gi1ae7ssul1",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "Germany",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2395ad727d00931e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US approves $6 billion in arms sales to Israel",
+      "summary": "",
+      "source": "newindianexpress.com",
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/19/us-approves-6-billion-in-arms-sales-to-israel",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e38c0f2cfae38e88",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Business briefs - Tribune Chronicle",
+      "summary": "",
+      "source": "tribtoday.com",
+      "domain": "tribtoday.com",
+      "url": "https://www.tribtoday.com/news/business/2026/12/business-briefs-327",
+      "published_at": "2026-12-19T08:30:00+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e50a62df7837da99",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T00:05:23+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bf4e51de5e426756",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T02:00:53+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-85b987025d7766b7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T23:05:29+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dfbfb3c84998d531",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T01:15:27+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dd7c89ed4ab25796",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T00:49:44+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d87ebc543046ee07",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+      "published_at": "2026-12-20T04:32:33+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b7d67774d7ba6639",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
+      "summary": "Australia’s most powerful government department has come under cyber attack.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+      "published_at": "2026-12-20T03:55:02+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-366fe76bde38ac43",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+      "published_at": "2026-12-20T03:47:48+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f46abcc0f217e670",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thief robs Brazilian reporter live on air",
+      "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+      "published_at": "2026-12-20T03:41:10+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7c15a53a025aa32c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "published_at": "2026-12-20T03:32:09+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6cc5dfe8f6ff5445",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+      "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+      "published_at": "2026-12-20T03:14:20+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-644b809a54eee8a9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "published_at": "2026-12-20T02:47:23+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b805ec3b8a55f79d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "published_at": "2026-12-20T02:13:56+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5ade198b30db2081",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "published_at": "2026-12-20T01:41:09+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a3d901e6b0e49d81",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why are US servicemen leaving the military?",
+      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "published_at": "2026-12-20T01:12:41+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-36b9dab00ff988a0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraqi militias protest government disarmament order",
+      "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "published_at": "2026-12-20T01:00:05+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-deb6eab46287b2a2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "published_at": "2026-12-20T00:54:42+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d821d2248de94085",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "published_at": "2026-12-20T00:05:33+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0730e3cb5d336f7a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Anti-govt protests erupt in Israel",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "published_at": "2026-12-20T00:04:24+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6f60e5742801262f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published_at": "2026-12-20T00:00:26+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c93ace895523f78b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why has Nigeria’s national power grid crashed again?",
+      "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "published_at": "2026-12-19T23:48:26+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-358158ca036691f3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "published_at": "2026-12-19T23:46:30+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a44da014c100f72",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "published_at": "2026-12-19T23:44:32+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f98b98a2c59347df",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-19T23:11:19+00:00",
+      "collected_at": "2026-12-20T04:56:27+00:00",
+      "metadata": {}
     }
   ]
 }
