@@ -2521,6 +2521,75 @@
         "duplicates_merged": 430,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-21T17:13:05+00:00",
+      "level": "INFO",
+      "module": "markets",
+      "message": "mercados atualizados",
+      "extra": {
+        "markets_scanned": 5466,
+        "matched": 29,
+        "errors": []
+      }
+    },
+    {
+      "time": "2026-12-21T17:13:08+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-21T17:13:21+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.1-flash-lite legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-21T17:13:38+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-21T17:13:51+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.1-flash-lite legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-21T17:13:51+00:00",
+      "level": "WARNING",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 0,
+        "degraded": 6,
+        "skipped": 0
+      }
+    },
+    {
+      "time": "2026-12-21T17:13:51+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "rodada de IA ignorada: sem análises válidas hoje (modo degradado)",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-21T17:13:51+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 0,
+        "indicator_revised": 0,
+        "market_revised": 0,
+        "ai_round": "skipped"
+      }
     }
   ]
 }

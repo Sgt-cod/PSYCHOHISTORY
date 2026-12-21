@@ -8180,6 +8180,345 @@
         "CLU-f871817fe13c648a"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-21-economy",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:13:05+00:00",
+      "dimension": "economy",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.1-flash-lite: HTTP 503 This model is currently ex",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-06e7d3c2ef452c30",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-f866bbab4f4e6986",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-9d238c6b2a63cf2b",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-8b8480485e62239c",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-5076528d686876e4",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-06e7d3c2ef452c30",
+        "CLU-f866bbab4f4e6986",
+        "CLU-9d238c6b2a63cf2b",
+        "CLU-8b8480485e62239c",
+        "CLU-5076528d686876e4",
+        "CLU-4c2b99d839119f0e",
+        "CLU-d29b21050d62272a",
+        "CLU-57181a94ddcaf398",
+        "CLU-702d2868e612ac72",
+        "CLU-97c4002d8fe5dbfb",
+        "CLU-87da8f0d75ff92ec",
+        "CLU-a601ed24888b03dd",
+        "CLU-9c7cf1b22238e9c9",
+        "CLU-de2a2c1dd04ecf0c",
+        "CLU-81e83c28b5ed827f"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-21-geopolitics",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:13:05+00:00",
+      "dimension": "geopolitics",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.1-flash-lite: HTTP 503 This model is currently ex",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-31721115eaa4a358",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-37947dbe7fae7fdc",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-8760d7e9a1263494",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-92d787f66c7865a7",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-6f60e5742801262f",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-31721115eaa4a358",
+        "CLU-37947dbe7fae7fdc",
+        "CLU-8760d7e9a1263494",
+        "CLU-92d787f66c7865a7",
+        "CLU-6f60e5742801262f",
+        "CLU-176334225e81e7ee",
+        "CLU-21850460addf7dd6",
+        "CLU-ece37fa2bf523aed",
+        "CLU-757914606effb522",
+        "CLU-09926e652ab2bde6",
+        "CLU-a3d901e6b0e49d81",
+        "CLU-5bf8e756fbfdcfdd",
+        "CLU-7b58fe4596c22070",
+        "CLU-f9af39432e2ae32c",
+        "CLU-3b7adc77c943949f"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-21-technology",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:13:05+00:00",
+      "dimension": "technology",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "IA indisponível nesta execução",
+      "summary": "Modo degradado (sem IA): 4 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-11edabb3cee62544",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-17e16517abd10283",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-aa322cce08a4c0c7",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-fb7a80f0f79d54a3",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-11edabb3cee62544",
+        "CLU-17e16517abd10283",
+        "CLU-aa322cce08a4c0c7",
+        "CLU-fb7a80f0f79d54a3"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-21-demography",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:13:05+00:00",
+      "dimension": "demography",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "IA indisponível nesta execução",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-395b207edafeadd4",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-322b73e613d4a9ea",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-f5fa177c4d6163b1",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-309b41b52f865578",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-eb88aa0369b53da3",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-395b207edafeadd4",
+        "CLU-322b73e613d4a9ea",
+        "CLU-f5fa177c4d6163b1",
+        "CLU-309b41b52f865578",
+        "CLU-eb88aa0369b53da3",
+        "CLU-68181ab1376b9329",
+        "CLU-0badc23fce4b7aca",
+        "CLU-e70b3b144013fc86",
+        "CLU-e8d31f2c26188f17",
+        "CLU-ef68c3cb1cccb121",
+        "CLU-e5c4f0aa5bf66d59",
+        "CLU-e9e7ade154ef3eff",
+        "CLU-d553e3c456ae8327",
+        "CLU-6fd34c7d16c6c55e",
+        "CLU-3d0397f6afec7e3b"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-21-environment",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:13:05+00:00",
+      "dimension": "environment",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "IA indisponível nesta execução",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-ece37fa2bf523aed",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-3b7adc77c943949f",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-7b6112781c22678f",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-06e7d3c2ef452c30",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-3f8ce03a83ae7694",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-ece37fa2bf523aed",
+        "CLU-3b7adc77c943949f",
+        "CLU-7b6112781c22678f",
+        "CLU-06e7d3c2ef452c30",
+        "CLU-3f8ce03a83ae7694",
+        "CLU-18a3c28a90b1bea3",
+        "CLU-7553a9ad8ca77703",
+        "CLU-8d3f530f897bff2d",
+        "CLU-1c3f7530ff2941a4",
+        "CLU-dfac54dfc10a0734",
+        "CLU-2a5c5010c143acc9",
+        "CLU-e1403346fbee6cef",
+        "CLU-4f7505bf77117b74",
+        "CLU-30d58de7ff68275a",
+        "CLU-1a060f2aa0171f7c"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-21-society",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:13:05+00:00",
+      "dimension": "society",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "IA indisponível nesta execução",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-c731a2ed7f0513f6",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-04c3d567025f7775",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-2e60650162eb86ee",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-513064e0a652b72f",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-2aac50f0d71e8eb9",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-c731a2ed7f0513f6",
+        "CLU-04c3d567025f7775",
+        "CLU-2e60650162eb86ee",
+        "CLU-513064e0a652b72f",
+        "CLU-2aac50f0d71e8eb9",
+        "CLU-e0cde62c8ec0909b",
+        "CLU-0f99f101285dc624",
+        "CLU-783e62e5d18bd10a",
+        "CLU-2faa49290645c957",
+        "CLU-f0f9092bf66c615c",
+        "CLU-36b9dab00ff988a0",
+        "CLU-b805ec3b8a55f79d",
+        "CLU-edd9c559bac1fef1",
+        "CLU-0389f6bb995e802a",
+        "CLU-2b9bf63931bba4fb"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }
