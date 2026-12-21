@@ -47935,6 +47935,1591 @@
       "published_at": "2026-12-20T20:01:23+00:00",
       "collected_at": "2026-12-20T23:32:04+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-f6583116d2a033b9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "We Were Born In Niger , But Now They Say We Are Not Citizen Displaced Nigerien Leader",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/we-were-born-in-niger-but-now-they-say-we-are-not-citizens-displaced-nigerien-leader",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-211a5f2c3ddf308d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Nelly Blasts AllHipHop Over Byron Donalds Performance",
+      "summary": "",
+      "source": "allhiphop.com",
+      "domain": "allhiphop.com",
+      "url": "https://allhiphop.com/news/nelly-allhiphop-byron-donalds-performance",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e723f8bcf7666c1e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Son had no idea about mum secret life in underground Liverpool bunker",
+      "summary": "",
+      "source": "liverpoolecho.co.uk",
+      "domain": "liverpoolecho.co.uk",
+      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/son-no-idea-mums-secret-35073074",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1a495371b19ab52c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "To Those Who Lost , Youre Still Valuable To The Party – Mahama Says … Congratulates Newly Elected Executives – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/to-those-who-lost-youre-still-valuable-to-the-party-mahama-says-congratulates-newly-elected-executives-41",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16f6622bc5dc010c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Fewer offers , lower pay , longer bonds : Tech campus hiring falls up to 50 % at Indian colleges amid AI shift",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/education/fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls-up-to-50-at-indian-colleges-amid-ai-shift-11797780590371.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6d002c339acb6c29",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Trump : Election fraud and foreign interference report submitted , to be declassified at the appropriate time",
+      "summary": "",
+      "source": "oann.com",
+      "domain": "oann.com",
+      "url": "https://www.oann.com/newsroom/trump-election-fraud-and-foreign-interference-report-submitted-to-be-declassified-at-the-appropriate-time",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c564244f48b622aa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Andrew DeMillo : Arkansas has two very different paths to the 2028 White House race",
+      "summary": "",
+      "source": "magnoliareporter.com",
+      "domain": "magnoliareporter.com",
+      "url": "https://www.magnoliareporter.com/news_and_business/opinion/article_bd8dcd6b-27e3-45e1-ae6a-30125eec3b9a.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-368bcd1f8e531344",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "We asked people what it like to live in Netherton - here what they said",
+      "summary": "",
+      "source": "liverpoolecho.co.uk",
+      "domain": "liverpoolecho.co.uk",
+      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/asked-people-what-its-like-35071329",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dfccca53c7b87ea7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "CDD - Ghana finds gaps in political partie audited accounts and wants a financing law – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/cdd-ghana-finds-gaps-in-political-parties-audited-accounts-and-wants-a-financing-law-264",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61a77d354cf0df57",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+      "summary": "",
+      "source": "wgxa.tv",
+      "domain": "wgxa.tv",
+      "url": "https://wgxa.tv/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0b4fb0cb8d11111",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "JK Tyre big ₹6 , 000 crore bet : Production capacity to rise 25 % as EV and export plans take shape",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-486fa8a0c2c31526",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Latin Patriarch of Jerusalem leads pre - Christmas Mass in Gaza",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/latin-patriarch-of-jerusalem-leads-pre-christmas-mass-in-gaza/4165240",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-44828f4f123e0592",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Rebels allied with ex - President Kabila seize Sange town in eastern Congo",
+      "summary": "",
+      "source": "wsbradio.com",
+      "domain": "wsbradio.com",
+      "url": "https://www.wsbradio.com/news/world/rebels-seize-town/TZI7R3YIKM2O5LEHWZZSUHACUM",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e5fc051498f0295",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Avengers : Doomsday Global Box Office Debut Is Just Shy Of $1 Billion",
+      "summary": "",
+      "source": "screenrant.com",
+      "domain": "screenrant.com",
+      "url": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-global-result",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b2f6ebeaa573f3ec",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "leaderlive.co.uk",
+      "domain": "leaderlive.co.uk",
+      "url": "https://www.leaderlive.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aa19f24da81c6a25",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Eamonn Holme girlfriend Katie Alexander heads out on coffee run as it revealed late TV star had secretly proposed and was planning on giving her the perfect ring",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/tvshowbiz/article-16383825/Eamonn-Holmes-girlfriend-Katie-Alexander-coffee-run-secretly-proposed-perfect-ring.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28763f14ac116a0d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fed76e400de3d4d5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+      "summary": "",
+      "source": "wral.com",
+      "domain": "wral.com",
+      "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-184acc99a133dce3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Christmas church services in Colorado Springs focus on peace , joy , love , hope",
+      "summary": "",
+      "source": "gazette.com",
+      "domain": "gazette.com",
+      "url": "https://gazette.com/2026/12/20/masses-expected-to-flock-to-hear-messages-of-peace-joy-love-and-hope",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f65af181b9e5eefd",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "10 Best Movie Sequels , Remakes & Reboots Of 2026 , Ranked",
+      "summary": "",
+      "source": "screenrant.com",
+      "domain": "screenrant.com",
+      "url": "https://screenrant.com/best-movie-sequels-remakes-reboots-2026-ranked",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-778a9bfc59e74499",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+      "summary": "",
+      "source": "komonews.com",
+      "domain": "komonews.com",
+      "url": "https://komonews.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ca20527cb7f5e1d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "dudleynews.co.uk",
+      "domain": "dudleynews.co.uk",
+      "url": "https://www.dudleynews.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9b0e8cae5aaff1d1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+      "summary": "",
+      "source": "cbs12.com",
+      "domain": "cbs12.com",
+      "url": "https://cbs12.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fe5df261a356b1c6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "summary": "",
+      "source": "bangordailynews.com",
+      "domain": "bangordailynews.com",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b692dda23c892fea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "EL AL WINS IN COURT : Passenger Whose New York Flight Was Canceled After Iran Ceasefire Gets No Compensation",
+      "summary": "",
+      "source": "theyeshivaworld.com",
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2639144/el-al-wins-in-court-passenger-whose-new-york-flight-was-canceled-after-iran-ceasefire-gets-no-compensation.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1fa0c8b52ea5ac7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Rebels seize town of Sange in eastern Congo in latest advance , a local official and residents say",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and/article_e7819d51-31fd-5ee7-abcb-a185da3ca3d7.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-366b45fafb30a6d4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "VANCE HECKLED : Security Escorts Protesters Out After They Interrupt His AmericaFest Speech Over Cost Of Living And War With Iran",
+      "summary": "",
+      "source": "theyeshivaworld.com",
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2639172/vance-heckled-security-escorts-protesters-out-after-they-interrupt-his-americafest-speech-over-cost-of-living-and-war-with-iran.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a83c321148580f53",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Raids , humiliation and hunger : Palestinian mother recounts abuse inside Israeli prison",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/20/783658/palestinian-mother-of-six-recounts-abuse-deprivation-inside-israels-damon-prison",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f8d6e62119ba66e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "summary": "",
+      "source": "wboc.com",
+      "domain": "wboc.com",
+      "url": "https://www.wboc.com/news/national/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/article_2d038507-33ef-5b1f-bdcf-c7d951a9b6e5.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4d4f41723007bd6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US military strike kills 4 alleged drug traffickers in Caribbean",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df0a1cb9797082f0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Defense bill fails to advance despite a 6 - decade streak of passage in Congress",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/defense-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-congress/article_4d4da70b-5416-521d-9df5-e40639cebeb6.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1ae50da964897c3d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "5 Most Unsettling Christmas Horror Movies of All Time , Ranked",
+      "summary": "",
+      "source": "polygon.com",
+      "domain": "polygon.com",
+      "url": "https://www.polygon.com/best-christmas-horror-movies-ranked",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-299556f062dfa420",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US steps up crackdown on Southeast Asia scam networks , says Americans lost USD 18 . 2 billion",
+      "summary": "",
+      "source": "chinanationalnews.com",
+      "domain": "chinanationalnews.com",
+      "url": "http://www.chinanationalnews.com/news/279515168/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-182-billion",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76aaf6c2629e8e0e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah supporters stream into Beirut for anti - government protest",
+      "summary": "",
+      "source": "kvnf.org",
+      "domain": "kvnf.org",
+      "url": "https://www.kvnf.org/npr-news/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4380981fc0e36570",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "summary": "",
+      "source": "hppr.org",
+      "domain": "hppr.org",
+      "url": "https://www.hppr.org/npr-news/2026-12-20/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-062a7b532e18aabc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "NDC congress : Im not happy about the ostentation , opulence Im witnessing Haruna Iddrisu on money politics – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/ndc-congress-im-not-happy-about-the-ostentation-opulence-im-witnessing-haruna-iddrisu-on-money-politics-4",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3fcfa14cba6d6a09",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "10 - DAY ULTIMATUM : Ben Gvir Demands Indictments From State Attorney Over Sde Teiman Leak Scandal",
+      "summary": "",
+      "source": "theyeshivaworld.com",
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2639265/10-day-ultimatum-ben-gvir-demands-indictments-from-state-attorney-over-sde-teiman-leak-scandal.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b770fc2a2fd8cdee",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Poland reopens embassy in Damascus after closure of 14 years",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/europe/poland-reopens-embassy-in-damascus-after-closure-of-14-years/4165166",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-53fa85d94e63d767",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-419e54617cf4d779",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh",
+      "summary": "",
+      "source": "wrak.iheart.com",
+      "domain": "wrak.iheart.com",
+      "url": "https://wrak.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cb6a73d41bf206e6",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "runcornandwidnesworld.co.uk",
+      "domain": "runcornandwidnesworld.co.uk",
+      "url": "https://www.runcornandwidnesworld.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7d7ccd75b9f9720",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Government Unanimously Approves First Step Toward New Draft Law ; Shkedi Committee Given Two Months To Submit Recommendations",
+      "summary": "",
+      "source": "theyeshivaworld.com",
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2639148/government-unanimously-approves-first-step-toward-new-draft-law-shkedi-committee-given-two-months-to-submit-recommendations.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ca6313ce0972979b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israeli attacks kill 5 Palestinians , injure others in Gaza despite ceasefire",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-395b4154a6073874",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "QATARI FUNDS : Netanyahu Reportedly Kept Gaza Payments Flowing Despite Warnings Hamas Was Diverting Money",
+      "summary": "",
+      "source": "theyeshivaworld.com",
+      "domain": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2639204/qatari-funds-netanyahu-reportedly-kept-gaza-payments-flowing-despite-warnings-hamas-was-diverting-money.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c6b4903c306ebff2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Nii Lantey Vanderpuye elected NDC National chairman – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/nii-lantey-vanderpuye-elected-ndc-national-chairman-40",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5e4079d1c344495",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "summary": "",
+      "source": "kvnf.org",
+      "domain": "kvnf.org",
+      "url": "https://www.kvnf.org/npr-news/2026-12-20/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-06a02d60709e83f8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh",
+      "summary": "",
+      "source": "1440wgig.iheart.com",
+      "domain": "1440wgig.iheart.com",
+      "url": "https://1440wgig.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-118ea2772e7420a7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2027 : Death Penalty For Drug Barons If Elected Kano ADC Governorship Candidate Vows",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/2027-kano-adc-governorship-candidate-vows-death-penalty-for-drug-barons",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2d1e9fad86d1e607",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "hampshirechronicle.co.uk",
+      "domain": "hampshirechronicle.co.uk",
+      "url": "https://www.hampshirechronicle.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0a730c9c1f17cadb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah supporters stream into Beirut for anti - government protest",
+      "summary": "",
+      "source": "hppr.org",
+      "domain": "hppr.org",
+      "url": "https://www.hppr.org/npr-news/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc5178f09a815fa4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Holiday movie guide : Ontario filming spots and where to watch",
+      "summary": "",
+      "source": "bramptonguardian.com",
+      "domain": "bramptonguardian.com",
+      "url": "https://www.bramptonguardian.com/news/holiday-christmas-movies-almonte-north-bay-toronto/article_cfe082a0-5a7d-5d24-b49c-6b32497da84a.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8f110cb43905b9eb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "We Have A Country To Govern … A Party To Rebuild – Nii Lante Rallies Newly Elected NDC Executives – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/we-have-a-country-to-governa-party-to-rebuild-nii-lante-rallies-newly-elected-ndc-executives-41",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c2dda15fccf726ea",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "summary": "",
+      "source": "wrvo.org",
+      "domain": "wrvo.org",
+      "url": "https://www.wrvo.org/2026-12-20/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-228254cdd0d3185d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh | NewsRadio 1450 / 1370 WKIP",
+      "summary": "",
+      "source": "1450wkip.iheart.com",
+      "domain": "1450wkip.iheart.com",
+      "url": "https://1450wkip.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6ecca76d6e4bfaf1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh",
+      "summary": "",
+      "source": "wflaorlando.iheart.com",
+      "domain": "wflaorlando.iheart.com",
+      "url": "https://wflaorlando.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-82d61fe4f8c22198",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Cuban Diplomat Ousted from Colombia Targets Marco Rubio , Gets Shut Down by Carlos Giménez",
+      "summary": "",
+      "source": "cubaheadlines.com",
+      "domain": "cubaheadlines.com",
+      "url": "https://www.cubaheadlines.com/articles/348752",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Cuba",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1e59f861215b573f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Rebels seize town of Sange in eastern Congo in latest advance , a local official and residents say",
+      "summary": "",
+      "source": "wral.com",
+      "domain": "wral.com",
+      "url": "https://www.wral.com/news/ap/c5860-rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and-residents-say",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5c9d7e76a3e6027",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US senator sees no indication Trump interested in invading Cuba",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/americas/us-senator-sees-no-indication-trump-interested-in-invading-cuba/4165336",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-db5bdfac6a1051c7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Defense bill fails to advance in Susan Collin final Senate vote",
+      "summary": "",
+      "source": "bangordailynews.com",
+      "domain": "bangordailynews.com",
+      "url": "https://www.bangordailynews.com/2026/12/20/politics/washington/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f8046598d814a8a0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Nii Lante Vanderpuye Elected New NDC Chairman … Takes Over From Asiedu Nketiah – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/20/nii-lante-vanderpuye-elected-new-ndc-chairman-takes-over-from-asiedu-nketiah-48",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cb58e2f89d5ab54e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "keighleynews.co.uk",
+      "domain": "keighleynews.co.uk",
+      "url": "https://www.keighleynews.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-69b9238ac4a6d78b",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Merry Christmas from the Immoral Minority",
+      "summary": "",
+      "source": "baptistnews.com",
+      "domain": "baptistnews.com",
+      "url": "https://baptistnews.com/article/merry-christmas-from-the-immoral-minority",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-26369fae204653c8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bibles , babies , borders and bullet : Hegseth describes his worldview at TPUSA event",
+      "summary": "",
+      "source": "cbs6albany.com",
+      "domain": "cbs6albany.com",
+      "url": "https://cbs6albany.com/news/nation-world/bibles-babies-borders-and-bullets-hegseth-describes-his-worldview-at-tpusa-event-charlie-kirk-donald-trump-erika-kirk-make-america-great-again-secretary-of-war",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-41d0803edc78415e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Avengers : Doomsday Officially Has The Highest - Grossing Domestic Box Office Opening Weekend Of All Time",
+      "summary": "",
+      "source": "polygon.com",
+      "domain": "polygon.com",
+      "url": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d7f7ff0c1f84ada",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "The New York Times hardcover bestseller list , week ended Dec . 5",
+      "summary": "",
+      "source": "dailypress.com",
+      "domain": "dailypress.com",
+      "url": "https://www.dailypress.com/2026/12/20/the-new-york-times-hardcover-bestseller-list-week-ended-dec-5",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ac1683c43ed42203",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Stephen Miller Hires Jan . 6 Organizer for White House",
+      "summary": "",
+      "source": "newser.com",
+      "domain": "newser.com",
+      "url": "https://www.newser.com/story/401986/stephen-miller-hires-jan-6-organizer-for-white-house.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-34b73218237cfe34",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Senate confirms 103 Trump nominees before Democrats take control",
+      "summary": "",
+      "source": "fox7austin.com",
+      "domain": "fox7austin.com",
+      "url": "https://www.fox7austin.com/news/senate-confirms-trump-nominees",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8537ae7b0d77bfaf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Mauritius President Dharambeer Gokhool hails",
+      "summary": "",
+      "source": "chinanationalnews.com",
+      "domain": "chinanationalnews.com",
+      "url": "http://www.chinanationalnews.com/news/279515083/mauritius-president-dharambeer-gokhool-hails-very-special-ties-with-india-says-relations-with-china-carefully-calibrated",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6f52dd86d696c22e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "summary": "",
+      "source": "wrvo.org",
+      "domain": "wrvo.org",
+      "url": "https://www.wrvo.org/2026-12-20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52a3511e6a4d7341",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Today in History : December 20 , It a Wonderful Life premieres in New York City",
+      "summary": "",
+      "source": "coloradohometownweekly.com",
+      "domain": "coloradohometownweekly.com",
+      "url": "https://www.coloradohometownweekly.com/2026/12/20/today-in-history-december-20-its-a-wonderful-life-premieres-in-new-york-city",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-afa5caf38e0ee48a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "surreycomet.co.uk",
+      "domain": "surreycomet.co.uk",
+      "url": "https://www.surreycomet.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b09c4d6e3d580fba",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Syrian , Polish defense officials discuss strengthening cooperation and military ties",
+      "summary": "",
+      "source": "sana.sy",
+      "domain": "sana.sy",
+      "url": "https://sana.sy/en/syria/2370164",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-202299bd0bbff5ca",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "summary": "",
+      "source": "kvnf.org",
+      "domain": "kvnf.org",
+      "url": "https://www.kvnf.org/npr-news/2026-12-20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9db66d495ff37b83",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tories and Reform pressure Government over unauthorised briefings against King",
+      "summary": "",
+      "source": "edp24.co.uk",
+      "domain": "edp24.co.uk",
+      "url": "https://www.edp24.co.uk/news/national/26833667.tories-reform-pressure-government-unauthorised-briefings-king",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-85fd9f96c8471d70",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Atiku Says Bloomberg 2027 Projection Explains Plot To Remove Him From Ballot",
+      "summary": "",
+      "source": "leadership.ng",
+      "domain": "leadership.ng",
+      "url": "https://leadership.ng/atiku-says-bloomberg-2027-projection-explains-plot-to-remove-him-from-ballot",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5ff7601a87920eba",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ownly to pass delivery costs to customers while keeping restaurant commissions at zero : Rapido co - founder",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/companies/news/ownly-to-pass-delivery-costs-to-customers-while-keeping-restaurant-commissions-at-zero-rapido-cofounder-11797780828621.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2682d75d404f0bb2",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ashok Khemka on Tukaram Mundhe tenure : Political support key to officers taking on powerful people",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/news/india/ashok-khemka-on-tukaram-mundhe-s-tenure-political-support-key-to-officers-taking-on-powerful-people-11797784415107.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-32a9749b7662d4c9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Government raises ₹60 , 262 cr through disinvestment in 2026 , highest in 8 years ; IDBI Bank sale emerges as biggest deal",
+      "summary": "",
+      "source": "livemint.com",
+      "domain": "livemint.com",
+      "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
+      "published_at": "2026-12-20T17:45:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ddca3d90a04e8cc0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T02:48:47+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-36ad2babf583ab72",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T02:09:25+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1275fdb724419397",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T21:06:14+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-02133ddefbb7cbb6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T04:56:57+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-133f4f7fe2697aa3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T02:10:32+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c9413b14385bd60c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:12:22+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6a008ec8cf60a389",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T18:20:30+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4a76022e19c3d87c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T20:05:13+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6b9b56d5bfa385b8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:27:51+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2a5c5010c143acc9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T00:28:22+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ae8127bc765acadc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "published_at": "2026-12-21T04:47:03+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dc62b3888f3d870b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "published_at": "2026-12-21T04:34:18+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-86084e36f1294739",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "published_at": "2026-12-21T03:41:30+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1ea4d1ef26121fea",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The giant winter waves of Nazare, Portugal are back",
+      "summary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+      "published_at": "2026-12-21T03:19:13+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-894968ab1e86ee99",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Copper mine in Chile still spilling contaminated water into river",
+      "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+      "published_at": "2026-12-21T03:15:23+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1127c75188d95540",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+      "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+      "published_at": "2026-12-21T03:03:25+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3ee55328289bc52e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "published_at": "2026-12-21T02:25:07+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-af28424ac4a6d47f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+      "published_at": "2026-12-21T01:46:28+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1f0fd054b32c2dd0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "published_at": "2026-12-21T01:19:57+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-03ff89c4aab00ab4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "published_at": "2026-12-21T00:51:23+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8123446599a47215",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "published_at": "2026-12-21T00:37:47+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3ebbc269a099a90d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "published_at": "2026-12-21T00:10:26+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-31721115eaa4a358",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fb1d7aad9a8eb9e7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "published_at": "2026-12-20T23:46:22+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e0cde62c8ec0909b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "published_at": "2026-12-20T23:32:15+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4b95d0a002464246",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "published_at": "2026-12-20T23:31:06+00:00",
+      "collected_at": "2026-12-21T05:35:30+00:00",
+      "metadata": {}
     }
   ]
 }
