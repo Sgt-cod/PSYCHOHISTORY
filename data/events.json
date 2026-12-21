@@ -49520,6 +49520,1842 @@
       "published_at": "2026-12-20T23:31:06+00:00",
       "collected_at": "2026-12-21T05:35:30+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-c3e26ec6e326931d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "CHARBONE Completes First UHP Helium Sale and Shipment to Europe",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/pr-newswire/charbone-completes-first-uhp-helium-sale-and-shipment-to-europe",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f6ee9c7959b75703",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Andean Precious Metals Reports Updated Technical Studies for the Golden Queen Mine",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/andean-precious-metals-reports-updated-technical-studies-for-the-golden-queen-mine",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c3192fadc7439de9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Tamil Nadu must also speak in one voice : MK Stalin calls for all - party meet over Mekedatu dam issue",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/India/20261221/4535779.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f09f2e28ab3917f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "India and EU deepen research ties with Horizon Europe deal",
+      "summary": "",
+      "source": "thepienews.com",
+      "domain": "thepienews.com",
+      "url": "https://thepienews.com/india-and-eu-deepen-research-ties-with-horizon-europe-deal",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-163e984786d21762",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Israel Is a Terrorist State . Hope You Have a Great Day ! Deleted Posts Reveal How New York Magazine Top Staff Are Consumed By Hatred of Israel , Capitalism , and the NYPD",
+      "summary": "",
+      "source": "freebeacon.com",
+      "domain": "freebeacon.com",
+      "url": "https://freebeacon.com/media/israel-is-a-terrorist-state-hope-you-have-a-great-day-deleted-posts-reveal-how-new-york-magazines-top-staff-are-consumed-by-hatred-of-israel-capitalism-and-the-nypd",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b002562d83e698aa",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Windfarm developer rejects call to raise community benefits",
+      "summary": "",
+      "source": "bordertelegraph.com",
+      "domain": "bordertelegraph.com",
+      "url": "https://www.bordertelegraph.com/news/peebles/26823671.windfarm-developer-rejects-call-raise-community-benefits",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-376d1717f8c8cca5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "FORECAST : Winter storm brings wind , snow and the coldest air of the season",
+      "summary": "",
+      "source": "abc15.com",
+      "domain": "abc15.com",
+      "url": "https://www.abc15.com/weather/most-accurate-forecast-winter-storm-hits-arizona-monday-tuesday-with-a-hard-freeze-to-follow",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-081e0267d39289ae",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+      "summary": "",
+      "source": "2news.com",
+      "domain": "2news.com",
+      "url": "https://www.2news.com/news/world/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people/article_992aad6b-d3bc-5843-996f-4356275ac4af.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ef477f51d396624",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Exhibitions , January 2027 | Maine Antique Digest",
+      "summary": "",
+      "source": "maineantiquedigest.com",
+      "domain": "maineantiquedigest.com",
+      "url": "https://www.maineantiquedigest.com/stories/exhibitions-january-2027/10746",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7781efbcda659319",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Steele : Gakpo and Mac Allister have made doubters look silly",
+      "summary": "",
+      "source": "empireofthekop.com",
+      "domain": "empireofthekop.com",
+      "url": "https://www.empireofthekop.com/2026/12/21/lewis-steele-praises-liverpool-duo-who-made-doubters-look-silly",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Spain",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a5bc693ec1a70cc2",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "New Parliament building cost ₹1 , 275 crore against original estimate of ₹971 crore : Centre tells Rajya Sabha",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/new-parliament-building-cost-1-275-crore-against-original-estimate-of-971-crore-centre-tells-rajya-sabha-101797856303164.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8586d9410f8199b9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "From gym fuel to everyday snack : What next for the protein bar ?",
+      "summary": "",
+      "source": "foodbev.com",
+      "domain": "foodbev.com",
+      "url": "https://www.foodbev.com/news/from-gym-fuel-to-everyday-snack-what-s-next-for-the-protein-bar",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e2c05255ad81674",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+      "summary": "",
+      "source": "cnbc.com",
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7b74ed5556a81608",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "US futures climb following last week blistering pace",
+      "summary": "",
+      "source": "2news.com",
+      "domain": "2news.com",
+      "url": "https://www.2news.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_21b12ce6-ed68-5378-b53b-6b530e558e21.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-38f8a33fde5101ad",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "El Niño flooding raises a tough question : should communities move ?",
+      "summary": "",
+      "source": "ksmu.org",
+      "domain": "ksmu.org",
+      "url": "https://www.ksmu.org/2026-12-21/el-nino-flooding-raises-a-tough-question-should-communities-move",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3cc439812c6dcf8f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Fortune Tech : What really holding the AI boom back",
+      "summary": "",
+      "source": "fortune.com",
+      "domain": "fortune.com",
+      "url": "https://fortune.com/2026/12/21/whats-really-holding-ai-boom-back",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5a1672b9768b7d3d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Houston Best New Restaurants of 2026",
+      "summary": "",
+      "source": "houstoniamag.com",
+      "domain": "houstoniamag.com",
+      "url": "https://www.houstoniamag.com/eat-and-drink/best-new-houston-restaurant-openings-rap-sheet-2026",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c013fa2c8229573",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Struggling Americans turn to buy now , pay later loans for groceries",
+      "summary": "",
+      "source": "ksmu.org",
+      "domain": "ksmu.org",
+      "url": "https://www.ksmu.org/2026-12-21/struggling-americans-turn-to-buy-now-pay-later-loans-for-groceries",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4cc05b3821ae7751",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Current price of oil as of Dec . 21 , 2026",
+      "summary": "",
+      "source": "fortune.com",
+      "domain": "fortune.com",
+      "url": "https://fortune.com/article/price-of-oil-12-21-2026",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd08895b9d007329",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ukraine claims 83 % success rate in intercepting Russian drones",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/russia-ukraine-war/ukraine-claims-83-success-rate-in-intercepting-russian-drones/4165626",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-31539e695db0cd93",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "A new generation of conservatives face an uncertain future after Trump",
+      "summary": "",
+      "source": "ypradio.org",
+      "domain": "ypradio.org",
+      "url": "https://www.ypradio.org/npr-news/2026-12-21/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-571f1d29d728f283",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "CHARBONE Completes First UHP Helium Sale and Shipment to Europe",
+      "summary": "",
+      "source": "nugget.ca",
+      "domain": "nugget.ca",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/charbone-completes-first-uhp-helium-sale-and-shipment-to-europe",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb48dcf3c36cbf00",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "London ugliest bollards ( and some of its best )",
+      "summary": "",
+      "source": "cityam.com",
+      "domain": "cityam.com",
+      "url": "https://www.cityam.com/londons-ugliest-bollards-and-some-of-its-best",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b34991b58e21f77f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+      "summary": "",
+      "source": "clickorlando.com",
+      "domain": "clickorlando.com",
+      "url": "https://www.clickorlando.com/news/world/2026/12/21/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4dbd4eff88ca96d0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Powering Every Mile : Amaron Partnered with the Tata Steel World 25K Kolkata",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/content/press-releases-ani/powering-every-mile-amaron-partnered-with-the-tata-steel-world-25k-kolkata-126122100596_1.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5fc6da4868560331",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Supreme Court gets two new judges as Centre appoints Ashwani Kumar Mishra , KM Nataraj to full strength of 38",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/india/supreme-court-gets-two-new-judges-as-centre-appoints-ashwani-kumar-mishra-km-nataraj-to-full-strength-of-38-14108647.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-945357c1606bb2d5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "BBC Breakfast announces new presenter joining Charlie Stayt after Naga Munchetty exit",
+      "summary": "",
+      "source": "liverpoolecho.co.uk",
+      "domain": "liverpoolecho.co.uk",
+      "url": "https://www.liverpoolecho.co.uk/news/tv/bbc-breakfast-announces-new-presenter-35084599",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ed3a68d1fa440da",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "PM Modi proposed 10 G20 initiatives to benefit Global South , strengthen global cooperation : EAM Jaishankar",
+      "summary": "",
+      "source": "oklahomastar.com",
+      "domain": "oklahomastar.com",
+      "url": "http://www.oklahomastar.com/news/279516603/pm-modi-proposed-10-g20-initiatives-to-benefit-global-south-strengthen-global-cooperation-eam-jaishankar",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f09c61473cc719ec",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "No Sui Gas Load Shedding from 6am to 11pm as PM orders Winter Relief",
+      "summary": "",
+      "source": "en.dailypakistan.com.pk",
+      "domain": "en.dailypakistan.com.pk",
+      "url": "https://en.dailypakistan.com.pk/21-Dec-2026/no-sui-gas-load-shedding-from-6am-to-11pm-as-pm-orders-winter-relief",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-794fa4a98532c637",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Americans keep traveling despite a costly year for flights and road trips",
+      "summary": "",
+      "source": "reflector.com",
+      "domain": "reflector.com",
+      "url": "http://www.reflector.com/news/national/americans-keep-traveling-despite-a-costly-year-for-flights-and-road-trips/article_0f23e9cb-b2d2-54bd-a9d5-52864730b479.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f80db12002e363c4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "AGF Investments Announces Estimated December Cash Distributions for AGF Investments ETFs for 2026",
+      "summary": "",
+      "source": "owensoundsuntimes.com",
+      "domain": "owensoundsuntimes.com",
+      "url": "https://www.owensoundsuntimes.com/press-releases/globe-newswire/agf-investments-announces-estimated-december-cash-distributions-for-agf-investments-etfs-for-2026",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-31a89b6b09805a1b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ben Schierer path from Fergus Falls to the Capitol marks a historic rise for western Minnesota",
+      "summary": "",
+      "source": "brainerddispatch.com",
+      "domain": "brainerddispatch.com",
+      "url": "https://www.brainerddispatch.com/news/local/ben-schierers-path-from-fergus-falls-to-the-capitol-marks-a-historic-rise-for-western-minnesota",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9c3c301ba6ceced5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Tina Daheley to join BBC Breakfast after Naga Munchetty",
+      "summary": "",
+      "source": "wimbledonguardian.co.uk",
+      "domain": "wimbledonguardian.co.uk",
+      "url": "https://www.wimbledonguardian.co.uk/news/national/uk-today/26835069.tina-daheley-join-bbc-breakfast-naga-munchetty",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-016b2427fecd9b83",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "A New Boutique Escape in Anjuna : Kamah Resort & Spa Goa Anjuna Joins Trademark Collection by Wyndham",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/content/press-releases-ani/a-new-boutique-escape-in-anjuna-kamah-resort-spa-goa-anjuna-joins-trademark-collection-by-wyndham-126122100724_1.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ce3bb2ce5b20c25c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Digit Insurance , UNDP and LeadsConnect Launch First - of - Its - Kind Individual Farm - Level Crop Insurance Cover Across Four States",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/content/press-releases-ani/digit-insurance-undp-and-leadsconnect-launch-first-of-its-kind-individual-farm-level-crop-insurance-cover-across-four-states-126122100772_1.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8082fdfafa1d2283",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-977d335aac7e3324",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "New Lidl item dries clothes without tumble dryer faster and it out this Thursday",
+      "summary": "",
+      "source": "mirror.co.uk",
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/money/shopping-deals/new-lidl-item-dries-clothes-37999384",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70f7d610a230cd03",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Lupin Launches Esiflo® GreenHaler , Pioneering Sustainable Respiratory Care in India",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/content/press-releases-ani/lupin-launches-esiflo-greenhaler-pioneering-sustainable-respiratory-care-in-india-126122100939_1.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a272c1e6e9435ffd",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "AGF Investments Announces Estimated December Cash Distributions for AGF Investments ETFs for 2026",
+      "summary": "",
+      "source": "nugget.ca",
+      "domain": "nugget.ca",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/agf-investments-announces-estimated-december-cash-distributions-for-agf-investments-etfs-for-2026",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6966f7181f4efac1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "In shock , disbelief : Friends and colleagues mourn Hau Hoang , Vietnamese YouTube star with eight million followers",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/039in-shock-disbelief039-friends-and-colleagues-mourn-hau-hoang-vietnamese-youtube-star-with-eight-million-followers",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13ee6698efd57b08",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "El Niño flooding raises a tough question : should communities move ?",
+      "summary": "",
+      "source": "whro.org",
+      "domain": "whro.org",
+      "url": "https://www.whro.org/2026-12-21/el-nino-flooding-raises-a-tough-question-should-communities-move",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cbca943fb9b4154f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "6 Orphanages , Gambaga women camp receive support from Lordina Foundation",
+      "summary": "",
+      "source": "graphic.com.gh",
+      "domain": "graphic.com.gh",
+      "url": "https://www.graphic.com.gh/news/general-news/ghana-news-6-orphanages-gambaga-womens-camp-receive-support-from-lordina-foundation.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bd0ac5fb2166641e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0fec538477a56d2c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The cost of food in 2026 : Here how prices changed",
+      "summary": "",
+      "source": "citizen.co.za",
+      "domain": "citizen.co.za",
+      "url": "https://www.citizen.co.za/business/personal-finance/the-cost-of-food-in-2026-heres-how-prices-changed",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5504ab42ae242f3e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "We may not be able to get to you : Kindersley fire chief issues warning about travelling in winter storm - WestCentralOnline : West Central Saskatchewan latest news , sports , weather , community events .",
+      "summary": "",
+      "source": "westcentralonline.com",
+      "domain": "westcentralonline.com",
+      "url": "https://westcentralonline.com/articles/we-may-not-be-able-to-get-to-you-kindersley-fire-chief-issues-warning-about-travelling-in-winter-storm",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8ba30fee9c7a41d1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Energy security : NNPC / Seplat JV donates $6 . 16m airstrip , 3 aircraft to Nigerian Air Force",
+      "summary": "",
+      "source": "nationalaccordnewspaper.com",
+      "domain": "nationalaccordnewspaper.com",
+      "url": "https://nationalaccordnewspaper.com/energy-security-nnpc-seplat-jv-donates-6-16m-airstrip-3-aircraft-to-nigerian-air-force",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9699f97840c12ae4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The Church Of Jesus Christ Deepens Christmas Humanitarian Outreach – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/21/the-church-of-jesus-christ-deepens-christmas-humanitarian-outreach-2",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-11af01fa08c4c21c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Editorial : Obama to Democrats : We have to build things",
+      "summary": "",
+      "source": "standardspeaker.com",
+      "domain": "standardspeaker.com",
+      "url": "https://www.standardspeaker.com/2026/12/21/editorial-obama-to-democrats-we-have-to-build-things",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf89dc2f363ab4f9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Philadelphia - area data centers : Key takeaways for 2027",
+      "summary": "",
+      "source": "whyy.org",
+      "domain": "whyy.org",
+      "url": "https://whyy.org/articles/data-center-philadelphia-area-2026-explainer",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72d475ed5c0ebce1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "US futures climb following last week blistering pace",
+      "summary": "",
+      "source": "reflector.com",
+      "domain": "reflector.com",
+      "url": "http://www.reflector.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_e39ffa9d-9412-59df-a2e3-0e1ff7a52a4d.html",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-51ed067c7aa910a0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Expanding orange orchards creates jobs , supports livelihoods in Afghanistan Nangarhar",
+      "summary": "",
+      "source": "heraldglobe.com",
+      "domain": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279516580/expanding-orange-orchards-creates-jobs-supports-livelihoods-in-afghanistan-nangarhar",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-623cbb1bc51c26d5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Nvidia stock faces an $80 billion question",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/nvidia-stock-faces-80-billion-020300000.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f1250714b74ad829",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
+      "summary": "",
+      "source": "azerbaijannews.net",
+      "domain": "azerbaijannews.net",
+      "url": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0b2a1647e5c5e8fc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Retail flow moderation can trigger market volatility : Sandip Bansal",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-197f4c2ab55691af",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Nigeria : EFCC Goes to Supreme Court Over Order Directing Unfreezing of Aisha Achimugu Bank Accounts",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612210066.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02c5505a24ca82e2",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Nigeria : NNPC / Seplat Energy Joint Venture Donates $6 . 16 Million Eket Airstrip , Three Aircraft to NAF",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612210151.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dd46f8f71d9b1c4f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "US households using natural gas expected to spend less on heat this winter , government forecasts",
+      "summary": "",
+      "source": "mysuncoast.com",
+      "domain": "mysuncoast.com",
+      "url": "https://www.mysuncoast.com/2026/12/21/us-households-using-natural-gas-expected-spend-less-heat-this-winter-government-forecasts",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d42e4568e6aae892",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "US provides over $11M in urgent assistance for Fiji drought response",
+      "summary": "",
+      "source": "fijivillage.com",
+      "domain": "fijivillage.com",
+      "url": "https://www.fijivillage.com/news/us-provides-over-11m-in-urgent-assistance-for-fiji-s-drought-response-9c989e",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Fiji",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e8db45441be7b0dc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Sri Lanka Purple Software expands into advanced AI engineering to enable global enterprises",
+      "summary": "",
+      "source": "ft.lk",
+      "domain": "ft.lk",
+      "url": "https://www.ft.lk/it-telecom-tech/Sri-Lanka-s-Purple-Software-expands-into-advanced-AI-engineering-to-enable-global-enterprises/50-801822",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-282b3ac57f737790",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The AI productivity drag",
+      "summary": "",
+      "source": "businesstimes.com.sg",
+      "domain": "businesstimes.com.sg",
+      "url": "https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4230febd74c1b085",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "PM Modi takes naraaz phupha jibe at Opposition ahead of Parliament winter session",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/pm-modi-takes-naraaz-phupha-jibe-at-opposition-ahead-of-parliament-winter-session-101797829788813.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-71b17dee425dab32",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
+      "summary": "",
+      "source": "arabherald.com",
+      "domain": "arabherald.com",
+      "url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-213b4af535276c3d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
+      "summary": "",
+      "source": "caribbeanherald.com",
+      "domain": "caribbeanherald.com",
+      "url": "http://www.caribbeanherald.com/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5516b280e6a29b32",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
+      "summary": "",
+      "source": "business-standard.com",
+      "domain": "business-standard.com",
+      "url": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6b5bacb976470cc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Houthi military spokesperson claims Saudi coalition conducted 146 airstrikes across Yemen in 24 hours",
+      "summary": "",
+      "source": "arabherald.com",
+      "domain": "arabherald.com",
+      "url": "http://www.arabherald.com/news/279515761/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2967d48e58cb2766",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Nigeria : Can NNPC China Deal Break the Refinery Jinx ?",
+      "summary": "",
+      "source": "allafrica.com",
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612210163.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3badf946e3e5e849",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Tarot card reading for December 21 , 2026 : The Moon card encourages you to trust your intuition and let ambiguous situations unfold",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/astrology/horoscope/tarot-card-reading-for-december-21-2026-101797765858923.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cdcea73b8492ab11",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Winter solstice 2026 : When is the first day of winter ?",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/winter-solstice-2026-first-day-050133000.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6932ef65834a4a75",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "AI - powered hacking kits supercharge cyber criminals",
+      "summary": "",
+      "source": "ewn.co.za",
+      "domain": "ewn.co.za",
+      "url": "https://www.ewn.co.za/2026/12/21/ai-powered-hacking-kits-supercharge-cyber-criminals",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f1bdb5866646eebe",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Huawei hosts dialogue on battery storage and Sri Lanka renewable energy future",
+      "summary": "",
+      "source": "ft.lk",
+      "domain": "ft.lk",
+      "url": "https://www.ft.lk/business/Huawei-hosts-dialogue-on-battery-storage-and-Sri-Lanka-s-renewable-energy-future/34-801813",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54cb55fdd9b8466a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Rahul Gandhi gives adjournment notice on Adivasi rights",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-gives-adjournment-notice-on-adivasi-rights-unusual-move-for-lop-101797829625875.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c01929c708810341",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Tim Spector : I avoid plane food . It disappointing",
+      "summary": "",
+      "source": "thetimes.com",
+      "domain": "thetimes.com",
+      "url": "https://www.thetimes.com/travel/inspiration/tim-spector-we-were-robbed-at-knifepoint-in-sicily-9jbtlpvc7",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13c8c1f5983538f4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ditch pressure washers to clean patio moss as 1 simple household item works better",
+      "summary": "",
+      "source": "liverpoolecho.co.uk",
+      "domain": "liverpoolecho.co.uk",
+      "url": "https://www.liverpoolecho.co.uk/news/property/clean-patio-without-pressure-washer-35019065",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d562f49921ebdad0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "India Holds Just 1 % Of Canada $550 Billion Market",
+      "summary": "",
+      "source": "rediff.com",
+      "domain": "rediff.com",
+      "url": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-194e73b3e7805cab",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Global study examines how introduced animals affect Hawaiʻi forests | University of Hawaiʻi System News",
+      "summary": "",
+      "source": "hawaii.edu",
+      "domain": "hawaii.edu",
+      "url": "https://www.hawaii.edu/news/2026/12/20/introduced-animals-affect-hawaii-forests",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c948f2790942b0a5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "WHO assesses MERS outbreak as China confirms 3 cases , first since 2015 , says source of infection undetermined",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/who-assesses-mers-outbreak-as-china-confirms-3-cases-first-since-2015-says-source-of-infection-undetermined-101797825619328.html",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21e22576124bb6d8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The War of the Machines : 20262075 . The Industrialization of Death",
+      "summary": "",
+      "source": "bangladeshsun.com",
+      "domain": "bangladeshsun.com",
+      "url": "http://www.bangladeshsun.com/news/279515855/the-war-of-the-machines-20262075-the-industrialization-of-death",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d2b06913ab67ddc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "I used Fairy Liquid and Astonish spray to clean my greasy air fryer – 1 clear winner",
+      "summary": "",
+      "source": "liverpoolecho.co.uk",
+      "domain": "liverpoolecho.co.uk",
+      "url": "https://www.liverpoolecho.co.uk/news/property/air-fryer-cleaning-fairy-astonish-35069731",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62efcd60aea21b6a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "A rough year for Nifty , a big opportunity in 2027 : 10 bold moves to make money",
+      "summary": "",
+      "source": "economictimes.indiatimes.com",
+      "domain": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/a-rough-year-for-nifty-a-big-opportunity-in-2027-10-bold-moves-to-make-money/articleshow/136911445.cms",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6bd5bf636b334eb7",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The Absolute Best Plumber in Surrey , BC",
+      "summary": "",
+      "source": "zimbio.com",
+      "domain": "zimbio.com",
+      "url": "https://www.zimbio.com/best-plumbers-in-surrey-bc",
+      "published_at": "2026-12-21T06:15:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-28a1b3b04d77c4a9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:54:41+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d8d1836130999150",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T13:26:08+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-143a2ec0a7049fed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T13:08:30+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1d5a3701ea470a4d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T14:53:39+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2d9ea86f114f0519",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T16:47:35+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6e4386ddde0e1e5e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T13:01:36+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cbcdf3a0f5ddeab8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T15:23:05+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6b9a607cb388554f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:47:35+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2a913ecb26769223",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:15:31+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0dba65d184ccdf0c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T10:43:28+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-254805639631122d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T06:10:07+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cb61b20e8aa3252a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China detains 60 people in diseased pork scandal",
+      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T05:06:46+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-02b9bf31ba8e6dad",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T05:29:11+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d857dccfea5d2f02",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T12:31:25+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6086432dc2f9d59a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T06:24:40+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7e1a5094fc29a7d1",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e80049cc91593c78",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f54d8346bcaef949",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-33114252f38577f6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Sudan gold mine collapse kills at least 30 people",
+      "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+      "published_at": "2026-12-21T17:32:06+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a0ed191912ab0646",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia accused of involvement in deadly Serbia factory blasts",
+      "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+      "published_at": "2026-12-21T17:08:05+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-989ab0c5753d7eb3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rory Stewart: The United States may no longer be on our side",
+      "summary": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-00c7544eba17353f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+      "summary": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+      "published_at": "2026-12-21T16:51:09+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f510738703906234",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France’s foreign minister briefly visits Gaza",
+      "summary": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "published_at": "2026-12-21T16:47:53+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a17d15c0b5b12f49",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Serbian police arrest former PM and eight others over corruption",
+      "summary": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+      "published_at": "2026-12-21T16:08:26+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-15fa4e7ee4b9be17",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+      "summary": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+      "published_at": "2026-12-21T16:08:03+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a6c522152318b5d3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Is UK PM Andy Burnham on track to end homelessness?",
+      "summary": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+      "published_at": "2026-12-21T16:04:15+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-668a290e75594e16",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "At least three killed after Israel shells UNRWA building in Gaza",
+      "summary": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+      "published_at": "2026-12-21T16:01:21+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4938e3976aabdb43",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+      "summary": "Government faces uphill struggle to fulfil PM's pledge to get rough sleepers off the streets in time for Christmas.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+      "published_at": "2026-12-21T15:49:22+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-941c0b1acb4ebac4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "summary": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+      "published_at": "2026-12-21T15:48:12+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0e008d2ddb05572e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "summary": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+      "published_at": "2026-12-21T14:34:22+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0590049c18c06481",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Football match in Benin halted after swarm of bees invades pitch",
+      "summary": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+      "published_at": "2026-12-21T14:01:14+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e269e36c6de8d5b6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+      "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+      "published_at": "2026-12-21T13:40:58+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7b5b44ae6a83c7a5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+      "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+      "published_at": "2026-12-21T13:24:24+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0c4c0ab913865cc6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+      "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+      "published_at": "2026-12-21T13:13:56+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fad45fea1151b672",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+      "summary": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
+      "published_at": "2026-12-21T12:49:40+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a2b620b5cf5e4dc2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+      "summary": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+      "published_at": "2026-12-21T12:13:02+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f5fc6c5af73a4842",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+      "summary": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+      "published_at": "2026-12-21T12:12:28+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-09dc7d4505e23a43",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "French FM enters Gaza, calls on Israel to lift blockade",
+      "summary": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+      "published_at": "2026-12-21T12:12:28+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-da69fb83420086cc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "published_at": "2026-12-21T11:59:08+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0fb7ec81740b2e4a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Manchester United fans watch their team sink to 90-year low",
+      "summary": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+      "published_at": "2026-12-21T11:43:14+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c143722d244c3c70",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+      "summary": "Demonstrators condemn new Victoria government's plan to dump groundbreaking treaty 12 months after signing.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+      "published_at": "2026-12-21T11:34:23+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-639fc9e5c2b6e3d3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+      "summary": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+      "published_at": "2026-12-21T11:25:43+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9ae0493560162a33",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "summary": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "published_at": "2026-12-21T10:51:04+00:00",
+      "collected_at": "2026-12-21T17:54:22+00:00",
+      "metadata": {}
     }
   ]
 }
