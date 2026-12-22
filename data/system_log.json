@@ -2617,6 +2617,33 @@
         "duplicates_merged": 438,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-22T02:10:18+00:00",
+      "level": "INFO",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124854,
+        "collected": 192,
+        "new_events": 134,
+        "sources_ok": 52,
+        "sources_failed": 0,
+        "failures": []
+      }
+    },
+    {
+      "time": "2026-12-22T02:10:24+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 3640,
+        "clusters": 3185,
+        "new_or_rebuilt": 3185,
+        "duplicates_merged": 455,
+        "indicator_alerts": 3
+      }
     }
   ]
 }

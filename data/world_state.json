@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "observing",
-  "last_update": "2026-12-21T17:54:39+00:00",
-  "events_monitored": 3506,
+  "last_update": "2026-12-22T02:10:24+00:00",
+  "events_monitored": 3640,
   "active_forecasts": 35,
   "closed_forecasts": 0,
-  "clusters": 3068,
+  "clusters": 3185,
   "indicator_alerts": [
     {
       "indicator": "SP.POP.TOTL",
@@ -32,10 +32,10 @@
       "label": "Crescimento populacional (% anual)",
       "country": "GBR",
       "date": "2025",
-      "value": 0.296898638478743,
+      "value": 0.318483080496787,
       "previous": 1.09574630336216,
-      "change": -0.7988,
-      "zscore": -4.57
+      "change": -0.7773,
+      "zscore": -4.45
     }
   ],
   "last_analysis": "2026-12-21T17:13:51+00:00",
