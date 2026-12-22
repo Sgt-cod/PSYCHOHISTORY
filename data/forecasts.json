@@ -2193,6 +2193,69 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Em momentos de elevada tensão geopolítica no Oriente Médio, a frequência semestral de ataques a embarcações em pontos de estrangulamento marítimo historicamente oscila entre 30% e 40%.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261222-d1dcc3",
+      "type": "ai_analysis",
+      "created_at": "2026-12-22T15:24:49+00:00",
+      "description": "O governo dos EUA anunciará a inclusão de pelo menos 3 novas empresas chinesas de tecnologia na 'Entity List' do Departamento de Comércio até junho de 2027.",
+      "category": "economy",
+      "probability": 0.6119,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-20",
+      "resolution_criteria": "Publicação oficial no Federal Register pelo Bureau of Industry and Security (BIS) dos EUA listando pelo menos 3 novas entidades chinesas.",
+      "indicators": [
+        "Expansão de listas negras comerciais",
+        "Restrições a semicondutores"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-a601ed24888b03dd",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "relevance": 0.377
+        },
+        {
+          "cluster_id": "CLU-07620327e820e851",
+          "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
+          "relevance": 0.368
+        }
+      ],
+      "sources": [
+        {
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
+          "domain": "economictimes.indiatimes.com"
+        }
+      ],
+      "assumptions": [
+        "A política de contenção tecnológica dos EUA contra a China permanecerá inalterada.",
+        "A tensão comercial bilateral continuará a escalar."
+      ],
+      "invalidating_factors": [
+        "Acordo diplomático de desescalada comercial entre EUA e China.",
+        "Mudança drástica na política externa dos EUA após pressão de lobbies corporativos."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status quo sem novas sanções específicas.",
+        "Sanções direcionadas a setores diferentes de tecnologia."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.45 (heurística a calibrar na Etapa 7)",
+      "data_quality": "high",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.6119,
+      "rarity": "common",
+      "resolution_source": "Federal Register / U.S. Department of Commerce",
+      "base_rate": 0.45,
+      "base_rate_reasoning": "Historicamente, o uso de sanções comerciais contra empresas chinesas tem sido uma ferramenta frequente e recorrente da política externa dos EUA.",
+      "baseline_probability": 0.45
     }
   ]
 }

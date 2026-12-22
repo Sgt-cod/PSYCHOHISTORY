@@ -202,6 +202,20 @@
         }
       ],
       "justification": "O agravamento das tensões no Golfo Pérsico e o aumento de ações milicianas na região elevam a probabilidade de incidentes de segurança envolvendo mísseis ou drones."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-22T15:25:06+00:00",
+      "previous_probability": 0.3069,
+      "new_probability": 0.4399,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-a601ed24888b03dd",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "relevance": 0.377
+        }
+      ],
+      "justification": "A persistência da dívida federal elevada e a reorganização comercial sugerem que o Fed pode manter taxas altas por mais tempo para conter pressões inflacionárias decorrentes de barreiras comerciais, reduzindo a probabilidade de cortes imediatos."
     }
   ]
 }
