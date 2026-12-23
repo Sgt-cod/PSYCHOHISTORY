@@ -216,6 +216,29 @@
         }
       ],
       "justification": "A persistência da dívida federal elevada e a reorganização comercial sugerem que o Fed pode manter taxas altas por mais tempo para conter pressões inflacionárias decorrentes de barreiras comerciais, reduzindo a probabilidade de cortes imediatos."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-23T15:17:01+00:00",
+      "previous_probability": 0.4399,
+      "new_probability": 0.2847,
+      "new_evidence": [
+        {
+          "type": "market_update",
+          "markets": [
+            {
+              "source": "polymarket",
+              "title": "Will no Fed rate cuts happen in 2027?",
+              "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
+              "probability": 0.56,
+              "p_adjusted": 0.3072,
+              "volume": 77951.638222,
+              "close_time": "2028-01-01T04:59:00Z"
+            }
+          ]
+        }
+      ],
+      "justification": "Atualização do preço dos mercados preditivos de referência."
     }
   ]
 }

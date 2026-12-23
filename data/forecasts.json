@@ -2256,6 +2256,59 @@
       "base_rate": 0.45,
       "base_rate_reasoning": "Historicamente, o uso de sanções comerciais contra empresas chinesas tem sido uma ferramenta frequente e recorrente da política externa dos EUA.",
       "baseline_probability": 0.45
+    },
+    {
+      "id": "FC-20261223-21d589",
+      "type": "ai_analysis",
+      "created_at": "2026-12-23T15:17:01+00:00",
+      "description": "O governo do Irã anunciará formalmente a imposição de novas exigências financeiras ou reparações de guerra contra pelo menos dois estados árabes vizinhos nos próximos 90 dias.",
+      "category": "geopolitics",
+      "probability": 0.3543,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-23",
+      "resolution_criteria": "Anúncio oficial por porta-voz do governo ou Ministério das Relações Exteriores do Irã, reportado por pelo menos duas agências de notícias internacionais.",
+      "indicators": [
+        "CLU-8760d7e9a1263494",
+        "CLU-6f60e5742801262f"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-8760d7e9a1263494",
+          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+          "relevance": 0.717
+        }
+      ],
+      "sources": [
+        {
+          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+          "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "O Irã continuará a usar a pressão financeira como ferramenta de barganha geopolítica.",
+        "A instabilidade no Iraque e a tensão com os EUA incentivam o Irã a buscar alavancagem regional."
+      ],
+      "invalidating_factors": [
+        "Desescalada diplomática repentina entre Irã e países do Golfo.",
+        "Foco exclusivo do Irã em questões internas de energia."
+      ],
+      "alternative_scenarios": [
+        "Irã mantém a retórica, mas não formaliza exigências financeiras.",
+        "Irã foca em acordos de cooperação em vez de reparações."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.1 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.45,
+      "p_ai_shrunk": 0.3543,
+      "rarity": "rare",
+      "resolution_source": "Agências de notícias internacionais (Reuters, AP, AFP).",
+      "base_rate": 0.1,
+      "base_rate_reasoning": "Exigências formais de reparações de guerra entre estados soberanos em tempos de paz relativa são eventos pouco frequentes.",
+      "baseline_probability": 0.1
     }
   ]
 }
