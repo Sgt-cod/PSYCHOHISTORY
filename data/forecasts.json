@@ -2309,6 +2309,70 @@
       "base_rate": 0.1,
       "base_rate_reasoning": "Exigências formais de reparações de guerra entre estados soberanos em tempos de paz relativa são eventos pouco frequentes.",
       "baseline_probability": 0.1
+    },
+    {
+      "id": "FC-20261224-0f1e20",
+      "type": "ai_analysis",
+      "created_at": "2026-12-24T15:12:16+00:00",
+      "description": "O governo dos EUA anunciará novas sanções contra pelo menos 5 entidades ou indivíduos iranianos adicionais devido ao apoio a ataques de drones no Estreito de Ormuz até junho de 2027.",
+      "category": "geopolitics",
+      "probability": 0.7231,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-22",
+      "resolution_criteria": "Publicação oficial pelo Departamento do Tesouro dos EUA (OFAC) listando pelo menos 5 novos alvos iranianos vinculados a atividades de drones no Estreito de Ormuz.",
+      "indicators": [
+        "Aumento de ataques de drones no Estreito de Ormuz",
+        "Retórica hostil EUA-Irã",
+        "Sanções prévias"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-8432b03c8189d3c4",
+          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+          "relevance": 0.64
+        },
+        {
+          "cluster_id": "CLU-31721115eaa4a358",
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "relevance": 0.732
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A escalada no Estreito de Ormuz continuará exigindo resposta diplomática/econômica dos EUA.",
+        "O governo dos EUA manterá a política de pressão máxima via sanções."
+      ],
+      "invalidating_factors": [
+        "Acordo diplomático repentino entre EUA e Irã",
+        "Redução drástica de ataques de drones na região"
+      ],
+      "alternative_scenarios": [
+        "Apenas sanções simbólicas contra entidades menores",
+        "Ação militar direta em vez de sanções econômicas"
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.6 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.75,
+      "p_ai_shrunk": 0.7231,
+      "rarity": "common",
+      "resolution_source": "U.S. Department of the Treasury (OFAC) press releases",
+      "base_rate": 0.6,
+      "base_rate_reasoning": "Sanções são a ferramenta padrão de política externa dos EUA para crises regionais recorrentes.",
+      "baseline_probability": 0.6
     }
   ]
 }
