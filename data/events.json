@@ -58133,6 +58133,1973 @@
       "published_at": "2026-12-23T19:10:14+00:00",
       "collected_at": "2026-12-24T00:19:59+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-5774525e39f0d5c3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "philippinetimes.com",
+      "domain": "philippinetimes.com",
+      "url": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-36b7400e16aa08df",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NAED Opens Online University Program to Train the Engineers Who Will Power the Next Generation of Satellites on Its PV - 1 and PV - 2 Tandem Space Cell Lines",
+      "summary": "",
+      "source": "standard-freeholder.com",
+      "domain": "standard-freeholder.com",
+      "url": "https://www.standard-freeholder.com/press-releases/globe-newswire/naed-opens-online-university-program-to-train-the-engineers-who-will-power-the-next-generation-of-satellites-on-its-pv-1-and-pv-2-tandem-space-cell-lines",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cda0e4b28a52de05",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "MaliyoCON 2 : The Visibility Battle Facing Africa Emerging Game Developers – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/24/maliyocon-2-the-visibility-battle-facing-africas-emerging-game-developers",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-07e80500a72ac558",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "summary": "",
+      "source": "wcvb.com",
+      "domain": "wcvb.com",
+      "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-09b14a625dae94e0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Why 2027 Must be the Year of AI - Clean Energy Convergence",
+      "summary": "",
+      "source": "rtoinsider.com",
+      "domain": "rtoinsider.com",
+      "url": "https://www.rtoinsider.com/153991-why-2027-must-be-the-year-of-ai-clean-energy-convergence",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6d7624506799150b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Conservatives Used to Believe in Creative Destruction",
+      "summary": "",
+      "source": "townhall.com",
+      "domain": "townhall.com",
+      "url": "https://townhall.com/news/dmitri-bolt/2026/12/23/creative-destruction-is-the-key-to-propserity-n2688605",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a292e49862d209c2",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Police to review cybersecurity law as attacks on critical infrastructure exceed 10 , 000 a day",
+      "summary": "",
+      "source": "macaudailytimes.com.mo",
+      "domain": "macaudailytimes.com.mo",
+      "url": "https://macaudailytimes.com.mo/police-to-review-cybersecurity-law-as-attacks-on-critical-infrastructure-exceed-10000-a-day.html",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Macau",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fd6e26ba1094262",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "CZR Exchange Completes Website and Mobile App Redesign Two Weeks After CZR V1 Launch",
+      "summary": "",
+      "source": "albuquerqueexpress.com",
+      "domain": "albuquerqueexpress.com",
+      "url": "http://www.albuquerqueexpress.com/news/279521705/czr-exchange-completes-website-and-mobile-app-redesign-two-weeks-after-czr-v1-launch",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-681c80eabb0374ac",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks Is Santa real",
+      "summary": "",
+      "source": "fox8tv.com",
+      "domain": "fox8tv.com",
+      "url": "https://fox8tv.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02aa0c1e1a1d403c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+      "summary": "",
+      "source": "whec.com",
+      "domain": "whec.com",
+      "url": "https://www.whec.com/ap-top-news/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d4df8d418b7cdc06",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks Is Santa real",
+      "summary": "",
+      "source": "ktxs.com",
+      "domain": "ktxs.com",
+      "url": "https://ktxs.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-968613261aac9129",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+      "summary": "",
+      "source": "businessinsider.com",
+      "domain": "businessinsider.com",
+      "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-718fedae85509d40",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Let kindness be contagious this Christmas",
+      "summary": "",
+      "source": "standard-freeholder.com",
+      "domain": "standard-freeholder.com",
+      "url": "https://www.standard-freeholder.com/opinion/community-editorial-board-kindness-contagious-christmas",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a68f83787db6ec4a",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Small firms fear hacks as government shuts services",
+      "summary": "",
+      "source": "illawarramercury.com.au",
+      "domain": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1467b478884a90cf",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Can AI spot a phone scam ? One 82 - year - old tests the chatbots | The Daily Advertiser",
+      "summary": "",
+      "source": "dailyadvertiser.com.au",
+      "domain": "dailyadvertiser.com.au",
+      "url": "https://www.dailyadvertiser.com.au/story/9413726/can-ai-spot-a-phone-scam-one-82-year-old-tests-the-chatbots",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e10028d34d556ff4",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+      "summary": "",
+      "source": "ktxs.com",
+      "domain": "ktxs.com",
+      "url": "https://ktxs.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-315614ad98db3328",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump extends China trade truce , holding down tariffs",
+      "summary": "",
+      "source": "inquisitr.com",
+      "domain": "inquisitr.com",
+      "url": "https://www.inquisitr.com/trump-extends-china-trade-truce",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b1ff9abc0961899",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "mexicostar.com",
+      "domain": "mexicostar.com",
+      "url": "http://www.mexicostar.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Mexico",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec3f6d73a7b34c6c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "UTM targets Southeast Asia , Portuguese - and Spanish - speaking markets in Five - Year Plan",
+      "summary": "",
+      "source": "macaudailytimes.com.mo",
+      "domain": "macaudailytimes.com.mo",
+      "url": "https://macaudailytimes.com.mo/utm-targets-southeast-asia-portuguese-and-spanish-speaking-markets-in-five-year-plan.html",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Macau",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bb8d954ed790675f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks Is Santa real",
+      "summary": "",
+      "source": "foxbaltimore.com",
+      "domain": "foxbaltimore.com",
+      "url": "https://foxbaltimore.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c61971c09f22b309",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+      "summary": "",
+      "source": "dailyadvance.com",
+      "domain": "dailyadvance.com",
+      "url": "http://www.dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-312e9f67fc9ef403",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DeLaval acquires HETWIN to advance feeding and barn automation",
+      "summary": "",
+      "source": "agrinews-pubs.com",
+      "domain": "agrinews-pubs.com:443",
+      "url": "https://www.agrinews-pubs.com:443/livestock/2026/12/23/delaval-acquires-hetwin-to-advance-feeding-and-barn-automation",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ce5f5eab6b6681c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "summary": "",
+      "source": "wsbradio.com",
+      "domain": "wsbradio.com",
+      "url": "https://www.wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b3edef391dcb594",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Small firms fear hacks as government shuts services",
+      "summary": "",
+      "source": "dailyadvertiser.com.au",
+      "domain": "dailyadvertiser.com.au",
+      "url": "https://www.dailyadvertiser.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7642ede650036c9f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Facing AI fears , Trump task force says in new memo it will enforce laws to protect Americans",
+      "summary": "",
+      "source": "whec.com",
+      "domain": "whec.com",
+      "url": "https://www.whec.com/ap-top-news/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df54bfaf2c8b6aef",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NAED Opens Online University Program to Train the Engineers Who Will Power the Next Generation of Satellites on Its PV - 1 and PV - 2 Tandem Space Cell Lines",
+      "summary": "",
+      "source": "intelligencer.ca",
+      "domain": "intelligencer.ca",
+      "url": "https://www.intelligencer.ca/press-releases/globe-newswire/naed-opens-online-university-program-to-train-the-engineers-who-will-power-the-next-generation-of-satellites-on-its-pv-1-and-pv-2-tandem-space-cell-lines",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3cf01f7578be7698",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+      "summary": "",
+      "source": "krcgtv.com",
+      "domain": "krcgtv.com",
+      "url": "https://krcgtv.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2fe55c78268deccd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+      "summary": "",
+      "source": "wpde.com",
+      "domain": "wpde.com",
+      "url": "https://wpde.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-639308f47a2f6c78",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Insurers welcome passage of weather forecasting bill",
+      "summary": "",
+      "source": "businessinsurance.com",
+      "domain": "businessinsurance.com",
+      "url": "https://www.businessinsurance.com/insurers-welcome-passage-of-weather-forecasting-bill",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e36785d586130609",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NAED Opens Online University Program to Train the Engineers Who Will Power the Next Generation of Satellites on Its PV - 1 and PV - 2 Tandem Space Cell Lines",
+      "summary": "",
+      "source": "nugget.ca",
+      "domain": "nugget.ca",
+      "url": "https://www.nugget.ca/press-releases/globe-newswire/naed-opens-online-university-program-to-train-the-engineers-who-will-power-the-next-generation-of-satellites-on-its-pv-1-and-pv-2-tandem-space-cell-lines",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae79b7fde95e3f8e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AI regulation must balance safeguards with greater adoption , says MeitY Secretary",
+      "summary": "",
+      "source": "thehindubusinessline.com",
+      "domain": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/news/ai-regulation-must-balance-safeguards-with-greater-adoption-says-meity-secretary/article71849665.ece",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73d2943aaba49f79",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Small firms fear hacks as government shuts services",
+      "summary": "",
+      "source": "greatlakesadvocate.com.au",
+      "domain": "greatlakesadvocate.com.au",
+      "url": "https://www.greatlakesadvocate.com.au/story/9413793/small-firms-fear-hacks-as-government-shuts-services",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-899301d7b01bd822",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "neworleanssun.com",
+      "domain": "neworleanssun.com",
+      "url": "http://www.neworleanssun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-108cacc3a22b6bac",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "cincinnatisun.com",
+      "domain": "cincinnatisun.com",
+      "url": "http://www.cincinnatisun.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ce3a1970d21aefd9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "summary": "",
+      "source": "wdsu.com",
+      "domain": "wdsu.com",
+      "url": "https://www.wdsu.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-482d877516f0e056",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "summary": "",
+      "source": "koat.com",
+      "domain": "koat.com",
+      "url": "https://www.koat.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8fc29fbbb9ca7180",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks Is Santa real",
+      "summary": "",
+      "source": "wwmt.com",
+      "domain": "wwmt.com",
+      "url": "https://wwmt.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7df4089834954766",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Firms Sign Strategic Deal to Enhance Engineering Data Standard – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/24/firms-sign-strategic-deal-to-enhance-engineering-data-standard",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9aa398987b2e1a25",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "USDA launches AgStatBot : New , experimental tool helps users find ag stats",
+      "summary": "",
+      "source": "agrinews-pubs.com",
+      "domain": "agrinews-pubs.com:443",
+      "url": "https://www.agrinews-pubs.com:443/business/2026/12/23/usda-launches-agstatbot-new-experimental-tool-helps-users-find-ag-stats",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-abab6df679912cc3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+      "summary": "",
+      "source": "wwmt.com",
+      "domain": "wwmt.com",
+      "url": "https://wwmt.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0c8e564908f64e59",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "TIGHTEN THE NET ON CYBERCRIME – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/24/tighten-the-net-on-cybercrime",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c229fc06fe141aca",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Thursday , December 24 , 2026 – edition no . 5100",
+      "summary": "",
+      "source": "macaudailytimes.com.mo",
+      "domain": "macaudailytimes.com.mo",
+      "url": "https://macaudailytimes.com.mo/thursday-december-24-2026-edition-no-5100.html",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Macau",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7e8c24c14431ce18",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks Is Santa real",
+      "summary": "",
+      "source": "krcgtv.com",
+      "domain": "krcgtv.com",
+      "url": "https://krcgtv.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16945d6f14dc2b05",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "albuquerqueexpress.com",
+      "domain": "albuquerqueexpress.com",
+      "url": "http://www.albuquerqueexpress.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-830acf5f7e29a5b0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Schumer makes Malta his last county tour stop",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/leader_herald/news/schumer-makes-malta-last-county-tour-stop/article_0829fe50-4703-448e-a28c-224fa20df45e.html",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-948834d8c0b033cb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks Is Santa real",
+      "summary": "",
+      "source": "wpde.com",
+      "domain": "wpde.com",
+      "url": "https://wpde.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ff2c4948fd96e6ca",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "AI Era : ITU Restates Commitment to Expand Global Digital Connectivity – THISDAYLIVE",
+      "summary": "",
+      "source": "thisdaylive.com",
+      "domain": "thisdaylive.com",
+      "url": "https://www.thisdaylive.com/2026/12/24/ai-era-itu-restates-commitment-to-expand-global-digital-connectivity",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7767cf2ea9c5b4dc",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "What 9 Days in December Revealed About America CCP Problem",
+      "summary": "",
+      "source": "theepochtimes.com",
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/opinion/what-9-days-in-december-revealed-about-americas-ccp-problem-6139404",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d8541711de5b5220",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "srilankasource.com",
+      "domain": "srilankasource.com",
+      "url": "http://www.srilankasource.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-552a6cdc25276cdd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+      "summary": "",
+      "source": "haaretz.com",
+      "domain": "haaretz.com",
+      "url": "https://www.haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de0df1c3178e3a9b",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+      "summary": "",
+      "source": "israelherald.com",
+      "domain": "israelherald.com",
+      "url": "http://www.israelherald.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c16f605db9876a5c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Current and former Vail Resort employees should be on high alert following data breach",
+      "summary": "",
+      "source": "vaildaily.com",
+      "domain": "vaildaily.com",
+      "url": "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-561d75d8f20b6c03",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "5 AI recruiting trends reshaping hiring in 2027 , and what HR leaders need to know now",
+      "summary": "",
+      "source": "1055thedove.com",
+      "domain": "1055thedove.com",
+      "url": "https://www.1055thedove.com/news/5-ai-recruiting/UVYPW22QAY3UTNKVEVPNBCMMOM",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c948d026542893ec",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Envisioning a way to help workers see their way through tasks",
+      "summary": "",
+      "source": "goshennews.com",
+      "domain": "goshennews.com",
+      "url": "https://www.goshennews.com/indiana/news/envisioning-a-way-to-help-workers-see-their-way-through-tasks/article_e70e0f88-f940-5fd2-98d4-84191fa28d40.html",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-33bc533b3c46d502",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "5 AI recruiting trends reshaping hiring in 2027 , and what HR leaders need to know now",
+      "summary": "",
+      "source": "wpxi.com",
+      "domain": "wpxi.com",
+      "url": "https://www.wpxi.com/news/5-ai-recruiting/UVYPW22QAY3UTNKVEVPNBCMMOM",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-14e15d88402aacc3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+      "summary": "",
+      "source": "batonrougepost.com",
+      "domain": "batonrougepost.com",
+      "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab049d4493720861",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Thailand is Upskilling Its Workforce to Meet the Demands of an Expanding Tech Economy ( Part 1 )",
+      "summary": "",
+      "source": "electronicdesign.com",
+      "domain": "electronicdesign.com",
+      "url": "https://www.electronicdesign.com/resources/industry-insights/article/55401031/electronic-design-thailand-is-upskilling-its-workforce-to-meet-the-demands-of-an-expanding-tech-economy-part-1",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-35588ccc5ebdacab",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "NECC launching new Center for Applied Artificial Intelligence",
+      "summary": "",
+      "source": "electric949.com",
+      "domain": "electric949.com",
+      "url": "https://www.electric949.com/necc-launching-new-center-for-applied-artificial-intelligence",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b0410dc446c94e30",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "James ODonnell • MIT Technology Review , Author at Times of San Diego",
+      "summary": "",
+      "source": "timesofsandiego.com",
+      "domain": "timesofsandiego.com",
+      "url": "https://timesofsandiego.com/author/james-odonnell-mit-technology-review",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a073594480e0f063",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "IBC Announces Promotion of Jenny Gipson as Company President",
+      "summary": "",
+      "source": "newjerseytelegraph.com",
+      "domain": "newjerseytelegraph.com",
+      "url": "http://www.newjerseytelegraph.com/news/279521290/ibc-announces-promotion-of-jenny-gipson-as-company-president",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8861f1af90a06d5e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Small businesses battle to survive wave of cyberattacks",
+      "summary": "",
+      "source": "therural.com.au",
+      "domain": "therural.com.au",
+      "url": "https://www.therural.com.au/story/9413793/small-businesses-battle-to-survive-wave-of-cyberattacks",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9d657bdaf3e7cccb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Ziina research shows stronger SME performance across the UAE in 2026",
+      "summary": "",
+      "source": "wamda.com",
+      "domain": "wamda.com",
+      "url": "https://www.wamda.com/2026/12/ziina-research-shows-stronger-sme-performance-uae-2026",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Egypt",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0adb568d5af3fa8d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | CVS Gives Pharmacists 1 Million Hours Back With AI",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-41078c7a64d1f86f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "DIAGNOS Receives Health Canada Amended Medical Device Licence of New Features to CARA System",
+      "summary": "",
+      "source": "thesudburystar.com",
+      "domain": "thesudburystar.com",
+      "url": "https://www.thesudburystar.com/press-releases/globe-newswire/diagnos-receives-health-canada-amended-medical-device-licence-of-new-features-to-cara-system",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d182f638d31a31c4",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Voters Want an End to the Iran War . Why Are Democrats So Focused on China ?",
+      "summary": "",
+      "source": "truthout.org",
+      "domain": "truthout.org",
+      "url": "https://truthout.org/articles/voters-want-an-end-to-the-iran-war-why-are-democrats-so-focused-on-china",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e40eaa1e1a83912",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | AI Headlines Are Missing a Banking Success Story",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/news/banking/2026/ai-headlines-are-missing-banking-success-story",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ad2bc92b0341082d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | AI Cyberattacks Spur Banks to Accelerate Encryption Upgrades",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-spur-banks-accelerate-encryption-upgrades",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f205f51bf605d61",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | What SAP $3B Pigment Pursuit Says About ERP Year",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-75a68a12630d80fc",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | Small Business Credit Cards Have Room to Rethink Rewards",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93408aaf5caf1121",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "A Federal and State Tug of War - Law Changes of 2026 [ Podcast ]",
+      "summary": "",
+      "source": "natlawreview.com",
+      "domain": "natlawreview.com",
+      "url": "https://natlawreview.com/article/top-employment-law-changes-2026-federal-and-state-tug-war-podcast",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-787a772a8fa336cf",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Impauer Technologies Expands PauerOne With Global Fiat On - Ramp Capabilities , Supporting Access to Digital Assets Across 180+ Countries",
+      "summary": "",
+      "source": "newjerseytelegraph.com",
+      "domain": "newjerseytelegraph.com",
+      "url": "http://www.newjerseytelegraph.com/news/279521119/impauer-technologies-expands-pauerone-with-global-fiat-on-ramp-capabilities-supporting-access-to-digital-assets-across-180-countries",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d93f70b89e34b2c",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Dosher Memorial Hospital shares holiday operation schedule following cybersecurity incident",
+      "summary": "",
+      "source": "wwaytv3.com",
+      "domain": "wwaytv3.com",
+      "url": "https://www.wwaytv3.com/dosher-memorial-hospital-shares-holiday-operation-schedule-following-cybersecurity-incident",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4beae142cd3d25bd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Omarchy 4 . 6 . 2 : Surface Pro 12 Support and 100 Fixes",
+      "summary": "",
+      "source": "techaeris.com",
+      "domain": "techaeris.com",
+      "url": "https://techaeris.com/2026/12/23/omarchy-4-6-2",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b720a4da7c4ac042",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "S & T professor startup earns national recognition – News & Events",
+      "summary": "",
+      "source": "news.mst.edu",
+      "domain": "news.mst.edu",
+      "url": "https://news.mst.edu/university-news/st-professors-startup-earns-national-recognition",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-80fad2774f5cd4ab",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "The Technobenedictine Way",
+      "summary": "",
+      "source": "longnow.org",
+      "domain": "longnow.org",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4c3df89c889b0bd4",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Fed favored inflation measure shows prices climbed 3 . 8 % last month , above central bank target",
+      "summary": "",
+      "source": "wtvy.com",
+      "domain": "wtvy.com",
+      "url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-96d8368e40debdaa",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "U . S .- China Year in Review : Trump - Xi Summits , AI Competition",
+      "summary": "",
+      "source": "foreignpolicy.com",
+      "domain": "foreignpolicy.com",
+      "url": "https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang?tpcc=recirc_trending062921",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-208a8f3db5689e1d",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
+      "summary": "",
+      "source": "dailycaller.com",
+      "domain": "dailycaller.com",
+      "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8dc8b84c12d3c7dd",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+      "summary": "",
+      "source": "iraqsun.com",
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a5e7f090c30d79eb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "We Found a Fix : 25 Creative Cures for Everyday Problems",
+      "summary": "",
+      "source": "rd.com",
+      "domain": "rd.com",
+      "url": "https://www.rd.com/article/creative-solutions-for-everyday-problems",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3237a915ddcbdfec",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "When science leaves the laboratory",
+      "summary": "",
+      "source": "manilatimes.net",
+      "domain": "manilatimes.net",
+      "url": "https://www.manilatimes.net/2026/12/24/business/sunday-business-it/when-science-leaves-the-laboratory/2497039",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ffba52c881ca9e3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Vacaville named Zillow most popular housing market of 2026",
+      "summary": "",
+      "source": "record-bee.com",
+      "domain": "record-bee.com",
+      "url": "https://www.record-bee.com/2026/12/22/vacaville-named-zillows-most-popular-housing-market-of-2026",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4fa4ab6e15213bfb",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Nvidia chips found in Iranian drones used to attack US forces : report",
+      "summary": "",
+      "source": "nbcmontana.com",
+      "domain": "nbcmontana.com",
+      "url": "https://nbcmontana.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ac2fefa336765392",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Michael Jackson biopic had secret AI makeover after studio overhauled $1 billion blockbuster - Film News | Film - News . co . uk",
+      "summary": "",
+      "source": "film-news.co.uk",
+      "domain": "film-news.co.uk:443",
+      "url": "https://www.film-news.co.uk:443/news/UK/131256/Michael-Jackson-biopic-had-secret-AI-makeover-after-studio-overhauled-1-billion-blockbuster",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f1720422d77e9a99",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Goldman Sach once - hot stock has cooled off . What could drive a rebound in 2027",
+      "summary": "",
+      "source": "cnbc.com",
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c1b6669b277a2161",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "PYMNTS | FinCEN Opens Whistleblower Awards to Compliance Staff",
+      "summary": "",
+      "source": "pymnts.com",
+      "domain": "pymnts.com",
+      "url": "https://www.pymnts.com/legal/2026/fincen-opens-whistleblower-awards-to-compliance-staff",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60a65b6a6b73cac9",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+      "summary": "",
+      "source": "nbcmontana.com",
+      "domain": "nbcmontana.com",
+      "url": "https://nbcmontana.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc3b00907f0d7f72",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "SEBI plans data portals to improve public access to securities market data",
+      "summary": "",
+      "source": "iraqsun.com",
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279521187/sebi-plans-data-portals-to-improve-public-access-to-securities-market-data",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef3fc8c945cae0ba",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Cornell graduates raise $5 million for AI startup that helps investors vote their shares",
+      "summary": "",
+      "source": "fingerlakes1.com",
+      "domain": "fingerlakes1.com",
+      "url": "https://www.fingerlakes1.com/2026/12/23/cornell-graduates-raise-5-million-for-ai-startup-that-helps-investors-vote-their-shares",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0155cab7720d341e",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Movie Review : Artificial is a tragicomic portrait of progress , betrayal and the birth of OpenAI | Entertainment",
+      "summary": "",
+      "source": "rockymounttelegram.com",
+      "domain": "rockymounttelegram.com",
+      "url": "http://www.rockymounttelegram.com/features/entertainment/movie-review-artificial-is-a-tragicomic-portrait-of-progress-betrayal-and-the-birth-of-openai/article_76bc84be-9458-5950-b314-698fcd86290c.html",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b299cbcdf5cf40d3",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Fujairah GIS Centre joins Overture Maps Foundation as first UAE government entity",
+      "summary": "",
+      "source": "iraqsun.com",
+      "domain": "iraqsun.com",
+      "url": "http://www.iraqsun.com/news/279521376/fujairah-gis-centre-joins-overture-maps-foundation-as-first-uae-government-entity",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d5fc304ac2cb87c0",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "For News Technologists , Excitement , Optimism Come Back Into The Picture",
+      "summary": "",
+      "source": "tvnewscheck.com",
+      "domain": "tvnewscheck.com",
+      "url": "https://tvnewscheck.com/tech/article/for-news-technologists-excitement-optimism-come-back-into-the-picture",
+      "published_at": "2026-12-23T14:30:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da84b3c9b53572aa",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "How Pangram & other AI detectors mistake standard literacy & post - colonial English for bots",
+      "summary": "",
+      "source": "hapakenya.com",
+      "domain": "hapakenya.com",
+      "url": "https://hapakenya.com/2026/12/23/how-pangram-other-ai-detectors-mistake-standard-literacy-post-colonial-english-for-bots",
+      "published_at": "2026-12-23T14:30:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-afeac524a5fcedd1",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Democrats who campaigned on affordability lay out 2027 plans on wages , childcare and housing",
+      "summary": "",
+      "source": "wellandtribune.ca",
+      "domain": "wellandtribune.ca",
+      "url": "https://www.wellandtribune.ca/news/world/united-states/democrats-who-campaigned-on-affordability-lay-out-2027-plans-on-wages-childcare-and-housing/article_d2b61b6e-8e10-5d91-874a-9f1bbbddad69.html",
+      "published_at": "2026-12-23T14:30:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d96576c340c5fb21",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "5 ETF Predictions for 2027",
+      "summary": "",
+      "source": "morningstar.com",
+      "domain": "morningstar.com",
+      "url": "https://www.morningstar.com/funds/5-etf-predictions-2027",
+      "published_at": "2026-12-23T14:30:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8d1b0f6ec0ddc08f",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Better IT Monitoring Doesnt Always Mean Better Incident Response",
+      "summary": "",
+      "source": "forbes.com",
+      "domain": "forbes.com",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/23/better-it-monitoring-doesnt-always-mean-better-incident-response",
+      "published_at": "2026-12-23T14:30:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c25c3bd88e4021ff",
+      "collector": "gdelt",
+      "category_hint": "technology",
+      "title": "Your Strategy Goals Are Measuring The Wrong Thing",
+      "summary": "",
+      "source": "forbes.com",
+      "domain": "forbes.com",
+      "url": "https://www.forbes.com/councils/forbescoachescouncil/2026/12/23/your-goals-are-measuring-the-wrong-thing-thats-why-strategy-keeps-stalling",
+      "published_at": "2026-12-23T14:30:00+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-66ac60b62caad161",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T10:53:36+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-46d73c7ec3408882",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T04:50:47+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e77713ca8bc1b6c7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T19:55:03+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fc78e581641511a9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T03:20:17+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-71de4d8021d9083a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T04:06:39+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a8aae0cb413cb8c8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T03:38:18+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-83cbe6a685dc095b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The complicated politics of Clint Eastwood",
+      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T22:56:45+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a114d390bcaa0304",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+      "summary": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+      "published_at": "2026-12-24T11:11:38+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cfa6f378082f5d9b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "published_at": "2026-12-24T10:46:42+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1e5fb2c78821c5d7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "International Stabilisation Force to deploy in Gaza by February",
+      "summary": "International Stabilisation Force to deploy in Gaza by February",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+      "published_at": "2026-12-24T10:44:22+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-43c9f8add8c8cacb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+      "published_at": "2026-12-24T10:34:32+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f1fcc20265babe52",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Holiday travellers face delays as storms sweep across US",
+      "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+      "published_at": "2026-12-24T09:59:33+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bcaa123af59b6d33",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "published_at": "2026-12-24T08:57:40+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e5bef8caa3c8092b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Suicide attack kills several at funeral in Pakistan",
+      "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "published_at": "2026-12-24T08:46:50+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a2f306590831ad6d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+      "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "published_at": "2026-12-24T08:25:13+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-60316449c55bfc45",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Church vandalised ahead of Christmas in Syria",
+      "summary": "Church vandalised ahead of Christmas in Syria",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "published_at": "2026-12-24T08:22:59+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dc2a27544de2a8ca",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "South Korean students protest against chief justice’s impeachment",
+      "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+      "published_at": "2026-12-24T08:07:24+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-42a053e5a868e619",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The Arab world must tame the panther of identity",
+      "summary": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+      "published_at": "2026-12-24T08:04:35+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4fcc0b4fcbc6f4fc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Can India challenge China’s manufacturing dominance?",
+      "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "published_at": "2026-12-24T07:46:27+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-155c2e2f6b88e1aa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+      "summary": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "published_at": "2026-12-24T07:41:07+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e4479bc28faf11ba",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+      "summary": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+      "published_at": "2026-12-24T07:33:27+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7dca5b5cf195047b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "summary": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "published_at": "2026-12-24T07:13:41+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2d1bac3842d783a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chilean police clash with protestors over copper mine spill",
+      "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+      "published_at": "2026-12-24T06:55:16+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e1c3c650b21ec64b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why I find little comfort in the Christmas truce in Ukraine",
+      "summary": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+      "published_at": "2026-12-24T06:46:27+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c0a2d4aeab5b3120",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "summary": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+      "published_at": "2026-12-24T06:29:52+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a3fd1884a1cdd7c2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "published_at": "2026-12-24T05:45:04+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-59e2b95bc84cf8c5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "summary": "Student movement that won October's election names Soskic its prime minister designate.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "published_at": "2026-12-24T05:21:14+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-25128d90dc5e57c9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "summary": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "published_at": "2026-12-24T04:36:40+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-53919108320c63ae",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "published_at": "2026-12-24T03:46:57+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-614220660d9e978a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump signs $1.4 trillion farm bill into law",
+      "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+      "published_at": "2026-12-24T03:43:41+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0d06b2217a71f879",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+      "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+      "published_at": "2026-12-24T03:25:47+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6c60a83a41906e58",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Can West Africa stay economically united after the Sahel split?",
+      "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+      "published_at": "2026-12-24T02:33:44+00:00",
+      "collected_at": "2026-12-24T11:27:44+00:00",
+      "metadata": {}
     }
   ]
 }
