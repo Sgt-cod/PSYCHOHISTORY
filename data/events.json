@@ -62205,6 +62205,1761 @@
       "published_at": "2026-12-24T11:32:38+00:00",
       "collected_at": "2026-12-24T18:43:03+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-390aaef5fd59da22",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "In the American quilt , the stories of the nation endure including some lesser - told ones",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/in-the-american-quilt-the-stories-of-the-nation-endure-including-some-lesser-told-ones/article_196cc40e-5024-575b-b426-bc60be68bcdf.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20a1c97eaa03451d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Al Carns issues heartbreaking update on the theft of his war medals da | Politics | News",
+      "summary": "",
+      "source": "express.co.uk",
+      "domain": "express.co.uk",
+      "url": "https://www.express.co.uk/news/politics/2276901/Al-Carns-war-medals-Labour-thieves-Dorset-military-cross",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87c17b82bb992c55",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Balochistan : Civilian killed , four others forcibly disappeared by Pakistani forces",
+      "summary": "",
+      "source": "prokerala.com",
+      "domain": "prokerala.com",
+      "url": "https://www.prokerala.com/news/articles/a1853248.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a5625a20f31c28e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "",
+      "source": "toronto.citynews.ca",
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-81b07379d1853026",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
+      "summary": "",
+      "source": "ncregister.com",
+      "domain": "ncregister.com",
+      "url": "https://www.ncregister.com/news/house-democrats-confirm-plans-to-promote-abortion-bills-in-first-100-days",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20140766a543cd52",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Operation Track Santa Location : We asked NORAD how they do it , so you can follow along",
+      "summary": "",
+      "source": "fox42kptm.com",
+      "domain": "fox42kptm.com",
+      "url": "https://fox42kptm.com/news/nation-world/operation-track-santas-location-we-asked-norad-how-they-do-it-so-you-can-follow-along",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5dd1516018b1ba61",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "summary": "",
+      "source": "canoncitydailyrecord.com",
+      "domain": "canoncitydailyrecord.com",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f28d7910b1d14907",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "summary": "",
+      "source": "jdnews.com",
+      "domain": "jdnews.com",
+      "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b0f5ff159aa4f786",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bilawal backs devolution by consensus , links new provinces",
+      "summary": "",
+      "source": "pakistantoday.com.pk",
+      "domain": "pakistantoday.com.pk",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/bilawal-backs-devolution-by-consensus-links-new-provinces-to-provincial-resolutions",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21fbfb28b141061f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Drone attack kills 12 in Sudan Darfur : medical source – The Frontier Post",
+      "summary": "",
+      "source": "thefrontierpost.com",
+      "domain": "thefrontierpost.com",
+      "url": "https://thefrontierpost.com/drone-attack-kills-12-in-sudans-darfur-medical-source",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9d69591e6f8312d5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+      "summary": "",
+      "source": "rewind943.com",
+      "domain": "rewind943.com",
+      "url": "https://rewind943.com/news/030030-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-407925a2efbc2df5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Lenny Henry left terrified after chilling late - night encounter in his own home",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/lenny-henry-left-terrified-chilling-154500000.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1449b985b1270fdf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Self - Proclaimed Groyper James Fishback Takes Swipe at Usha Vance , Forgets About His OWN Family Tree",
+      "summary": "",
+      "source": "twitchy.com",
+      "domain": "twitchy.com",
+      "url": "https://twitchy.com/samj/2026/12/24/fishbacks-little-secret-wont-be-popular-with-his-groyper-crowd-n2435704",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-84d3b259a53b6308",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "summary": "",
+      "source": "broomfieldenterprise.com",
+      "domain": "broomfieldenterprise.com",
+      "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-88894f8c046794b8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "How to track Santa live with NORAD on Christmas Eve",
+      "summary": "",
+      "source": "nbcwashington.com",
+      "domain": "nbcwashington.com",
+      "url": "https://www.nbcwashington.com/holidays/track-santa-live-norad-christmas-eve/4199722",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2943603b9084b1e5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "President mourns ASM Abdur Rob death",
+      "summary": "",
+      "source": "thedailystar.net",
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/news/president-mourns-asm-abdur-robs-death-4368886",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb55a8d5fe0552f3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "SpaceX Links Ukraine Satellite Speed Limits to Drone Warfare Use",
+      "summary": "",
+      "source": "deccanchronicle.com",
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use-2017158",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13b160b41c735bde",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Young Peruvian Recalls Pope Leo XIV Now - Viral Rendition of Feliz Navidad in 2014",
+      "summary": "",
+      "source": "ncregister.com",
+      "domain": "ncregister.com",
+      "url": "https://www.ncregister.com/news/young-peruvian-recalls-pope-leo-xiv-s-now-viral-rendition-of-feliz-navidad-in-2014-iy7i66yw",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ca182bf28830d8f0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "",
+      "source": "kcci.com",
+      "domain": "kcci.com",
+      "url": "https://www.kcci.com/article/us-brokered-christmas-truce-begins-between-russia-ukraine/74789044",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f706d22bb5ee6d62",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Kalua rules out FAM presidency bid",
+      "summary": "",
+      "source": "malawivoice.com",
+      "domain": "malawivoice.com",
+      "url": "https://www.malawivoice.com/2026/12/24/kalua-rules-out-fam-presidency-bid",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Malawi",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ddbc6746b05f12c8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Are power and wealth so important that rivals deserve death ?",
+      "summary": "",
+      "source": "thezimbabwean.co",
+      "domain": "thezimbabwean.co",
+      "url": "https://www.thezimbabwean.co/2026/12/are-power-and-wealth-so-important-that-rivals-deserve-death",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Zimbabwe",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4ea889ff04848cfe",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Dada Review : A Lacklustre Gangster Drama",
+      "summary": "",
+      "source": "filmfare.com",
+      "domain": "filmfare.com",
+      "url": "https://www.filmfare.com/reviews/south-movies/dada-review-a-lacklustre-gangster-drama-87877.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c08db00295738c2a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "LOL - FACEPLANT : Elissa Slotkin Lectures Eric Schmitt About Fact and Her OWN Old Post Wrecks Her",
+      "summary": "",
+      "source": "twitchy.com",
+      "domain": "twitchy.com",
+      "url": "https://twitchy.com/samj/2026/12/24/slotkin-schmitt-n2435703",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a8a5f3cbfb10f4b5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Incoming Democrats Muslims , Sikhs , Jains and more raise religious diversity in US politics",
+      "summary": "",
+      "source": "nvdaily.com",
+      "domain": "nvdaily.com",
+      "url": "https://www.nvdaily.com/associated_press_national/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/article_12d4eafe-a084-5830-bc0a-f649a8d72c82.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-822180d5d2b7f561",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia : Russian Military Vocabulary",
+      "summary": "",
+      "source": "strategypage.com",
+      "domain": "strategypage.com",
+      "url": "http://www.strategypage.com/qnd/russia/articles/20261224112201.aspx",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ee031aeb80c80b1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "",
+      "source": "ypradio.org",
+      "domain": "ypradio.org",
+      "url": "https://www.ypradio.org/npr-news/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-99d81c7885ecef7c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "betPARX Promo Code ROTOWIRE : Up to $500 Back + 250 Bonus Spins",
+      "summary": "",
+      "source": "rotowire.com",
+      "domain": "rotowire.com",
+      "url": "https://www.rotowire.com/news/betparx-promo-code-rotowire-up-to-500-back-250-bonus-spins-on-collect-em-slot-games-153303",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-054b1eb7cdf87d96",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Local Polls in April , Provincial in November – December : Coalition Friction Deepens",
+      "summary": "",
+      "source": "reviewnepal.com",
+      "domain": "reviewnepal.com",
+      "url": "https://www.reviewnepal.com/local-polls-in-april-provincial-in-november-december-coalition-friction-deepens",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Nepal",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f9405c7199b95821",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Shehbaz urges political unity on national development agenda",
+      "summary": "",
+      "source": "pakistantoday.com.pk",
+      "domain": "pakistantoday.com.pk",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/shehbaz-urges-political-unity-on-national-development-agenda",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e7056f19db4127a4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pakistan rejects Afghan Taliban frivolou claim of airstrikes in Khyber Pakhtunkhwa",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b14a57d65959a4a4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "He Doesnt Care About Life - Joe Russo Breaks Silence On The Shocking Deaths In Avengers Doomsday",
+      "summary": "",
+      "source": "filmfare.com",
+      "domain": "filmfare.com",
+      "url": "https://www.filmfare.com/news/hollywood/he-doesnt-care-about-life-joe-russo-breaks-silence-on-the-shocking-deaths-in-avengers-doomsday-87888.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea91c8c728c7a991",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Historically red states develop federal partnership to combat Sharia law",
+      "summary": "",
+      "source": "foxnews.com",
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b971a34980ad8556",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
+      "summary": "",
+      "source": "kxic.iheart.com",
+      "domain": "kxic.iheart.com",
+      "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e82390bd2c2b5bb8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bethlehem Celebrates Christmas , Hopes for Brighter Future After War",
+      "summary": "",
+      "source": "deccanchronicle.com",
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/west-asia/bethlehem-celebrates-christmas-hopes-for-brighter-future-after-war-2017130",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-accd925e92b359e8",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2026 In Review with Dr . Binoy Kampmark - Part One",
+      "summary": "",
+      "source": "wmnf.org",
+      "domain": "wmnf.org",
+      "url": "https://www.wmnf.org/2026-in-review-with-dr-binoy-kampmark-part-one",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b4f1f65fe8696d9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Amid row over Mohan Bhagwat Three Children remark ; Maha CM Fadnavis slams Raj Thackeray uninformed post",
+      "summary": "",
+      "source": "prokerala.com",
+      "domain": "prokerala.com",
+      "url": "https://www.prokerala.com/news/articles/a1853256.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ab2ccd38d6bf2a39",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Scientists Studied Santa Claus and Found Some Troubling Problems",
+      "summary": "",
+      "source": "popularmechanics.com",
+      "domain": "popularmechanics.com",
+      "url": "https://www.popularmechanics.com/science/a74790150/scientists-have-investigated-santa-claus",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-96dd0bfa0487bd48",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
+      "summary": "",
+      "source": "express.co.uk",
+      "domain": "express.co.uk",
+      "url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93321ea3de2f04dc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Suicide bomber kills at least 27 in northwest Pakistan",
+      "summary": "",
+      "source": "centralasiatimes.com",
+      "domain": "centralasiatimes.com",
+      "url": "http://www.centralasiatimes.com/news/279522550/suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1895615725b0252",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Incoming Democrats Muslims , Sikhs , Jains and more raise religious diversity in US politics",
+      "summary": "",
+      "source": "sitkasentinel.com",
+      "domain": "sitkasentinel.com",
+      "url": "http://www.sitkasentinel.com/stories/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics,195422",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8702de7ecd27d757",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "California Prediction Markets : Best Promos and Apps in California",
+      "summary": "",
+      "source": "rotowire.com",
+      "domain": "rotowire.com",
+      "url": "https://www.rotowire.com/news/california-prediction-markets-best-promos-and-apps-in-california-153306",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-428784b97218a420",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "2026 top Christmas albums - The Columbian",
+      "summary": "",
+      "source": "columbian.com",
+      "domain": "columbian.com",
+      "url": "https://www.columbian.com/news/2026/dec/24/2026s-top-christmas-albums",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c11d5eacd083d7ee",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Tarique Rahman Possible India Visit | What India must get right before a possible visit by Tarique Rahman",
+      "summary": "",
+      "source": "thedailystar.net",
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/world/south-asia/news/what-india-must-get-right-possible-visit-tarique-rahman-4368786",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-297f4736e09b8a15",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "In the American quilt , the stories of the nation endure including some lesser - told ones",
+      "summary": "",
+      "source": "ktvo.com",
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/in-the-american-quilt-the-stories-of-the-nation-endure-including-some-lesser-told-ones/article_d72442fa-1ee3-5394-82b3-1e081aacf176.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fe6b204695ec827e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "U . S . Companies Quietly Revisit DEI as Political Pressure Eases",
+      "summary": "",
+      "source": "cpapracticeadvisor.com",
+      "domain": "cpapracticeadvisor.com",
+      "url": "https://www.cpapracticeadvisor.com/2026/12/24/u-s-companies-quietly-revisit-dei-as-political-pressure-eases/196721",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf547ef2fff64ab3",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Suicide bomber kills at least 27 in northwest Pakistan",
+      "summary": "",
+      "source": "thedailystar.net",
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/world/asia/news/suicide-bomber-kills-least-27-northwest-pakistan-4368791",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d763839b557bead7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Burnham - Eisenkot call covers Iran , Gaza and united kingdom - Israel ties",
+      "summary": "",
+      "source": "jewishbusinessnews.com",
+      "domain": "jewishbusinessnews.com",
+      "url": "https://jewishbusinessnews.com/burnham-eisenkot-first-call-uk-israel",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a654c97be0f8c7aa",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Vikings Never Drank From Human Skulls Despite a 1636 Translation Error",
+      "summary": "",
+      "source": "ancient-origins.net",
+      "domain": "ancient-origins.net",
+      "url": "https://www.ancient-origins.net/news-history-archaeology/vikings-drank-from-human-skulls-myth-fact-check-00128611",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-adcf3200834089e7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Keith Gaskin : A Christmas Eve lesson for 1941 for the age of AI",
+      "summary": "",
+      "source": "cdispatch.com",
+      "domain": "cdispatch.com",
+      "url": "https://cdispatch.com/opinions/keith-gaskin-a-christmas-eve-lesson-for-1941-for-the-age-of-ai",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b532d9a6d5087cd4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Follow Santa route on the NORAD tracker",
+      "summary": "",
+      "source": "kcci.com",
+      "domain": "kcci.com",
+      "url": "https://www.kcci.com/article/norad-santa-tracker-christmas-eve/74790362",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9fe76496c683ea9a",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Iran FM spokesman says Minab massacre must not be forgotten as exhibition honors victims",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/24/783965/let-time-not-bury-the-truth-iran-opens-minab-schoolchildren-exhibition",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93a6dc5c6c4b29ed",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "China vows to continue playing constructive role in restorin",
+      "summary": "",
+      "source": "pakistantoday.com.pk",
+      "domain": "pakistantoday.com.pk",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/china-vows-to-continue-playing-constructive-role-in-restoring-peace-to-middle-east",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0d04cf0a948ac6b4",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+      "summary": "",
+      "source": "toronto.citynews.ca",
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1147ac3566eb6932",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Hand Recount of Texas House Race Finds Republican Won by 5 Votes",
+      "summary": "",
+      "source": "sanangelolive.com",
+      "domain": "sanangelolive.com",
+      "url": "https://sanangelolive.com/news/politics/2026-12-24/hand-recount-texas-house-race-finds-republican-won-5-votes",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-68e36ad9005d1a83",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes",
+      "summary": "",
+      "source": "fox42kptm.com",
+      "domain": "fox42kptm.com",
+      "url": "https://fox42kptm.com/news/nation-world/russia-and-ukraine-begin-christmas-ceasefire-after-deadly-wave-of-russian-strikes-president-putin-trump-zelenskyy-united-states-brokered-truce",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de04688af59987fe",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "BTV should be accountable to people , not individuals or groups : PM",
+      "summary": "",
+      "source": "thedailystar.net",
+      "domain": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/governance/news/btv-should-be-accountable-people-not-individuals-or-groups-pm-4368866",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Bangladesh",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-591abaf5af18d9f0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bibles have played a key role in American military history",
+      "summary": "",
+      "source": "fox42kptm.com",
+      "domain": "fox42kptm.com",
+      "url": "https://fox42kptm.com/news/nation-world/christmas-military-history-world-war-i-museum-of-bible-american-soldiers-faith-wartime-traditions-veterans-military-artifacts-holiday-exhibit-peace-on-earth",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-337181edcc4b5299",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Sparking a conversation about the mother of Jesus",
+      "summary": "",
+      "source": "wellandtribune.ca",
+      "domain": "wellandtribune.ca",
+      "url": "https://www.wellandtribune.ca/thestar/politics/provincial/ontario-s-pay-equity-leader-sparks-a-conversation-about-the-mother-of-jesus/article_7b083413-1390-5a8c-9fcf-2b69b6d5f909.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-228e114e1e39891e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Bethlehem celebrates Christmas with hopes for brighter post - war future",
+      "summary": "",
+      "source": "al-monitor.com",
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/12/bethlehem-celebrates-christmas-hopes-brighter-post-war-future",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2c1438fe6772b0e7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "South Korean Ambassador to Azerbaijan translates Abhay K Nalanda book , highlights ancient ties with India",
+      "summary": "",
+      "source": "calcuttanews.net",
+      "domain": "calcuttanews.net",
+      "url": "http://www.calcuttanews.net/news/279523034/south-korean-ambassador-to-azerbaijan-translates-abhay-k-nalanda-book-highlights-ancient-ties-with-india",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9b1d37e7eb932951",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Former Solicitor General Mohan Parasaran Passes Away",
+      "summary": "",
+      "source": "deccanchronicle.com",
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/former-solicitor-general-mohan-parasaran-passes-away-2017103",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c1914b70adef346c",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Amex CEO called Waffle House monkey house , said all Jews are cheap and referred to Indian people as dot head , race discrimination lawsuit alleges",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16392995/Amex-CEO-called-Waffle-House-monkey-house-said-Jews-cheap-referred-Indian-people-dot-heads-race-discrimination-lawsuit-alleges.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f0f69c0bcd142d7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
+      "summary": "",
+      "source": "toronto.citynews.ca",
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2026/12/24/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0e3a48ffe5f8c20",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Israeli defence minister to seek prosecution of Netanyahu",
+      "summary": "",
+      "source": "pakistantoday.com.pk",
+      "domain": "pakistantoday.com.pk",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/israeli-defence-minister-to-seek-prosecution-of-netanyahu-over-last-minute-iran-strike-order-report",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52f971ff96286364",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Operation Winter Salute collects care package donations for deployed service members",
+      "summary": "",
+      "source": "newschannel10.com",
+      "domain": "newschannel10.com",
+      "url": "https://www.newschannel10.com/2026/12/24/operation-winter-salute-collects-care-package-donations-deployed-service-members",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-344e078fc2ca2dbc",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "US manufacturing rebounds as industry optimism hits a four - year high",
+      "summary": "",
+      "source": "ktvh.com",
+      "domain": "ktvh.com",
+      "url": "https://www.ktvh.com/us-news/us-manufacturing-rebounds-to-pre-pandemic-employment-levels-as-industry-optimism-hits-a-four-year-high",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1e0d032480796cc5",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Senate passes bill to create powerful regulator for defence",
+      "summary": "",
+      "source": "pakistantoday.com.pk",
+      "domain": "pakistantoday.com.pk",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/senate-passes-bill-to-create-powerful-regulator-for-defence-industry",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Pakistan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0c11165f03998ea7",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "As tariff hike looms over auto market , experts advise against rushing to buy new cars",
+      "summary": "",
+      "source": "wellandtribune.ca",
+      "domain": "wellandtribune.ca",
+      "url": "https://www.wellandtribune.ca/business/as-tariff-hike-looms-over-auto-market-experts-advise-against-rushing-to-buy-new-cars/article_f53ccadc-43c9-588d-a4cd-9fc792ba34cb.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d4b1f7b89a1484f",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Florida Prediction Markets : Best Promos and Apps in Florida",
+      "summary": "",
+      "source": "rotowire.com",
+      "domain": "rotowire.com",
+      "url": "https://www.rotowire.com/news/florida-prediction-markets-best-promos-and-apps-in-florida-153307",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bb3edaf9f62cb6b9",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "In the American quilt , the stories of the nation endure including some lesser - told ones",
+      "summary": "",
+      "source": "dailygazette.com",
+      "domain": "dailygazette.com",
+      "url": "https://www.dailygazette.com/hv360/ap/lifestyles/in-the-american-quilt-the-stories-of-the-nation-endure-including-some-lesser-told-ones/article_017cbd21-e479-54fd-aa07-c7776b4bdc3d.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f551ad155c0376e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+      "summary": "",
+      "source": "centralasiatimes.com",
+      "domain": "centralasiatimes.com",
+      "url": "http://www.centralasiatimes.com/news/279522609/at-least-27-killed-in-suicide-bombing-in-northwest-pakistan",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7d2df78ee4305be1",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+      "summary": "",
+      "source": "goskagit.com",
+      "domain": "goskagit.com",
+      "url": "http://www.goskagit.com/news/ap_business/some-retailers-cut-costs-to-avoid-holiday-price-hikes-that-might-turn-off-us-shoppers/article_987bf66c-97ef-54ae-b847-f96f03b4ab88.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-491b8ff83cc8a8bd",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Latest News of Nepal , Politics , Breaking - Review Nepal News",
+      "summary": "",
+      "source": "reviewnepal.com",
+      "domain": "reviewnepal.com",
+      "url": "https://reviewnepal.com/",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Nepal",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6409a5ee216c7a31",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "BMW 5 Series price in China : 34 , 300 USD poster vs . quotes",
+      "summary": "",
+      "source": "carnewschina.com",
+      "domain": "carnewschina.com",
+      "url": "https://carnewschina.com/2026/12/24/bmw-5-series-discounts-push-china-prices-below-34300-usd-amid-fierce-competition",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a5affa20700aa862",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "NCCE engages Gbung traditional leaders on violent extremism prevention – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/24/ncce-engages-gbung-traditional-leaders-on-violent-extremism-prevention",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc02918864b4a61e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "",
+      "source": "wkyufm.org",
+      "domain": "wkyufm.org",
+      "url": "https://www.wkyufm.org/news/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a5dea51ce2897eb",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "summary": "",
+      "source": "wmrn.iheart.com",
+      "domain": "wmrn.iheart.com",
+      "url": "https://wmrn.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c629a3e46936a738",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Incoming Democrats Muslims , Sikhs , Jains and more raise religious diversity in US politics",
+      "summary": "",
+      "source": "ktvo.com",
+      "domain": "ktvo.com",
+      "url": "https://www.ktvo.com/news/nation-world/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/article_98282a53-e53e-550c-bfe9-092de44f7400.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-30cc6fe932acd4bf",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Pezeshkian , Macron discuss Iran - France ties , regional developments in phone call",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/24/783976/president-pezeshkian-macron-discuss-bilateral-relations-international-issues-in-phone-call",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-21d0fe01b7e9b984",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "How to track Santa live with NORAD on Christmas Eve",
+      "summary": "",
+      "source": "nbcnewyork.com",
+      "domain": "nbcnewyork.com",
+      "url": "https://www.nbcnewyork.com/holidays/track-santa-live-norad-christmas-eve/6588184",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c6a46be9db55e22e",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Military Book Review The Italian Army in the Battle of the Alps 1940",
+      "summary": "",
+      "source": "strategypage.com",
+      "domain": "strategypage.com",
+      "url": "http://www.strategypage.com/bookreviews/2923",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-aaaa4d72722bd45d",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Uganda NRM leadership backs Muhoozi to succeed Museveni in 2031 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/24/ugandas-nrm-leadership-backs-muhoozi-to-succeed-museveni-in-2031-4",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0cc36205d3d03145",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "summary": "",
+      "source": "newsradio710.iheart.com",
+      "domain": "newsradio710.iheart.com",
+      "url": "https://newsradio710.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7cebb9603d07ee0",
+      "collector": "gdelt",
+      "category_hint": "geopolitics",
+      "title": "Ablakwa thanks Saudi Arabia for lifting exit ban on 7 Ghanaians over Hajj",
+      "summary": "",
+      "source": "myjoyonline.com",
+      "domain": "myjoyonline.com",
+      "url": "https://www.myjoyonline.com/ablakwa-thanks-saudi-arabia-for-lifting-exit-ban-on-7-ghanaians-over-hajj",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e83c15990146fbdd",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T05:56:40+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ce86bfbe42188173",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T20:56:02+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-853ba80b35da2e9b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T01:21:15+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0906188ab5b1745d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7051d7c7db968d02",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T20:54:43+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2bbc6516511034a7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T00:22:28+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-47ac43ffc1d937d7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T19:53:56+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9f564cc6e6245bda",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "published_at": "2026-12-25T05:28:55+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a6dfc3fd31f69bbc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "published_at": "2026-12-25T04:58:44+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e4307a068a262076",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "published_at": "2026-12-25T04:52:42+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0df5630c40e1db96",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "published_at": "2026-12-25T04:23:51+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1ab3c5202471bd6a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "summary": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "published_at": "2026-12-25T04:16:29+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0cb452a4c367483f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "published_at": "2026-12-25T03:58:01+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-564ae51b2c0e8509",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+      "summary": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+      "published_at": "2026-12-25T03:45:37+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e08968deffb30329",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "summary": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+      "published_at": "2026-12-25T03:31:33+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-11575e2c91e4e011",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+      "published_at": "2026-12-25T03:07:41+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a48d7a407b8858fa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "summary": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "published_at": "2026-12-25T02:37:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8a329eba7a4cbaa3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "summary": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "published_at": "2026-12-25T02:30:55+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e89b50929779b8ae",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "summary": "Saddam Haftar's appointment raises new questions about Washington's push to unite the country's rival forces.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "published_at": "2026-12-25T02:30:16+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5be98e705ed17ddf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "summary": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "published_at": "2026-12-25T01:19:07+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9b27a1347a47d6d8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "summary": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "published_at": "2026-12-25T01:15:21+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fdd3877f16e2a934",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "A Christmas message from the International Space Station",
+      "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "published_at": "2026-12-25T00:36:09+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4810b6cedf06aa66",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "published_at": "2026-12-25T00:21:25+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f089590f27831c42",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-14ae11041615aa30",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "published_at": "2026-12-24T23:37:00+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-00e860ad0f45ca65",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "published_at": "2026-12-24T23:28:18+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-df322f4efbe37594",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "published_at": "2026-12-24T22:08:21+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8550b9a14bce665e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "published_at": "2026-12-24T21:29:16+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dd586207ead4b75c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "published_at": "2026-12-24T20:30:39+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8a7194690de396bc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "published_at": "2026-12-24T20:24:59+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0d28485636ec27bb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "published_at": "2026-12-24T20:19:29+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0fe9731065d9b83a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "published_at": "2026-12-24T19:52:23+00:00",
+      "collected_at": "2026-12-25T05:59:25+00:00",
+      "metadata": {}
     }
   ]
 }
