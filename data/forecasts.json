@@ -2373,6 +2373,79 @@
       "base_rate": 0.6,
       "base_rate_reasoning": "Sanções são a ferramenta padrão de política externa dos EUA para crises regionais recorrentes.",
       "baseline_probability": 0.6
+    },
+    {
+      "id": "FC-20261225-65f297",
+      "type": "ai_analysis",
+      "created_at": "2026-12-25T15:14:53+00:00",
+      "description": "Uma agência governamental ou autoridade de cibersegurança reconhecida (como CISA, NCSC ou ENISA) emitirá ao menos um alerta de segurança cibernética ou boletim formal direcionado a ameaças contra o setor de saúde e infraestrutura hospitalar nos próximos 90 dias.",
+      "category": "technology",
+      "probability": 0.5336,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-25",
+      "resolution_criteria": "SIM se, nos próximos 90 dias, o portal oficial da CISA, NCSC, ENISA ou agência governamental equivalente publicar um boletim, alerta ou diretiva de emergência citando explicitamente ciberataques ou vulnerabilidades ativas afetando o setor de saúde.",
+      "indicators": [
+        "Publicação de boletins de cibersegurança sobre ransomware em hospitais",
+        "Aumento da taxa diária de incidentes reportados em redes de saúde pública",
+        "Notificações de emergência relativas a brechas em sistemas médicos"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-11edabb3cee62544",
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "relevance": 0.4
+        },
+        {
+          "cluster_id": "CLU-968613261aac9129",
+          "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+          "relevance": 0.389
+        },
+        {
+          "cluster_id": "CLU-4fa4ab6e15213bfb",
+          "title": "Nvidia chips found in Iranian drones used to attack US forces : report",
+          "relevance": 0.339
+        }
+      ],
+      "sources": [
+        {
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+          "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+          "domain": "businessinsider.com"
+        },
+        {
+          "title": "Nvidia chips found in Iranian drones used to attack US forces : report",
+          "url": "https://nbcmontana.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
+          "domain": "nbcmontana.com"
+        }
+      ],
+      "assumptions": [
+        "Persistência do ritmo elevado de ciberataques contra infraestruturas essenciais de saúde",
+        "Manutenção da prática das agências reguladoras de emitir avisos públicos para mitigação de riscos"
+      ],
+      "invalidating_factors": [
+        "Adoção generalizada e imediata de mitigação técnica que neutralize as investidas sem necessidade de alerta formal",
+        "Mudança de foco de grupos cibercriminosos para outros setores econômicos"
+      ],
+      "alternative_scenarios": [
+        "Incidentes acontecem mas são tratados via canais estritamente privados sem emissão de aviso público formal"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.58,
+      "p_ai_shrunk": 0.5336,
+      "rarity": "common",
+      "resolution_source": "Portais oficiais e feeds de boletins de cibersegurança das agências CISA (cisa.gov), NCSC (ncsc.gov.uk) ou ENISA (enisa.europa.eu).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Em horizontes de 90 dias, alertas de cibersegurança voltados a setores de infraestrutura crítica (incluindo saúde) são recorrentes em órgãos reguladores internacionais.",
+      "baseline_probability": 0.35
     }
   ]
 }
