@@ -65624,6 +65624,1775 @@
       "published_at": "2026-12-26T14:30:37+00:00",
       "collected_at": "2026-12-26T20:07:22+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-57a8a32ea55da1e0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel targets Hezbollah military official in Lebanon",
+      "summary": "",
+      "source": "ledburyreporter.co.uk",
+      "domain": "ledburyreporter.co.uk",
+      "url": "https://www.ledburyreporter.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-59d4aa96a13dc925",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "TUC accuses successive governments of destroying businesses over partisan politics – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/tuc-accuses-successive-governments-of-destroying-businesses-over-partisan-politics-62",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b8446f7807ca0936",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent as new leader warns against incitement",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/israeli-leader-warns-against-immediate-193607000.html",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b0d03d39cd68c7c5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Facing AI fears , Trump task force says in new memo it will enforce laws to protect Americans",
+      "summary": "",
+      "source": "texarkanagazette.com",
+      "domain": "texarkanagazette.com",
+      "url": "https://www.texarkanagazette.com/news/2026/dec/26/facing-ai-fears-trump-task-force-says-in-new-memo",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0eaf78aea93f5b8c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "India progress must remain rooted in cultural heritage : LG",
+      "summary": "",
+      "source": "thenorthlines.com",
+      "domain": "thenorthlines.com",
+      "url": "https://thenorthlines.com/indias-progress-must-remain-rooted-in-cultural-heritage-lg",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd5c3a86246e9b03",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Thousands of Israelis gather in Tel Aviv for Netanyahu - led protest against Eisenkot govt",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/thousands-of-israelis-gather-in-tel-aviv-for-netanyahu-led-protest-against-eisenkot-govt/4172121",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d4240aa2aeaecda",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent",
+      "summary": "",
+      "source": "ledburyreporter.co.uk",
+      "domain": "ledburyreporter.co.uk",
+      "url": "https://www.ledburyreporter.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f47dafb3cfa6af1b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "summary": "",
+      "source": "nbcnews.com",
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/world/middle-east/idf-targets-hezbollah-official-rcna616520",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b20eeab8ab42b9b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent",
+      "summary": "",
+      "source": "lancashiretelegraph.co.uk",
+      "domain": "lancashiretelegraph.co.uk",
+      "url": "https://www.lancashiretelegraph.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf5911eaed2223f9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent",
+      "summary": "",
+      "source": "surreycomet.co.uk",
+      "domain": "surreycomet.co.uk",
+      "url": "https://www.surreycomet.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9a399c30c87194b8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pro - Netanyahu protesters in clashes with Israeli police",
+      "summary": "",
+      "source": "bendigoadvertiser.com.au",
+      "domain": "bendigoadvertiser.com.au",
+      "url": "https://www.bendigoadvertiser.com.au/story/9414188/pro-netanyahu-protesters-in-clashes-with-israeli-police",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0bc6efee3ef85062",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "ealingtimes.co.uk",
+      "domain": "ealingtimes.co.uk",
+      "url": "https://www.ealingtimes.co.uk/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a99b0930c47e6c5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "ledburyreporter.co.uk",
+      "domain": "ledburyreporter.co.uk",
+      "url": "https://www.ledburyreporter.co.uk/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c29a62acb7b2cdde",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Image metadata holds key to avoiding dodgy deepfakes",
+      "summary": "",
+      "source": "bluemountainsgazette.com.au",
+      "domain": "bluemountainsgazette.com.au",
+      "url": "https://www.bluemountainsgazette.com.au/story/9414176/image-metadata-holds-key-to-avoiding-dodgy-deepfakes",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4140df111ef58e0d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "NDC rejects claims Mahama was booed in Damongo – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/ndc-rejects-claims-mahama-was-booed-in-damongo",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-18ff8372bea4d339",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Comparing Apples with Oranges : The Governance Legacies of Mahama , Akufo - Addo , and the True Roots of Ghana Digital Revolution – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/comparing-apples-with-oranges-the-governance-legacies-of-mahama-akufo-addo-and-the-true-roots-of-ghanas-digital-revolution-9",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dd69ef30e91cdadd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN Ghana gifts 700 Christmas hampers to mothers nationwide – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-ghana-gifts-700-christmas-hampers-to-mothers-nationwide-5",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3075c5f507164c29",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pro - Netanyahu protesters in clashes with Israeli police",
+      "summary": "",
+      "source": "examiner.com.au",
+      "domain": "examiner.com.au",
+      "url": "https://www.examiner.com.au/story/9414188/pro-netanyahu-protesters-in-clashes-with-israeli-police",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ed5cbe41cd435910",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Universities hope for more stability as NZ coalition talks drag on",
+      "summary": "",
+      "source": "timeshighereducation.com",
+      "domain": "timeshighereducation.com",
+      "url": "https://www.timeshighereducation.com/news/universities-hope-more-stability-nz-coalition-talks-drag",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b2849e8bbf6005a7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Over 100 decomposing deer found in Upper Peninsula market , worth over $20k",
+      "summary": "",
+      "source": "wwmt.com",
+      "domain": "wwmt.com",
+      "url": "https://wwmt.com/news/state/over-100-decomposing-deer-found-in-upper-peninsula-market-worth-over-20k-mdard-buried-stone-farm-escanaba",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-214b9cbc0e3f3443",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent",
+      "summary": "",
+      "source": "hampshirechronicle.co.uk",
+      "domain": "hampshirechronicle.co.uk",
+      "url": "https://www.hampshirechronicle.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d2ef365060416082",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Atiwa East : 18 suspected sex workers arrested , illicit drugs and antiretroviral medication found – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/atiwa-east-18-suspected-sex-workers-arrested-illicit-drugs-and-antiretroviral-medication-found-139",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7f35ea256ebed217",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN Ghana distributes 700 baby hampers to Christmas mothers across 16 regions – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-ghana-distributes-700-baby-hampers-to-christmas-mothers-across-16-regions-6",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2c74d5c0fa6e0460",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SNF donates to Happy Family Home – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/snf-donates-to-happy-family-home-51",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ee06be6be78b22f8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent | Somerset County Gazette",
+      "summary": "",
+      "source": "somersetcountygazette.co.uk",
+      "domain": "somersetcountygazette.co.uk",
+      "url": "https://www.somersetcountygazette.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fa5d9f96129b8a7b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent",
+      "summary": "",
+      "source": "ealingtimes.co.uk",
+      "domain": "ealingtimes.co.uk",
+      "url": "https://www.ealingtimes.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da4e6d58d13e75ab",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-667",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a53d2a3fa6ac696",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Energy Transitions Part 3 : We are headed Towards a Civilizational Collapse ; Can we avert it ?",
+      "summary": "",
+      "source": "peakoil.com",
+      "domain": "peakoil.com",
+      "url": "https://peakoil.com/generalideas/energy-transitions-part-3-we-are-headed-towards-a-civilizational-collapse-can-we-avert-it",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb4c9a37d8209310",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "In rural China , young officials get creative to revive hollowed - out villages",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/in-rural-china-young-officials-get-creative-to-revive-hollowed-out-villages",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1d961af45707060f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent as new leader warns against incitement",
+      "summary": "",
+      "source": "wellandtribune.ca",
+      "domain": "wellandtribune.ca",
+      "url": "https://www.wellandtribune.ca/news/world/middle-east/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins/article_16e41521-aa61-5480-8397-b4763a1017de.html",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d61ef4ca0f28e487",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Our resources are our wealth but where are champions – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/our-resources-are-our-wealth-but-where-are-champions-51",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8d07545bc87857a9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli fire kills at least 4 people in Gaza , and other Mideast news – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-12",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7f76b50a77836d31",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel targets Hezbollah military official in Lebanon",
+      "summary": "",
+      "source": "ealingtimes.co.uk",
+      "domain": "ealingtimes.co.uk",
+      "url": "https://www.ealingtimes.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b14f3373431ac6a9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pro - Netanyahu protesters in clashes with Israeli police",
+      "summary": "",
+      "source": "bordermail.com.au",
+      "domain": "bordermail.com.au",
+      "url": "https://www.bordermail.com.au/story/9414188/pro-netanyahu-protesters-in-clashes-with-israeli-police",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-00a1474bce30efc7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent",
+      "summary": "",
+      "source": "yourlocalguardian.co.uk",
+      "domain": "yourlocalguardian.co.uk",
+      "url": "https://www.yourlocalguardian.co.uk/news/national/26848341.israels-latest-anti-government-protest-turns-violent",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f175a8649c692e8c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent as new leader warns against incitement",
+      "summary": "",
+      "source": "nbcnews.com",
+      "domain": "nbcnews.com",
+      "url": "https://www.nbcnews.com/world/israel/israel-anti-government-protests-rcna616510",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-723993c331ceec44",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "OSAP freeze stretches into the holidays",
+      "summary": "",
+      "source": "wellandtribune.ca",
+      "domain": "wellandtribune.ca",
+      "url": "https://www.wellandtribune.ca/politics/provincial/career-colleges-warn-of-closings-student-dropouts-if-osap-freeze-continues-into-new-year/article_9eb9079b-0d82-5483-a2b1-981710d19ec1.html",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-51991e277280359c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-432",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-538faab780979d31",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN donates 100 baby hampers to Christmas Day newborns at KATH – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-donates-100-baby-hampers-to-christmas-day-newborns-at-kath-12",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-85d9b5317544e9b0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Three Charged in Alleged Elder Fraud Scheme Targeting Over 150 Victims",
+      "summary": "",
+      "source": "wcbm.com",
+      "domain": "wcbm.com",
+      "url": "https://wcbm.com/national-headline/three-charged-in-alleged-elder-fraud-scheme-targeting-over-150-victims",
+      "published_at": "2026-12-26T23:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8dc7bf0c998e0eed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SNF donates to Happy Family Home – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/snf-donates-to-happy-family-home-49",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bc77171c15f3fe97",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-665",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d6e176b2b45e524d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel latest anti - government protest turns violent as new leader warns against incitement",
+      "summary": "",
+      "source": "the-messenger.com",
+      "domain": "the-messenger.com",
+      "url": "https://www.the-messenger.com/news/world/article_08f9f7ae-390f-5900-8f4b-0649f224b53c.html",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-78351a8a88a40466",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "CM deploys Dy CM , ministers to monitor situation",
+      "summary": "",
+      "source": "kashmirreader.com",
+      "domain": "kashmirreader.com",
+      "url": "https://kashmirreader.com/2026/12/27/cm-deploys-dy-cm-ministers-to-monitor-situation",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-38d5d061ab510186",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Support local businesses to create jobs – TUC to govt – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/support-local-businesses-to-create-jobs-tuc-to-govt-13",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-99c8966736ab756a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "No unauthorised filming in hospitals , Health Minister warns",
+      "summary": "",
+      "source": "kashmirreader.com",
+      "domain": "kashmirreader.com",
+      "url": "https://kashmirreader.com/2026/12/27/no-unauthorised-filming-in-hospitals-health-minister-warns",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-10ead31729e55495",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel targets Hezbollah military official in Lebanon",
+      "summary": "",
+      "source": "wimbledonguardian.co.uk",
+      "domain": "wimbledonguardian.co.uk",
+      "url": "https://www.wimbledonguardian.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cb59123225d54347",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Atiwa East : 18 suspected sex workers arrested , illicit drugs and antiretroviral medication found – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/atiwa-east-18-suspected-sex-workers-arrested-illicit-drugs-and-antiretroviral-medication-found-137",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3041f8944803c51d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Is YOUR elderly parent a silver doomscroller hooked on social media ... and the next victim of a callous scammer ?",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16395281/elderly-parent-silver-doomscroller.html",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22a2b3ccefb4d7c6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN Ghana distributes 700 baby hampers to Christmas mothers across 16 regions – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-ghana-distributes-700-baby-hampers-to-christmas-mothers-across-16-regions-4",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-74ce29d8ebb22147",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "wimbledonguardian.co.uk",
+      "domain": "wimbledonguardian.co.uk",
+      "url": "https://www.wimbledonguardian.co.uk/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f845a06ba8c8f3cc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Kirkwood Performing Arts Center seeks Homer G . Phillips nursing graduates for Black History Month tribute",
+      "summary": "",
+      "source": "stlamerican.com",
+      "domain": "stlamerican.com",
+      "url": "https://www.stlamerican.com/uncategorized/kirkwood-performing-arts-center-seeks-homer-g-phillips-nursing-graduates-for-black-history-month-tribute-2",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3de5d8dffd32bb8c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Image metadata holds key to avoiding dodgy deepfakes",
+      "summary": "",
+      "source": "oberonreview.com.au",
+      "domain": "oberonreview.com.au",
+      "url": "https://www.oberonreview.com.au/story/9414176/image-metadata-holds-key-to-avoiding-dodgy-deepfakes",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ba693382e52a4fb5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+      "summary": "",
+      "source": "kesq.com",
+      "domain": "kesq.com",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/12/26/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0fed7fa7cf2ad2dd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Saying goodbye to some of St . Loui greatest - St . Louis American",
+      "summary": "",
+      "source": "stlamerican.com",
+      "domain": "stlamerican.com",
+      "url": "https://www.stlamerican.com/news/editorials/saying-goodbye-to-some-of-st-louis-greatest",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f7412130216a6163",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli fire kills at least 4 people in Gaza , and other Mideast news – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-11",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5a763a3e78f2574",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-430",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3dede0d5b8510f02",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Woke British Library tells staff not to call working class poor",
+      "summary": "",
+      "source": "dailymail.com",
+      "domain": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16395445/Woke-British-Library-tells-staff-not-call-working-class-poor-avoid-terms-marginalised-vulnerable.html",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c24ab55312cfbddd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "bordertelegraph.com",
+      "domain": "bordertelegraph.com",
+      "url": "https://www.bordertelegraph.com/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-91fe8ccf633daa3d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pro - Netanyahu protesters clash with Israeli police , set fires",
+      "summary": "",
+      "source": "channelnewsasia.com",
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/world/israel-protest-clash-police-set-fire-6737851",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ff007366397c7a12",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN donates 100 baby hampers to Christmas Day newborns at KATH – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-donates-100-baby-hampers-to-christmas-day-newborns-at-kath-10",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9ce3988c715cd393",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "2026 : Year of biennales - The Tribune",
+      "summary": "",
+      "source": "tribuneindia.com",
+      "domain": "tribuneindia.com",
+      "url": "https://www.tribuneindia.com/news/arts/2026-year-of-biennales",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-26020b5ec322b6e8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "summary": "",
+      "source": "the-messenger.com",
+      "domain": "the-messenger.com",
+      "url": "https://www.the-messenger.com/news/world/article_d04cd539-2bce-543a-9175-6a103ce4d772.html",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a0b4ace45ad25c2b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Drexel LeBow study highlights PM Modi focus on using tech for citizen welfare",
+      "summary": "",
+      "source": "dailyexcelsior.com",
+      "domain": "dailyexcelsior.com",
+      "url": "https://www.dailyexcelsior.com/drexel-lebow-study-highlights-pm-modis-focus-on-using-tech-for-citizen-welfare",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d907f97ff75c574",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN Ghana gifts 700 Christmas hampers to mothers nationwide – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-ghana-gifts-700-christmas-hampers-to-mothers-nationwide-3",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb74e8d3ad07ab2b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Iraq raises nationwide security alert to counter threats from outlaw groups",
+      "summary": "",
+      "source": "austinglobe.com",
+      "domain": "austinglobe.com",
+      "url": "http://www.austinglobe.com/news/279526798/iraq-raises-nationwide-security-alert-to-counter-threats-from-outlaw-groups",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-70009a2ad6c930d1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+      "summary": "",
+      "source": "kesq.com",
+      "domain": "kesq.com",
+      "url": "https://kesq.com/news/national-world/cnn-world/2026/12/26/two-crowd-crushes-at-christmas-events-in-nigeria-leave-dozens-dead",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b099ff500a265aa",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "DC reviews implementation of PM SVANidhi Scheme in district",
+      "summary": "",
+      "source": "dailyexcelsior.com",
+      "domain": "dailyexcelsior.com",
+      "url": "https://www.dailyexcelsior.com/dc-reviews-implementation-of-pm-svanidhi-scheme-in-district",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-68964f751668122c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel targets Hezbollah military official in Lebanon",
+      "summary": "",
+      "source": "bordertelegraph.com",
+      "domain": "bordertelegraph.com",
+      "url": "https://www.bordertelegraph.com/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08d6e59dcf315fbc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Image metadata holds key to avoiding dodgy deepfakes",
+      "summary": "",
+      "source": "batemansbaypost.com.au",
+      "domain": "batemansbaypost.com.au",
+      "url": "https://www.batemansbaypost.com.au/story/9414176/image-metadata-holds-key-to-avoiding-dodgy-deepfakes",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a49a0f46f562d860",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Looking Back & Ahead : Eat Right Movement Reshaping how India thinks about food safety",
+      "summary": "",
+      "source": "tribuneindia.com",
+      "domain": "tribuneindia.com",
+      "url": "https://www.tribuneindia.com/news/spectrum/looking-back-ahead-eat-right-movement-reshaping-how-india-thinks-about-food-safety",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a4a4fdbc04ed3441",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "hamhigh.co.uk",
+      "domain": "hamhigh.co.uk",
+      "url": "https://www.hamhigh.co.uk/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-51877c3671064372",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "TUC accuses successive governments of destroying businesses over partisan politics – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/tuc-accuses-successive-governments-of-destroying-businesses-over-partisan-politics-60",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-117bbda119cc951d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "summary": "",
+      "source": "wbaltv.com",
+      "domain": "wbaltv.com",
+      "url": "https://www.wbaltv.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7157b43f7d3e9a74",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel targets Hezbollah military official in Lebanon",
+      "summary": "",
+      "source": "hamhigh.co.uk",
+      "domain": "hamhigh.co.uk",
+      "url": "https://www.hamhigh.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-063e06cbaf3cfdee",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Highlife heritage can be carried forward in the credits – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/highlifes-heritage-can-be-carried-forward-in-the-credits-3",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf69fac6a6a6a605",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Paul Davis On Crime",
+      "summary": "",
+      "source": "pauldavisoncrime.com",
+      "domain": "pauldavisoncrime.com",
+      "url": "http://www.pauldavisoncrime.com/search?updated-max=2026-12-22T23%3A56%3A00-05%3A00&max-results=7",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-158a4e5ada4a6de9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel targets Hezbollah military official in Lebanon",
+      "summary": "",
+      "source": "chesterstandard.co.uk",
+      "domain": "chesterstandard.co.uk",
+      "url": "https://www.chesterstandard.co.uk/news/national/26848300.israel-targets-hezbollah-military-official-lebanon",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-760100cf76c5a978",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Have Your Say : Take the Eau Claire County Opioid Settlement Survey",
+      "summary": "",
+      "source": "leadertelegram.com",
+      "domain": "leadertelegram.com",
+      "url": "http://www.leadertelegram.com/news/have-your-say-take-the-eau-claire-county-opioid-settlement-survey/article_b3d2517a-82aa-4b50-b418-7d4b628b75c8.html",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e146b44a4c57b20f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "As measles roars back in richer nations , Romania points to a grim future",
+      "summary": "",
+      "source": "wahpetondailynews.com",
+      "domain": "wahpetondailynews.com",
+      "url": "https://www.wahpetondailynews.com/news/national/as-measles-roars-back-in-richer-nations-romania-points-to-a-grim-future",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0b26c0eada58fe95",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Seven in 10 Quebec Residents Lost to Suicide or Accidental Overdose Saw a Family Doctor Within a Year",
+      "summary": "",
+      "source": "medicaldaily.com",
+      "domain": "medicaldaily.com",
+      "url": "https://www.medicaldaily.com/quebec-study-suicide-overdose-gp-visits-482837",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0af2e193b26e6398",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "D . C . Failed Nursing Home Residents Who Wanted to Leave , Appeals Court Rules , but Most Fixes Are Cut",
+      "summary": "",
+      "source": "medicaldaily.com",
+      "domain": "medicaldaily.com",
+      "url": "https://www.medicaldaily.com/dc-nursing-home-residents-olmstead-appeals-court-ruling-482838",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b6095129dd500d4f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "chesterstandard.co.uk",
+      "domain": "chesterstandard.co.uk",
+      "url": "https://www.chesterstandard.co.uk/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-95d8039f14bcadc8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Our resources are our wealth but where are champions – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/our-resources-are-our-wealth-but-where-are-champions-49",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5763b056d96d75d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Blackboard goes offline worldwide over a security incident",
+      "summary": "",
+      "source": "thenextweb.com",
+      "domain": "thenextweb.com",
+      "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2b8a4fdfaea74821",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israel says struck senior Hezbollah official in central Lebanon",
+      "summary": "",
+      "source": "freemalaysiatoday.com",
+      "domain": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/israel-says-struck-senior-hezbollah-official-in-central-lebanon",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-38da86f0a827d045",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Israeli leader warns against immediate threat as latest protest begins",
+      "summary": "",
+      "source": "theboltonnews.co.uk",
+      "domain": "theboltonnews.co.uk",
+      "url": "https://www.theboltonnews.co.uk/news/national/26848275.israeli-leader-warns-immediate-threat-latest-protest-begins",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-75a0b16e83de81e9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "MTN donates 100 baby hampers to Christmas Day newborns at KATH – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/mtn-donates-100-baby-hampers-to-christmas-day-newborns-at-kath-8",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3069b49f1639fc2b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+      "summary": "",
+      "source": "krdo.com",
+      "domain": "krdo.com",
+      "url": "https://krdo.com/news/national-world/cnn-world/2026/12/26/two-crowd-crushes-at-christmas-events-in-nigeria-leave-dozens-dead",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-700d3f3c056689d8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New Years in San Francisco : A Celebration to Remember",
+      "summary": "",
+      "source": "paloaltoonline.com",
+      "domain": "paloaltoonline.com",
+      "url": "https://www.paloaltoonline.com/blogs/the-food-party/2026/12/26/a-new-years-stay-above-the-city-the-mark-hopkins-and-nob-hill",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-030ec8bddb25108c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "GUEST VIEWPOINT : Who governs AI ? Restoring democracy in the age of big tech",
+      "summary": "",
+      "source": "dailyrecordnews.com",
+      "domain": "dailyrecordnews.com",
+      "url": "http://www.dailyrecordnews.com/opinion/guest-viewpoint-who-governs-ai-restoring-democracy-in-the-age-of-big-tech/article_fe23530e-23d0-4b13-bce1-741ee48e31f6.html",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb21065ead6e2cbd",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-428",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e9d15204c4f1bd9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Atiwa East : 18 suspected sex workers arrested , illicit drugs and antiretroviral medication found – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/atiwa-east-18-suspected-sex-workers-arrested-illicit-drugs-and-antiretroviral-medication-found-135",
+      "published_at": "2026-12-26T22:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ad354eba0d5b0773",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Italy Operation Red Deer is bringing a special species back from the brink of extinction | Italy",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-329e4f068658a3d4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Whirring , flapping fans at an Indiana museum evoke summer memories and a bygone era",
+      "summary": "",
+      "source": "journalgazette.net",
+      "domain": "journalgazette.net",
+      "url": "https://www.journalgazette.net/living/whirring-flapping-fans-at-an-indiana-museum-evoke-summer-memories-and-a-bygone-era/article_773cf96d-0a10-5e56-ab86-175f5a08ae21.html",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a6e4676b4487dc2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "SA public service : New laws raise bar on accountability",
+      "summary": "",
+      "source": "dailymaverick.co.za",
+      "domain": "dailymaverick.co.za",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-26-three-new-laws-put-sas-public-service-to-the-accountability-test",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "South Africa",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7d4140fc3ee8eda",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Pulse List : 6 major political controversies that dominated Ghana in 2026 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/pulse-list-6-major-political-controversies-that-dominated-ghana-in-2026-365",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-35b9207387edb36e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Feature : China - Cote dIvoire partnership advances youth skills training",
+      "summary": "",
+      "source": "en.people.cn",
+      "domain": "en.people.cn",
+      "url": "https://en.people.cn/n3/2026/1226/c90000-20533348.html",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ca841eee3fde4bf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ghana remains peaceful despite localised tensions – Peace Council – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/ghana-remains-peaceful-despite-localised-tensions-peace-council-49",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b32c994348143a07",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "84 Coaches Apply For Black Stars Job , Eight Have Ghanaian Heritage – Search Committee – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/26/84-coaches-apply-for-black-stars-job-eight-have-ghanaian-heritage-search-committee-22",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f92ca6717abf94a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T21:38:10+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f163061b81bb48c6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T23:19:31+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c4999bcc7b7279be",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T23:06:43+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-98abf65f285f261b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T20:33:37+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fed2cf525723b3b1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T23:05:52+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9bdf04de58def50a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "published_at": "2026-12-26T23:05:52+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f044fd528d02ebed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "published_at": "2026-12-26T22:19:57+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-27d5609df9a7373a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "published_at": "2026-12-26T21:44:53+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-02331915500522f5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "published_at": "2026-12-26T21:37:24+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b87fb1f27573e6ad",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "published_at": "2026-12-26T21:25:48+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cde8b4fdb9d69af1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "published_at": "2026-12-26T21:21:51+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f619a61ada3cb740",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "published_at": "2026-12-26T20:47:28+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e7622979c9bca21b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "published_at": "2026-12-26T20:22:46+00:00",
+      "collected_at": "2026-12-26T23:39:55+00:00",
+      "metadata": {}
     }
   ]
 }
