@@ -2446,6 +2446,142 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Em horizontes de 90 dias, alertas de cibersegurança voltados a setores de infraestrutura crítica (incluindo saúde) são recorrentes em órgãos reguladores internacionais.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261226-c32bab",
+      "type": "ai_analysis",
+      "created_at": "2026-12-26T14:34:10+00:00",
+      "description": "Uma agência governamental de cibersegurança (como CISA nos EUA ou NCSC no Reino Unido) emitirá um alerta público oficial ou diretiva emergencial de segurança cibernética referente a ameaças contra infraestruturas críticas civis nos próximos 90 dias.",
+      "category": "technology",
+      "probability": 0.6307,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-26",
+      "resolution_criteria": "SIM se uma agência governamental reconhecida de cibersegurança publicar em seu portal oficial um alerta de emergência ou boletim de segurança alertando sobre ataques ou vulnerabilidades críticas direcionadas a infraestruturas essenciais civis até 90 dias a contar de hoje.",
+      "indicators": [
+        "Frequência diária de incidentes cibernéticos reportados",
+        "Boletins e diretivas operacionais de emergência emitidos pela CISA ou NCSC"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-552a6cdc25276cdd",
+          "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+          "relevance": 0.364
+        },
+        {
+          "cluster_id": "CLU-968613261aac9129",
+          "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+          "relevance": 0.364
+        },
+        {
+          "cluster_id": "CLU-4fa4ab6e15213bfb",
+          "title": "Nvidia chips found in Iranian drones used to attack US forces : report",
+          "relevance": 0.314
+        }
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+          "url": "https://www.haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
+          "domain": "haaretz.com"
+        },
+        {
+          "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+          "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+          "domain": "businessinsider.com"
+        },
+        {
+          "title": "Nvidia chips found in Iranian drones used to attack US forces : report",
+          "url": "https://nbcmontana.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
+          "domain": "nbcmontana.com"
+        }
+      ],
+      "assumptions": [
+        "O volume elevado de ataques cibernéticos a infraestruturas críticas (>10.000/dia) manterá a alta frequência de alertas oficiais",
+        "As agências governamentais manterão transparência e fluxo regular de avisos públicos"
+      ],
+      "invalidating_factors": [
+        "Redução drástica e generalizada nas atividades maliciosas voltadas a infraestruturas críticas",
+        "Mudança de política das agências para emitir avisos estritamente confidenciais/não públicos"
+      ],
+      "alternative_scenarios": [
+        "Alertas emitidos limitam-se ao setor privado corporativo sem abranger infraestruturas críticas",
+        "As ameaças são contidas preventivamente sem a necessidade de emitir alertas de emergência públicos"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.55 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.6307,
+      "rarity": "common",
+      "resolution_source": "Comunicados e boletins formais publicados nos portais da CISA (cisa.gov), NCSC (ncsc.gov.uk) ou ENISA (enisa.europa.eu).",
+      "base_rate": 0.55,
+      "base_rate_reasoning": "Agências de cibersegurança como a CISA e o NCSC frequentemente emitem múltiplos alertas públicos por trimestre sobre ameaças a setores críticos.",
+      "baseline_probability": 0.55
+    },
+    {
+      "id": "FC-20261226-5f7bd5",
+      "type": "ai_analysis",
+      "created_at": "2026-12-26T14:34:10+00:00",
+      "description": "O governo dos Estados Unidos (via DHS ou Departamento de Estado) anunciará formalmente novas restrições ou a revogação/não renovação do status de proteção temporária/asilo para refugiados de origem somali nos próximos 180 dias.",
+      "category": "demography",
+      "probability": 0.5336,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-24",
+      "resolution_criteria": "SIM se o Departamento de Segurança Interna dos EUA (DHS) ou outro órgão governamental norte-americano oficializar no Federal Register ou em canal executivo uma nova norma, restrição ou cancelamento de programa de proteção/deportação de nacionais da Somália.",
+      "indicators": [
+        "Publicações formais no Federal Register referentes ao Status de Proteção Temporária (TPS) da Somália",
+        "Anúncios do Departamento de Segurança Interna (DHS) sobre políticas de deportação"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-1172a9602ffd6bce",
+          "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+          "relevance": 0.501
+        },
+        {
+          "cluster_id": "CLU-9afa1bd91fefa0b8",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "relevance": 0.438
+        }
+      ],
+      "sources": [
+        {
+          "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+          "domain": "news.un.org"
+        },
+        {
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "O executivo norte-americano dará prosseguimento aos planos de deportação de refugiados somalis mencionados no relatório",
+        "Não haverá bloqueio liminar imediato que impeça o anúncio governamental formal"
+      ],
+      "invalidating_factors": [
+        "Decisão judicial federal suspensiva anterior ao anúncio formal pelo executivo",
+        "Mudança na orientação política do governo norte-americano quanto ao tratamento de refugiados da Somália"
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status quo sem alteração formal publicada nos próximos 180 dias",
+        "Execução de deportações de forma pontual e individualizada sem uma diretiva/anúncio geral"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.58,
+      "p_ai_shrunk": 0.5336,
+      "rarity": "common",
+      "resolution_source": "Publicações no Federal Register (federalregister.gov) ou comunicados oficiais do DHS (dhs.gov).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Revisões e anúncios sobre programas de proteção migratória temporária (TPS) ocorrem periodicamente segundo cronogramas estabelecidos em lei.",
+      "baseline_probability": 0.35
     }
   ]
 }

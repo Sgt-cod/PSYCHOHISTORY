@@ -239,6 +239,20 @@
         }
       ],
       "justification": "Atualização do preço dos mercados preditivos de referência."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-26T14:35:14+00:00",
+      "previous_probability": 0.2847,
+      "new_probability": 0.2332,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-05ea944ef39ad7f1",
+          "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+          "relevance": 0.411
+        }
+      ],
+      "justification": "A análise da dimensão econômica destaca a expectativa de aperto nas condições monetárias em economias desenvolvidas e a perspectiva explícita de alta de juros nos EUA em 2027 (CLU-05ea944ef39ad7f1), reduzindo ainda mais a probabilidade de um corte na taxa dos Federal Funds pelo FOMC no horizonte de 180 dias."
     }
   ]
 }
