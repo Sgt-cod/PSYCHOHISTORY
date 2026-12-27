@@ -2582,6 +2582,77 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Revisões e anúncios sobre programas de proteção migratória temporária (TPS) ocorrem periodicamente segundo cronogramas estabelecidos em lei.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261227-a66017",
+      "type": "ai_analysis",
+      "created_at": "2026-12-27T14:52:23+00:00",
+      "description": "O Departamento de Comércio dos Estados Unidos (via BIS) anunciará novas regras formais expandindo as restrições de exportação de tecnologia de semicondutores direcionadas à China nos próximos 180 dias.",
+      "category": "technology",
+      "probability": 0.6021,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-25",
+      "resolution_criteria": "SIM se o Bureau of Industry and Security (BIS) publicar regra final ou diretiva emergencial no Federal Register reforçando restrições de controle de exportação de semicondutores até a data limite.",
+      "indicators": [
+        "Publicações de diretivas no Federal Register",
+        "Anúncios do Departamento de Comércio dos EUA",
+        "Boletins de cibersegurança e segurança nacional referentes ao desvio de chips"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-90aff02431b9b9a7",
+          "title": "China warns of global economic chaos over US chip law",
+          "relevance": 0.618
+        },
+        {
+          "cluster_id": "CLU-e4307a068a262076",
+          "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "relevance": 0.45
+        },
+        {
+          "cluster_id": "CLU-41078c7a64d1f86f",
+          "title": "DIAGNOS Receives Health Canada Amended Medical Device Licence of New Features to CARA System",
+          "relevance": 0.248
+        }
+      ],
+      "sources": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "DIAGNOS Receives Health Canada Amended Medical Device Licence of New Features to CARA System",
+          "url": "https://www.thesudburystar.com/press-releases/globe-newswire/diagnos-receives-health-canada-amended-medical-device-licence-of-new-features-to-cara-system",
+          "domain": "thesudburystar.com"
+        }
+      ],
+      "assumptions": [
+        "A disputa de segurança tecnológica entre EUA e China continuará a se intensificar no setor de semicondutores."
+      ],
+      "invalidating_factors": [
+        "Assinatura de um acordo comercial abrangente entre EUA e China congelando novas sanções de alta tecnologia."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do regime atual de restrições sem a promulgação de novas regras formais nos próximos 180 dias."
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.4 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.6021,
+      "rarity": "common",
+      "resolution_source": "Federal Register dos EUA / Declarações oficiais do BIS do Departamento de Comércio.",
+      "base_rate": 0.4,
+      "base_rate_reasoning": "Regulamentações e ampliações de controle de exportação tecnológica pelos EUA têm ocorrido com alta frequência em intervalos semestrais.",
+      "baseline_probability": 0.4
     }
   ]
 }

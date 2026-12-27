@@ -253,6 +253,20 @@
         }
       ],
       "justification": "A análise da dimensão econômica destaca a expectativa de aperto nas condições monetárias em economias desenvolvidas e a perspectiva explícita de alta de juros nos EUA em 2027 (CLU-05ea944ef39ad7f1), reduzindo ainda mais a probabilidade de um corte na taxa dos Federal Funds pelo FOMC no horizonte de 180 dias."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-27T14:52:58+00:00",
+      "previous_probability": 0.2332,
+      "new_probability": 0.1578,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-05ea944ef39ad7f1",
+          "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+          "relevance": 0.392
+        }
+      ],
+      "justification": "Evidências recentes indicam projeção de aperto (elevação) da taxa de juros pelo Federal Reserve no início de 2027, o que reduz substancialmente a probabilidade de um corte nas taxas nos próximos 180 dias."
     }
   ]
 }
