@@ -140,6 +140,34 @@
     "FC-20261220-5adf7e": {
       "fingerprint": "5d0991ad7e9213b50b0fde7b0e82228440409d7581ff103f387893acf0f40710",
       "registered_at": "2026-12-20T15:23:14+00:00"
+    },
+    "FC-20261222-d1dcc3": {
+      "fingerprint": "f2499805ba3da0a7e221bdffe3deaf2da0b36a150cc451c5400308cc3c2e9ba0",
+      "registered_at": "2026-12-27T16:25:52+00:00"
+    },
+    "FC-20261223-21d589": {
+      "fingerprint": "1f63bd0a4e181d9a26151df76782ec1352f9a7424daac02753fa702dfa2d3a21",
+      "registered_at": "2026-12-27T16:25:52+00:00"
+    },
+    "FC-20261224-0f1e20": {
+      "fingerprint": "7dc7dd59b2fe9e14ab1b60dd4090d0bcb1110dd178383dd0f7b8be01158a1b59",
+      "registered_at": "2026-12-27T16:25:52+00:00"
+    },
+    "FC-20261225-65f297": {
+      "fingerprint": "5b5b4409de5c3a46fe6b785b0266017af03cd85b2b74e19855152a263f85ec60",
+      "registered_at": "2026-12-27T16:25:52+00:00"
+    },
+    "FC-20261226-c32bab": {
+      "fingerprint": "ddb251c7833cbc9382a73534ed0bdb4d7b1a987cfc4aab65e39df5d4aa41aee5",
+      "registered_at": "2026-12-27T16:25:52+00:00"
+    },
+    "FC-20261226-5f7bd5": {
+      "fingerprint": "be86107eac01d4d2a225210c469327a3cf05874f787d4f67d62457649b1e97fb",
+      "registered_at": "2026-12-27T16:25:52+00:00"
+    },
+    "FC-20261227-a66017": {
+      "fingerprint": "9bac25c46c3755259d22e6d8eefae2b641c2baa2e18d5710cc137bf3fa449a8b",
+      "registered_at": "2026-12-27T16:25:52+00:00"
     }
   }
 }

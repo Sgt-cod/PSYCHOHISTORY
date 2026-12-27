@@ -21,6 +21,13 @@
       "period": "2026-W51",
       "path": "historical_reports/weekly_2026-W51.md",
       "generated_at": "2026-12-20T15:23:14+00:00"
+    },
+    {
+      "id": "weekly-2026-W52",
+      "kind": "weekly",
+      "period": "2026-W52",
+      "path": "historical_reports/weekly_2026-W52.md",
+      "generated_at": "2026-12-27T16:25:53+00:00"
     }
   ]
 }
