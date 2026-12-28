@@ -3519,6 +3519,39 @@
         "duplicates_merged": 619,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-28T06:24:32+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124891,
+        "collected": 78,
+        "new_events": 26,
+        "sources_ok": 3,
+        "sources_failed": 1,
+        "failures": [
+          {
+            "source": "gdelt:geopolitics",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28war+OR+conflict+OR+sanctions+OR+diplomacy+OR+treaty+OR+election+OR+military%29+sourcelang%3Aenglish&mo"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-28T06:24:41+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 4696,
+        "clusters": 4076,
+        "new_or_rebuilt": 4076,
+        "duplicates_merged": 620,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
