@@ -2653,6 +2653,151 @@
       "base_rate": 0.4,
       "base_rate_reasoning": "Regulamentações e ampliações de controle de exportação tecnológica pelos EUA têm ocorrido com alta frequência em intervalos semestrais.",
       "baseline_probability": 0.4
+    },
+    {
+      "id": "FC-20261228-bd785d",
+      "type": "ai_analysis",
+      "created_at": "2026-12-28T18:20:17+00:00",
+      "description": "Ocorrerá pelo menos um novo incidente reportado de vazamento ou derramamento de petróleo decorrente de ação militar ou ataque a embarcação petroleira no Estreito de Ormuz ou Golfo Pérsico nos próximos 180 dias.",
+      "category": "environment",
+      "probability": 0.5918,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-26",
+      "resolution_criteria": "Confirmação pública por pelo menos duas agências marítimas internacionais ou relatórios governamentais de vazamento de hidrocarbonetos causado por ação hostil armada no Estreito de Ormuz ou Golfo Pérsico até 2027-06-26.",
+      "indicators": [
+        "Aumento de alertas de navegação no Estreito de Ormuz",
+        "Relatos de ataques cibernéticos ou cinéticos contra petroleiros na região",
+        "Notificações da IMO sobre incidentes de poluição marinha por hidrocarbonetos"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-89d465f948175e17",
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "relevance": 0.584
+        },
+        {
+          "cluster_id": "CLU-846c8d8bec9865a0",
+          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "relevance": 0.372
+        },
+        {
+          "cluster_id": "CLU-b09d9e1e312d8fe0",
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "relevance": 0.411
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A intensidade dos conflitos assimétricos e operações militares na rota comercial do Golfo Pérsico permanecerá elevada no primeiro semestre de 2027."
+      ],
+      "invalidating_factors": [
+        "Assinatura de um acordo formal de trégua ou segurança marítima abrangente no Oriente Médio",
+        "Suspensão total do tráfego comercial de petroleiros na região"
+      ],
+      "alternative_scenarios": [
+        "Interrupções do tráfego marítimo ocorrem sem causar danos físicos resultantes em vazamentos de combustível",
+        "Adoção generalizada de escoltas militares reduz com sucesso os ataques bem-sucedidos a petroleiros"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.65,
+      "p_ai_shrunk": 0.5918,
+      "rarity": "common",
+      "resolution_source": "Relatórios oficiais da Organização Marítima Internacional (IMO), Guarda Costeira dos EUA ou relatórios de monitoramento ambiental internacional.",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Incidentes marítimos envolvendo embarcações comerciais em zonas de conflito geopolítico no Golfo Pérsico ocorrem historicamente com regularidade em períodos de alta tensão.",
+      "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261228-03475d",
+      "type": "ai_analysis",
+      "created_at": "2026-12-28T18:20:17+00:00",
+      "description": "Uma autoridade governamental ou agência reguladora de cibersegurança (como CISA, ENISA ou NCSC) emitirá alerta oficial sobre ameaças cibernéticas direcionadas ao setor de saúde envolvendo o uso de ferramentas de Inteligência Artificial nos próximos 90 dias.",
+      "category": "technology",
+      "probability": 0.4978,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-28",
+      "resolution_criteria": "Publicação de boletim, diretiva ou alerta público por agência oficial de cibersegurança (ex: CISA, ENISA, NCSC) citando expressamente ameaças ou vulnerabilidades no setor de saúde associadas ao uso de Inteligência Artificial até 2027-03-28.",
+      "indicators": [
+        "Aumento no volume de ciberataques relatados contra instituições de saúde",
+        "Relatórios de fusões e aquisições em cibersegurança focadas em IA",
+        "Publicações técnicas sobre exploração de vulnerabilidades por IA ofensiva"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-552a6cdc25276cdd",
+          "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+          "relevance": 0.336
+        },
+        {
+          "cluster_id": "CLU-35588ccc5ebdacab",
+          "title": "NECC launching new Center for Applied Artificial Intelligence",
+          "relevance": 0.286
+        },
+        {
+          "cluster_id": "CLU-41078c7a64d1f86f",
+          "title": "DIAGNOS Receives Health Canada Amended Medical Device Licence of New Features to CARA System",
+          "relevance": 0.236
+        }
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+          "url": "https://www.haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
+          "domain": "haaretz.com"
+        },
+        {
+          "title": "NECC launching new Center for Applied Artificial Intelligence",
+          "url": "https://www.electric949.com/necc-launching-new-center-for-applied-artificial-intelligence",
+          "domain": "electric949.com"
+        },
+        {
+          "title": "DIAGNOS Receives Health Canada Amended Medical Device Licence of New Features to CARA System",
+          "url": "https://www.thesudburystar.com/press-releases/globe-newswire/diagnos-receives-health-canada-amended-medical-device-licence-of-new-features-to-cara-system",
+          "domain": "thesudburystar.com"
+        }
+      ],
+      "assumptions": [
+        "A infraestrutura de saúde continuará sendo um alvo prioritário para ciberataques de alto impacto no início de 2027."
+      ],
+      "invalidating_factors": [
+        "Implementação bem-sucedida de novas regulamentações que neutralizem os vetores de ataque antes que cheguem a ser explorados publicamente"
+      ],
+      "alternative_scenarios": [
+        "Os alertas oficiais focam exclusivamente em infraestruturas energéticas ou financeiras, omitindo o setor de saúde",
+        "Ataques ocorrem com alta frequência, mas sem evidência conclusiva do envolvimento de ferramentas de IA"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.3 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.55,
+      "p_ai_shrunk": 0.4978,
+      "rarity": "common",
+      "resolution_source": "Portais oficiais da CISA (cisa.gov), NCSC (ncsc.gov.uk) ou ENISA (enisa.europa.eu).",
+      "base_rate": 0.3,
+      "base_rate_reasoning": "Alertas de segurança cibernética para o setor de saúde são emitidos com frequência trimestral devido à criticidade dos serviços essenciais.",
+      "baseline_probability": 0.3
     }
   ]
 }

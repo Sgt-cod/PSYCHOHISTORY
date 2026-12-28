@@ -267,6 +267,48 @@
         }
       ],
       "justification": "Evidências recentes indicam projeção de aperto (elevação) da taxa de juros pelo Federal Reserve no início de 2027, o que reduz substancialmente a probabilidade de um corte nas taxas nos próximos 180 dias."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-28T18:20:17+00:00",
+      "previous_probability": 0.1578,
+      "new_probability": 0.2446,
+      "new_evidence": [
+        {
+          "type": "market_update",
+          "markets": [
+            {
+              "source": "polymarket",
+              "title": "Will no Fed rate cuts happen in 2027?",
+              "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
+              "probability": 0.465,
+              "p_adjusted": 0.2404,
+              "volume": 132010.033887,
+              "close_time": "2028-01-01T04:59:00Z"
+            }
+          ]
+        }
+      ],
+      "justification": "Atualização do preço dos mercados preditivos de referência."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-28T18:20:53+00:00",
+      "previous_probability": 0.2446,
+      "new_probability": 0.1871,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-90aff02431b9b9a7",
+          "title": "China warns of global economic chaos over US chip law",
+          "relevance": 0.6
+        },
+        {
+          "cluster_id": "CLU-05ea944ef39ad7f1",
+          "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+          "relevance": 0.379
+        }
+      ],
+      "justification": "A análise econômica indica que o cenário mais provável para o início de 2027 é o de aperto monetário (elevação de juros) pelo Federal Reserve para conter pressões inflacionárias, reduzindo substancialmente a probabilidade de um corte na taxa dos Federal Funds no horizonte de 180 dias."
     }
   ]
 }
