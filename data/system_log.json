@@ -3628,6 +3628,49 @@
         "duplicates_merged": 621,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-29T03:01:16+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124896,
+        "collected": 78,
+        "new_events": 25,
+        "sources_ok": 49,
+        "sources_failed": 3,
+        "failures": [
+          {
+            "source": "gdelt:economy",
+            "ok": false,
+            "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28gdp+OR+inflation+OR+trade+OR+unemployment+OR+%22interest+rates%22+OR+debt+OR+recession%29+sourcelang%3"
+          },
+          {
+            "source": "worldbank:SP.POP.TOTL:WLD",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          },
+          {
+            "source": "worldbank:GC.DOD.TOTL.GD.ZS:IND",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2026-12-29T03:01:23+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 4756,
+        "clusters": 4132,
+        "new_or_rebuilt": 4132,
+        "duplicates_merged": 624,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
