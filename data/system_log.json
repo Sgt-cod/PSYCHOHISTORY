@@ -3704,6 +3704,80 @@
         "duplicates_merged": 626,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2026-12-29T15:58:05+00:00",
+      "level": "INFO",
+      "module": "markets",
+      "message": "mercados atualizados",
+      "extra": {
+        "markets_scanned": 4430,
+        "matched": 29,
+        "errors": []
+      }
+    },
+    {
+      "time": "2026-12-29T16:00:57+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-29T16:01:26+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-29T16:02:04+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-29T16:04:09+00:00",
+      "level": "WARNING",
+      "module": "analyzer",
+      "message": "análise concluída",
+      "extra": {
+        "ok": 5,
+        "degraded": 1,
+        "skipped": 0
+      }
+    },
+    {
+      "time": "2026-12-29T16:04:16+00:00",
+      "level": "WARNING",
+      "module": "ai_client",
+      "message": "tentativa falhou: gemini-3.5-flash legacy=True HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "extra": {}
+    },
+    {
+      "time": "2026-12-29T16:04:27+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "proposta rejeitada",
+      "extra": {
+        "problems": [],
+        "duplicate": true
+      }
+    },
+    {
+      "time": "2026-12-29T16:04:27+00:00",
+      "level": "INFO",
+      "module": "forecaster",
+      "message": "previsões concluídas",
+      "extra": {
+        "indicator_created": 0,
+        "indicator_revised": 0,
+        "market_revised": 0,
+        "ai_created": 0,
+        "ai_revised": 1,
+        "ai_rejected": 1
+      }
     }
   ]
 }

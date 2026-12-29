@@ -12048,6 +12048,506 @@
         "CLU-fd5c3a86246e9b03"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-29-economy",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:58:05+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A economia global no final de 2026 é caracterizada por tensões comerciais persistentes no setor de tecnologia entre Estados Unidos e China, contrabalançadas pela prorrogação de uma trégua comercial até julho de 2027. O cenário financeiro internacional registra expectativas de aperto monetário pelo Federal Reserve no início de 2027, o que pode pressionar mercados emergentes. Paralelamente, dados macroeconômicos até 2025 registram desaceleração leve no PIB global e estabilização nos níveis de inflação e desemprego, enquanto economias específicas enfrentam choques inflacionários e de endividamento.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-90aff02431b9b9a7",
+          "why_relevant": "China alerta para potencial caos econômico global decorrente da legislação de chips aprovada pelos Estados Unidos."
+        },
+        {
+          "cluster_id": "CLU-14e15d88402aacc3",
+          "why_relevant": "Alertas indicam que propostas de restrição à exportação de chips para a China podem desencadear guerra comercial de grande escala."
+        },
+        {
+          "cluster_id": "CLU-e4307a068a262076",
+          "why_relevant": "Acusações chinesas de que os EUA estariam utilizando políticas de comércio como arma com a aprovação de leis de exportação de chips."
+        },
+        {
+          "cluster_id": "CLU-b971a34980ad8556",
+          "why_relevant": "EUA e China prorrogaram a trégua comercial bilateral até julho de 2027."
+        },
+        {
+          "cluster_id": "CLU-05ea944ef39ad7f1",
+          "why_relevant": "Projeções de economistas apontam para duas altas de juros pelo Fed no início de 2027, podendo afetar mercados emergentes."
+        },
+        {
+          "cluster_id": "CLU-a4af57d84cdc3e62",
+          "why_relevant": "Senegal obtém um pacote de resgate financeiro de US$ 2 bilhões junto ao FMI."
+        },
+        {
+          "cluster_id": "CLU-df322f4efbe37594",
+          "why_relevant": "Gastos de compras de fim de ano nos EUA atingem projeção de US$ 1 trilhão."
+        },
+        {
+          "cluster_id": "CLU-108cacc3a22b6bac",
+          "why_relevant": "Mercado de ações nos EUA mantém tendência de alta apesar de dados de inflação abaixo das expectativas."
+        }
+      ],
+      "emerging_trends": [
+        "Crescente restrição e regulamentação no comércio internacional de semicondutores e tecnologia crítica.",
+        "Projeções de aperto monetário em economias centrais no início de 2027 para conter dados inflacionários.",
+        "Utilização de tréguas comerciais temporárias para gerenciar escaladas de conflito econômico."
+      ],
+      "stability_factors": [
+        "Manutenção da trégua comercial entre Estados Unidos e China até julho de 2027 (CLU-b971a34980ad8556).",
+        "Suporte financeiro internacional prestado pelo FMI a países com dificuldades fiscais, como o Senegal (CLU-a4af57d84cdc3e62)."
+      ],
+      "instability_factors": [
+        "Restrições de exportação de tecnologia e acusações de uso bélico de sanções comerciais (CLU-90aff02431b9b9a7, CLU-e4307a068a262076).",
+        "Pressões inflacionárias severas e restrições orçamentárias associadas a conflitos no Irã (CLU-213c9ae9c087a2aa, CLU-e5304bebb63e72e5).",
+        "Risco de aperto na liquidez em mercados emergentes decorrente de elevação de juros nos EUA (CLU-05ea944ef39ad7f1)."
+      ],
+      "possible_consequences": [
+        "Potencial desencadeamento de uma guerra comercial em grande escala no setor de tecnologia (CLU-14e15d88402aacc3).",
+        "Maior pressão cambial e fiscal sobre países emergentes caso o Fed realize elevações de juros em 2027 (CLU-05ea944ef39ad7f1)."
+      ],
+      "cross_dimension_links": [
+        "Interseção entre políticas de defesa nacional, geopolítica e restrições ao comércio de semicondutores (CLU-e4307a068a262076).",
+        "Impactos econômicos e inflacionários derivados de dinâmicas de conflito armado e tensões militares (CLU-213c9ae9c087a2aa, CLU-f24a7744e4a77155)."
+      ],
+      "uncertainties": [
+        "Falta de consolidação dos indicadores anuais de PIB, inflação e desemprego globais para o ano de 2026 devido à defasagem de publicação.",
+        "Efetividade da trégua comercial entre EUA e China até o prazo estipulado de julho de 2027 (CLU-b971a34980ad8556).",
+        "Confirmação real do ciclo de elevação de juros projetado pelo Fed no início de 2027 (CLU-05ea944ef39ad7f1)."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-05ea944ef39ad7f1",
+        "CLU-108cacc3a22b6bac",
+        "CLU-14e15d88402aacc3",
+        "CLU-213c9ae9c087a2aa",
+        "CLU-4fcc0b4fcbc6f4fc",
+        "CLU-50f0747c66bcd3a0",
+        "CLU-90aff02431b9b9a7",
+        "CLU-a4af57d84cdc3e62",
+        "CLU-b971a34980ad8556",
+        "CLU-ba2a2124df203590",
+        "CLU-df322f4efbe37594",
+        "CLU-e4307a068a262076",
+        "CLU-e5304bebb63e72e5",
+        "CLU-f24a7744e4a77155",
+        "CLU-f66ae70404a648f5"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-29-geopolitics",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:58:05+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 29 de dezembro de 2026, a dimensão geopolítica global reflete múltiplos focos de instabilidade. No Oriente Médio, as tensões entre EUA, Irã e Israel se manifestam em ataques a navios no Estreito de Ormuz e no aumento dos gastos defensivos de Teerã. Na Europa, a guerra Rússia-Ucrânia combina episódios de cessar-fogo temporário com disparos balísticos e violações de espaço aéreo militar de membros da OTAN. Paralelamente, as sanções e ataques dos EUA contra Cuba geram reações legislativas internas, e a disputa tecnológica de semicondutores entre EUA e China gera alertas de impacto econômico global.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-83f9fd2d978f3e5a",
+          "why_relevant": "Indica ajustes estratégicos entre EUA e Israel nas ações relacionadas ao Irã."
+        },
+        {
+          "cluster_id": "CLU-d06b94d951a7733b",
+          "why_relevant": "Evidencia a escalada de atritos diretos com acusações diplomáticas do Irã contra os EUA e ataques a navios no Estreito de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-af53d24f441ac17e",
+          "why_relevant": "Demonstra os efeitos geopolíticos do embargo de combustível dos EUA sobre Cuba."
+        },
+        {
+          "cluster_id": "CLU-c4793b052bb97e45",
+          "why_relevant": "Ilustra o impacto político interno nos EUA sobre os poderes de guerra presidenciais após ataques a Cuba."
+        },
+        {
+          "cluster_id": "CLU-d39878874d2943ff",
+          "why_relevant": "Registra a continuidade de ofensivas balísticas russas antecedendo períodos de cessar-fogo na Ucrânia."
+        },
+        {
+          "cluster_id": "CLU-b87fb1f27573e6ad",
+          "why_relevant": "Aponta potenciais pontos de fricção com a OTAN mediante violações de espaço aéreo na Polônia e Finlândia."
+        },
+        {
+          "cluster_id": "CLU-943e1c41dd7a76cd",
+          "why_relevant": "Destaca a movimentação geopolítica da Turquia na transferência de sistemas defensivos russos S-400."
+        },
+        {
+          "cluster_id": "CLU-90aff02431b9b9a7",
+          "why_relevant": "Sublinha a tensão geopolítica e comercial entre China e EUA centrada na indústria de semicondutores."
+        }
+      ],
+      "emerging_trends": [
+        "Crescente vulnerabilidade e incidentes na navegação de rotas estratégicas como o Estreito de Ormuz.",
+        "Aprofundamento da competição e restrições legislativas no setor de tecnologia e semicondutores entre potências.",
+        "Incursões e fricções recorrentes em zonas de fronteira aérea militar envolvendo países da OTAN.",
+        "Desafios legislativos ao uso de poderes executivos de guerra em intervenções bilaterais."
+      ],
+      "stability_factors": [
+        "Tentativas e anúncios pontuais de cessar-fogo no conflito entre Rússia e Ucrânia."
+      ],
+      "instability_factors": [
+        "Ataques a embarcações em rotas marítimas de importância crítica geopolítica.",
+        "Sanções e embargos severos de combustível afetando a infraestrutura de terceiros países.",
+        "Violações não autorizadas de espaço aéreo militar em países soberanos.",
+        "Aumento planejado dos gastos com defesa em áreas de conflito ativo."
+      ],
+      "possible_consequences": [
+        "Fortalecimento do escrutínio parlamentar sobre operações militares executivas nos EUA.",
+        "Agravamento das tensões diplomáticas e de defesa entre a OTAN e a Rússia devido a incursões aéreas.",
+        "Possível retaliação ou fragmentação no mercado global de semicondutores em resposta às leis norte-americanas."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica e Economia: Sanções de combustível e restrições à indústria de chips impactando o comércio global.",
+        "Geopolítica e Saúde/Sociedade: Embargos internacionais afetando serviços essenciais de saúde em populações civis."
+      ],
+      "uncertainties": [
+        "Duração e adesão real às tréguas e cessar-fogo declarados na Europa Oriental.",
+        "Alcance exato da mudança de estratégia militar entre EUA e Israel em relação ao Irã.",
+        "Desdobramentos práticos da transferência dos sistemas S-400 pela Turquia nas relações de aliança."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-47ac43ffc1d937d7",
+        "CLU-803ad72eb8de2803",
+        "CLU-83f9fd2d978f3e5a",
+        "CLU-90aff02431b9b9a7",
+        "CLU-943e1c41dd7a76cd",
+        "CLU-af53d24f441ac17e",
+        "CLU-b5c8d942cae83be7",
+        "CLU-b87fb1f27573e6ad",
+        "CLU-bc5f4fa0c2360b7a",
+        "CLU-c4793b052bb97e45",
+        "CLU-d06b94d951a7733b",
+        "CLU-d0bb4917e4c25623",
+        "CLU-d16b82a08f4b84b2",
+        "CLU-d39878874d2943ff",
+        "CLU-f8871035395411f8"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-29-technology",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:58:05+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 29 de dezembro de 2026, a dimensão de tecnologia, inteligência artificial e automação é marcada pela escalada de ciberataques a infraestruturas críticas e serviços de saúde, debates regulatórios sobre IA e a apuração de desvios de semicondutores para uso militar. Em paralelo, progridem investimentos em IA aplicada, licenciamentos de dispositivos de saúde e fusões no setor de cibersegurança.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-968613261aac9129",
+          "why_relevant": "Relata um aumento de 3.000% nos pedidos de ajuda por ciberataques recebidos pela Cloudflare."
+        },
+        {
+          "cluster_id": "CLU-a292e49862d209c2",
+          "why_relevant": "Informa revisão das leis de cibersegurança após ataques a infraestruturas críticas ultrapassarem 10.000 por dia."
+        },
+        {
+          "cluster_id": "CLU-552a6cdc25276cdd",
+          "why_relevant": "Destaca aquisição da startup israelense de cibersegurança com IA, Terra, pela Palo Alto Networks por estimados US$ 450 milhões."
+        },
+        {
+          "cluster_id": "CLU-2fe55c78268deccd",
+          "why_relevant": "Mostra a Casa Branca enfatizando a aplicação de leis existentes enquanto o Congresso busca salvaguardas para IA."
+        },
+        {
+          "cluster_id": "CLU-4fa4ab6e15213bfb",
+          "why_relevant": "Evidencia a presença de chips da Nvidia em drones iranianos usados em ataques contra forças dos EUA."
+        },
+        {
+          "cluster_id": "CLU-96d8368e40debdaa",
+          "why_relevant": "Registra a competição em inteligência artificial na relação geopolítica entre EUA e China."
+        },
+        {
+          "cluster_id": "CLU-41078c7a64d1f86f",
+          "why_relevant": "Demonstra avanços na aprovação regulatória de saúde com licença concedida pela Health Canada a novas funções do sistema CARA da DIAGNOS."
+        },
+        {
+          "cluster_id": "CLU-35588ccc5ebdacab",
+          "why_relevant": "Ilustra a expansão acadêmica e prática da tecnologia com o lançamento do novo Centro de Inteligência Artificial Aplicada pelo NECC."
+        }
+      ],
+      "emerging_trends": [
+        "Intensificação expressiva no volume de ciberataques direcionados a empresas e infraestruturas críticas.",
+        "Aumento do foco governamental e legislativo em salvaguardas e regulamentação da inteligência artificial.",
+        "Investimentos e aquisições em empresas de cibersegurança movidas por inteligência artificial.",
+        "Integração contínua de ferramentas de IA em diagnósticos e dispositivos na área de saúde."
+      ],
+      "stability_factors": [
+        "Aprovações e regulações governamentais de dispositivos de saúde baseados em tecnologia (ex.: sistema CARA da DIAGNOS).",
+        "Desenvolvimento de centros focados em inteligência artificial aplicada por instituições educacionais (ex.: NECC)."
+      ],
+      "instability_factors": [
+        "Volume massivo de incidentes cibernéticos excedendo 10.000 ataques diários a infraestruturas críticas.",
+        "Interrupção ou alteração de cronogramas operacionais em hospitais devido a ciberataques.",
+        "Vazamento e presença de semicondutores de alta tecnologia em equipamentos militares de terceiros (drones iranianos)."
+      ],
+      "possible_consequences": [
+        "Reforço nos controles de exportação e rastreamento de semicondutores para evitar o desvio de componentes.",
+        "Atualização de leis nacionais de cibersegurança para impor padrões mais rígidos de proteção a infraestruturas essenciais.",
+        "Expansão do uso de IA para monitoramento e prevenção de ameaças cibernéticas em grande escala."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica e Defesa: Competição tecnológica entre EUA e China (CLU-96d8368e40debdaa) e identificação de chips em drones iranianos (CLU-4fa4ab6e15213bfb, CLU-208a8f3db5689e1d).",
+        "Saúde Pública: Impactos operacionais causados por incidentes cibernéticos em hospitais (CLU-4d93f70b89e34b2c) e licenciamento de IA para diagnóstico médico (CLU-41078c7a64d1f86f).",
+        "Legislação e Governança: Debates no Congresso dos EUA sobre salvaguardas em IA (CLU-2fe55c78268deccd) e revisão policial de leis cibernéticas (CLU-a292e49862d209c2)."
+      ],
+      "uncertainties": [
+        "A eficácia real das medidas legislativas e regulatórias em conter ciberataques em grande escala.",
+        "A extensão das rotas de distribuição que permitiram o acesso de fabricantes de drones a semicondutores restritos."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-208a8f3db5689e1d",
+        "CLU-2fe55c78268deccd",
+        "CLU-35588ccc5ebdacab",
+        "CLU-41078c7a64d1f86f",
+        "CLU-4d93f70b89e34b2c",
+        "CLU-4fa4ab6e15213bfb",
+        "CLU-552a6cdc25276cdd",
+        "CLU-681c80eabb0374ac",
+        "CLU-7767cf2ea9c5b4dc",
+        "CLU-830acf5f7e29a5b0",
+        "CLU-968613261aac9129",
+        "CLU-96d8368e40debdaa",
+        "CLU-9d657bdaf3e7cccb",
+        "CLU-a292e49862d209c2",
+        "CLU-ec3f6d73a7b34c6c"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-29-demography",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:58:05+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise demográfica indica uma desaceleração global no crescimento populacional, com contrações demográficas observadas na China e quedas acentuadas nas taxas de crescimento dos EUA e Reino Unido em 2025. O cenário migratório é caracterizado por tensões políticas, incluindo políticas restritivas de asilo e deportação nos EUA e Grécia, além de deslocamentos forçados decorrentes de conflitos no Sudão.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-1172a9602ffd6bce",
+          "why_relevant": "Reflete o endurecimento das políticas de deportação dos EUA para refugiados somalis."
+        },
+        {
+          "cluster_id": "CLU-268581207740feb0",
+          "why_relevant": "Evidencia o deslocamento forçado de populações devido à violência no Sudão."
+        },
+        {
+          "cluster_id": "CLU-198bbf582cf9b5ce",
+          "why_relevant": "Demonstra a postura restritiva da Grécia em relação à proteção de fronteiras e migração."
+        },
+        {
+          "cluster_id": "CLU-9afa1bd91fefa0b8",
+          "why_relevant": "Estabelece prazos críticos para a deportação de refugiados somalis nos EUA."
+        },
+        {
+          "cluster_id": "CLU-e4479bc28faf11ba",
+          "why_relevant": "Destaca a busca por proteção internacional e justiça por populações deslocadas como os Rohingya."
+        },
+        {
+          "cluster_id": "CLU-df4bae0e9f30fa5b",
+          "why_relevant": "Aponta a relevância econômica do envelhecimento populacional para o setor de saúde."
+        }
+      ],
+      "emerging_trends": [
+        "Desaceleração do crescimento populacional global.",
+        "Contração demográfica absoluta em grandes economias como a China.",
+        "Redução significativa nas taxas de crescimento populacional em países desenvolvidos (EUA, Reino Unido).",
+        "Endurecimento das políticas de fronteira e asilo em nações ocidentais.",
+        "Aumento da pressão sobre sistemas de saúde devido ao envelhecimento demográfico."
+      ],
+      "stability_factors": [
+        "Existência de instâncias judiciais internacionais para mediação de conflitos de direitos humanos.",
+        "Reconhecimento de tendências demográficas como fatores de planejamento para setores econômicos."
+      ],
+      "instability_factors": [
+        "Conflitos armados gerando deslocamentos populacionais em massa (Sudão).",
+        "Tensões diplomáticas e humanitárias decorrentes de políticas de deportação.",
+        "Instabilidade nas taxas de crescimento populacional em potências globais."
+      ],
+      "possible_consequences": [
+        "Aumento da pressão migratória em rotas internacionais devido a conflitos não resolvidos.",
+        "Possível escassez de mão de obra em países com contração demográfica.",
+        "Aumento de litígios internacionais envolvendo direitos de refugiados.",
+        "Necessidade de adaptação dos sistemas de saúde para atender a populações mais velhas."
+      ],
+      "cross_dimension_links": [
+        "Impacto do envelhecimento demográfico no setor de saúde (Economia).",
+        "Conflitos armados como motor de migração forçada (Geopolítica)."
+      ],
+      "uncertainties": [
+        "A extensão dos impactos socioeconômicos da contração populacional na China a longo prazo.",
+        "A eficácia das medidas de deportação frente a possíveis contestações jurídicas internacionais.",
+        "A volatilidade das taxas de crescimento populacional em 2026, dado que os dados de 2025 são os mais recentes."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-1172a9602ffd6bce",
+        "CLU-198bbf582cf9b5ce",
+        "CLU-268581207740feb0",
+        "CLU-9afa1bd91fefa0b8",
+        "CLU-df4bae0e9f30fa5b",
+        "CLU-e4479bc28faf11ba",
+        "CLU-eab06b4fdaba35e1"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-29-environment",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:58:05+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A dimensão de meio ambiente e energia permanece sob alta pressão devido a conflitos geopolíticos e eventos climáticos. No Oriente Médio, ataques a infraestruturas de petróleo e navios-tanque no Estreito de Ormuz e arredores continuam a ameaçar a segurança do suprimento global e a causar danos ambientais por vazamentos. Internamente, países sob tensão regional enfrentam crises energéticas e paralisações operacionais. Globalmente, a correlação entre mudanças climáticas e eventos meteorológicos extremos persiste, enquanto a transição energética enfrenta desafios de viabilidade e estabilidade sistêmica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-8432b03c8189d3c4",
+          "why_relevant": "Relata ataques a navios-tanque e infraestrutura energética no Estreito de Ormuz, impactando a segurança do fornecimento."
+        },
+        {
+          "cluster_id": "CLU-89d465f948175e17",
+          "why_relevant": "Destaca o impacto ambiental de vazamentos de óleo decorrentes de conflitos militares."
+        },
+        {
+          "cluster_id": "CLU-0e6d01856225313b",
+          "why_relevant": "Evidencia a vulnerabilidade do suprimento de energia interno e paralisações operacionais no Irã."
+        },
+        {
+          "cluster_id": "CLU-cfbd8db5233eebb9",
+          "why_relevant": "Demonstra a conexão entre eventos climáticos extremos (El Niño) e desastres ambientais, como vazamentos de óleo."
+        },
+        {
+          "cluster_id": "CLU-8deae5b76d3589e1",
+          "why_relevant": "Confirma a tendência de aumento de eventos climáticos extremos vinculados às mudanças climáticas."
+        },
+        {
+          "cluster_id": "CLU-846c8d8bec9865a0",
+          "why_relevant": "Registra a interrupção de exportações de petróleo no Iraque devido a ataques com drones."
+        },
+        {
+          "cluster_id": "CLU-25128d90dc5e57c9",
+          "why_relevant": "Indica a persistência de ameaças a instalações energéticas por atores não estatais."
+        },
+        {
+          "cluster_id": "CLU-8a53d2a3fa6ac696",
+          "why_relevant": "Levanta preocupações sobre a sustentabilidade do modelo energético atual e riscos de colapso civilizacional."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da militarização de rotas críticas de energia, resultando em interrupções de suprimento.",
+        "Vazamentos de petróleo recorrentes causados por hostilidades militares e desastres naturais.",
+        "Correlação crescente entre eventos climáticos extremos e danos à infraestrutura crítica.",
+        "Instabilidade crônica no suprimento de energia interno em nações sob sanções ou conflitos."
+      ],
+      "stability_factors": [
+        "Existência de mecanismos de resposta a emergências em infraestruturas energéticas, embora sob estresse constante."
+      ],
+      "instability_factors": [
+        "Ataques recorrentes a navios-tanque e infraestrutura de exportação no Oriente Médio.",
+        "Vulnerabilidade de infraestruturas a eventos climáticos extremos.",
+        "Tensões geopolíticas que impedem a estabilização dos mercados de energia.",
+        "Paralisações operacionais causadas por crises internas e surtos de saúde."
+      ],
+      "possible_consequences": [
+        "Volatilidade prolongada nos preços globais de energia devido à insegurança nas rotas de navegação.",
+        "Degradação ambiental severa em zonas de conflito marítimo devido a vazamentos de petróleo.",
+        "Potencial racionamento de energia em países afetados por instabilidade política e sanções.",
+        "Aumento da pressão sobre governos para fortalecer a resiliência de infraestruturas contra ataques e clima."
+      ],
+      "cross_dimension_links": [
+        "Conflitos militares (Dimensão Política/Segurança) impactando diretamente a infraestrutura energética.",
+        "Mudanças climáticas (Dimensão Ambiental) exacerbando desastres que afetam recursos naturais.",
+        "Crises energéticas internas (Dimensão Econômica) afetando a estabilidade social e a saúde pública."
+      ],
+      "uncertainties": [
+        "A extensão real dos danos ambientais causados pelos vazamentos de petróleo não está quantificada.",
+        "A capacidade de recuperação das infraestruturas energéticas após ataques repetidos é incerta.",
+        "O impacto a longo prazo das sanções na infraestrutura energética iraniana é difícil de isolar de outros fatores de crise."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0e6d01856225313b",
+        "CLU-25128d90dc5e57c9",
+        "CLU-36b035c2513f0357",
+        "CLU-8432b03c8189d3c4",
+        "CLU-846c8d8bec9865a0",
+        "CLU-873d6c47e8280702",
+        "CLU-89d465f948175e17",
+        "CLU-8a53d2a3fa6ac696",
+        "CLU-8c0f35078a679e62",
+        "CLU-8deae5b76d3589e1",
+        "CLU-b09d9e1e312d8fe0",
+        "CLU-cfbd8db5233eebb9",
+        "CLU-e5304bebb63e72e5",
+        "CLU-f24a7744e4a77155",
+        "CLU-fb56c00032e53329"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-29-society",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:58:05+00:00",
+      "dimension": "society",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.1-flash-lite: rede (ReadTimeout)",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-e643e46680192e54",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-7beeceff18133ad6",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-6b97067e4f848079",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-00a1474bce30efc7",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-0bc6efee3ef85062",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-e643e46680192e54",
+        "CLU-7beeceff18133ad6",
+        "CLU-6b97067e4f848079",
+        "CLU-00a1474bce30efc7",
+        "CLU-0bc6efee3ef85062",
+        "CLU-adc3795ba039f850",
+        "CLU-e9a1ace825a343ee",
+        "CLU-a1b89af4986bd3df",
+        "CLU-3075c5f507164c29",
+        "CLU-a48d7a407b8858fa",
+        "CLU-17afab96b08fd1cb",
+        "CLU-6ee90131d11a963d",
+        "CLU-fd5c3a86246e9b03",
+        "CLU-f26ce2293ff71c60",
+        "CLU-ecc3f06c3a4b795a"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }

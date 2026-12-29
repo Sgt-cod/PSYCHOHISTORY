@@ -309,6 +309,20 @@
         }
       ],
       "justification": "A análise econômica indica que o cenário mais provável para o início de 2027 é o de aperto monetário (elevação de juros) pelo Federal Reserve para conter pressões inflacionárias, reduzindo substancialmente a probabilidade de um corte na taxa dos Federal Funds no horizonte de 180 dias."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-29T16:04:27+00:00",
+      "previous_probability": 0.1871,
+      "new_probability": 0.384,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-05ea944ef39ad7f1",
+          "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+          "relevance": 0.368
+        }
+      ],
+      "justification": "Revisão para cima com base na análise de que, apesar das expectativas de aperto, a pressão sobre mercados emergentes e a desaceleração leve do PIB global podem forçar o Fed a considerar um corte preventivo ou de ajuste no primeiro semestre de 2027."
     }
   ]
 }
