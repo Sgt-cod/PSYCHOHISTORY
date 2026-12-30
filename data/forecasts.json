@@ -2798,6 +2798,160 @@
       "base_rate": 0.3,
       "base_rate_reasoning": "Alertas de segurança cibernética para o setor de saúde são emitidos com frequência trimestral devido à criticidade dos serviços essenciais.",
       "baseline_probability": 0.3
+    },
+    {
+      "id": "FC-20261230-2bc058",
+      "type": "ai_analysis",
+      "created_at": "2026-12-30T15:37:43+00:00",
+      "description": "Anúncio oficial de paralisação ou suspensão emergencial de operações de exportação em pelo menos um terminal petroleiro no Oriente Médio decorrente de ataques com drones ou minas navais nos próximos 90 dias.",
+      "category": "environment",
+      "probability": 0.5096,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-30",
+      "resolution_criteria": "SIM se uma autoridade governamental ou empresa estatal de petróleo no Oriente Médio anunciar formalmente a paralisação das exportações em um terminal petrolífero em razão de ataques por drones, mísseis ou minas marítimas até a data de verificação.",
+      "indicators": [
+        "Ataques com drones a navios petroleiros e infraestrutura portuária",
+        "Uso recorrente de minas marítimas no Oriente Médio",
+        "Declarações de força maior por empresas petrolíferas estatais"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-89d465f948175e17",
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "relevance": 0.54
+        },
+        {
+          "cluster_id": "CLU-846c8d8bec9865a0",
+          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "relevance": 0.359
+        },
+        {
+          "cluster_id": "CLU-b09d9e1e312d8fe0",
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "relevance": 0.38
+        },
+        {
+          "cluster_id": "CLU-cfbd8db5233eebb9",
+          "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "relevance": 0.44
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "Escalada contínua do uso de drones e minas contra rotas de combustíveis",
+        "Manutenção do nível de vulnerabilidade do transporte marítimo de energia no Oriente Médio"
+      ],
+      "invalidating_factors": [
+        "Assinatura imediata de um acordo de patrulha e trégua marítima na região eliminando ataques a petroleiros"
+      ],
+      "alternative_scenarios": [
+        "Ataques ocorrem mas não chegam a causar paralisação formal de terminais de exportação"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.25 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.58,
+      "p_ai_shrunk": 0.5096,
+      "rarity": "common",
+      "resolution_source": "Comunicados oficiais das autoridades de energia/portuárias locais ou reportagens de ao menos duas agências internacionais de notícias (como Reuters, Bloomberg, AFP).",
+      "base_rate": 0.25,
+      "base_rate_reasoning": "Interrupções temporárias em instalações ou terminais de exportação ocorrem periodicamente em fases de alta tensão no Oriente Médio.",
+      "baseline_probability": 0.25
+    },
+    {
+      "id": "FC-20261230-3b7091",
+      "type": "ai_analysis",
+      "created_at": "2026-12-30T15:37:43+00:00",
+      "description": "Publicação de boletim ou alerta oficial por agência governamental de cibersegurança (ex: CISA, NCSC ou ENISA) notificando o aumento de ameaças cibernéticas direcionadas a sistemas de saúde nos próximos 90 dias.",
+      "category": "technology",
+      "probability": 0.5666,
+      "horizon_days": 90,
+      "horizon_label": "90 dias",
+      "verification_date": "2027-03-30",
+      "resolution_criteria": "SIM se CISA, NCSC, ENISA ou outra autoridade governamental de cibersegurança publicar diretiva, alerta público ou boletim oficial reportando ataques cibernéticos em larga escala contra redes de saúde ou infraestrutura hospitalar até a data de verificação.",
+      "indicators": [
+        "Vulnerabilidades cibernéticas em sistemas operacionais de saúde",
+        "Volume elevado de tentativas diárias de ciberataques a infraestruturas críticas",
+        "Alertas oficiais sobre uso de ferramentas avançadas por atores maliciosos"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-552a6cdc25276cdd",
+          "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+          "relevance": 0.321
+        },
+        {
+          "cluster_id": "CLU-968613261aac9129",
+          "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+          "relevance": 0.321
+        },
+        {
+          "cluster_id": "CLU-2fe55c78268deccd",
+          "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+          "relevance": 0.251
+        }
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to Acquire Israeli AI Cybersecurity Startup Terra for an Estimated $450 Million",
+          "url": "https://www.haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
+          "domain": "haaretz.com"
+        },
+        {
+          "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+          "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+          "domain": "businessinsider.com"
+        },
+        {
+          "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+          "url": "https://wpde.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+          "domain": "wpde.com"
+        }
+      ],
+      "assumptions": [
+        "Aumento contínuo de tentativas de intrusão cibernética em redes hospitalares",
+        "Manutenção da prioridade de monitoramento de infraestruturas críticas por órgãos estatais"
+      ],
+      "invalidating_factors": [
+        "Queda acentuada em ciberataques contra o setor de saúde ou ausência de boletins específicos de órgãos governamentais"
+      ],
+      "alternative_scenarios": [
+        "Alertas emitidos cobrem apenas infraestruturas energéticas ou financeiras, sem foco explícito em saúde"
+      ],
+      "method": "ai_analysis v2 (gemini-3.5-flash); encolhimento logit 20% rumo à taxa de referência 0.35 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "high",
+      "status": "active",
+      "p_ai_raw": 0.62,
+      "p_ai_shrunk": 0.5666,
+      "rarity": "common",
+      "resolution_source": "Alertas públicos nos portais oficiais de agências de cibersegurança (cisa.gov, ncsc.gov.uk, enisa.europa.eu).",
+      "base_rate": 0.35,
+      "base_rate_reasoning": "Alertas cibernéticos focados no setor de saúde ocorrem regularmente dado o histórico recente de ransomware e invasões contra serviços médicos.",
+      "baseline_probability": 0.35
     }
   ]
 }

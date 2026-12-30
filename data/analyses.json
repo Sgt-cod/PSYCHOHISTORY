@@ -12548,6 +12548,499 @@
         "CLU-ecc3f06c3a4b795a"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-30-economy",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T15:34:57+00:00",
+      "dimension": "economy",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.1-flash-lite: HTTP 503 This model is currently ex",
+      "summary": "Modo degradado (sem IA): 15 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-90aff02431b9b9a7",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-14e15d88402aacc3",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-f24a7744e4a77155",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-ba2a2124df203590",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-e5304bebb63e72e5",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-90aff02431b9b9a7",
+        "CLU-14e15d88402aacc3",
+        "CLU-f24a7744e4a77155",
+        "CLU-ba2a2124df203590",
+        "CLU-e5304bebb63e72e5",
+        "CLU-4fcc0b4fcbc6f4fc",
+        "CLU-e4307a068a262076",
+        "CLU-3ca9187e2eb9d37f",
+        "CLU-213c9ae9c087a2aa",
+        "CLU-df322f4efbe37594",
+        "CLU-05ea944ef39ad7f1",
+        "CLU-108cacc3a22b6bac",
+        "CLU-b971a34980ad8556",
+        "CLU-315614ad98db3328",
+        "CLU-6c60a83a41906e58"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-30-geopolitics",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T15:34:57+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 30 de dezembro de 2026, a dimensão geopolítica e de relações internacionais é marcada por tensões entre os EUA e o Irã com incidentes no Estreito de Ormuz, violações de espaço aéreo na Polônia e Finlândia atribuídas à Rússia, além de barragens balísticas contra a Ucrânia. No plano diplomático, destaca-se a transferência de sistemas russos S-400 pela Turquia, as sanções econômicas dos EUA contra Cuba e a oposição pública em Marrocos em relação aos laços com Israel devido ao conflito em Gaza.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-d06b94d951a7733b",
+          "why_relevant": "Irã declara que os EUA são uma ameaça à paz global e relata ataques a navios no Estreito de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-b5c8d942cae83be7",
+          "why_relevant": "Teerã afirma não observar movimentos sérios dos EUA em relação a conversas de cessar-fogo."
+        },
+        {
+          "cluster_id": "CLU-d39878874d2943ff",
+          "why_relevant": "Moscou dispara ataque balístico massivo poucas horas antes de cessar-fogo de Natal na Ucrânia."
+        },
+        {
+          "cluster_id": "CLU-b87fb1f27573e6ad",
+          "why_relevant": "Polônia e Finlândia relatam novas violações do espaço aéreo militar por parte da Rússia."
+        },
+        {
+          "cluster_id": "CLU-943e1c41dd7a76cd",
+          "why_relevant": "Turquia inicia processo de transferência de sistemas de mísseis S-400 russos."
+        },
+        {
+          "cluster_id": "CLU-d0bb4917e4c25623",
+          "why_relevant": "Relações entre Marrocos e Israel enfrentam forte oposição pública decorrente da guerra em Gaza."
+        },
+        {
+          "cluster_id": "CLU-af53d24f441ac17e",
+          "why_relevant": "Embargo de combustível dos EUA impacta Cuba e acentua o desgaste diplomático bilateral."
+        },
+        {
+          "cluster_id": "CLU-7b9bc3e3f49552ec",
+          "why_relevant": "Discussão sobre a doutrina militar defensiva de Cuba diante do acirramento com os EUA."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento de incidentes com navios e embarcações no Estreito de Ormuz.",
+        "Ocorrência recorrente de violações do espaço aéreo de países membros da OTAN na Europa setentrional e central.",
+        "Fricção interna em estados árabes sobre a normalização diplomática com Israel diante de conflitos regionais.",
+        "Transferências e acordos sobre sistemas de defesa de origem russa envolvendo terceiros países."
+      ],
+      "stability_factors": [
+        "Anúncios e tentativas de implementação de cessar-fogo temporário na Ucrânia."
+      ],
+      "instability_factors": [
+        "Ataques a navios petroleiros e embarcações na rota marítima de Ormuz.",
+        "Ataques de mísseis balísticos em momentos que antecedem tréguas pontuais.",
+        "Sanções e embargos energéticos severos afetando o ecossistema econômico de países sob embargo.",
+        "Violações territoriais de espaço aéreo militar."
+      ],
+      "possible_consequences": [
+        "Aumento das tensões diplomáticas e de prontidão militar entre membros da OTAN e a Rússia.",
+        "Risco acrescido para a segurança do tráfego marítimo comercial de petróleo na região do Golfo.",
+        "Pressão política interna para o congelamento ou revisão de acordos de normalização entre países árabes e Israel."
+      ],
+      "cross_dimension_links": [
+        "Dimensão econômica: Embargos de combustível e volatilidade nas rotas petroleiras do Estreito de Ormuz afetam suprimentos globais e locais.",
+        "Dimensão humanitária: O impacto de ataques de mísseis e embargos refletem-se diretamente no atendimento básico e de saúde da população civil."
+      ],
+      "uncertainties": [
+        "Duração e efetividade prática dos cessar-fogos anunciados na Europa Oriental.",
+        "Real disposição das partes em avançar em conversas de cessar-fogo no Oriente Médio.",
+        "Impacto geopolítico final da transferência de mísseis S-400 pela Turquia nas relações com outros aliados."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0bc867c4b2f8a027",
+        "CLU-2ca7c1d84ad39e14",
+        "CLU-47ac43ffc1d937d7",
+        "CLU-7b9bc3e3f49552ec",
+        "CLU-943e1c41dd7a76cd",
+        "CLU-a90c8a3fc0bc5a5a",
+        "CLU-af53d24f441ac17e",
+        "CLU-b5c8d942cae83be7",
+        "CLU-b87fb1f27573e6ad",
+        "CLU-bc5f4fa0c2360b7a",
+        "CLU-d06b94d951a7733b",
+        "CLU-d0bb4917e4c25623",
+        "CLU-d16b82a08f4b84b2",
+        "CLU-d39878874d2943ff",
+        "CLU-f8871035395411f8"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-30-technology",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T15:34:57+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 30 de dezembro de 2026, o panorama da dimensão de Tecnologia, Inteligência Artificial e Automação é marcado por uma escalada nas ameaças de cibersegurança contra infraestruturas críticas e serviços de saúde, associada ao debate regulatório e geopolítico sobre o controle de hardware avançado e salvaguardas de IA. Paralelamente, mantêm-se os movimentos de consolidação de mercado no setor de segurança e a expansão do uso de IA aplicada na saúde e no meio acadêmico.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-552a6cdc25276cdd",
+          "why_relevant": "Ilustra a consolidação do mercado de tecnologia por meio da aquisição da startup de cibersegurança e IA Terra pela Palo Alto Networks."
+        },
+        {
+          "cluster_id": "CLU-968613261aac9129",
+          "why_relevant": "Evidencia o salto volumétrico de 3.000% em solicitações de ajuda contra ciberataques registradas pela Cloudflare."
+        },
+        {
+          "cluster_id": "CLU-4fa4ab6e15213bfb",
+          "why_relevant": "Destaca os riscos e contornamentos do controle de exportação tecnológica com o relato da presença de chips Nvidia em drones iranianos."
+        },
+        {
+          "cluster_id": "CLU-a292e49862d209c2",
+          "why_relevant": "Aponta a pressão sobre marcos regulatórios de cibersegurança devido ao volume superior a 10.000 ataques diários a infraestruturas críticas."
+        },
+        {
+          "cluster_id": "CLU-2fe55c78268deccd",
+          "why_relevant": "Demonstra os debates no governo dos EUA sobre a aplicação de leis existentes e a criação de novas salvaguardas para a inteligência artificial."
+        },
+        {
+          "cluster_id": "CLU-35588ccc5ebdacab",
+          "why_relevant": "Indica o contínuo investimento acadêmico e institucional na formação de centros para aplicação prática da inteligência artificial."
+        },
+        {
+          "cluster_id": "CLU-41078c7a64d1f86f",
+          "why_relevant": "Representa o avanço regulatório da IA na área médica com a aprovação de novas funcionalidades pela Health Canada para o sistema CARA da DIAGNOS."
+        },
+        {
+          "cluster_id": "CLU-96d8368e40debdaa",
+          "why_relevant": "Menciona a centralidade da competição em IA nas relações e cúpulas geopolíticas entre Estados Unidos e China."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da consolidação no mercado de cibersegurança focada em soluções de IA.",
+        "Crescimento da integração da inteligência artificial em diagnósticos na área de saúde com suporte regulatório.",
+        "Intensificação dos debates governamentais para estabelecimento de salvaguardas operacionais e legais para IA.",
+        "Preocupação com a proliferação e o desvio de hardware de alta tecnologia para aplicações militares."
+      ],
+      "stability_factors": [
+        "Aprovações regulatórias estruturadas para o uso médico de tecnologias baseadas em IA.",
+        "Criação de centros acadêmicos dedicados à pesquisa e aplicação prática de inteligência artificial."
+      ],
+      "instability_factors": [
+        "Escalada acentuada no volume de ciberataques contra infraestruturas críticas, superando milhares de tentativas diárias.",
+        "Vulnerabilidade de sistemas operacionais de saúde a incidentes cibernéticos.",
+        "Uso não autorizado de componentes tecnológicos avançados (como chips) em equipamentos militares de terceiros."
+      ],
+      "possible_consequences": [
+        "Adoção de controles mais rígidos sobre a cadeia de suprimentos global de semicondutores e hardware avançado.",
+        "Reformulação das legislações nacionais de cibersegurança para proteção de infraestruturas essenciais.",
+        "Aceleração do desenvolvimento de ferramentas de cibersegurança impulsionadas por IA para conter ataques massivos."
+      ],
+      "cross_dimension_links": [
+        "Defesa e Geopolítica: aplicação de tecnologia de duplo uso (chips) em sistemas de armas e disputa por hegemonia em IA.",
+        "Saúde: dependência de infraestrutura digital e impactos diretos de incidentes cibernéticos nas operações hospitalares."
+      ],
+      "uncertainties": [
+        "Eficácia real das legislações vigentes e novas salvaguardas propostas no controle do uso indevido de IA e chips.",
+        "Dimensão exata do impacto de ciberataques diários sobre a continuidade de serviços essenciais nas regiões afetadas."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-208a8f3db5689e1d",
+        "CLU-2fe55c78268deccd",
+        "CLU-35588ccc5ebdacab",
+        "CLU-41078c7a64d1f86f",
+        "CLU-4d93f70b89e34b2c",
+        "CLU-4fa4ab6e15213bfb",
+        "CLU-552a6cdc25276cdd",
+        "CLU-681c80eabb0374ac",
+        "CLU-7767cf2ea9c5b4dc",
+        "CLU-830acf5f7e29a5b0",
+        "CLU-968613261aac9129",
+        "CLU-96d8368e40debdaa",
+        "CLU-9d657bdaf3e7cccb",
+        "CLU-a292e49862d209c2",
+        "CLU-ec3f6d73a7b34c6c"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-30-demography",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T15:34:57+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de demografia e migração apresenta um cenário marcado pela redução da taxa de crescimento populacional em grandes economias no ano de 2025, incluindo a contração absoluta na China e queda no crescimento nos EUA e Reino Unido, aliada a tensões persistentes em torno de deslocamentos forçados e políticas de controle fronteiriço. Foram identificados fluxos de refugiados provocados por violência no Sudão, alta mortalidade nas rotas migratórias para a Espanha, além de contestações a planos de deportação de refugiados somalis nos EUA e defesas estatais de proteção rigorosa de fronteiras na Grécia.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-1172a9602ffd6bce",
+          "why_relevant": "Demonstra o posicionamento da ONU frente a planos de deportação de refugiados somalis pelos EUA."
+        },
+        {
+          "cluster_id": "CLU-aaf9484016cc37fe",
+          "why_relevant": "Indica a alta mortalidade de migrantes tentando chegar à Espanha."
+        },
+        {
+          "cluster_id": "CLU-268581207740feb0",
+          "why_relevant": "Evidencia o aumento do deslocamento forçado interno/externo devido à violência no Sudão."
+        },
+        {
+          "cluster_id": "CLU-eab06b4fdaba35e1",
+          "why_relevant": "Aponta a busca por alternativas legais e medidas contra a deportação de refugiados somalis nos EUA."
+        },
+        {
+          "cluster_id": "CLU-198bbf582cf9b5ce",
+          "why_relevant": "Reflete a postura de rigor no controle de fronteiras adotada pelo governo da Grécia."
+        },
+        {
+          "cluster_id": "CLU-e4479bc28faf11ba",
+          "why_relevant": "Menciona desdobramentos judiciais internacionais referentes ao povo Rohingya."
+        }
+      ],
+      "emerging_trends": [
+        "Desaceleração do crescimento populacional global e contração demográfica na China em 2025.",
+        "Redução expressiva na taxa de crescimento populacional dos EUA e do Reino Unido no último ano consolidado.",
+        "Intensificação de políticas de controle de fronteiras e medidas de repatriação/deportação de refugiados."
+      ],
+      "stability_factors": [
+        "Recursos e instâncias jurídicas internacionais para petição e contestação de decisões de deportação."
+      ],
+      "instability_factors": [
+        "Escalada de violência em áreas de conflito gerando migração forçada de milhares de pessoas.",
+        "Elevado risco de fatalidades em rotas migratórias irregulares.",
+        "Tensões diplomáticas e institucionais entre órgãos de direitos humanos e governos nacionais sobre deportações."
+      ],
+      "possible_consequences": [
+        "Aumento da pressão humanitária sobre sistemas de acolhimento de refugiados e rotas migratórias vizinhas.",
+        "Mudanças na estrutura demográfica e na força de trabalho dos países com crescimento populacional em queda."
+      ],
+      "cross_dimension_links": [
+        "Conexão direta entre violência/conflitos armados e crise de deslocamento populacional.",
+        "Interação entre políticas de segurança nacional/fronteira e obrigações internacionais de direitos humanos."
+      ],
+      "uncertainties": [
+        "Defasagem temporal dos dados demográficos para o ano corrente (2026).",
+        "Resultado final das medidas jurídicas contra a deportação de refugiados nos EUA."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-1172a9602ffd6bce",
+        "CLU-198bbf582cf9b5ce",
+        "CLU-268581207740feb0",
+        "CLU-aaf9484016cc37fe",
+        "CLU-e4479bc28faf11ba",
+        "CLU-eab06b4fdaba35e1"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-30-environment",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T15:34:57+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "A dimensão de meio ambiente, energia e recursos naturais enfrenta forte pressão devido a conflitos armados e eventos climáticos adversos. A infraestrutura de transporte e produção de energia no Oriente Médio é alvo de ataques recorrentes por drones, mísseis e minas marítimas, provocando a paralisação de exportações petrolíferas e gerando incerteza no mercado de combustíveis. Paralelamente, vazamentos de petróleo decorrentes de hostilidades militares e desastres induzidos pelo clima representam graves ameaças aos ecossistemas marinhos e terrestres, ao passo que eventos meteorológicos extremos continuam fortemente associados às mudanças climáticas no ano em andamento (2026).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-89d465f948175e17",
+          "why_relevant": "Informa sobre o aumento de vazamentos de petróleo e fatalidades de marinheiros com o avanço do conflito no Estreito de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-846c8d8bec9865a0",
+          "why_relevant": "Relata ataques de drones contra três petroleiros em Basra, resultando na suspensão das exportações de petróleo pelo Iraque."
+        },
+        {
+          "cluster_id": "CLU-b09d9e1e312d8fe0",
+          "why_relevant": "Registra incêndio em petroleiro no Estreito de Ormuz provocado por colisão com mina marítima."
+        },
+        {
+          "cluster_id": "CLU-8432b03c8189d3c4",
+          "why_relevant": "Aponta ataques com drones Houthis contra Riade e quatro petroleiros em chamas na rota estratégica de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-478d159f6d7dd435",
+          "why_relevant": "Documenta a alegação de ataques dos Houthis a pontos de infraestrutura energética na Arábia Saudita."
+        },
+        {
+          "cluster_id": "CLU-cfbd8db5233eebb9",
+          "why_relevant": "Menciona chuvas associadas ao El Niño no Equador que resultaram em dezenas de mortes e desencadearam um vazamento de petróleo."
+        },
+        {
+          "cluster_id": "CLU-8deae5b76d3589e1",
+          "why_relevant": "Apresenta dados de relatório vinculando as mudanças climáticas a 19 de 24 eventos meteorológicos extremos ocorridos em 2026."
+        },
+        {
+          "cluster_id": "CLU-873d6c47e8280702",
+          "why_relevant": "Descreve a continuidade da exportação de petróleo iraniano apesar da imposição de bloqueio naval pelos Estados Unidos."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento do uso de minas marítimas e drones para desestabilizar rotas de transporte de combustíveis fósseis.",
+        "Ocorrência simultânea de contaminação por petróleo causada por ações militares e por eventos climáticos extremos.",
+        "Interrupção direta de cadeias de exportação de energia por decisões governamentais emergenciais após agressões a navios.",
+        "Prevalência das mudanças climáticas na frequência de eventos meteorológicos extremos ao longo de 2026."
+      ],
+      "stability_factors": [
+        "Ações de interceptação e abate de drones e mísseis por forças de defesa perto de instalações estratégicas de energia.",
+        "Manutenção de mecanismos de exportação de petróleo mesmo sob a vigência de bloqueios navais."
+      ],
+      "instability_factors": [
+        "Ataques diretos a petroleiros e pontos de distribuição de combustível no Oriente Médio.",
+        "Vazamentos de óleo no mar e em terra associados a hostilidades e a fortes chuvas associadas ao El Niño.",
+        "Suspensão de operações e exportações petrolíferas por países afetados por ações hostis em seus portos.",
+        "Uso de bloqueios e minas marítimas em vias de navegação essenciais."
+      ],
+      "possible_consequences": [
+        "Agravamento dos danos ambientais de longo prazo aos ecossistemas marinhos no Estreito de Ormuz e regiões costeiras.",
+        "Restrições na oferta global de crude caso a paralisação de exportações iraquianas e os bloqueios navais persistam.",
+        "Aumento dos custos logísticos e de seguros para o transporte marítimo de recursos energéticos em zonas de alto risco."
+      ],
+      "cross_dimension_links": [
+        "Ataques a infraestruturas de energia e petroleiros influenciam diretamente a economia e a inflação global.",
+        "Operações militares de grupos armados e estados geram severas consequências e degradação ao meio ambiente.",
+        "Incentivos fiscais para centros de dados de IA aumentam a demanda contínua por infraestrutura e capacidade de geração de energia."
+      ],
+      "uncertainties": [
+        "A magnitude exata e a extensão territorial dos vazamentos de petróleo causados pelos conflitos no Estreito de Ormuz.",
+        "O tempo necessário para a retomada segura das exportações de petróleo no Iraque e normalização do tráfego aquaviário.",
+        "Predominância de fontes de cobertura jornalística sem dados técnicos consolidados sobre a totalidade dos estragos ambientais."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-25128d90dc5e57c9",
+        "CLU-36b035c2513f0357",
+        "CLU-478d159f6d7dd435",
+        "CLU-8432b03c8189d3c4",
+        "CLU-846c8d8bec9865a0",
+        "CLU-873d6c47e8280702",
+        "CLU-89d465f948175e17",
+        "CLU-8a53d2a3fa6ac696",
+        "CLU-8c0f35078a679e62",
+        "CLU-8deae5b76d3589e1",
+        "CLU-b09d9e1e312d8fe0",
+        "CLU-cfbd8db5233eebb9",
+        "CLU-e5304bebb63e72e5",
+        "CLU-f24a7744e4a77155",
+        "CLU-fb56c00032e53329"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-30-society",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T15:34:57+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 30 de dezembro de 2026, o cenário na dimensão de sociedade, instituições e comportamento coletivo destaca-se pela recorrência de manifestações populares, polarização política e respostas estatais severas. Em Israel, o ambiente civil mostra-se volátil, com protestos antigoverno evoluindo para violência, confrontos entre apoiadores do governo e a polícia, além de bloqueios urbanos decorrentes de tensões direcionadas a parlamentares (CLU-00a1474bce30efc7, CLU-3075c5f507164c29, CLU-a48d7a407b8858fa). No Irã, verifica-se a intensificação da repressão estatal contínua após períodos prévios de contestação (CLU-a1b89af4986bd3df). Em contrapartida, a mobilização de estudantes e residentes manifesta-se no debate institucional e socioeconômico na Coreia do Sul e na Índia (CLU-6ee90131d11a963d, CLU-e4d25162a52ed35c, CLU-6b97067e4f848079), enquanto a Sérvia conduz seu processo eleitoral presidencial (CLU-adc3795ba039f850).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-00a1474bce30efc7",
+          "why_relevant": "Evidencia o aumento da violência e do atrito social durante manifestações antigoverno em Israel."
+        },
+        {
+          "cluster_id": "CLU-3075c5f507164c29",
+          "why_relevant": "Demonstra a polarização política e os confrontos diretos entre manifestantes governistas e forças policiais israelenses."
+        },
+        {
+          "cluster_id": "CLU-a1b89af4986bd3df",
+          "why_relevant": "Ilustra o endurecimento contínuo das ações de repressão estatal frente à dissidência civil no Irã."
+        },
+        {
+          "cluster_id": "CLU-6ee90131d11a963d",
+          "why_relevant": "Registra a mobilização estudantil na Coreia do Sul em reação a decisões que afetam a liderança do Poder Judiciário."
+        },
+        {
+          "cluster_id": "CLU-e4d25162a52ed35c",
+          "why_relevant": "Demonstra a conversão de problemas operacionais e de abastecimento em insatisfação social e protestos comunitários em Lakshadweep."
+        },
+        {
+          "cluster_id": "CLU-6b97067e4f848079",
+          "why_relevant": "Exemplifica a atuação das forças de segurança com detenções de estudantes mobilizados por episódios geopolíticos externos na Índia."
+        },
+        {
+          "cluster_id": "CLU-a48d7a407b8858fa",
+          "why_relevant": "Reflete estratégias de bloqueio e desrupção de vias urbanas motivadas por divergências político-étnicas em Israel."
+        },
+        {
+          "cluster_id": "CLU-adc3795ba039f850",
+          "why_relevant": "Menciona a realização de eleição presidencial na Sérvia, marco relevante de dinâmica político-institucional."
+        }
+      ],
+      "emerging_trends": [
+        "Recorrência de confrontos físicos diretos entre grupos civis e agentes de segurança pública em contextos polarizados.",
+        "Engajamento de movimentos estudantis em pautas judiciais e em protestos sobre política externa.",
+        "Deflagração de atos de protesto popular motivados por desabastecimento de itens essenciais gerado por restrições de carga."
+      ],
+      "stability_factors": [
+        "Manutenção de processos eleitorais e institucionais regulares para sucessão de poder, como na Sérvia."
+      ],
+      "instability_factors": [
+        "Violência e escalada de confrontos em atos públicos contra ou a favor de governos.",
+        "Adoção de ações estatais intensificadas de controle e repressão à dissidência.",
+        "Gargalos de suprimentos e restrições de transporte provocando escassez no comércio local."
+      ],
+      "possible_consequences": [
+        "Endurecimento das táticas de policiamento e contenção de multidões em grandes centros urbanos.",
+        "Manutenção do desgaste de confiança civil nas autoridades públicas em regiões afetadas por impasses institucionais.",
+        "Persistência de tensões comunitárias e protestos em áreas com limitações contínuas ao suprimento de mercadorias."
+      ],
+      "cross_dimension_links": [
+        "Conexão entre a esfera econômica/logística e a agitação social provocada por prateleiras vazias em comércios.",
+        "Interseção entre eventos geopolíticos externos e o comportamento coletivo de grupos estudantis locais.",
+        "Relação entre decisões do sistema de justiça e reações coletivas na sociedade civil."
+      ],
+      "uncertainties": [
+        "A capacidade do governo local em Lakshadweep de normatizar as rotas de carga e conter a insatisfação popular.",
+        "O grau de adesão da população e a extensão temporal das manifestações relacionadas ao judiciário sul-coreano.",
+        "A extensão do impacto das medidas coercitivas estatais sobre a capacidade de reorganização civil no Irã."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-00a1474bce30efc7",
+        "CLU-0bc6efee3ef85062",
+        "CLU-17afab96b08fd1cb",
+        "CLU-2af467eb67dd63db",
+        "CLU-3075c5f507164c29",
+        "CLU-6b97067e4f848079",
+        "CLU-6ee90131d11a963d",
+        "CLU-7beeceff18133ad6",
+        "CLU-a1b89af4986bd3df",
+        "CLU-a48d7a407b8858fa",
+        "CLU-adc3795ba039f850",
+        "CLU-d8dd890f2af1ba3b",
+        "CLU-e4d25162a52ed35c",
+        "CLU-e643e46680192e54",
+        "CLU-e9a1ace825a343ee"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }

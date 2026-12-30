@@ -323,6 +323,29 @@
         }
       ],
       "justification": "Revisão para cima com base na análise de que, apesar das expectativas de aperto, a pressão sobre mercados emergentes e a desaceleração leve do PIB global podem forçar o Fed a considerar um corte preventivo ou de ajuste no primeiro semestre de 2027."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2026-12-30T15:37:43+00:00",
+      "previous_probability": 0.384,
+      "new_probability": 0.2327,
+      "new_evidence": [
+        {
+          "type": "market_update",
+          "markets": [
+            {
+              "source": "polymarket",
+              "title": "Will no Fed rate cuts happen in 2027?",
+              "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
+              "probability": 0.435,
+              "p_adjusted": 0.2206,
+              "volume": 160342.753971,
+              "close_time": "2028-01-01T04:59:00Z"
+            }
+          ]
+        }
+      ],
+      "justification": "Atualização do preço dos mercados preditivos de referência."
     }
   ]
 }
