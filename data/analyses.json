@@ -13041,6 +13041,408 @@
         "CLU-e9a1ace825a343ee"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-31-economy",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T15:45:29+00:00",
+      "dimension": "economy",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.1-flash-lite: HTTP 503 This model is currently ex",
+      "summary": "Modo degradado (sem IA): 14 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-90aff02431b9b9a7",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-f24a7744e4a77155",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-ba2a2124df203590",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-e5304bebb63e72e5",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-fd86ad8301a2c024",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-90aff02431b9b9a7",
+        "CLU-f24a7744e4a77155",
+        "CLU-ba2a2124df203590",
+        "CLU-e5304bebb63e72e5",
+        "CLU-fd86ad8301a2c024",
+        "CLU-e4307a068a262076",
+        "CLU-3a478789c1e758ed",
+        "CLU-b5cb186b9266269a",
+        "CLU-213c9ae9c087a2aa",
+        "CLU-3ca9187e2eb9d37f",
+        "CLU-df322f4efbe37594",
+        "CLU-05ea944ef39ad7f1",
+        "CLU-b971a34980ad8556",
+        "CLU-7cb3ff0e50d58d48"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-31-geopolitics",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T15:45:29+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A situação geopolítica em 31 de dezembro de 2026 é caracterizada por tensões militares persistentes e crises humanitárias. Destacam-se o agravamento do conflito entre Irã e EUA com incidentes no Estreito de Ormuz, a continuidade de sanções dos EUA contra Cuba, e a instabilidade regional no Sudão e Iêmen. Na Europa, a tensão entre a Rússia e membros da OTAN permanece elevada devido a violações de espaço aéreo, enquanto a Turquia prossegue com a integração de sistemas de defesa russos, desafiando alinhamentos tradicionais.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-b5c8d942cae83be7",
+          "why_relevant": "Indica o impasse diplomático e a escalada militar entre Irã e EUA."
+        },
+        {
+          "cluster_id": "CLU-0bc867c4b2f8a027",
+          "why_relevant": "Reporta ataques a navios e tensões diretas no Estreito de Ormuz."
+        },
+        {
+          "cluster_id": "CLU-943e1c41dd7a76cd",
+          "why_relevant": "Reflete a complexidade das relações de defesa entre Turquia, Rússia e EUA."
+        },
+        {
+          "cluster_id": "CLU-b87fb1f27573e6ad",
+          "why_relevant": "Evidencia a pressão russa sobre o espaço aéreo de países da OTAN."
+        },
+        {
+          "cluster_id": "CLU-af53d24f441ac17e",
+          "why_relevant": "Demonstra o impacto das sanções dos EUA na infraestrutura civil de Cuba."
+        },
+        {
+          "cluster_id": "CLU-d0bb4917e4c25623",
+          "why_relevant": "Mostra a pressão interna em países árabes sobre a normalização com Israel."
+        },
+        {
+          "cluster_id": "CLU-82536e9d882fdedc",
+          "why_relevant": "Aponta para o risco de transbordamento do conflito sudanês para a Etiópia."
+        },
+        {
+          "cluster_id": "CLU-bc5f4fa0c2360b7a",
+          "why_relevant": "Destaca a crise humanitária extrema no Sudão do Sul como fator de desestabilização."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da volatilidade no Estreito de Ormuz com ataques a embarcações.",
+        "Desafio contínuo à integridade do espaço aéreo da OTAN por parte da Rússia.",
+        "Dificuldade crescente de estados árabes em manter laços diplomáticos com Israel devido à opinião pública.",
+        "Uso de sanções econômicas como ferramenta central de pressão geopolítica em Cuba."
+      ],
+      "stability_factors": [
+        "Existência de canais diplomáticos, ainda que ineficazes no momento, para negociações de cessar-fogo.",
+        "Manutenção de alianças formais de defesa, apesar das tensões internas."
+      ],
+      "instability_factors": [
+        "Escalada de hostilidades no Estreito de Ormuz.",
+        "Violações recorrentes de soberania aérea na Europa.",
+        "Crises humanitárias severas no Sudão e Sudão do Sul que podem gerar fluxos migratórios e conflitos fronteiriços.",
+        "Pressão interna em regimes árabes devido ao conflito em Gaza."
+      ],
+      "possible_consequences": [
+        "Possível ampliação de sanções ou retaliações militares entre EUA e Irã.",
+        "Aumento da presença militar da OTAN na Europa Oriental e Setentrional.",
+        "Possível desestabilização política em Marrocos devido à oposição popular aos laços com Israel.",
+        "Agravamento da crise humanitária no Sudão com potencial de desestabilizar a região do Chifre da África."
+      ],
+      "cross_dimension_links": [
+        "Impacto das sanções econômicas (dimensão econômica) na saúde pública (dimensão social) em Cuba.",
+        "Crises humanitárias (dimensão social) alimentando tensões geopolíticas e conflitos fronteiriços."
+      ],
+      "uncertainties": [
+        "O nível de engajamento real dos EUA em negociações de cessar-fogo com o Irã.",
+        "A extensão das consequências da transferência dos sistemas S-400 para a relação Turquia-OTAN.",
+        "A capacidade de contenção do conflito na fronteira Sudão-Etiópia."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-0bc867c4b2f8a027",
+        "CLU-220a06dd19022d14",
+        "CLU-47ac43ffc1d937d7",
+        "CLU-7b9bc3e3f49552ec",
+        "CLU-82536e9d882fdedc",
+        "CLU-943e1c41dd7a76cd",
+        "CLU-9ee2fe3d001c2922",
+        "CLU-af53d24f441ac17e",
+        "CLU-b5c8d942cae83be7",
+        "CLU-b87fb1f27573e6ad",
+        "CLU-bc5f4fa0c2360b7a",
+        "CLU-bdfc6f5e807ee2b7",
+        "CLU-d06b94d951a7733b",
+        "CLU-d0bb4917e4c25623",
+        "CLU-d6e45ab42898ef02"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-31-technology",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T15:45:29+00:00",
+      "dimension": "technology",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "sem dados recentes para esta dimensão",
+      "summary": "Modo degradado (sem IA): 0 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-31-demography",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T15:45:29+00:00",
+      "dimension": "demography",
+      "status": "degraded",
+      "model": null,
+      "degraded_reason": "gemini-3.5-flash: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; gemini-3.1-flash-lite: HTTP 503 This model is currently ex",
+      "summary": "Modo degradado (sem IA): 6 agrupamentos recentes nesta dimensão; sem interpretação analítica.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-5dfe900b76adc3bd",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-1172a9602ffd6bce",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-268581207740feb0",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-aaf9484016cc37fe",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        },
+        {
+          "cluster_id": "CLU-eab06b4fdaba35e1",
+          "why_relevant": "maior relevância calculada (sem IA)"
+        }
+      ],
+      "emerging_trends": [],
+      "stability_factors": [],
+      "instability_factors": [],
+      "possible_consequences": [],
+      "cross_dimension_links": [],
+      "uncertainties": [
+        "Análise interpretativa indisponível nesta execução."
+      ],
+      "insufficient_evidence": true,
+      "input_cluster_ids": [
+        "CLU-5dfe900b76adc3bd",
+        "CLU-1172a9602ffd6bce",
+        "CLU-268581207740feb0",
+        "CLU-aaf9484016cc37fe",
+        "CLU-eab06b4fdaba35e1",
+        "CLU-198bbf582cf9b5ce"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-31-environment",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T15:45:29+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A dimensão de meio ambiente, energia e recursos naturais em 2026 permanece sob severa pressão devido à convergência de conflitos geopolíticos e eventos climáticos extremos. A infraestrutura energética global, particularmente no Oriente Médio, enfrenta riscos constantes de ataques militares e sabotagem, afetando rotas de exportação e causando vazamentos de petróleo. Paralelamente, desastres naturais exacerbados pelas mudanças climáticas continuam a impactar ecossistemas e infraestruturas críticas, enquanto a transição energética global enfrenta incertezas diante de um cenário de instabilidade econômica e militar.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-89d465f948175e17",
+          "why_relevant": "Relata mortes e vazamentos de petróleo decorrentes de hostilidades militares na região de Hormuz."
+        },
+        {
+          "cluster_id": "CLU-478d159f6d7dd435",
+          "why_relevant": "Indica ataques a infraestruturas energéticas na Arábia Saudita e ameaças a portos no Mar Vermelho."
+        },
+        {
+          "cluster_id": "CLU-cfbd8db5233eebb9",
+          "why_relevant": "Demonstra a vulnerabilidade da infraestrutura petrolífera a desastres naturais induzidos pelo clima."
+        },
+        {
+          "cluster_id": "CLU-b09d9e1e312d8fe0",
+          "why_relevant": "Evidencia o risco de colisão e incêndio em navios-tanque devido ao uso de minas marítimas."
+        },
+        {
+          "cluster_id": "CLU-8deae5b76d3589e1",
+          "why_relevant": "Confirma a correlação estatística entre mudanças climáticas e a frequência de eventos meteorológicos extremos."
+        },
+        {
+          "cluster_id": "CLU-fdfaa44a9fcf2a97",
+          "why_relevant": "Reflete avanços regulatórios em tecnologias de enriquecimento nuclear, indicando busca por alternativas energéticas."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da vulnerabilidade de infraestruturas energéticas críticas a conflitos assimétricos.",
+        "Convergência entre desastres climáticos e danos ambientais por vazamentos de óleo.",
+        "Uso estratégico de bloqueios navais e minas marítimas para desestabilizar o mercado global de energia.",
+        "Aumento da frequência de eventos meteorológicos extremos com impacto direto em recursos naturais."
+      ],
+      "stability_factors": [
+        "Adoção de medidas de eficiência energética em nível doméstico para reduzir a dependência de combustíveis.",
+        "Desenvolvimento contínuo de tecnologias de energia alternativa, como o enriquecimento a laser."
+      ],
+      "instability_factors": [
+        "Conflitos armados persistentes em regiões estratégicas de produção e trânsito de petróleo.",
+        "Aumento da frequência de eventos climáticos extremos que danificam infraestruturas.",
+        "Ameaças constantes de sabotagem e ataques a portos e navios-tanque.",
+        "Inflação e incerteza econômica global afetando a resiliência dos sistemas energéticos."
+      ],
+      "possible_consequences": [
+        "Volatilidade prolongada nos preços globais de energia devido a interrupções no fornecimento.",
+        "Degradação ambiental severa em zonas de conflito marítimo devido a vazamentos de óleo.",
+        "Possível aceleração na busca por fontes de energia independentes de rotas marítimas vulneráveis.",
+        "Aumento da pressão sobre governos para mitigar os impactos de desastres climáticos recorrentes."
+      ],
+      "cross_dimension_links": [
+        "Conflitos geopolíticos (Dimensão Política/Segurança) impactando diretamente a segurança energética.",
+        "Mudanças climáticas (Dimensão Ambiental) exacerbando riscos de infraestrutura e segurança alimentar/recursos."
+      ],
+      "uncertainties": [
+        "Extensão real dos danos ambientais causados por vazamentos de petróleo em zonas de conflito.",
+        "Capacidade de resposta das nações frente à frequência crescente de eventos climáticos extremos.",
+        "Impacto a longo prazo das tensões no Oriente Médio sobre a transição energética global."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-033289773c6ad5e9",
+        "CLU-478d159f6d7dd435",
+        "CLU-64fe3c336a0744c0",
+        "CLU-873d6c47e8280702",
+        "CLU-89d465f948175e17",
+        "CLU-8a53d2a3fa6ac696",
+        "CLU-8c0f35078a679e62",
+        "CLU-8deae5b76d3589e1",
+        "CLU-b09d9e1e312d8fe0",
+        "CLU-cfbd8db5233eebb9",
+        "CLU-e5304bebb63e72e5",
+        "CLU-f24a7744e4a77155",
+        "CLU-fb56c00032e53329",
+        "CLU-fdfaa44a9fcf2a97",
+        "CLU-ffffd87ce5bfc145"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2026-12-31-society",
+      "date": "2026-12-31",
+      "created_at": "2026-12-31T15:45:29+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "summary": "Em 31 de dezembro de 2026, a dimensão social e institucional registra intensificação de manifestações populares, atritos entre população e forças policiais e desafios crescentes no suprimento de assistência humanitária. Observam-se protestos civis motivados por polarização política em Israel (CLU-00a1474bce30efc7, CLU-0bc6efee3ef85062), insatisfação com restrições logísticas de abastecimento na Índia (CLU-e4d25162a52ed35c) e reações estudantis contra ações internacionais (CLU-6b97067e4f848079). No campo institucional, a escassez de financiamento limita o alcance de ajuda humanitária no Sudão (CLU-d8dd890f2af1ba3b), enquanto fundos de mitigação privada e iniciativas de acolhimento de refugiados buscam amortecer impactos sociais no Chile e na Tailândia (CLU-43d7d5cbba6743a6, CLU-13a88948f06acfaa).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-00a1474bce30efc7",
+          "why_relevant": "Protesto antigovernamental em Israel registra episódios de violência, evidenciando escalada na tensão civil."
+        },
+        {
+          "cluster_id": "CLU-0bc6efee3ef85062",
+          "why_relevant": "Liderança política alerta sobre ameaças iminentes durante o início de novas manifestações populares."
+        },
+        {
+          "cluster_id": "CLU-6b97067e4f848079",
+          "why_relevant": "Detenção de estudantes na Índia durante protesto sobre política externa reflete engajamento e resposta estatal."
+        },
+        {
+          "cluster_id": "CLU-e4d25162a52ed35c",
+          "why_relevant": "População local protesta contra limitações de frete que provocaram o esvaziamento do comércio."
+        },
+        {
+          "cluster_id": "CLU-d8dd890f2af1ba3b",
+          "why_relevant": "Déficit de verbas reduz a capacidade do Programa Mundial de Alimentos no Sudão."
+        },
+        {
+          "cluster_id": "CLU-13a88948f06acfaa",
+          "why_relevant": "Agências multilaterais prestam assistência a pessoas resgatadas diante de riscos de tráfico humano."
+        },
+        {
+          "cluster_id": "CLU-43d7d5cbba6743a6",
+          "why_relevant": "Criação de fundo financeiro por empresa privada para reparar populações atingidas por vazamentos tóxicos."
+        },
+        {
+          "cluster_id": "CLU-adc3795ba039f850",
+          "why_relevant": "Andamento de processo eleitoral presencial na Sérvia sinaliza canalização institucional de escolhas políticas."
+        }
+      ],
+      "emerging_trends": [
+        "Eclodimento de manifestações locais motivadas por gargalos no abastecimento de itens essenciais.",
+        "Mobilização de grupos estudantis e civis em reação a eventos militares e geopolíticos externos.",
+        "Aumento da violência física em atos de protesto antigoverno em contextos polarizados.",
+        "Utilização de fundos de reparação corporativa para mitigar crises de contaminação e impacto comunitário."
+      ],
+      "stability_factors": [
+        "Atuação contínua de agências da ONU no socorro a populações resgatadas e vulneráveis (CLU-13a88948f06acfaa).",
+        "Mecanismos de compensação financeira e suporte direto a comunidades afetadas por desastres ambientais (CLU-43d7d5cbba6743a6).",
+        "Manutenção do calendário e ritos eleitorais para alternância ou manutenção do poder executivo (CLU-adc3795ba039f850)."
+      ],
+      "instability_factors": [
+        "Confrontos violentos em manifestações públicas contra decisões governamentais (CLU-00a1474bce30efc7).",
+        "Queda no financiamento de programas alimentares vitais em áreas de crise humanitária (CLU-d8dd890f2af1ba3b).",
+        "Descontentamento popular decorrente do esvaziamento de estabelecimentos comerciais por restrições de carga (CLU-e4d25162a52ed35c).",
+        "Detenções e contenção policial de manifestantes civis e estudantes (CLU-6b97067e4f848079)."
+      ],
+      "possible_consequences": [
+        "Intensificação de distúrbios civis se as falhas na cadeia de suprimento de produtos essenciais persistirem.",
+        "Agravamento da vulnerabilidade social e nutricional em regiões dependentes de auxílio internacional com escassez de recursos.",
+        "Aumento do descontentamento civil contra forças de segurança devido a detenções em protestos políticos."
+      ],
+      "cross_dimension_links": [
+        "Economia e Abastecimento: Restrições de transporte afetam diretamente a disponibilidade de produtos e geram manifestações civis (CLU-e4d25162a52ed35c).",
+        "Geopolítica: Conflitos e ações militares internacionais motivam atos públicos e detenções civis em outros países (CLU-6b97067e4f848079).",
+        "Meio Ambiente e Responsabilidade Social: Impactos ambientais exigem aportes financeiros institucionais para reparação populacional (CLU-43d7d5cbba6743a6)."
+      ],
+      "uncertainties": [
+        "Duração e intensidade das manifestações antigovernamentais e seus impactos na governabilidade local.",
+        "A capacidade de recomposição dos fundos de cooperação internacional para cobrir déficits humanitários.",
+        "A eficácia dos fundos corporativos na pacificação do descontentamento social em áreas afetadas por poluição."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-00a1474bce30efc7",
+        "CLU-0267941401b43220",
+        "CLU-0bc6efee3ef85062",
+        "CLU-13a88948f06acfaa",
+        "CLU-150a274c457803b6",
+        "CLU-2af467eb67dd63db",
+        "CLU-43d7d5cbba6743a6",
+        "CLU-61bff26df5b4549c",
+        "CLU-6b97067e4f848079",
+        "CLU-7beeceff18133ad6",
+        "CLU-adc3795ba039f850",
+        "CLU-d8dd890f2af1ba3b",
+        "CLU-e4d25162a52ed35c",
+        "CLU-e643e46680192e54",
+        "CLU-ef67f350dd0235f5"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }

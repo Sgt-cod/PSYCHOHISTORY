@@ -2952,6 +2952,70 @@
       "base_rate": 0.35,
       "base_rate_reasoning": "Alertas cibernéticos focados no setor de saúde ocorrem regularmente dado o histórico recente de ransomware e invasões contra serviços médicos.",
       "baseline_probability": 0.35
+    },
+    {
+      "id": "FC-20261231-932f7c",
+      "type": "ai_analysis",
+      "created_at": "2026-12-31T15:51:09+00:00",
+      "description": "O governo do Sudão ou Sudão do Sul declarará estado de emergência nacional ou solicitará formalmente intervenção humanitária internacional devido à escalada de conflitos e fluxos migratórios nos próximos 180 dias.",
+      "category": "geopolitics",
+      "probability": 0.4978,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-29",
+      "resolution_criteria": "SIM se houver anúncio oficial de estado de emergência ou pedido formal de ajuda humanitária internacional por agências governamentais do Sudão ou Sudão do Sul.",
+      "indicators": [
+        "Fluxos migratórios transfronteiriços",
+        "Relatos de conflitos armados",
+        "Declarações de agências humanitárias"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-b5c8d942cae83be7",
+          "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+          "relevance": 0.716
+        },
+        {
+          "cluster_id": "CLU-d8dd890f2af1ba3b",
+          "title": "Sudan: WFP reaches fewer people as funding falls short",
+          "relevance": 0.504
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Sudan: WFP reaches fewer people as funding falls short",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+          "domain": "news.un.org"
+        }
+      ],
+      "assumptions": [
+        "A instabilidade regional continuará a degradar a infraestrutura social.",
+        "A capacidade de resposta estatal permanece limitada."
+      ],
+      "invalidating_factors": [
+        "Estabilização repentina por mediação externa bem-sucedida.",
+        "Censura total de informações sobre a crise."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status quo sem declaração formal de emergência.",
+        "Intervenção militar estrangeira direta sem pedido do governo local."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.3 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.55,
+      "p_ai_shrunk": 0.4978,
+      "rarity": "common",
+      "resolution_source": "Relatórios da ONU (OCHA) ou comunicados oficiais dos governos locais.",
+      "base_rate": 0.3,
+      "base_rate_reasoning": "Conflitos prolongados na região frequentemente levam a crises humanitárias que exigem assistência internacional.",
+      "baseline_probability": 0.3
     }
   ]
 }
