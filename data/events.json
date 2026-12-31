@@ -73590,6 +73590,2057 @@
       "published_at": "2026-12-30T21:48:32+00:00",
       "collected_at": "2026-12-31T06:15:40+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-3437d1ba1060c7d6",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "2026 in Review : AZ incoming senate president talks water , AI and legislative priorities",
+      "summary": "",
+      "source": "azpm.org",
+      "domain": "azpm.org",
+      "url": "https://www.azpm.org/politics/2026-12-31/2026-in-review-azs-incoming-senate-president-talks-water-ai-and-legislative-priorities",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc7290ceb6906d0b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Democrats have adjusted to the shifting political tides . Will Republicans do the same ?",
+      "summary": "",
+      "source": "wlos.com",
+      "domain": "wlos.com",
+      "url": "https://wlos.com/news/nation-world/democrats-have-adjusted-to-the-shifting-political-tides-will-republicans-gop-do-the-same-congress-2026-2028-elections-economy-trump-rrt",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b637b676118b726d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Household bills rise by £161 to £5 , 642 average in 2026",
+      "summary": "",
+      "source": "salisburyjournal.co.uk",
+      "domain": "salisburyjournal.co.uk",
+      "url": "https://www.salisburyjournal.co.uk/news/26857494.household-bills-rise-161-5-642-average-2026",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea87fadad0392888",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Alan Zeithamer retires from Alexandria School Board after more than 4 decades",
+      "summary": "",
+      "source": "echopress.com",
+      "domain": "echopress.com",
+      "url": "https://www.echopress.com/news/local/alan-zeithamer-retires-from-alexandria-school-board-after-more-than-4-decades",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-72e51a204d62854a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Indian Markets : Key indices rise in year final trading session after two - day slide",
+      "summary": "",
+      "source": "newindianexpress.com",
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/31/indian-markets-key-indices-rise-in-years-final-trading-session-after-two-day-slide",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da5273777390aa15",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Xinhua Headlines - Xi Focus : Ringing in 2027 , Xi urges unity , resolve to forge ahead",
+      "summary": "",
+      "source": "centralasiatimes.com",
+      "domain": "centralasiatimes.com",
+      "url": "http://www.centralasiatimes.com/news/279535565/xinhua-headlines-xi-focus-ringing-in-2027-xi-urges-unity-resolve-to-forge-ahead",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Azerbaijan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec1cb27e50690ae0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Aiyedatiwa Signs 2027 Budget Into Law , Prioritises Infrastructure , Education and Healthcare",
+      "summary": "",
+      "source": "thenewsnigeria.com.ng",
+      "domain": "thenewsnigeria.com.ng",
+      "url": "https://thenewsnigeria.com.ng/2026/12/31/aiyedatiwa-signs-2027-budget-into-law-prioritises-infrastructure-education-and-healthcare",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b371701e9097a08",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "In New Year message , Xi calls for reunification of Taiwan",
+      "summary": "",
+      "source": "greeleytribune.com",
+      "domain": "greeleytribune.com",
+      "url": "https://www.greeleytribune.com/2026/12/31/xi-taiwan-reunification-china",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08f0a5e31d78070d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Study : Snake River dam removal would hike costs , crashes , emissions",
+      "summary": "",
+      "source": "bakercityherald.com",
+      "domain": "bakercityherald.com",
+      "url": "https://bakercityherald.com/2026/12/31/study-snake-river-dam-removal-would-hike-costs-crashes-emissions",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fa4e8722b7769fe2",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Missed opportunity : climate - sceptic leader regrets",
+      "summary": "",
+      "source": "areanews.com.au",
+      "domain": "areanews.com.au",
+      "url": "https://www.areanews.com.au/story/9415904/missed-opportunity-climate-sceptic-leaders-regrets",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c2c387431594e3ae",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Year Ender 2026 : Ranveer Singh , Kani Kusruti , Suhana Khan & More : Performances That Stood Out",
+      "summary": "",
+      "source": "filmfare.com",
+      "domain": "filmfare.com",
+      "url": "https://www.filmfare.com/news/bollywood/year-ender-2026-ranveer-singh-kani-kusruti-suhana-khan-more-performances-that-stood-out-87986.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-50df3d461af365f4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "From no new war to military strikes around the world : Trump dramatic reversal | U . S .",
+      "summary": "",
+      "source": "english.elpais.com",
+      "domain": "english.elpais.com",
+      "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Spain",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b02ac3744794acb1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "My Reckless Predictions : Starter Stocks 2027",
+      "summary": "",
+      "source": "fool.com",
+      "domain": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/31/my-reckless-predictions-starter-stocks-2027?source=iedfolrf0000001",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-204279708208e7b6",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Iran Warns of Wider War as Trump Considers Renewed Strikes",
+      "summary": "",
+      "source": "1490wosh.com",
+      "domain": "1490wosh.com",
+      "url": "https://www.1490wosh.com/2026/12/31/iran-warns-of-wider-war-as-trump-considers-renewed-strikes",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54d62741ede96f9e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "How opening a second bank account can help in a cyber attack",
+      "summary": "",
+      "source": "hampshirechronicle.co.uk",
+      "domain": "hampshirechronicle.co.uk",
+      "url": "https://www.hampshirechronicle.co.uk/news/26857512.opening-second-bank-account-can-help-cyber-attack",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4566bd7479ac023e",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The Cannibal | Crazy Coqs",
+      "summary": "",
+      "source": "londontheatre1.com",
+      "domain": "londontheatre1.com",
+      "url": "https://www.londontheatre1.com/reviews/the-cannibal-crazy-coqs",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af4a28e9fa0c4793",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "PHOTOS : Russia , Ukraine swap 700 prisoners as 48 - hour New Year ceasefire begins",
+      "summary": "",
+      "source": "abc6onyourside.com",
+      "domain": "abc6onyourside.com",
+      "url": "https://abc6onyourside.com/news/nation-world/photos-russia-ukraine-swap-700-prisoners-as-48-hour-new-year-ceasefire-begins-belarus-zelenskyy-putin-war-presidnt-donald-trump-witkoff-kushner-negotiations-missile-drone-strikes",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d90cb09114c52f25",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Top news searches of 2026 : election results , hantavirus and Iran lead the list",
+      "summary": "",
+      "source": "abc6onyourside.com",
+      "domain": "abc6onyourside.com",
+      "url": "https://abc6onyourside.com/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25e7ac61a7c85e0b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Inside China Growing Foothold in Cuba Electricity Sector",
+      "summary": "",
+      "source": "theepochtimes.com",
+      "domain": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/china/inside-chinas-growing-foothold-in-cubas-electricity-sector-6142992",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd9d3b4b0ddd030c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The most important job youve never heard of : the political outsider taking on California powerful insurance industry | California",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/california-insurance-commissioner-jane-kim",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d2c596ea7638347",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Sen . Gene Yaw highlights 2026 work , outlines 2027 priorities | Local",
+      "summary": "",
+      "source": "northcentralpa.com",
+      "domain": "northcentralpa.com",
+      "url": "https://www.northcentralpa.com/news/local/sen-gene-yaw-highlights-2026-accomplishments-outlines-2027-priorities/article_792309a4-fe62-4c6f-a250-44c38dccb610.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-16e8346a8f1a42cb",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "How champagne went from being a drink of the people to a luxury icon",
+      "summary": "",
+      "source": "english.elpais.com",
+      "domain": "english.elpais.com",
+      "url": "https://english.elpais.com/lifestyle/2026-12-31/how-champagne-went-from-being-a-drink-of-the-people-to-a-luxury-icon.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Spain",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a9b1893829470db",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "How opening a second bank account can help in a cyber attack",
+      "summary": "",
+      "source": "salisburyjournal.co.uk",
+      "domain": "salisburyjournal.co.uk",
+      "url": "https://www.salisburyjournal.co.uk/news/26857512.opening-second-bank-account-can-help-cyber-attack",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a16cbaf5813a3bea",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "2027 Vienna New Year Concert : Maestro Piotr Borkowski on Ballet , Artistic Swimming , and a Historic French Premiere",
+      "summary": "",
+      "source": "stiripesurse.ro",
+      "domain": "stiripesurse.ro",
+      "url": "https://www.stiripesurse.ro/2027-vienna-new-years-concert-maestro-piotr-borkowski-on-ballet-artistic-swimming-and-a-historic-french-premiere_3948352",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Romania",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3432666ea3e4ce10",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The Middle East : From a year of war to a test of peace",
+      "summary": "",
+      "source": "aa.com.tr",
+      "domain": "aa.com.tr",
+      "url": "https://aa.com.tr/en/opinion/the-middle-east-from-a-year-of-war-to-a-test-of-peace/4177060",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Turkey",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c73bc534a2a9772c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
+      "summary": "",
+      "source": "braintreeandwithamtimes.co.uk",
+      "domain": "braintreeandwithamtimes.co.uk",
+      "url": "https://www.braintreeandwithamtimes.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-072dfeca6de867a0",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Afenyo - Markin Hails Bagbin Defence Of Parliament – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/31/afenyo-markin-hails-bagbins-defence-of-parliament-22",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-98ef835dc8da4fa2",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "In 2027 , Fight to Keep America Free",
+      "summary": "",
+      "source": "jewishworldreview.com",
+      "domain": "jewishworldreview.com",
+      "url": "https://jewishworldreview.com/1226/hollis123126.php",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-39f3e42badba6443",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Sagittarius 2027 horoscope : What the new year has in store for your job , love life , and savings",
+      "summary": "",
+      "source": "cosmopolitan.com",
+      "domain": "cosmopolitan.com",
+      "url": "https://www.cosmopolitan.com/uk/horoscopes/a74731023/sagittarius-2027-horoscope",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7812048e31973f65",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Iran Warns of Wider War as Trump Considers Renewed Strikes",
+      "summary": "",
+      "source": "kotaradio.com",
+      "domain": "kotaradio.com",
+      "url": "https://www.kotaradio.com/2026/12/31/iran-warns-of-wider-war-as-trump-considers-renewed-strikes",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-617cd8c0c9876ecb",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "LibertyStream Announces Closing of First Tranche of Non - Brokered Private Placement of Special Warrants",
+      "summary": "",
+      "source": "thewhig.com",
+      "domain": "thewhig.com",
+      "url": "https://www.thewhig.com/press-releases/business-wire/libertystream-announces-closing-of-first-tranche-of-non-brokered-private-placement-of-special-warrants",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dff0dae3be300df9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "JNPA Handles Record 9 . 4 Million TEUs In 2026 , Registers 18 % Growth And Eyes 10 - Million Mark",
+      "summary": "",
+      "source": "freepressjournal.in",
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/mumbai/jnpa-handles-record-94-million-teus-in-2026-registers-18-growth-and-eyes-10-million-mark",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fb1e68a899df2049",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Agric Nsima Chief Dances With Subjects , Feeds Widows – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/31/agric-nsima-chief-dances-with-subjects-feeds-widows-210",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9a8f06f1d4f318db",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Jenniffer González Colón , governor of Puerto Rico : Trump has given the Cuban people a great ray of hope | International",
+      "summary": "",
+      "source": "english.elpais.com",
+      "domain": "english.elpais.com",
+      "url": "https://english.elpais.com/international/2026-12-31/jenniffer-gonzalez-colon-governor-of-puerto-rico-trump-has-given-the-cuban-people-a-great-ray-of-hope.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Spain",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ee9773152f66eae3",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "PHOTOS : Russia , Ukraine swap 700 prisoners as 48 - hour New Year ceasefire begins",
+      "summary": "",
+      "source": "midmichigannow.com",
+      "domain": "midmichigannow.com",
+      "url": "https://midmichigannow.com/news/nation-world/photos-russia-ukraine-swap-700-prisoners-as-48-hour-new-year-ceasefire-begins-belarus-zelenskyy-putin-war-presidnt-donald-trump-witkoff-kushner-negotiations-missile-drone-strikes",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd95f00a72e1f15d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+      "summary": "",
+      "source": "toronto.citynews.ca",
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b47217d2c9d55ec5",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Oil insiders spill on the weak spot Trump latest attack just put on blast | Peak Oil News and Message Boards",
+      "summary": "",
+      "source": "peakoil.com",
+      "domain": "peakoil.com",
+      "url": "https://peakoil.com/publicpolicy/oil-insiders-spill-on-the-weak-spot-trumps-latest-attack-just-put-on-blast",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2fbcd24942b9fc2b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Democrats have adjusted to the shifting political tides . Will Republicans do the same ?",
+      "summary": "",
+      "source": "abc6onyourside.com",
+      "domain": "abc6onyourside.com",
+      "url": "https://abc6onyourside.com/news/nation-world/democrats-have-adjusted-to-the-shifting-political-tides-will-republicans-gop-do-the-same-congress-2026-2028-elections-economy-trump-rrt",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c79a5a75db7353b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "European Markets Close On Mixed Note",
+      "summary": "",
+      "source": "rttnews.com",
+      "domain": "rttnews.com",
+      "url": "https://www.rttnews.com/story.aspx?Id=3726328",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-faba6479b49684db",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Oil prices jump 6 % on report Trump is weighing major new strikes on Iran , heads for biggest annual gain in 5 years",
+      "summary": "",
+      "source": "peakoil.com",
+      "domain": "peakoil.com",
+      "url": "https://peakoil.com/consumption/oil-prices-jump-6-on-report-trump-is-weighing-major-new-strikes-on-iran-heads-for-biggest-annual-gain-in-5-years",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2aeb11c4f4d3132c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trade pacts , export diversification to shape India trade growth in 2027 amid widening deficit",
+      "summary": "",
+      "source": "calcuttanews.net",
+      "domain": "calcuttanews.net",
+      "url": "http://www.calcuttanews.net/news/279535643/trade-pacts-export-diversification-to-shape-india-trade-growth-in-2027-amid-widening-deficit",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-31c4b90f379934c6",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Household bills rise by £161 to £5 , 642 average in 2026",
+      "summary": "",
+      "source": "hampshirechronicle.co.uk",
+      "domain": "hampshirechronicle.co.uk",
+      "url": "https://www.hampshirechronicle.co.uk/news/26857494.household-bills-rise-161-5-642-average-2026",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54366036dc4279ce",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Markets wrap up last trading session of 2026 on bullish note ; Sensex , Nifty down over 3 pc annually",
+      "summary": "",
+      "source": "dailypioneer.com",
+      "domain": "dailypioneer.com",
+      "url": "https://dailypioneer.com/business/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-pc-annually",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf0fce20f43c467b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Iran ready for war as Trump mulls resuming strikes",
+      "summary": "",
+      "source": "newcastleherald.com.au",
+      "domain": "newcastleherald.com.au",
+      "url": "https://www.newcastleherald.com.au/story/9415907/iran-ready-for-war-as-trump-mulls-resuming-strikes",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a880e45058d6ec4",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Russia and Ukraine enter 2 - day New Year ceasefire and swap hundreds more prisoners",
+      "summary": "",
+      "source": "kdhnews.com",
+      "domain": "kdhnews.com",
+      "url": "https://kdhnews.com/news/world/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/article_bd58079e-bed9-51d8-b61e-f898bf18db32.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7a83fe349ae0d94",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Joel Dommett breaks silence amid major change to Masked Singer",
+      "summary": "",
+      "source": "thisisoxfordshire.co.uk",
+      "domain": "thisisoxfordshire.co.uk",
+      "url": "https://www.thisisoxfordshire.co.uk/news/26855728.joel-dommett-breaks-silence-amid-major-change-masked-singer",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7e0a3798057d09bd",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "2026 : A year of new beginnings and endings , success stories and hardships",
+      "summary": "",
+      "source": "whopam.com",
+      "domain": "whopam.com",
+      "url": "https://whopam.com/2026/12/31/2026-a-year-of-new-beginnings-and-endings-success-stories-and-hardships",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d3614ad8e009edff",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Uniting the past with the present to create the future Ghana deserves with Johnson Asiedu Nketiah – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/31/uniting-the-past-with-the-present-to-create-the-future-ghana-deserves-with-johnson-asiedu-nketiah-577",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f202d4d3c1dad05",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "National service allowance : NSA commends Mahama over GH¢1 , 200 increase – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2026/12/31/national-service-allowance-nsa-commends-mahama-over-gh%C2%A21200-increase",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-295783171fb61852",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Aimlay Celebrates Academic Excellence and Leadership at the Global Excellence Summit 2026",
+      "summary": "",
+      "source": "argentinastar.com",
+      "domain": "argentinastar.com",
+      "url": "http://www.argentinastar.com/news/279535628/aimlay-celebrates-academic-excellence-and-leadership-at-the-global-excellence-summit-2026",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Argentina",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-217077277149b8dd",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas",
+      "summary": "",
+      "source": "hindustantimes.com",
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/india-news/gurez-tragedy-brings-back-memories-of-past-avalanches-that-wreaked-havoc-in-himalayas-101798725450692.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7e5b2a85a3a5e9fc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "The Reinvention of the DRIEAT Headquarters in Paris / AIA Life Designers + Atelier Phileas",
+      "summary": "",
+      "source": "archdaily.com",
+      "domain": "archdaily.com",
+      "url": "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-523b9aa35240c795",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Brooklyn becomes a center of political power as Jeffries and Schumer take the reins in Congress",
+      "summary": "",
+      "source": "yahoo.com",
+      "domain": "yahoo.com",
+      "url": "https://www.yahoo.com/news/politics/articles/brooklyn-becomes-center-political-power-122142000.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c749b5ce78bf96ef",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "CNN Dana Bash Presses Ernst , Goes Easy on Klobuchar",
+      "summary": "",
+      "source": "newsbusters.org",
+      "domain": "newsbusters.org",
+      "url": "https://newsbusters.org/blogs/nb/sarah-butler/2026/12/31/cnns-dana-bash-presses-ernst-blame-trump-losses-goes-very-easy",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ece246a5df6ecd75",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
+      "summary": "",
+      "source": "eveshamjournal.co.uk",
+      "domain": "eveshamjournal.co.uk",
+      "url": "https://www.eveshamjournal.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b9c8f3116d1c38bd",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Aimlay Celebrates Academic Excellence and Leadership at the Global Excellence Summit 2026",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279535628/aimlay-celebrates-academic-excellence-and-leadership-at-the-global-excellence-summit-2026",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ef6becacec33c331",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Happy New Year 2027 Wishes : Best Messages , Images , Quotes & WhatsApp Status Instagram Stories to share",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/religion/happy-new-year-2027-wishes-best-messages-images-quotes-whatsapp-status-instagram-stories-to-share-article-14113933.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d75164d02974dd6c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Faruqi & Faruqi , LLP Urges Fervo Energy Company ( NASDAQ : FRVO ) Investors to Seek Counsel Before the January 19 , 2027 Lead Plaintiff Deadline in the Securities Class Action",
+      "summary": "",
+      "source": "prnewswire.com",
+      "domain": "prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/faruqi--faruqi-llp-urges-fervo-energy-company-nasdaq-frvo-investors-to-seek-counsel-before-the-january-19-2027-lead-plaintiff-deadline-in-the-securities-class-action-302976731.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d8c49fc924bd7a7",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Democrats have adjusted to the shifting political tides . Will Republicans do the same ?",
+      "summary": "",
+      "source": "cbs12.com",
+      "domain": "cbs12.com",
+      "url": "https://cbs12.com/news/nation-world/democrats-have-adjusted-to-the-shifting-political-tides-will-republicans-gop-do-the-same-congress-2026-2028-elections-economy-trump-rrt",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e19b6f8b36ccd176",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Kremlin - Linked Technology Emerges as Security Threat in Russia Shadow War",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Kremlin-Linked-Technology-Emerges-as-Security-Threat-in-Russia-s-Shadow-War-1791169",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-51693084dc0a5b26",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
+      "summary": "",
+      "source": "hampshirechronicle.co.uk",
+      "domain": "hampshirechronicle.co.uk",
+      "url": "https://www.hampshirechronicle.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-87a9e5419e55090f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Ontario & Canadian January 2027 : Payment dates , eligibility",
+      "summary": "",
+      "source": "toronto.com",
+      "domain": "toronto.com",
+      "url": "https://www.toronto.com/life/january-2027-benefit-payment-dates-ontario/article_712038a0-6dc3-54bd-9bf7-26f01ce4623c.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b5d5dd623291ae4d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
+      "summary": "",
+      "source": "leighjournal.co.uk",
+      "domain": "leighjournal.co.uk",
+      "url": "https://www.leighjournal.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b4d0ed807e3c37f8",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Democrats have adjusted to the shifting political tides . Will Republicans do the same ?",
+      "summary": "",
+      "source": "foxbaltimore.com",
+      "domain": "foxbaltimore.com",
+      "url": "https://foxbaltimore.com/station/share/democrats-have-adjusted-to-the-shifting-political-tides-will-republicans-gop-do-the-same-congress-2026-2028-elections-economy-trump-rrt",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2a1b27816fa3d2fc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "See how U . S . glaciers are shrinking",
+      "summary": "",
+      "source": "scientificamerican.com",
+      "domain": "scientificamerican.com",
+      "url": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-320be206d5158b94",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "FTSE 100 jumps 10 % in 2026 after hitting all - time highs",
+      "summary": "",
+      "source": "stratford-herald.com",
+      "domain": "stratford-herald.com",
+      "url": "https://www.stratford-herald.com/national/ftse-100-jumps-10-in-2026-after-hitting-all-time-highs-176086",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4fe501c2f19e9906",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Justin Jefferson , Vikings look to punch ticket to playoffs vs . Jets",
+      "summary": "",
+      "source": "thefan1075.com",
+      "domain": "thefan1075.com",
+      "url": "https://www.thefan1075.com/2026/12/31/justin-jefferson-vikings-look-to-punch-ticket-to-playoffs-vs-jets",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d112a5e805e05cae",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Patterson - UTI to Acquire Ensign Argentina Contract Drilling Business",
+      "summary": "",
+      "source": "rutlandherald.com",
+      "domain": "rutlandherald.com",
+      "url": "https://www.rutlandherald.com/ap/state/patterson-uti-to-acquire-ensigns-argentina-contract-drilling-business/article_d31f0ad3-c820-5a2a-9340-5d635daa0698.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d91c42851243f588",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Chay Bowes : Farewell to the rules - based order",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279535713/chay-bowes-farewell-to-the-rules-based-order",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ad00030be8aff587",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Sensex gains 707 points , Nifty rises 0 . 72 % in final session of 2026 ; markets snap decade - long winning streak",
+      "summary": "",
+      "source": "milwaukeesun.com",
+      "domain": "milwaukeesun.com",
+      "url": "http://www.milwaukeesun.com/news/279535301/sensex-gains-707-points-nifty-rises-072-in-final-session-of-2026-markets-snap-decade-long-winning-streak",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-15dd15b3cf0d5311",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "From groceries to cars , how GST rate cuts shaped household spending in 2026",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279535640/from-groceries-to-cars-how-gst-rate-cuts-shaped-household-spending-in-2026",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7760c9b6af6aa7b",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trade pacts , export diversification to shape India trade growth in 2027 amid widening deficit",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279535643/trade-pacts-export-diversification-to-shape-india-trade-growth-in-2027-amid-widening-deficit",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25fb42357ab45be6",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Democrats have adjusted to the shifting political tides . Will Republicans do the same ?",
+      "summary": "",
+      "source": "midmichigannow.com",
+      "domain": "midmichigannow.com",
+      "url": "https://midmichigannow.com/news/nation-world/democrats-have-adjusted-to-the-shifting-political-tides-will-republicans-gop-do-the-same-congress-2026-2028-elections-economy-trump-rrt",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c93ee2f7a7b152bc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Royal highs and lows of 2026 include Andrew arrest , Harry return and Kate comeback",
+      "summary": "",
+      "source": "mirror.co.uk",
+      "domain": "mirror.co.uk",
+      "url": "https://www.mirror.co.uk/news/royals/royals-review-2026-andrew-charles-37965606",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc12e3f0b69cde60",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Cuba aging , Soviet - era arsenal faces the military might of the United States | International",
+      "summary": "",
+      "source": "english.elpais.com",
+      "domain": "english.elpais.com",
+      "url": "https://english.elpais.com/international/2026-12-31/cubas-aging-soviet-era-arsenal-faces-the-military-might-of-the-united-states.html",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Spain",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a05260402a312920",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Maharashtra Gets ₹7 , 112 Crore Central Drought Aid Approval , Fadnavis Expects Further Financial Assistance",
+      "summary": "",
+      "source": "freepressjournal.in",
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-gets-7112-crore-central-drought-aid-approval-fadnavis-expects-further-financial-assistance",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-886e6be829ffff5f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Dhar Gets 55 Climate Warriors To Promote Environmental Conservation Through School - Level Initiatives",
+      "summary": "",
+      "source": "freepressjournal.in",
+      "domain": "freepressjournal.in",
+      "url": "https://www.freepressjournal.in/indore/dhar-gets-55-climate-warriors-to-promote-environmental-conservation-through-school-level-initiatives",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-15ace7c5903409e1",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "US markets face more losses ; S & P 500 on track for its longest losing streak since 2011",
+      "summary": "",
+      "source": "coloradohometownweekly.com",
+      "domain": "coloradohometownweekly.com",
+      "url": "https://www.coloradohometownweekly.com/2026/12/31/stock-market-wall-street-trading",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb285a7e8d73e17c",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Greenland Resources Provides Update",
+      "summary": "",
+      "source": "northernnews.ca",
+      "domain": "northernnews.ca",
+      "url": "https://www.northernnews.ca/press-releases/business-wire/greenland-resources-provides-update",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6ec5bfcdbcd7a910",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Grimsby Polar Dip organizers ready to pass the baton",
+      "summary": "",
+      "source": "thespec.com",
+      "domain": "thespec.com",
+      "url": "https://www.thespec.com/things-to-do/polar-bear-dips-grimsby-chippawa/article_831930a7-918d-52b2-a050-02b661409a26.html",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-84282475d7b16519",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Iran Warns of Wider War as Trump Considers Renewed Strikes",
+      "summary": "",
+      "source": "kmjnow.com",
+      "domain": "kmjnow.com",
+      "url": "https://www.kmjnow.com/2026/12/31/iran-warns-of-wider-war-as-trump-considers-renewed-strikes",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d9999751c13b08f",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Exclusive | Coast Guard seized staggering 700K pounds of illegal drugs since 2025",
+      "summary": "",
+      "source": "nypost.com",
+      "domain": "nypost.com",
+      "url": "https://nypost.com/2026/12/31/us-news/coast-guard-seized-staggering-700k-pounds-of-illegal-drugs-since-2025",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5db33370a42c21fc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Trade pacts , export diversification to shape India trade growth in 2027 amid widening deficit",
+      "summary": "",
+      "source": "europesun.com",
+      "domain": "europesun.com",
+      "url": "http://www.europesun.com/news/279535643/trade-pacts-export-diversification-to-shape-india-trade-growth-in-2027-amid-widening-deficit",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-74399899060a6ca3",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Millions of united kingdom households face intolerable rise in energy bills | Gas",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4386b2f4e0b7f67a",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "LibertyStream Announces Closing of First Tranche of Non - Brokered Private Placement of Special Warrants",
+      "summary": "",
+      "source": "saultstar.com",
+      "domain": "saultstar.com",
+      "url": "https://www.saultstar.com/press-releases/business-wire/libertystream-announces-closing-of-first-tranche-of-non-brokered-private-placement-of-special-warrants",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e5fb855eeb73ef47",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Missed opportunity : climate - sceptic leader regrets",
+      "summary": "",
+      "source": "southernhighlandnews.com.au",
+      "domain": "southernhighlandnews.com.au",
+      "url": "https://www.southernhighlandnews.com.au/story/9415904/missed-opportunity-climate-sceptic-leaders-regrets",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e7ca3f5ae35858cf",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Daily Horoscope for December 31 , 2026",
+      "summary": "",
+      "source": "nydailynews.com",
+      "domain": "nydailynews.com",
+      "url": "https://www.nydailynews.com/2026/12/30/daily-horoscope-for-december-31-2026",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fc99a6e3caea22ac",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "LibertyStream Announces Closing of First Tranche of Non - Brokered Private Placement of Special Warrants",
+      "summary": "",
+      "source": "nugget.ca",
+      "domain": "nugget.ca",
+      "url": "https://www.nugget.ca/press-releases/business-wire/libertystream-announces-closing-of-first-tranche-of-non-brokered-private-placement-of-special-warrants",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf22ea2b5f1aaf6d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Iran Army says seven violating tankers caught fire after hitting mines in Hormuz",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20261231/4539108.html",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a885ab84df508d53",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Tour bus crashes in Turkey , killing 23 and injuring 25",
+      "summary": "",
+      "source": "myjoyonline.com",
+      "domain": "myjoyonline.com",
+      "url": "https://www.myjoyonline.com/tour-bus-crashes-in-turkey-killing-23-and-injuring-25",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5518646702379d8d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Justin Jefferson , Vikings look to punch ticket to playoffs vs . Jets",
+      "summary": "",
+      "source": "orlandoecho.com",
+      "domain": "orlandoecho.com",
+      "url": "http://www.orlandoecho.com/news/279535551/justin-jefferson-vikings-look-to-punch-ticket-to-playoffs-vs-jets",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-06ff8ee8096663b3",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Newark manufacturer profits quadruple as sales surge past £20m",
+      "summary": "",
+      "source": "thebusinessdesk.com",
+      "domain": "thebusinessdesk.com",
+      "url": "https://www.thebusinessdesk.com/eastmidlands/news/2118849-newark-manufacturer%E2%80%99s-profits-quadruple-as-sales-surge-past-20m",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eda818bf249ec915",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Another Voice : Looking at a new year",
+      "summary": "",
+      "source": "mendocinobeacon.com",
+      "domain": "mendocinobeacon.com",
+      "url": "https://www.mendocinobeacon.com/2026/12/31/another-voice-looking-at-a-new-year",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-384e50e492f956ab",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Previously secret cabinet documents reveal Costello unorthodox super reform",
+      "summary": "",
+      "source": "abc.net.au",
+      "domain": "abc.net.au",
+      "url": "https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-202a990436f71a02",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Paul Rudd Reflects on Chief Historic Super Bowl Win and Ant - Man Fan Theories",
+      "summary": "",
+      "source": "aceshowbiz.com",
+      "domain": "aceshowbiz.com",
+      "url": "https://www.aceshowbiz.com/news/view/00264391.html",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc29630c0d86bbf9",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Free SHS : Zero mentions in 2027 budget , and still no full - year bill for 2025 and 2026",
+      "summary": "",
+      "source": "myjoyonline.com",
+      "domain": "myjoyonline.com",
+      "url": "https://www.myjoyonline.com/free-shs-zero-mentions-in-2027-budget-and-still-no-full-year-bill-for-2025-and-2026",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a339e2d524b1239d",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "India forex reserves provide strong buffer for rupee , external sector remains resilient",
+      "summary": "",
+      "source": "orlandoecho.com",
+      "domain": "orlandoecho.com",
+      "url": "http://www.orlandoecho.com/news/279535419/india-forex-reserves-provide-strong-buffer-for-rupee-external-sector-remains-resilient",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4aa8f5e307da69bc",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
+      "summary": "",
+      "source": "messengernewspapers.co.uk",
+      "domain": "messengernewspapers.co.uk",
+      "url": "https://www.messengernewspapers.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-29c0cd9b8993c0df",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Iran ready for war as Trump mulls resuming strikes",
+      "summary": "",
+      "source": "northerndailyleader.com.au",
+      "domain": "northerndailyleader.com.au",
+      "url": "https://www.northerndailyleader.com.au/story/9415907/iran-ready-for-war-as-trump-mulls-resuming-strikes",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-971ca959c49a1eaf",
+      "collector": "gdelt",
+      "category_hint": "environment",
+      "title": "Eleven Forbes 30 Under 30 honorees trade early stardom for criminal charges , convictions or prison time",
+      "summary": "",
+      "source": "wrganews.com",
+      "domain": "wrganews.com",
+      "url": "https://www.wrganews.com/2026/12/31/eleven-forbes-30-under-30-honorees-trade-early-stardom-for-criminal-charges-convictions-or-prison-time",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3107503c5639ecc0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T13:29:33+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-fea2c35370b9a461",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T12:33:17+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-214d16d03af42eac",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T08:35:33+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-05b936ca1803988d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T10:11:44+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9a6fa192484fd3c9",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T11:08:35+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c5f17a58665f09fa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T06:48:52+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-228565cdf83c6002",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T15:16:36+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ed45acccc3ddc625",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Gaza farmers slowly return to damaged fields",
+      "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-63a850376707ba7d",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1e55cb7ff3b39c21",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c3def43dd99e1c3b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "summary": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "published_at": "2026-12-31T15:49:08+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-badc2bed23158537",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "published_at": "2026-12-31T15:44:30+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-754d3ce54265897a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US unemployment claims rise slightly as states recover from system breaches",
+      "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+      "published_at": "2026-12-31T15:36:57+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9355f5b98a1c8679",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+      "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+      "published_at": "2026-12-31T13:55:28+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0fe143c7181eb2b7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "summary": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+      "published_at": "2026-12-31T13:48:53+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a794d30b137dbfa1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+      "summary": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+      "published_at": "2026-12-31T13:42:20+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c2774e20d121e654",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Dozens killed after avalanche buries village in Kashmir",
+      "summary": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+      "published_at": "2026-12-31T13:28:38+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2e86033ab1c85e3b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+      "summary": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+      "published_at": "2026-12-31T13:28:29+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-28858f802e791426",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+      "summary": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+      "published_at": "2026-12-31T13:19:06+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-8a2a7ea265703d58",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "published_at": "2026-12-31T12:59:41+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1448d8ae42c38b76",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "published_at": "2026-12-31T12:29:02+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-026ab7ddcd9e4c36",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "published_at": "2026-12-31T12:12:55+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-925d8856be63f0c7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+      "summary": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+      "published_at": "2026-12-31T11:31:33+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7f907e6a871e289a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "published_at": "2026-12-31T11:29:04+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cd6612c0db7eb2ff",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "published_at": "2026-12-31T11:28:13+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-307b2171c948e477",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "summary": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "published_at": "2026-12-31T11:18:21+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-798d89d9370d86c1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What happened to the year of peacemaking?",
+      "summary": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "published_at": "2026-12-31T11:01:45+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-95d2cbd54fe97722",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Photos: New Year 2027 celebrations around the world",
+      "summary": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+      "published_at": "2026-12-31T10:38:07+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a01619abe43b1e24",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+      "summary": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+      "published_at": "2026-12-31T10:37:01+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-71a6bc4fbf0e35e8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+      "summary": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+      "published_at": "2026-12-31T09:56:24+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b5c05be538b621c4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What’s next for the global economy in 2027?",
+      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "published_at": "2026-12-31T09:56:11+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-77b0856d9e2f5f3a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+      "summary": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+      "published_at": "2026-12-31T09:51:41+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a90c4e8a5f42f6f7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+      "summary": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+      "published_at": "2026-12-31T09:50:37+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c9b6a98dc12d4b49",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "summary": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+      "published_at": "2026-12-31T09:14:17+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d760c371cf62cf03",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
+      "summary": "At least 65 people killed after avalanche buries Gund Gul Sheikh village in Gurez area of the disputed Himalayan region.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+      "published_at": "2026-12-31T09:03:59+00:00",
+      "collected_at": "2026-12-31T16:24:06+00:00",
+      "metadata": {}
     }
   ]
 }

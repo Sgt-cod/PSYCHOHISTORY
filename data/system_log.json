@@ -4065,6 +4065,33 @@
         "ai_revised": 0,
         "ai_rejected": 0
       }
+    },
+    {
+      "time": "2026-12-31T16:24:25+00:00",
+      "level": "INFO",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124912,
+        "collected": 188,
+        "new_events": 135,
+        "sources_ok": 4,
+        "sources_failed": 0,
+        "failures": []
+      }
+    },
+    {
+      "time": "2026-12-31T16:24:35+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 5188,
+        "clusters": 4495,
+        "new_or_rebuilt": 4495,
+        "duplicates_merged": 693,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
