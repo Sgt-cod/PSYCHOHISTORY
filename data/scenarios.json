@@ -1025,6 +1025,546 @@
         "Os intervalos p10-p90 expressam a incerteza estatística do modelo, não distribuições de probabilidade entre cenários."
       ],
       "disclaimer": "Simulações condicionais baseadas em premissas explícitas. Não são previsões nem projeções oficiais; as projeções numéricas extrapolam séries históricas e ignoram quebras estruturais."
+    },
+    {
+      "id": "SC-20270101",
+      "created_at": "2027-01-01T16:45:27+00:00",
+      "years": [
+        2030,
+        2040,
+        2050
+      ],
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "anchors": {
+        "data": {
+          "gdp_growth_last": [
+            2025,
+            2.94930181793272
+          ],
+          "population_last": [
+            2025,
+            8216360214
+          ]
+        },
+        "scenarios": {
+          "continuity": {
+            "parameters": {
+              "gdp_growth_delta_pp": 0.0,
+              "shock_pct": 0.0,
+              "shock_year_offset": 3,
+              "pop_growth_delta_pp": 0.0
+            },
+            "gdp_index": {
+              "base_year": 2025,
+              "unit": "índice (último ano observado = 100)",
+              "by_year": {
+                "2030": {
+                  "p10": 108.94,
+                  "median": 116.03,
+                  "p90": 120.78
+                },
+                "2040": {
+                  "p10": 138.3,
+                  "median": 153.12,
+                  "p90": 167.03
+                },
+                "2050": {
+                  "p10": 178.15,
+                  "median": 203.43,
+                  "p90": 227.34
+                }
+              }
+            },
+            "population": {
+              "base_year": 2025,
+              "unit": "bilhões de pessoas",
+              "by_year": {
+                "2030": {
+                  "p10": 8.53,
+                  "median": 8.54,
+                  "p90": 8.54
+                },
+                "2040": {
+                  "p10": 8.97,
+                  "median": 9.02,
+                  "p90": 9.07
+                },
+                "2050": {
+                  "p10": 9.12,
+                  "median": 9.25,
+                  "p90": 9.38
+                }
+              }
+            }
+          },
+          "acceleration": {
+            "parameters": {
+              "gdp_growth_delta_pp": 1.0,
+              "shock_pct": 0.0,
+              "shock_year_offset": 3,
+              "pop_growth_delta_pp": 0.0
+            },
+            "gdp_index": {
+              "base_year": 2025,
+              "unit": "índice (último ano observado = 100)",
+              "by_year": {
+                "2030": {
+                  "p10": 114.4,
+                  "median": 121.77,
+                  "p90": 126.71
+                },
+                "2040": {
+                  "p10": 160.06,
+                  "median": 177.03,
+                  "p90": 192.95
+                },
+                "2050": {
+                  "p10": 227.19,
+                  "median": 259.09,
+                  "p90": 289.23
+                }
+              }
+            },
+            "population": {
+              "base_year": 2025,
+              "unit": "bilhões de pessoas",
+              "by_year": {
+                "2030": {
+                  "p10": 8.53,
+                  "median": 8.54,
+                  "p90": 8.54
+                },
+                "2040": {
+                  "p10": 8.97,
+                  "median": 9.02,
+                  "p90": 9.07
+                },
+                "2050": {
+                  "p10": 9.12,
+                  "median": 9.25,
+                  "p90": 9.38
+                }
+              }
+            }
+          },
+          "rupture": {
+            "parameters": {
+              "gdp_growth_delta_pp": -1.5,
+              "shock_pct": -8.0,
+              "shock_year_offset": 3,
+              "pop_growth_delta_pp": -0.2
+            },
+            "gdp_index": {
+              "base_year": 2025,
+              "unit": "índice (último ano observado = 100)",
+              "by_year": {
+                "2030": {
+                  "p10": 93.05,
+                  "median": 99.2,
+                  "p90": 103.32
+                },
+                "2040": {
+                  "p10": 101.92,
+                  "median": 113.01,
+                  "p90": 123.44
+                },
+                "2050": {
+                  "p10": 113.3,
+                  "median": 129.63,
+                  "p90": 145.11
+                }
+              }
+            },
+            "population": {
+              "base_year": 2025,
+              "unit": "bilhões de pessoas",
+              "by_year": {
+                "2030": {
+                  "p10": 8.45,
+                  "median": 8.45,
+                  "p90": 8.46
+                },
+                "2040": {
+                  "p10": 8.71,
+                  "median": 8.75,
+                  "p90": 8.8
+                },
+                "2050": {
+                  "p10": 8.68,
+                  "median": 8.8,
+                  "p90": 8.92
+                }
+              }
+            }
+          }
+        },
+        "assumptions": [
+          "PIB: bootstrap i.i.d. das taxas anuais dos últimos 20 anos (ignora autocorrelação e regimes).",
+          "População: tendência linear da taxa de crescimento; incerteza só da inclinação.",
+          "Aceleração e ruptura usam parâmetros condicionais ilustrativos, não estimativas.",
+          "Intervalos p10–p90 são do modelo, não probabilidades de cenário."
+        ],
+        "sensitivity": {
+          "variable": "índice de PIB em 2050 (taxa média histórica + delta, determinístico)",
+          "points": [
+            {
+              "gdp_growth_delta_pp": -2,
+              "gdp_index": 124.5
+            },
+            {
+              "gdp_growth_delta_pp": -1,
+              "gdp_index": 159.3
+            },
+            {
+              "gdp_growth_delta_pp": 0,
+              "gdp_index": 203.4
+            },
+            {
+              "gdp_growth_delta_pp": 1,
+              "gdp_index": 259.1
+            },
+            {
+              "gdp_growth_delta_pp": 2,
+              "gdp_index": 329.2
+            }
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "id": "continuity",
+          "name": "Cenário de Continuidade Trajetorial",
+          "premises": [
+            "Manutenção da taxa de crescimento base do PIB com gdp_growth_delta_pp de 0,0.",
+            "Ausência de choques exógenos adicionais (shock_pct de 0,0%).",
+            "Evolução populacional sem alteração na tendência (pop_growth_delta_pp de 0,0) a partir da base de 8216360214 pessoas em 2025."
+          ],
+          "key_variables": [
+            "Índice de PIB (base 2025 = 100).",
+            "População total em bilhões de pessoas.",
+            "Taxa de crescimento populacional com incerteza restrita à inclinação linear."
+          ],
+          "triggers": [
+            "Estabilização de disputas tarifárias sem novos agravamentos.",
+            "Manutenção das rotas comerciais globais sem interrupções prolongadas."
+          ],
+          "breakpoints": [
+            "Intensificação ininterrupta de disputas protecionistas internacionais.",
+            "Agravamento repentino de crises de segurança em pontos de estrangulamento energético."
+          ],
+          "altering_factors": [
+            "Revisão e restauração de acordos multinacionais de cooperação.",
+            "Mudanças estruturais não previstas na produtividade média global."
+          ],
+          "consequences": [
+            {
+              "year": 2030,
+              "items": [
+                "Índice do PIB alcança mediana de 116,03 (intervalo p10 de 108,94 a p90 de 120,78).",
+                "População mundial atinge mediana de 8,54 bilhões de pessoas (p10 de 8,53 a p90 de 8,54)."
+              ]
+            },
+            {
+              "year": 2040,
+              "items": [
+                "Índice do PIB atinge mediana de 153,12 (p10 de 138,3 a p90 de 167,03).",
+                "População total chega à mediana de 9,02 bilhões de pessoas (p10 de 8,97 a p90 de 9,07)."
+              ]
+            },
+            {
+              "year": 2050,
+              "items": [
+                "Índice do PIB atinge mediana de 203,43 (p10 de 178,15 a p90 de 227,34), alinhado com a sensibilidade determinística de 203,4 para delta 0.",
+                "População global atinge mediana de 9,25 bilhões de pessoas (p10 de 9,12 a p90 de 9,38)."
+              ]
+            }
+          ],
+          "plausibility": "medium",
+          "plausibility_rationale": "Pressupõe a manutenção do padrão de crescimento histórico observado nos últimos 20 anos sem a ocorrência de choques estruturais significativos."
+        },
+        {
+          "id": "acceleration",
+          "name": "Cenário de Aceleração Econômica",
+          "premises": [
+            "Aumento na taxa de crescimento do PIB com gdp_growth_delta_pp de 1,0.",
+            "Ausência de choque exógeno severo no modelo (shock_pct de 0,0%).",
+            "Manutenção do padrão populacional linear sem alteração no delta (pop_growth_delta_pp de 0,0)."
+          ],
+          "key_variables": [
+            "Ganhos de eficiência e produtividade no PIB mundial.",
+            "Índice de PIB com base 100 em 2025.",
+            "População global acumulada."
+          ],
+          "triggers": [
+            "Adoção generalizada de inovações e automação com ganhos de produtividade.",
+            "Mitigação eficaz de barreiras tarifárias e estabilização de cadeias comerciais."
+          ],
+          "breakpoints": [
+            "Vulnerabilidades sistêmicas e ciberataques em grande escala contra infraestruturas críticas.",
+            "Escalada não controlada de retórica protecionista e sanções."
+          ],
+          "altering_factors": [
+            "Surgimento de novos bloqueios navais ou escassez energética em regiões chave.",
+            "Reformas institucionais e regulatórias globais de suporte à automação."
+          ],
+          "consequences": [
+            {
+              "year": 2030,
+              "items": [
+                "Índice do PIB cresce para mediana de 121,77 (p10 de 114,4 a p90 de 126,71).",
+                "População registra mediana de 8,54 bilhões de pessoas (p10 de 8,53 a p90 de 8,54)."
+              ]
+            },
+            {
+              "year": 2040,
+              "items": [
+                "Índice do PIB atinge mediana de 177,03 (p10 de 160,06 a p90 de 192,95).",
+                "População alcança mediana de 9,02 bilhões de pessoas (p10 de 8,97 a p90 de 9,07)."
+              ]
+            },
+            {
+              "year": 2050,
+              "items": [
+                "Índice do PIB expande para mediana de 259,09 (p10 de 227,19 a p90 de 289,23), coerente com a sensibilidade de 259,1 para delta 1.",
+                "População mundial consolida mediana de 9,25 bilhões de pessoas (p10 de 9,12 a p90 de 9,38)."
+              ]
+            }
+          ],
+          "plausibility": "low",
+          "plausibility_rationale": "Exige a sustentação contínua de um ganho adicional de 1,0 ponto percentual no crescimento do PIB ao longo de três décadas sem interrupções por choques globais."
+        },
+        {
+          "id": "rupture",
+          "name": "Cenário de Ruptura e Contração",
+          "premises": [
+            "Desaceleração do crescimento do PIB com gdp_growth_delta_pp de -1,5.",
+            "Ocorrência de um choque exógeno de shock_pct igual a -8,0% no ano de offset 3.",
+            "Desaceleração da dinâmica populacional com pop_growth_delta_pp de -0,2."
+          ],
+          "key_variables": [
+            "Impacto direto do choque de -8,0% sobre o índice do PIB.",
+            "Redução do ritmo demográfico global.",
+            "Grau de contração e recuperação do PIB mundial."
+          ],
+          "triggers": [
+            "Ataques diretos ou bloqueios persistentes a instalações e rotas de energia como o Estreito de Ormuz.",
+            "Fragmentação severa do comércio global impulsionada por conflitos regionais e tarifas severas."
+          ],
+          "breakpoints": [
+            "Colapso generalizado na assistência humanitária internacional e no financiamento de programas globais.",
+            "Descontinuidade de tratados internacionais de segurança."
+          ],
+          "altering_factors": [
+            "Resoluções diplomáticas rápidas em pontos de alto conflito geopolítico.",
+            "Mecanismos emergenciais de mitigação de choques de oferta e energia."
+          ],
+          "consequences": [
+            {
+              "year": 2030,
+              "items": [
+                "Índice do PIB retrai para mediana de 99,2 (p10 de 93,05 a p90 de 103,32).",
+                "População global atinge mediana de 8,45 bilhões de pessoas (p10 de 8,45 a p90 de 8,46)."
+              ]
+            },
+            {
+              "year": 2040,
+              "items": [
+                "Índice do PIB registra mediana de 113,01 (p10 de 101,92 a p90 de 123,44).",
+                "População total atinge mediana de 8,75 bilhões de pessoas (p10 de 8,71 a p90 de 8,8)."
+              ]
+            },
+            {
+              "year": 2050,
+              "items": [
+                "Índice do PIB atinge mediana de 129,63 (p10 de 113,3 a p90 de 145,11).",
+                "População global fica em mediana de 8,8 bilhões de pessoas (p10 de 8,68 a p90 de 8,92)."
+              ]
+            }
+          ],
+          "plausibility": "medium",
+          "plausibility_rationale": "Possui plausibilidade razoável diante do acúmulo de tensões geopolíticas, riscos de cibertarefas a infraestruturas e fragilidades no fornecimento de energia."
+        }
+      ],
+      "dependency_map": {
+        "edges": [
+          {
+            "from": "geopolitical_tension",
+            "to": "energy_prices",
+            "direction": "positive",
+            "strength": "high",
+            "time_lag": "short",
+            "mechanism": "Conflitos em regiões produtoras e rotas de transporte reduzem a oferta global e elevam o preço da energia.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "energy_prices",
+            "to": "inflation",
+            "direction": "positive",
+            "strength": "high",
+            "time_lag": "short",
+            "mechanism": "O encarecimento da energia eleva os custos de produção e logística em toda a cadeia consumidora.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "inflation",
+            "to": "interest_rates",
+            "direction": "positive",
+            "strength": "high",
+            "time_lag": "short",
+            "mechanism": "Bancos centrais elevam a taxa básica de juros para desacelerar a demanda e conter a inflação.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "interest_rates",
+            "to": "economic_growth",
+            "direction": "negative",
+            "strength": "high",
+            "time_lag": "medium",
+            "mechanism": "Taxas de juros elevadas encarecem o crédito, reduzindo investimentos produtivos e o consumo das famílias.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "economic_growth",
+            "to": "public_debt",
+            "direction": "negative",
+            "strength": "medium",
+            "time_lag": "medium",
+            "mechanism": "Maior crescimento expande a arrecadação fiscal e diminui o peso relativo da dívida sobre o PIB.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "climate_stress",
+            "to": "migration_pressure",
+            "direction": "positive",
+            "strength": "high",
+            "time_lag": "medium",
+            "mechanism": "Eventos climáticos extremos e degradação ambiental forçam populações a se deslocarem de áreas vulneráveis.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "migration_pressure",
+            "to": "social_polarization",
+            "direction": "positive",
+            "strength": "medium",
+            "time_lag": "medium",
+            "mechanism": "Fluxos migratórios intensos e desordenados costumam ser explorados politicamente, acentuando divisões sociais.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "social_polarization",
+            "to": "institutional_trust",
+            "direction": "negative",
+            "strength": "high",
+            "time_lag": "medium",
+            "mechanism": "A polarização política extrema desgasta a legitimidade percebida e a estabilidade das instituições públicas.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "ai_adoption",
+            "to": "automation_of_work",
+            "direction": "positive",
+            "strength": "high",
+            "time_lag": "short",
+            "mechanism": "A difusão de ferramentas de inteligência artificial viabiliza a automação direta de tarefas cognitivas e operacionais.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "automation_of_work",
+            "to": "economic_growth",
+            "direction": "positive",
+            "strength": "medium",
+            "time_lag": "long",
+            "mechanism": "A elevação da produtividade agregada decorrente da automação estimula a expansão do produto econômico.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "automation_of_work",
+            "to": "social_polarization",
+            "direction": "positive",
+            "strength": "medium",
+            "time_lag": "medium",
+            "mechanism": "A substituição acelerada de mão de obra pode exacerbar a desigualdade de renda e criar atritos sociais.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "population_aging",
+            "to": "public_debt",
+            "direction": "positive",
+            "strength": "high",
+            "time_lag": "long",
+            "mechanism": "O aumento da proporção de idosos eleva despesas públicas com previdência e saúde enquanto reduz a base tributária.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "geopolitical_tension",
+            "to": "trade_openness",
+            "direction": "negative",
+            "strength": "high",
+            "time_lag": "medium",
+            "mechanism": "Tensões entre grandes potências resultam em protecionismo, sanções e fragmentação das cadeias globais de suprimento.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "trade_openness",
+            "to": "economic_growth",
+            "direction": "positive",
+            "strength": "medium",
+            "time_lag": "medium",
+            "mechanism": "A integração comercial internacional melhora a eficiência na alocação de recursos e amplia o acesso a mercados.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "climate_stress",
+            "to": "energy_prices",
+            "direction": "positive",
+            "strength": "medium",
+            "time_lag": "short",
+            "mechanism": "Secas e eventos extremos comprometem a geração hidrelétrica e a infraestrutura de distribuição de energia.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "public_debt",
+            "to": "interest_rates",
+            "direction": "positive",
+            "strength": "medium",
+            "time_lag": "medium",
+            "mechanism": "Altos níveis de dívida soberana aumentam o risco de crédito percebido pelo mercado, exigindo juros mais altos.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "institutional_trust",
+            "to": "geopolitical_tension",
+            "direction": "negative",
+            "strength": "medium",
+            "time_lag": "long",
+            "mechanism": "Instituições globais e domésticas sólidas facilitam a diplomacia e reduzem o risco de escaladas conflituosas.",
+            "status": "hypothesis"
+          },
+          {
+            "from": "ai_adoption",
+            "to": "trade_openness",
+            "direction": "positive",
+            "strength": "low",
+            "time_lag": "long",
+            "mechanism": "Plataformas movidas a IA reduzem os custos de transação transfronteiriços e impulsionam o comércio digital.",
+            "status": "hypothesis"
+          }
+        ],
+        "caveats": [
+          "As conexões apresentadas são hipóteses conceituais simplificadas de sistemas dinâmicos complexos.",
+          "Relações de feedback e não-linearidades regionais podem alterar a intensidade e a direção dos efeitos.",
+          "Choques exógenos imprevistos podem se sobrepor às trajetórias sugeridas neste mapa."
+        ]
+      },
+      "caveats": [
+        "Os cenários representam simulações condicionais estritas baseadas nos dados fornecidos e não constituem previsões determinísticas.",
+        "Os dados quantitativos referenciam exclusivamente as âncoras fornecidas (PIB em 2025 com taxa de 2,94930181793272% e população inicial de 8216360214 pessoas).",
+        "A modelagem populacional assume uma tendência linear simples, na qual a incerteza decorre apenas da variação da inclinação.",
+        "O método de bootstrap i.i.d. aplicado ao PIB desconsidera autocorrelações temporais e possíveis mudanças estruturais de regime econômico.",
+        "Os intervalos definidos entre p10 e p90 refletem a dispersão estatística inerente aos parâmetros do modelo e não a probabilidade de ocorrência dos cenários."
+      ],
+      "disclaimer": "Simulações condicionais baseadas em premissas explícitas. Não são previsões nem projeções oficiais; as projeções numéricas extrapolam séries históricas e ignoram quebras estruturais."
     }
   ]
 }
