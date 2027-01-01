@@ -75641,6 +75641,2048 @@
       "published_at": "2026-12-31T09:03:59+00:00",
       "collected_at": "2026-12-31T16:24:06+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-df5fee68d11d33a3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US federal debt grows $2 . 53 trillion over the year to Dec . 30",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/US-federal-debt-grows-2-53-trillion-over-the-year-to-Dec-30-1791263",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3955772dc6e394dd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "World News : US explores fresh Iran strikes",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1417376/US-explores-fresh-Iran-strikes",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60736df9890c4fbd",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+      "summary": "",
+      "source": "wuky.org",
+      "domain": "wuky.org",
+      "url": "https://www.wuky.org/npr-news/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-18c9f0653ed1279b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump raises US tariffs on Canadian cars and auto parts",
+      "summary": "",
+      "source": "northerndailyleader.com.au",
+      "domain": "northerndailyleader.com.au",
+      "url": "https://www.northerndailyleader.com.au/story/9415954/trump-raises-us-tariffs-on-canadian-cars-and-auto-parts",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-331df1f097174da4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump imposes 15 % tariff on refined copper imports from January 1 , plans 30 % hike in 2028",
+      "summary": "",
+      "source": "parisguardian.com",
+      "domain": "parisguardian.com",
+      "url": "http://www.parisguardian.com/news/279536151/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1-plans-30-hike-in-2028",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "France",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-60fd9c06d9baf817",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ohio minimum wage to increase on Jan . 1",
+      "summary": "",
+      "source": "wjactv.com",
+      "domain": "wjactv.com",
+      "url": "https://wjactv.com/news/nation-world/ohio-minimum-wage-to-increase-on-jan-1-11-40-5-70-workers-non-tipped-employees-inflation-increase-money-pay-compensation-jobs-careers",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-01a13004b862eb86",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Report : Lightning F Nikita Kucherov willing to sit out rest of season",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279536404/report-lightning-f-nikita-kucherov-willing-to-sit-out-rest-of-season",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e53c97fd8fe2c985",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Regina Brandt REAL District deal now expected to close by end of January",
+      "summary": "",
+      "source": "cjme.com",
+      "domain": "cjme.com",
+      "url": "https://www.cjme.com/2026/12/31/reginas-brandt-real-district-deal-now-expected-to-close-by-january",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-178966662acb14a6",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
+      "summary": "",
+      "source": "wwaytv3.com",
+      "domain": "wwaytv3.com",
+      "url": "https://www.wwaytv3.com/virginia-becomes-5th-state-this-month-to-declare-emergency-due-to-escalating-cyberattacks",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-437437fec3469c34",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "summary": "",
+      "source": "aljazeera.com",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3d262107ad9c3b73",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Crookie Of The Year Goes To ... SCOTUS Conservatives",
+      "summary": "",
+      "source": "crooksandliars.com",
+      "domain": "crooksandliars.com",
+      "url": "https://crooksandliars.com/2026/12/crookie-year-goes-to-scotus-conservatives",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4385321a332b3d7d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump signs trade proclamation targeting US auto investment",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Trump-signs-trade-proclamation-targeting-US-auto-investment-1791264",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e66c0d8d80df0811",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Kevin Carns commentary : The Republican Party has lost its appetite for the truth",
+      "summary": "",
+      "source": "chronline.com",
+      "domain": "chronline.com",
+      "url": "http://www.chronline.com/stories/kevin-carns-commentary-the-republican-party-has-lost-its-appetite-for-the-truth,414249",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d15b9974da95d940",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Abdullah bin Zayed Al Nahyan : UAE continues to strengthen its global position , build on national achievements , translate its ambitious vision into milestones , future opportunities",
+      "summary": "",
+      "source": "middleeaststar.com",
+      "domain": "middleeaststar.com",
+      "url": "http://www.middleeaststar.com/news/279536160/abdullah-bin-zayed-al-nahyan-uae-continues-to-strengthen-its-global-position-build-on-national-achievements-translate-its-ambitious-vision-into-milestones-future-opportunities",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-48088f23b70bc3fa",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Yearender : Libya 2026 -- a year caught between division and push for unity",
+      "summary": "",
+      "source": "orlandoecho.com",
+      "domain": "orlandoecho.com",
+      "url": "http://www.orlandoecho.com/news/279536195/yearender-libya-2026-a-year-caught-between-division-and-push-for-unity",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-47f512c9f44aec48",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "New Kalshi Promo Code ROTOWIRE : Get $25 Bonus Today !",
+      "summary": "",
+      "source": "rotowire.com",
+      "domain": "rotowire.com",
+      "url": "https://www.rotowire.com/news/new-kalshi-promo-code-rotowire-get-25-for-december-31-155173",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a261756f6082a5eb",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+      "summary": "",
+      "source": "bostonglobe.com",
+      "domain": "bostonglobe.com",
+      "url": "https://www.bostonglobe.com/2026/12/31/business/faa-finalizes-deal-potential-stake-ai-startup-air-space-intelligence",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7516432e1347a4c4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump raises Canada auto tariffs to 35 %",
+      "summary": "",
+      "source": "wdsu.com",
+      "domain": "wdsu.com",
+      "url": "https://www.wdsu.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-facc3aecbd60dace",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+      "summary": "",
+      "source": "wjactv.com",
+      "domain": "wjactv.com",
+      "url": "https://wjactv.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d9f69acedb57bf50",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump to hit Canada with 35 per cent tariff on passenger vehicles , auto parts",
+      "summary": "",
+      "source": "lethbridgeherald.com",
+      "domain": "lethbridgeherald.com",
+      "url": "https://lethbridgeherald.com/news/national-news/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d09cfb5acf60fe0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 % – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35-4",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b83d798e11e19c38",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Lightning Fall To Canadiens In First Game Without Nikita Kucherov",
+      "summary": "",
+      "source": "wccfradio.iheart.com",
+      "domain": "wccfradio.iheart.com",
+      "url": "https://wccfradio.iheart.com/content/2026-12-31-lightning-fall-to-canadiens-in-first-game-without-nikita-kucherov",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d1ac30f7cb340e5b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ella Langley New Year Resolution for 2027 : WATCH",
+      "summary": "",
+      "source": "mykisscountry937.com",
+      "domain": "mykisscountry937.com",
+      "url": "https://mykisscountry937.com/ixp/204/p/ella-langley-imposter-syndrome-new-year-2027",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2925ddb405bb73e7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Novig Promo Code ROTOWIRE : Deposit $10 , Get $50 in Trade Credits",
+      "summary": "",
+      "source": "rotowire.com",
+      "domain": "rotowire.com",
+      "url": "https://www.rotowire.com/news/novig-promo-code-rotowire-deposit-10-get-50-in-trade-credits-december-31-155174",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a03052c8e4fa2805",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Report : Lightning F Nikita Kucherov willing to sit out rest of season",
+      "summary": "",
+      "source": "1075thegame.com",
+      "domain": "1075thegame.com",
+      "url": "https://www.1075thegame.com/2026/12/31/report-lightning-f-nikita-kucherov-willing-to-sit-out-rest-of-season",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dffde1385d98d0f3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Economy roars in 2026 , but Bursa stumbles",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/business/business-news/2027/01/01/economy-roars-in-2026-but-bursa-stumbles",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-765e7e4849c043f1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Yearender : Libya 2026 -- a year caught between division and push for unity",
+      "summary": "",
+      "source": "jamaicantimes.com",
+      "domain": "jamaicantimes.com",
+      "url": "http://www.jamaicantimes.com/news/279536195/yearender-libya-2026-a-year-caught-between-division-and-push-for-unity",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-48beaaaa6e938ea2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "AG Jeff Jackson says $5 . 5 million settlement reached with large debt buyer",
+      "summary": "",
+      "source": "witn.com",
+      "domain": "witn.com",
+      "url": "https://www.witn.com/2026/12/31/ag-jeff-jackson-says-55-million-settlement-reached-with-large-debt-buyer",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4ea706d86188781a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Defence Ministry 2026 review highlights record production , exports , Rs 7 . 85 lakh crore budget",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279536419/defence-ministry-2026-review-highlights-record-production-exports-rs-785-lakh-crore-budget",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-54fcc4bb2b97270e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1030dd6a3bef9b94",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "International Business : Dollar heads for best year since 2015",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1417364/Dollar-heads-for-best-year-since-2015",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d30d4fdceb27b24d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "World News : World welcomes 2027 with hopes for peace",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1417378/World-welcomes-2027-with-hopes-for-peace",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b7f3e62b546cc6ab",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "New Year Eve in Newcastle and the Hunter : photos and fireworks | Dungog Chronicle",
+      "summary": "",
+      "source": "dungogchronicle.com.au",
+      "domain": "dungogchronicle.com.au",
+      "url": "https://www.dungogchronicle.com.au/story/9415858/new-years-eve-in-newcastle-and-the-hunter-photos-and-fireworks",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f2622c1c4979da3e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Lifelong smoking ban for under - 18s starts in united kingdom – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/lifelong-smoking-ban-for-under-18s-starts-in-uk",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b0268f9af09e1bf4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump to slap 35 % tariff on Canadian cars and auto parts",
+      "summary": "",
+      "source": "nbclosangeles.com",
+      "domain": "nbclosangeles.com",
+      "url": "https://www.nbclosangeles.com/news/national-international/trump-35-tariff-canadian-cars-auto-parts/3988067",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f7332140dd456257",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Umno ministers to join Jan 6 meet",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/nation/2027/01/01/umno-ministers-to-join-jan-6-meet",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c5b9e403643e58f7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "TUC accuses successive governments of destroying businesses over partisan politics – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/tuc-accuses-successive-governments-of-destroying-businesses-over-partisan-politics-435",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1ea2f6f86cfb3de7",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US raises tariffs on Canadian vehicles and auto parts to 35 %; Canadian PM Carney says Trump action",
+      "summary": "",
+      "source": "middleeaststar.com",
+      "domain": "middleeaststar.com",
+      "url": "http://www.middleeaststar.com/news/279536377/us-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-canadian-pm-carney-says-trump-action-undermine-shared-interests",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-747d165f4e8e7e70",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers",
+      "summary": "",
+      "source": "wandtv.com",
+      "domain": "wandtv.com",
+      "url": "https://www.wandtv.com/2026/12/31/trump-signs-bill-banning-chinese-vehicles-us-least-15-years",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f351ccedd579a9bb",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Report : Lightning F Nikita Kucherov willing to sit out rest of season",
+      "summary": "",
+      "source": "krro.com",
+      "domain": "krro.com",
+      "url": "https://krro.com/2026/12/31/report-lightning-f-nikita-kucherov-willing-to-sit-out-rest-of-season",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a93d6e3af68bda5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "NH Sen . Jeanne Shaheen bids farewell to public office",
+      "summary": "",
+      "source": "wcax.com",
+      "domain": "wcax.com",
+      "url": "https://www.wcax.com/2026/12/31/nh-sen-jeanne-shaheen-bids-farewell-public-office",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-854189b9d2a60790",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "NDP Trent Wotherspoon reflects on 2026 , calls for more support for Saskatchewan producers | 620 CKRM - The Voice of Saskatchewan",
+      "summary": "",
+      "source": "620ckrm.com",
+      "domain": "620ckrm.com",
+      "url": "https://www.620ckrm.com/2026/12/31/ndps-trent-wotherspoon-reflects-on-2026-calls-for-more-support-for-saskatchewan-producers",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2ab33464ef4f0bcb",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ohio minimum wage to increase on Jan . 1",
+      "summary": "",
+      "source": "komonews.com",
+      "domain": "komonews.com",
+      "url": "https://komonews.com/news/nation-world/ohio-minimum-wage-to-increase-on-jan-1-11-40-5-70-workers-non-tipped-employees-inflation-increase-money-pay-compensation-jobs-careers",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-496a4916a9dda306",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Corridor of economic opportunities : Israel moves to advance IMEC , Foreign Minister Lapid announces vote on ministerial committee",
+      "summary": "",
+      "source": "middleeaststar.com",
+      "domain": "middleeaststar.com",
+      "url": "http://www.middleeaststar.com/news/279536120/corridor-of-economic-opportunities-israel-moves-to-advance-imec-foreign-minister-lapid-announces-vote-on-ministerial-committee",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de48b73bbbef4cce",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "California law will restrict sales of muscle - building and weight - loss supplements to minors",
+      "summary": "",
+      "source": "kpbs.org",
+      "domain": "kpbs.org",
+      "url": "https://www.kpbs.org/news/health/2026/12/31/california-law-will-restrict-sales-of-muscle-building-and-weight-loss-supplements-to-minors",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1e5f6da0481fcec",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Bawku Naba calls for consolidation of peace at 39th Samanpiid Festival – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/bawku-naba-calls-for-consolidation-of-peace-at-39th-samanpiid-festival-41",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e8c5fd1dbc4720ea",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ohio minimum wage to increase on Jan . 1",
+      "summary": "",
+      "source": "wsbt.com",
+      "domain": "wsbt.com",
+      "url": "https://wsbt.com/news/nation-world/ohio-minimum-wage-to-increase-on-jan-1-11-40-5-70-workers-non-tipped-employees-inflation-increase-money-pay-compensation-jobs-careers",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5f2d9cf5e1c61b84",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US stocks end 2026 with fourth straight loss",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/business/2027/01/01/us-stocks-end-2026-with-fourth-straight-loss",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-449635bc027121d2",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "CP NewsAlert : Trump to hit Canada with 35 per cent tariff on vehicles , auto parts",
+      "summary": "",
+      "source": "lethbridgeherald.com",
+      "domain": "lethbridgeherald.com",
+      "url": "https://lethbridgeherald.com/news/national-news/2026/12/31/cp-newsalert-trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9d01eb468b59f7e0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Virginia Declares Cyber Emergency and Authorizes $12 Million",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/Virginia-Declares-Cyber-Emergency-and-Authorizes-12-Million-1791258",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-835fb8172f0364f4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ella Langley New Year Resolution for 2027 : WATCH",
+      "summary": "",
+      "source": "hudsonvalleycountry.com",
+      "domain": "hudsonvalleycountry.com",
+      "url": "https://hudsonvalleycountry.com/ixp/204/p/ella-langley-imposter-syndrome-new-year-2027",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a6e0c92f1f75b512",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+      "summary": "",
+      "source": "kpbs.org",
+      "domain": "kpbs.org",
+      "url": "https://www.kpbs.org/news/economy/2026/12/31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62f6ec256a558f72",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ella Langley New Year Resolution for 2027 : WATCH",
+      "summary": "",
+      "source": "kikn.com",
+      "domain": "kikn.com",
+      "url": "https://kikn.com/ixp/204/p/ella-langley-imposter-syndrome-new-year-2027",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-baf8296abddfe230",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump signs bill banning Chinese car sales in US for 15 years – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years-22",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-35a4490c4114920e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "A Look Back in Time : Yegg break into downtown Centralia safe ; German refugees settle in Winlock ; Lacey and Aberdeen officials stop releasing crime information",
+      "summary": "",
+      "source": "chronline.com",
+      "domain": "chronline.com",
+      "url": "http://www.chronline.com/stories/a-look-back-in-time-yeggs-break-into-downtown-centralia-safe-german-refugees-settle-in,414237",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a34c47d808643b44",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ellis is planning a wedding , Max is planning a heist : Wild Cards is back for Season 4",
+      "summary": "",
+      "source": "cbc.ca",
+      "domain": "cbc.ca",
+      "url": "https://www.cbc.ca/television/wild-cards-season-4-on-cbc-gem-9.7475617",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1b96a17b93d3a88",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Stocks end year on four - month losing streak for first time since 1941",
+      "summary": "",
+      "source": "nbclosangeles.com",
+      "domain": "nbclosangeles.com",
+      "url": "https://www.nbclosangeles.com/news/national-international/stocks-four-month-losing-streak-first-time-1941/3988059",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd49c3a3ea458193",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "New law places acres of federal land in trust for Eastern Band of Cherokee Indians",
+      "summary": "",
+      "source": "wwaytv3.com",
+      "domain": "wwaytv3.com",
+      "url": "https://www.wwaytv3.com/new-law-places-acres-of-federal-land-in-trust-for-eastern-band-of-cherokee-indians",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e457105ef267dd1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump Administration Drops South Africa and Rwanda from AGOA Trade Program",
+      "summary": "",
+      "source": "ugandaonline.net",
+      "domain": "ugandaonline.net",
+      "url": "https://www.ugandaonline.net/news/2026-12-31--trump-administration-drops-south-africa-and-rwanda-from-agoa-trade-program--f0f5e0977260",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Uganda",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-018049a90943c8b4",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Bank Negara initiative offers hope to policyholders",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/nation/2027/01/01/bank-negaras-initiative-offers-hope-to-policyholders",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e99ab97cba78394e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Yearender : Libya 2026 -- a year caught between division and push for unity",
+      "summary": "",
+      "source": "parisguardian.com",
+      "domain": "parisguardian.com",
+      "url": "http://www.parisguardian.com/news/279536195/yearender-libya-2026-a-year-caught-between-division-and-push-for-unity",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "France",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d813bdc935c292f0",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
+      "summary": "",
+      "source": "polygon.com",
+      "domain": "polygon.com",
+      "url": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4463eb2bc98c9b82",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+      "summary": "",
+      "source": "komonews.com",
+      "domain": "komonews.com",
+      "url": "https://komonews.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-07da39ec00598c8b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ghana : Political Leaders Urged to Adopt Long - Term National Economic Devt Plan – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/ghana-political-leaders-urged-to-adopt-long-term-national-economic-devt-plan-103",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-251d7993b09b99f5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Lightning Fall To Canadiens In First Game Without Nikita Kucherov",
+      "summary": "",
+      "source": "991wqik.iheart.com",
+      "domain": "991wqik.iheart.com",
+      "url": "https://991wqik.iheart.com/content/2026-12-31-lightning-fall-to-canadiens-in-first-game-without-nikita-kucherov",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f7c493dbcc4d906d",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+      "summary": "",
+      "source": "wamc.org",
+      "domain": "wamc.org",
+      "url": "https://www.wamc.org/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7574088ad7c8b704",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Polymarket Promo Code ROTOWIRE : $25 Guaranteed Today",
+      "summary": "",
+      "source": "rotowire.com",
+      "domain": "rotowire.com",
+      "url": "https://www.rotowire.com/news/new-polymarket-promo-code-rotowire-deposit-10-get-25-december-2026-155175",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae090a030340c567",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "U . S . stocks lose ground on last trading day of year",
+      "summary": "",
+      "source": "singaporestar.com",
+      "domain": "singaporestar.com",
+      "url": "http://www.singaporestar.com/news/279536172/u-s-stocks-lose-ground-on-last-trading-day-of-year",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Singapore",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-76b579198e500e91",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Nick Cannon Wild N Out Empire Hit With Another Tax Lawsuit",
+      "summary": "",
+      "source": "myk104.com",
+      "domain": "myk104.com",
+      "url": "https://myk104.com/10786/nick-cannon-wild-n-out-tax-lawsuit",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e40bb4435b31a977",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump to hit Canada with 35 per cent tariff on vehicles , auto parts",
+      "summary": "",
+      "source": "lethbridgeherald.com",
+      "domain": "lethbridgeherald.com",
+      "url": "https://lethbridgeherald.com/news/national-news/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0e4f543eeab66983",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "International Business : Oil and copper prices jump",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1417365/Oil-and-copper-prices-jump",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-891a6a38fda64606",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ella Langley New Year Resolution for 2027 : WATCH",
+      "summary": "",
+      "source": "979kickfm.com",
+      "domain": "979kickfm.com",
+      "url": "https://979kickfm.com/ixp/204/p/ella-langley-imposter-syndrome-new-year-2027",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8d7c3f665f5ac068",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump imposes 15 % tariff on refined copper imports from January 1 , plans 30 % hike in 2028",
+      "summary": "",
+      "source": "jamaicantimes.com",
+      "domain": "jamaicantimes.com",
+      "url": "http://www.jamaicantimes.com/news/279536151/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1-plans-30-hike-in-2028",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Jamaica",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e10f91ad13f21b9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Report : Lightning F Nikita Kucherov willing to sit out rest of season",
+      "summary": "",
+      "source": "orlandoecho.com",
+      "domain": "orlandoecho.com",
+      "url": "http://www.orlandoecho.com/news/279536404/report-lightning-f-nikita-kucherov-willing-to-sit-out-rest-of-season",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e03bbb0a7fb9a892",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Last note of 2026 : Remembering Brazils Green Conscience",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279536417/last-note-of-2026-remembering-brazils-green-conscience",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a41f95d1ca5d86a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Kaia Gerber and Quinn Hughe romance seemingly confirmed by teammate wives",
+      "summary": "",
+      "source": "hola.com",
+      "domain": "hola.com",
+      "url": "https://www.hola.com/us/celebrities/20261231943925/kaia-gerber-quinn-hughes-romance-podcast-comments",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-413ce927a89d11e3",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US recession gauges show no alarms at the end of December",
+      "summary": "",
+      "source": "econotimes.com",
+      "domain": "econotimes.com",
+      "url": "https://econotimes.com/US-recession-gauges-show-no-alarms-at-the-end-of-December-1791262",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-db01959e54404174",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "2026 was the year that AI became impossible to ignore – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/2026-was-the-year-that-ai-became-impossible-to-ignore-15",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c08d3da128d0c5ad",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Defence Ministry 2026 review highlights record production , exports , Rs 7 . 85 lakh crore budget",
+      "summary": "",
+      "source": "parisguardian.com",
+      "domain": "parisguardian.com",
+      "url": "http://www.parisguardian.com/news/279536419/defence-ministry-2026-review-highlights-record-production-exports-rs-785-lakh-crore-budget",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "France",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d615787519422f23",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Ranking the Bull trade assets ahead of the trade deadline",
+      "summary": "",
+      "source": "pippenainteasy.com",
+      "domain": "pippenainteasy.com",
+      "url": "https://pippenainteasy.com/ranking-bulls-trade-assets-ahead-trade-deadline",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4435fb54501bcd83",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Afenyo - Markin Hails Bagbin Defence Of Parliament – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/afenyo-markin-hails-bagbins-defence-of-parliament-58",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2e263ad1b097f104",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Shaun Pyne reviews Australian pies , one bakery at a time | Bega District News",
+      "summary": "",
+      "source": "begadistrictnews.com.au",
+      "domain": "begadistrictnews.com.au",
+      "url": "https://www.begadistrictnews.com.au/story/9415610/shaun-pyne-reviews-australian-pies-one-bakery-at-a-time",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2eb9eb25998a0412",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Chinese company to construct $2 . 98b Accra – Kumasi Expressway ; Govt signs contract with China Railway No . 5 Engineering Group Co . Ltd – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/chinese-company-to-construct-2-98b-accra-kumasi-expressway-govt-signs-contract-with-china-railway-no-5-engineering-group-co-ltd-23",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-67c0fe156f468965",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Habs prevail in Lightning first game without Nikita Kucherov",
+      "summary": "",
+      "source": "orlandoecho.com",
+      "domain": "orlandoecho.com",
+      "url": "http://www.orlandoecho.com/news/279536230/habs-prevail-in-lightning-first-game-without-nikita-kucherov",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b775b1f55a28a2f5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "British households , firms strain under rising prices",
+      "summary": "",
+      "source": "middleeaststar.com",
+      "domain": "middleeaststar.com",
+      "url": "http://www.middleeaststar.com/news/279536108/british-households-firms-strain-under-rising-prices",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-250e3cea89393340",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Habs prevail in Lightning first game without Nikita Kucherov",
+      "summary": "",
+      "source": "1075thegame.com",
+      "domain": "1075thegame.com",
+      "url": "https://www.1075thegame.com/2026/12/31/habs-prevail-in-lightnings-first-game-without-nikita-kucherov",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a3f1f713c1693a6f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump boosts tariff on autos from Canada to 35 % from 25 %",
+      "summary": "",
+      "source": "akronnewsreporter.com",
+      "domain": "akronnewsreporter.com",
+      "url": "https://www.akronnewsreporter.com/2026/12/31/trump-canada-auto-tariffs",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ba6a82bae80569d1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump removes South Africa , Rwanda from Africa trade deal – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/trump-removes-south-africa-rwanda-from-africa-trade-deal-20",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ceccd1708487a1ea",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+      "summary": "",
+      "source": "wsbt.com",
+      "domain": "wsbt.com",
+      "url": "https://wsbt.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e10abfb0c55b2e5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump administration probes supporters of Cuban government , citing controversial anti - communist law",
+      "summary": "",
+      "source": "clickorlando.com",
+      "domain": "clickorlando.com",
+      "url": "https://www.clickorlando.com/news/politics/2027/01/01/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-25ae9bda8dd8df3f",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
+      "summary": "",
+      "source": "wcax.com",
+      "domain": "wcax.com",
+      "url": "https://www.wcax.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b8eb211db9d556a9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump to hit Canada with 35 per cent tariff on vehicles , auto parts",
+      "summary": "",
+      "source": "cjme.com",
+      "domain": "cjme.com",
+      "url": "https://www.cjme.com/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-862cf1b85902cb9c",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "US raises tariffs on Canadian vehicles and auto parts to 35 %; Canadian PM Carney says Trump action",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279536377/us-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-canadian-pm-carney-says-trump-action-undermine-shared-interests",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fa53dc23ba3b979",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Trump administration probes supporters of Cuban government , citing controversial anti - communist law – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/31/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e9fc85fdc05c61b9",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "U . S . stocks lose ground on last trading day of year",
+      "summary": "",
+      "source": "parisguardian.com",
+      "domain": "parisguardian.com",
+      "url": "http://www.parisguardian.com/news/279536172/u-s-stocks-lose-ground-on-last-trading-day-of-year",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "France",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8019baa351b614d1",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "International Business : China says 2026 economic and social goals achieved",
+      "summary": "",
+      "source": "gdnonline.com",
+      "domain": "gdnonline.com:443",
+      "url": "https://www.gdnonline.com:443/Details/1417361/China-says-2026-economic-and-social-goals-achieved",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eb989596ff42f24e",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Surge in catalytic converter thefts in B . C ., with few regulations to stop the problem",
+      "summary": "",
+      "source": "lethbridgeherald.com",
+      "domain": "lethbridgeherald.com",
+      "url": "https://lethbridgeherald.com/news/national-news/2026/12/31/surge-in-catalytic-converter-thefts-in-b-c-with-few-regulations-to-stop-the-problem",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc0bc0ffa955c19b",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Report : Lightning F Nikita Kucherov willing to sit out rest of season",
+      "summary": "",
+      "source": "nashvilleherald.com",
+      "domain": "nashvilleherald.com",
+      "url": "http://www.nashvilleherald.com/news/279536404/report-lightning-f-nikita-kucherov-willing-to-sit-out-rest-of-season",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-822882f16b3d774a",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "U . S . stocks lose ground on last trading day of year",
+      "summary": "",
+      "source": "nashvilleherald.com",
+      "domain": "nashvilleherald.com",
+      "url": "http://www.nashvilleherald.com/news/279536172/u-s-stocks-lose-ground-on-last-trading-day-of-year",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-905dae0e9ecde9b5",
+      "collector": "gdelt",
+      "category_hint": "economy",
+      "title": "Northeast Notebook thanks you !",
+      "summary": "",
+      "source": "wamc.org",
+      "domain": "wamc.org",
+      "url": "https://www.wamc.org/podcast/northeastnotebook/2026-12-31/northeast-notebook-thanks-you",
+      "published_at": "2027-01-01T01:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f98e7f950aeffa0b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T23:49:15+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4a6f352648143412",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T21:09:02+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3ccf670547e94763",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T21:46:27+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5860664b91dc1eb5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T01:08:55+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-917879f5e6147035",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T17:09:13+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3a5b7fcc36773d0c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T22:01:34+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a2e4cbb0e9f92dff",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T17:51:20+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-08f23fb1fd72de29",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f3bb4e4f91b98082",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-32b2aa975a82a95b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Betting on the Cuba strike: What we know",
+      "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "published_at": "2027-01-01T00:58:06+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4670c852774a32fc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "published_at": "2027-01-01T00:32:37+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d6c575f0f591b79c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "published_at": "2027-01-01T00:17:15+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3ba7fa6b4caebdab",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+      "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "published_at": "2027-01-01T00:16:17+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-94155a41a0524e55",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Danes brave icy North Sea for New Year’s Eve swim",
+      "summary": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+      "published_at": "2027-01-01T00:06:57+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cc9654d36856acdb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+      "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-87a8158abe55e502",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "published_at": "2026-12-31T23:47:25+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-986330f993f6c014",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+      "published_at": "2026-12-31T23:45:46+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b1ff2501edfc2a10",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "published_at": "2026-12-31T22:27:48+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-09a05b91faa1def8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "published_at": "2026-12-31T21:17:56+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1906333cda67673f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "published_at": "2026-12-31T20:56:00+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-10912b6190cfe944",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "published_at": "2026-12-31T20:46:16+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b87586cefccdabb6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "published_at": "2026-12-31T20:34:16+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f58aa5c8e53a9aa8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "published_at": "2026-12-31T20:28:53+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-57d80cd7b7ef727c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cities across the world are welcoming 2027",
+      "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "published_at": "2026-12-31T20:14:31+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-32b7b6336c3f191a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "published_at": "2026-12-31T19:53:38+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-03d054c8497b2ae5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "published_at": "2026-12-31T19:42:42+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-91393f87ac70a696",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "published_at": "2026-12-31T19:25:01+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-49be52e8c478229e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "published_at": "2026-12-31T19:24:50+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-34c030b3d1b9d5fa",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "summary": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+      "published_at": "2026-12-31T19:18:22+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-80a2e92fbdc3121e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "FCC approves second US data centre project in space",
+      "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "published_at": "2026-12-31T19:05:20+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-25980d20115ca0bb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "published_at": "2026-12-31T18:20:35+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e6705c51dd2c47c3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "published_at": "2026-12-31T18:16:35+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1988623706f06419",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "summary": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "published_at": "2026-12-31T18:13:52+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5d77c1a74368770b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "published_at": "2026-12-31T18:01:29+00:00",
+      "collected_at": "2027-01-01T01:24:20+00:00",
+      "metadata": {}
     }
   ]
 }

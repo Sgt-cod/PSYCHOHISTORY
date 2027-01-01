@@ -4092,6 +4092,54 @@
         "duplicates_merged": 693,
         "indicator_alerts": 3
       }
+    },
+    {
+      "time": "2027-01-01T01:33:00+00:00",
+      "level": "WARNING",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124914,
+        "collected": 192,
+        "new_events": 134,
+        "sources_ok": 48,
+        "sources_failed": 4,
+        "failures": [
+          {
+            "source": "worldbank:NY.GDP.MKTP.KD.ZG:DEU",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          },
+          {
+            "source": "worldbank:SL.UEM.TOTL.ZS:BRA",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          },
+          {
+            "source": "worldbank:GC.DOD.TOTL.GD.ZS:WLD",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          },
+          {
+            "source": "worldbank:GC.DOD.TOTL.GD.ZS:GBR",
+            "ok": false,
+            "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=45)"
+          }
+        ]
+      }
+    },
+    {
+      "time": "2027-01-01T01:33:09+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 5322,
+        "clusters": 4590,
+        "new_or_rebuilt": 4590,
+        "duplicates_merged": 732,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
