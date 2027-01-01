@@ -3016,6 +3016,59 @@
       "base_rate": 0.3,
       "base_rate_reasoning": "Conflitos prolongados na região frequentemente levam a crises humanitárias que exigem assistência internacional.",
       "baseline_probability": 0.3
+    },
+    {
+      "id": "FC-20270101-52fb02",
+      "type": "ai_analysis",
+      "created_at": "2027-01-01T16:09:25+00:00",
+      "description": "O governo da Turquia anunciará formalmente a remoção ou o desmantelamento dos sistemas de defesa aérea S-400 como parte de um reajuste estratégico com a OTAN.",
+      "category": "geopolitics",
+      "probability": 0.2111,
+      "horizon_days": 180,
+      "horizon_label": "6 meses",
+      "verification_date": "2027-06-30",
+      "resolution_criteria": "Anúncio oficial pelo Ministério da Defesa da Turquia ou comunicado conjunto com a OTAN confirmando a remoção ou desativação dos sistemas S-400.",
+      "indicators": [
+        "Negociações de defesa Turquia-OTAN",
+        "Pressão diplomática dos EUA"
+      ],
+      "evidence": [
+        {
+          "cluster_id": "CLU-7f907e6a871e289a",
+          "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+          "relevance": 0.677
+        }
+      ],
+      "sources": [
+        {
+          "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+          "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+          "domain": "aljazeera.com"
+        }
+      ],
+      "assumptions": [
+        "A Turquia prioriza a modernização da frota aérea via aliança ocidental.",
+        "O custo político interno é superado pela necessidade de segurança regional."
+      ],
+      "invalidating_factors": [
+        "Aumento da tensão com a Rússia impedindo a movimentação dos sistemas.",
+        "Falha nas negociações de compensação tecnológica com os EUA."
+      ],
+      "alternative_scenarios": [
+        "Manutenção do status quo com promessas vagas de não ativação.",
+        "Aprofundamento da cooperação militar com potências não-OTAN."
+      ],
+      "method": "ai_analysis v2 (gemini-3.1-flash-lite); encolhimento logit 20% rumo à taxa de referência 0.1 (heurística a calibrar na Etapa 7)",
+      "data_quality": "medium",
+      "analysis_confidence": "medium",
+      "status": "active",
+      "p_ai_raw": 0.25,
+      "p_ai_shrunk": 0.2111,
+      "rarity": "rare",
+      "resolution_source": "Comunicados oficiais do governo turco ou da OTAN.",
+      "base_rate": 0.1,
+      "base_rate_reasoning": "Mudanças estruturais em sistemas de defesa de alto valor são historicamente lentas e politicamente sensíveis.",
+      "baseline_probability": 0.1
     }
   ]
 }
