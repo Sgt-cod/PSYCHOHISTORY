@@ -79698,6 +79698,2047 @@
       "published_at": "2027-01-01T05:59:38+00:00",
       "collected_at": "2027-01-01T12:46:35+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-04e10b3d33d5df7d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tobacco tax rises 3 . 7 per cent in New Zealand as dairy owners call for illegal cigarette sellers to be prosecuted",
+      "summary": "",
+      "source": "newswire.co.nz",
+      "domain": "newswire.co.nz",
+      "url": "https://newswire.co.nz/2027/01/tobacco-tax-rises-new-zealand-dairy-owners-illegal-cigarettes",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-290998ceb9eec3c3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "DC Edit | India Triple Threat : Debt , Cyberattacks and AI Stress",
+      "summary": "",
+      "source": "deccanchronicle.com",
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-indias-triple-threat-debt-cyberattacks-and-ai-stress-2019288",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6fbb0aa9f16a5e54",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New Year Reflections From The Golden Hall – OpEd",
+      "summary": "",
+      "source": "eurasiareview.com",
+      "domain": "eurasiareview.com",
+      "url": "https://www.eurasiareview.com/01012027-new-year-reflections-from-the-golden-hall-oped",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-83c9c7a9e698b835",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Political communication in Ghana : Are we informing citizens or winning arguments ? – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/political-communication-in-ghana-are-we-informing-citizens-or-winning-arguments-26",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eac8e99deaca378c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Use Ghana 70th Independence Anniversary To Unite And Heal Our Polarized Nation – Bawumia New Year Message To Mahama – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/use-ghanas-70th-independence-anniversary-to-unite-and-heal-our-polarized-nation-bawumias-new-year-message-to-mahama-24",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-43ef038d990dd4a5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Mangaluru Records Drop In Drug Positivity During New Year Checks From 5 . 5 % To 3 . 59 %",
+      "summary": "",
+      "source": "deccanchronicle.com",
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/southern-states/karnataka/mangaluru-records-drop-in-drug-positivity-during-new-year-checks-from-55-to-359-2019305",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bf7996efbf82929f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Are we listening to Ahmad Tibi ? Where truth , fear , and Palestinians merge",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "https://www.jpost.com/opinion/article-919948",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-caa1cb11ad2df32c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | Illawarra Mercury",
+      "summary": "",
+      "source": "illawarramercury.com.au",
+      "domain": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fcc6afa83eff09c2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "wysu.org",
+      "domain": "wysu.org",
+      "url": "https://wysu.org/npr-national-news/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3b2d65b48cdde0fe",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "South African journalist Paula Slier discusses gender - based harassment and online abuse",
+      "summary": "",
+      "source": "globalvoices.org",
+      "domain": "globalvoices.org",
+      "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Russia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f2a2891536c6b7a2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The Advocate",
+      "summary": "",
+      "source": "theadvocate.com.au",
+      "domain": "theadvocate.com.au",
+      "url": "https://www.theadvocate.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-79ec13779d86753b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Climate change is shrinking the world water supply - Las Vegas Sun News",
+      "summary": "",
+      "source": "lasvegassun.com",
+      "domain": "lasvegassun.com",
+      "url": "https://lasvegassun.com/news/2027/jan/01/climate-change-is-shrinking-the-worlds-water-suppl",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-139f2a96ae6c428e",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Sewage discharge prompts oyster harvesting closures across Port Stephens",
+      "summary": "",
+      "source": "abc.net.au",
+      "domain": "abc.net.au",
+      "url": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd50233a61707dc8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "WBOI Presents : A Look Back at 2026",
+      "summary": "",
+      "source": "wboi.org",
+      "domain": "wboi.org",
+      "url": "https://www.wboi.org/2027-01-01/wboi-presents-a-look-back-at-2026",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-556e69b11bdd5bab",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Letter to enduring India",
+      "summary": "",
+      "source": "newindianexpress.com",
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/opinion/2027/Jan/01/letter-to-enduring-india",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-537b0b27f0b4f04d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Birmingham Crowds Gather for Non - Existent New Year Fireworks for Third Year Running Despite Council Warning",
+      "summary": "",
+      "source": "ibtimes.co.uk",
+      "domain": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/birmingham-fake-new-years-eve-fireworks-claims-1842385",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-20f5a437d72f524f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Iran Regime Mobilizes Security Forces as Economic Crisis and Internal Divisions Deepen",
+      "summary": "",
+      "source": "ncr-iran.org",
+      "domain": "ncr-iran.org",
+      "url": "https://www.ncr-iran.org/en/news/iran-protests/irans-regime-mobilizes-security-forces-as-economic-crisis-and-internal-divisions-deepen",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Iran",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-93fe8cfa5139c4a7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Southwest Nebraska Public Health Department confirms seven measles cases",
+      "summary": "",
+      "source": "nebraska.tv",
+      "domain": "nebraska.tv",
+      "url": "https://nebraska.tv/news/local/southwest-nebraska-public-health-department-confirms-seven-measles-cases",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f749a16b67e2c01",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "U . S . Hegemony Strikes Cuba : Trump From Peacemaker To Warmonger – OpEd",
+      "summary": "",
+      "source": "eurasiareview.com",
+      "domain": "eurasiareview.com",
+      "url": "https://www.eurasiareview.com/01012027-u-s-hegemony-strikes-cuba-trump-from-peacemaker-to-warmonger-oped",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f6d737a8ac9a603",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Socialist Mayor Zohran Mamdani New Year Wishlist for NYC Includes a Safer City for Illegal Immigrants",
+      "summary": "",
+      "source": "breitbart.com",
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/politics/2027/01/01/socialist-mayor-zohran-mamdanis-new-years-wishlist-for-nyc-includes-a-safer-city-for-illegal-immigrants",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-032f35d1a547abb3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "A year that matters",
+      "summary": "",
+      "source": "tribune.net.ph",
+      "domain": "tribune.net.ph",
+      "url": "https://tribune.net.ph/2027/01/01/a-year-that-matters",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Philippines",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-533a15e8149cc2cc",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Vice President criticizes Board of Peace over lack of tangible results",
+      "summary": "",
+      "source": "english.wafa.ps",
+      "domain": "english.wafa.ps",
+      "url": "https://english.wafa.ps/Pages/Details/178305",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4efc8c5922d3ebc6",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Drug abuse and galamsey threaten Ghana future – AG pastor , Rev . Akolbugri – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri-3",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d1c045809ffb879",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "TG Police Academy Earns 5 - Star Quality Rating",
+      "summary": "",
+      "source": "deccanchronicle.com",
+      "domain": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/tg-police-academy-earns-5-star-quality-rating-2019250",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-69b62242350e8823",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-238",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6e9e58e83d627e4c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Minister urges investment in affordable housing , water and youth employment – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/minister-urges-investment-in-affordable-housing-water-and-youth-employment-17",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7716355ac676c425",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Jewish extremists are violating the Torah they claim to defend",
+      "summary": "",
+      "source": "jpost.com",
+      "domain": "jpost.com",
+      "url": "https://www.jpost.com/opinion/article-919485",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3230143a66588120",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Iranian Regime Repressive Forces on High Alert for Anniversary of December - January Uprisings",
+      "summary": "",
+      "source": "ncr-iran.org",
+      "domain": "ncr-iran.org",
+      "url": "https://www.ncr-iran.org/en/ncri-statements/statement-iran-protest/iranian-regimes-repressive-forces-on-high-alert-for-anniversary-of-december-january-uprisings",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Iran",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1591fcf7e8555a57",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "AI action plan for 2027 : Shift to war footing",
+      "summary": "",
+      "source": "newindianexpress.com",
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/opinion/2027/Jan/01/ai-action-plan-for-2027-shift-to-war-footing",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a660cfa44cc3fe17",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | Southern Highland News",
+      "summary": "",
+      "source": "southernhighlandnews.com.au",
+      "domain": "southernhighlandnews.com.au",
+      "url": "https://www.southernhighlandnews.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c8487fb77faf28f5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | Moree Champion",
+      "summary": "",
+      "source": "moreechampion.com.au",
+      "domain": "moreechampion.com.au",
+      "url": "https://www.moreechampion.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2730d0b50a6b3e48",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Public money , public value : Ghana duty to spend wisely – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/public-money-public-value-ghanas-duty-to-spend-wisely-12",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-00267005078bb77c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The Macleay Argus",
+      "summary": "",
+      "source": "macleayargus.com.au",
+      "domain": "macleayargus.com.au",
+      "url": "https://www.macleayargus.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f0080d39408df03c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Cuba Puts Dissident Under House Arrest After U . N . Action",
+      "summary": "",
+      "source": "breitbart.com",
+      "domain": "breitbart.com",
+      "url": "https://www.breitbart.com/national-security/2026/12/31/cuban-regime-places-missing-dissident-manuel-cuesta-morua-under-house-arrest",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f607147f4c5cc1a4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Turning 18 in the united kingdom this year ? Youll never be able to buy cigarettes",
+      "summary": "",
+      "source": "kesq.com",
+      "domain": "kesq.com",
+      "url": "https://kesq.com/news/national-world/cnn-world/2027/01/01/turning-18-in-the-uk-this-year-youll-never-be-able-to-buy-cigarettes",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec35b645db8d5bbf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Iran Real Political Divide : Popular Sovereignty or Tyranny",
+      "summary": "",
+      "source": "ncr-iran.org",
+      "domain": "ncr-iran.org",
+      "url": "https://www.ncr-iran.org/en/news/iran-resistance/irans-real-political-divide-popular-sovereignty-or-tyranny",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Iran",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fb1793e6abdc7a7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "summary": "",
+      "source": "middleeasteye.net",
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3da46c59f5529d1b",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Public money , public value : Ghana duty to spend wisely – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/public-money-public-value-ghanas-duty-to-spend-wisely-11",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2b9ab6cd9a2458b8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The Rural",
+      "summary": "",
+      "source": "therural.com.au",
+      "domain": "therural.com.au",
+      "url": "https://www.therural.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6ee3f7a511e706a8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Still on the FG N50 , 000 grant to vulnerable households - Blueprint Newspapers Limited",
+      "summary": "",
+      "source": "blueprint.ng",
+      "domain": "blueprint.ng",
+      "url": "https://blueprint.ng/still-on-the-fg-n50000-grant-to-vulnerable-households",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a9916db2106b21cb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Year in review : A look at events in December 2026 – Winnipeg Free Press",
+      "summary": "",
+      "source": "winnipegfreepress.com",
+      "domain": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/canada/2027/01/01/year-in-review-a-look-at-events-in-december-2026-2",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-376f56fd385e9be5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Lifelong smoking ban for under - 18s starts in united kingdom – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/lifelong-smoking-ban-for-under-18s-starts-in-uk-45",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c3f2190a21dc21ea",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-237",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a956cb219a0eed29",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "One dead , several injured as security forces open fire on Awami League supporters in Bangladesh Gopalganj | Indiablooms",
+      "summary": "",
+      "source": "indiablooms.com",
+      "domain": "indiablooms.com",
+      "url": "https://www.indiablooms.com/world/one-dead-several-injured-as-security-forces-open-fire-on-awami-league-supporters-in-bangladeshs-gopalganj/details",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7b190b265353430c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UK Lives Up To Nanny State Stereotype With Landmark Generational Ban",
+      "summary": "",
+      "source": "dailycaller.com",
+      "domain": "dailycaller.com",
+      "url": "https://dailycaller.com/2027/01/01/united-kingdom-cigarettes-smoking-ban-generational-national-health-service",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da4db79842469d6a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center-12",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d63e5259781f3c8c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Ethiopia PM accuses unnamed external partie of exploiting Sudan war | Abiy Ahmed News",
+      "summary": "",
+      "source": "aljazeera.com",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eaefb15504293d36",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "kbia.org",
+      "domain": "kbia.org",
+      "url": "https://www.kbia.org/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a389b9e1c7685cb",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "World tallest empty skyscraper to be finally complete in 2027",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/world-tallest-empty-skyscraper-finally-183042000.html",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8269a40d72406592",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Year in review : A look at events in December 2026",
+      "summary": "",
+      "source": "thepeterboroughexaminer.com",
+      "domain": "thepeterboroughexaminer.com",
+      "url": "https://www.thepeterboroughexaminer.com/news/canada/year-in-review-a-look-at-events-in-december-2026/article_c5e836bb-a83b-5faf-9d65-8592affb50d4.html",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02b55895a45c9c99",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Progressive Charlestown",
+      "summary": "",
+      "source": "progressive-charlestown.com",
+      "domain": "progressive-charlestown.com",
+      "url": "https://www.progressive-charlestown.com/search?updated-max=2026-12-30T11%3A59%3A00-05%3A00&max-results=15",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a2b06b26a027c6cf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Political communication in Ghana : Are we informing citizens or winning arguments ? – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/political-communication-in-ghana-are-we-informing-citizens-or-winning-arguments-25",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8c1b2ca7bc6f2834",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Use Ghana 70th Independence Anniversary To Unite And Heal Our Polarized Nation – Bawumia New Year Message To Mahama – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/use-ghanas-70th-independence-anniversary-to-unite-and-heal-our-polarized-nation-bawumias-new-year-message-to-mahama-23",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd3ecf154a17be3c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Peru declares 60 - day state of emergency in 1 , 296 districts over El Nino heavy rains",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/world/2027/01/02/peru-declares-60-day-state-of-emergency-in-1296-districts-over-el-nino-heavy-rains",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-11bd6c285d5c1e4a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecurity costs , expand vulnerability detection",
+      "summary": "",
+      "source": "shanghainews.net",
+      "domain": "shanghainews.net",
+      "url": "http://www.shanghainews.net/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c8a4885eeaa84f1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The North West Star",
+      "summary": "",
+      "source": "northweststar.com.au",
+      "domain": "northweststar.com.au",
+      "url": "https://www.northweststar.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b35c9e9c1207dc2a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "kmuw.org",
+      "domain": "kmuw.org",
+      "url": "https://www.kmuw.org/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-66e570665b4e9c8f",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Turning 18 in the united kingdom this year ? Youll never be able to buy cigarettes",
+      "summary": "",
+      "source": "ktvz.com",
+      "domain": "ktvz.com",
+      "url": "https://ktvz.com/news/national-world/cnn-world/2027/01/01/turning-18-in-the-uk-this-year-youll-never-be-able-to-buy-cigarettes",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-24300e907600e6d7",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Drug abuse and galamsey threaten Ghana future – AG pastor , Rev . Akolbugri – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri-2",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65576d9b0a4dec20",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Death toll from avalanches in Kashmir rises to 72",
+      "summary": "",
+      "source": "rte.ie",
+      "domain": "rte.ie",
+      "url": "https://www.rte.ie/news/world/2027/0101/1604478-kashmir-avalanche-toll",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ireland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-629eb540d38f4398",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "hppr.org",
+      "domain": "hppr.org",
+      "url": "https://www.hppr.org/npr-news/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9fd23050ddbd4734",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Michigan largest circuit court disrupted by cyber attack – NBC Bay Area",
+      "summary": "",
+      "source": "nbcbayarea.com",
+      "domain": "nbcbayarea.com",
+      "url": "https://www.nbcbayarea.com/news/national-international/michigan-largest-circuit-court-cyber-attack/4198461",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-376d2e85d3ca77b4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Shettima : A call for greater national development , inclusive leadership - Blueprint Newspapers Limited",
+      "summary": "",
+      "source": "blueprint.ng",
+      "domain": "blueprint.ng",
+      "url": "https://blueprint.ng/shettima-a-call-for-greater-national-development-inclusive-leadership",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4ccb3d5c655e56a4",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "upr.org",
+      "domain": "upr.org",
+      "url": "https://www.upr.org/npr-news/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea25d7c56abf7eea",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The Border Mail",
+      "summary": "",
+      "source": "bordermail.com.au",
+      "domain": "bordermail.com.au",
+      "url": "https://www.bordermail.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-093cc128fc2abab2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "aspenpublicradio.org",
+      "domain": "aspenpublicradio.org",
+      "url": "https://www.aspenpublicradio.org/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52b0d5cbb22902ca",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "kmxt.org",
+      "domain": "kmxt.org",
+      "url": "https://www.kmxt.org/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af7cbcf33873f812",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Minister urges investment in affordable housing , water and youth employment – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/minister-urges-investment-in-affordable-housing-water-and-youth-employment-16",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a8c24fcb491fc6de",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "European lawmakers challenge China interference in Mongolia Buddhist leadership",
+      "summary": "",
+      "source": "shanghainews.net",
+      "domain": "shanghainews.net",
+      "url": "http://www.shanghainews.net/news/279537509/european-lawmakers-challenge-china-interference-in-mongolia-buddhist-leadership",
+      "published_at": "2027-01-01T21:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "China",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1fbb733e226376b0",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The Area News",
+      "summary": "",
+      "source": "areanews.com.au",
+      "domain": "areanews.com.au",
+      "url": "https://www.areanews.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cac8f1cb9f385fed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The most important event of 2026",
+      "summary": "",
+      "source": "interest.co.nz",
+      "domain": "interest.co.nz",
+      "url": "https://www.interest.co.nz/public-policy/141625/jeffrey-frankel-touts-us-midterm-elections-which-set-stage-restoration-rule",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c4b584ce23f5b36d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Use Ghana 70th Independence Anniversary To Unite And Heal Our Polarized Nation – Bawumia New Year Message To Mahama – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/use-ghanas-70th-independence-anniversary-to-unite-and-heal-our-polarized-nation-bawumias-new-year-message-to-mahama-20",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4b0a8868086edf40",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The View Most Outrageous Comments of 2026",
+      "summary": "",
+      "source": "newsbusters.org",
+      "domain": "newsbusters.org",
+      "url": "https://newsbusters.org/blogs/nb/nicholas-fondacaro/2027/01/01/views-most-outrageous-comments-2026",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5b7b9d5d9d846264",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Political communication in Ghana : Are we informing citizens or winning arguments ? – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/political-communication-in-ghana-are-we-informing-citizens-or-winning-arguments-22",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5ddc8c1a4c75a2d9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Citing Care for Human Remains , Three united kingdom Museums Remove Mummies From View",
+      "summary": "",
+      "source": "hyperallergic.com",
+      "domain": "hyperallergic.com",
+      "url": "https://hyperallergic.com/citing-care-for-human-remains-three-uk-museums-remove-mummies-from-view",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9cf606475780d6ed",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "2027 : The Good , the Bad and the Ugly",
+      "summary": "",
+      "source": "tribuneindia.com",
+      "domain": "tribuneindia.com",
+      "url": "https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd4ad0a57da40fb9",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New Year Message from the Consul General of Japan in L . A .",
+      "summary": "",
+      "source": "rafu.com",
+      "domain": "rafu.com",
+      "url": "https://rafu.com/2027/01/new-years-message-from-the-consul-general-of-japan-in-l-a",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-987146e3517a7db3",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "What changing in Switzerland in 2027 ?",
+      "summary": "",
+      "source": "lenews.ch",
+      "domain": "lenews.ch",
+      "url": "https://lenews.ch/2027/01/01/whats-changing-in-switzerland-in-2027",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Switzerland",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f942cf78000dba9c",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "UK smoke - free generation law comes into force , bans tobacco sales to those born after 2008",
+      "summary": "",
+      "source": "britainnews.net",
+      "domain": "britainnews.net",
+      "url": "http://www.britainnews.net/news/279537507/uk-moke-free-generation-law-comes-into-force-bans-tobacco-sales-to-those-born-after-2008",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fc4c0761050aeb20",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Jimoh Ibrahim : Drawing the Line between Diplomacy and Personal Conviction - By John Kokome",
+      "summary": "",
+      "source": "opinionnigeria.com",
+      "domain": "opinionnigeria.com",
+      "url": "https://www.opinionnigeria.com/jimoh-ibrahim-drawing-the-line-between-diplomacy-and-personal-conviction-by-john-kokome",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-00e1ebaf81f2ae89",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "More available to recycle in the new year",
+      "summary": "",
+      "source": "620ckrm.com",
+      "domain": "620ckrm.com",
+      "url": "https://www.620ckrm.com/2027/01/01/more-available-to-recycle-in-the-new-year",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7765146d012f909a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Florida state parks offer free admission Jan . 4",
+      "summary": "",
+      "source": "wjhg.com",
+      "domain": "wjhg.com",
+      "url": "https://www.wjhg.com/2027/01/01/florida-state-parks-offer-free-admission-jan-4",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a08534d427a00c64",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "《 TAIPEI TIMES 》 Presidential Office opens its first defense exhibition - 焦點",
+      "summary": "",
+      "source": "news.ltn.com.tw",
+      "domain": "news.ltn.com.tw",
+      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690007",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Taiwan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-706f881c5f7a21e8",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "kwit.org",
+      "domain": "kwit.org",
+      "url": "https://www.kwit.org/2027-01-01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ea8389cdcd869f2",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Tamil Nadu Police Academy signs MoUs with nine institutions to modernise police training",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/cities/chennai/tamil-nadu-police-academy-signs-mous-with-nine-institutions-to-modernise-police-training/article71876711.ece",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3aa443b71814e376",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "John and Mary top Mississippi most popular baby names for 2026",
+      "summary": "",
+      "source": "supertalk.fm",
+      "domain": "supertalk.fm",
+      "url": "https://www.supertalk.fm/john-and-mary-top-mississippis-most-popular-baby-names-for-2026",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4e79084189f16382",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "All you want to know about Michel Hayek predictions for 2027 – Ya Libnan",
+      "summary": "",
+      "source": "yalibnan.com",
+      "domain": "yalibnan.com",
+      "url": "https://yalibnan.com/2027/01/01/all-you-want-to-know-about-michel-hayeks-predictions-for-2027",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6f2b1761e21d06a1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "The Best of 2026",
+      "summary": "",
+      "source": "hyperallergic.com",
+      "domain": "hyperallergic.com",
+      "url": "https://hyperallergic.com/the-best-of-2026",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3ba67fbba60b2e68",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecurity costs , expand vulnerability detection",
+      "summary": "",
+      "source": "britainnews.net",
+      "domain": "britainnews.net",
+      "url": "http://www.britainnews.net/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b59d06834211387a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Public money , public value : Ghana duty to spend wisely – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/public-money-public-value-ghanas-duty-to-spend-wisely-8",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7033fa831c7671d1",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How Albanese could rebuild trust with voters doing it tough | The Northern Daily Leader",
+      "summary": "",
+      "source": "northerndailyleader.com.au",
+      "domain": "northerndailyleader.com.au",
+      "url": "https://www.northerndailyleader.com.au/story/9415989/how-albanese-could-rebuild-trust-with-voters-doing-it-tough",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Australia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-878c1cb402fe4320",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "AM Edition : Top 10 Politics Articles on LiveNews . co . nz for January 2 , 2027 – Full Text – LiveNews . co . nz",
+      "summary": "",
+      "source": "livenews.co.nz",
+      "domain": "livenews.co.nz",
+      "url": "https://livenews.co.nz/2027/01/02/am-edition-top-10-politics-articles-on-livenews-co-nz-for-january-2-2027-full-text",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2677d790c7c7de18",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "New year calls for unity , action and patriotism",
+      "summary": "",
+      "source": "dailynews.co.tz",
+      "domain": "dailynews.co.tz",
+      "url": "https://dailynews.co.tz/new-year-calls-for-unity-action-and-patriotism",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Tanzania",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ca8c95a835e8199d",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Reporter Notebook : Looking back at the year that upended the Kennedy Center",
+      "summary": "",
+      "source": "kpbs.org",
+      "domain": "kpbs.org",
+      "url": "https://www.kpbs.org/news/arts-culture/2027/01/01/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-77d88e3ba5eae1bf",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Revisiting The Land Use Act of 1978 - By Adam Bedemasi",
+      "summary": "",
+      "source": "opinionnigeria.com",
+      "domain": "opinionnigeria.com",
+      "url": "https://www.opinionnigeria.com/revisiting-the-land-use-act-of-1978-by-adam-bedemasi",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-febcb1d715ab3c17",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "2027 : Obi , Atiku , INEC and EFCC Outline Priorities for Nigeria",
+      "summary": "",
+      "source": "opinionnigeria.com",
+      "domain": "opinionnigeria.com",
+      "url": "https://www.opinionnigeria.com/2027-obi-atiku-inec-and-efcc-outline-priorities-for-nigerias-future",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ee1cddf88655e3de",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "How prediction markets can inform economic policymaking",
+      "summary": "",
+      "source": "interest.co.nz",
+      "domain": "interest.co.nz",
+      "url": "https://www.interest.co.nz/economy/141627/yasuto-watanabe-sees-prediction-markets-tool-improving-how-public-institutions-weigh",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "New Zealand",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b3a8c82270f64de5",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "2027 : The year of Nigerians Onjeh – The Sun Nigeria",
+      "summary": "",
+      "source": "thesun.ng",
+      "domain": "thesun.ng",
+      "url": "https://thesun.ng/2027-the-year-of-nigerians-onjeh",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52fb2639bb10923a",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecurity costs , expand vulnerability detection",
+      "summary": "",
+      "source": "parisguardian.com",
+      "domain": "parisguardian.com",
+      "url": "http://www.parisguardian.com/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "France",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-98cd493442ffd0ea",
+      "collector": "gdelt",
+      "category_hint": "society",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "summary": "",
+      "source": "aljazeera.com",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+      "published_at": "2027-01-01T20:15:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02eb53c2e05f1598",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T17:37:50+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-707866bd52277998",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T17:12:38+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-85e3859ab4d1c55f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T18:18:02+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-45cfb516f509ba8d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T15:21:46+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c61786dbb891ab5c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T20:52:08+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-56bedb179caf90db",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T20:38:39+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a7e4a9dd50e327d0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T19:52:32+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-02bb7b1c3f73aba7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T14:39:55+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-92c80d92e0eab2f4",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-30998ff896a4644d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New year storm hits California",
+      "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "published_at": "2027-01-01T21:46:06+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f8233e434cb95d2c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "French police investigate new year explosion that injured dozens",
+      "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "published_at": "2027-01-01T21:27:54+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-94430611c7272fdf",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "published_at": "2027-01-01T20:41:10+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bff73eec801992e2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "published_at": "2027-01-01T20:18:34+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-271e063be79f9cfb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Thousands take part in Dutch new year dive into sea",
+      "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "published_at": "2027-01-01T20:00:43+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-83ff28f5888903f1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "published_at": "2027-01-01T19:59:05+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-43211e277d4f5b36",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "published_at": "2027-01-01T19:23:44+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6e393017d0b10fee",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "published_at": "2027-01-01T19:15:02+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-25677d7d2af22bc1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What might happen if the global cost of living crisis continues?",
+      "summary": "Governments grapple with domestic impact of international crises.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "published_at": "2027-01-01T18:37:02+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-155d0ce4b682fb35",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "published_at": "2027-01-01T18:19:04+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a97fed93f81705c3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba relying on China to develop drones, US intel assessment claims",
+      "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "published_at": "2027-01-01T17:42:13+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6fcca62ff033e137",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+      "published_at": "2027-01-01T17:33:51+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-713a43538bb5774b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New Year floods and landslides hit Indonesia",
+      "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+      "published_at": "2027-01-01T17:11:11+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c72b7d12c142e252",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+      "published_at": "2027-01-01T17:06:40+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-23844ff5e6ad06bb",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "published_at": "2027-01-01T16:47:45+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-73799a65b54891a8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chinese astronauts ring in 2027 from orbit",
+      "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+      "published_at": "2027-01-01T16:30:47+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cf64cb849d748d46",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+      "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+      "published_at": "2027-01-01T16:00:13+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a0db369c3d051083",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+      "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+      "published_at": "2027-01-01T15:48:31+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7d95a6f7658c4a1b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Kashmiri man mourns 28 family members killed in avalanche",
+      "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+      "published_at": "2027-01-01T15:42:13+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-297b78062d696965",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba’s Castro makes first address since US attack",
+      "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+      "published_at": "2027-01-01T15:30:23+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-397bc49ce8996995",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+      "published_at": "2027-01-01T15:14:24+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a0071b49a6ec6d0d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+      "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+      "published_at": "2027-01-01T14:57:25+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cd757636e75bdf68",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+      "published_at": "2027-01-01T14:51:36+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-97ea3580afa75698",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+      "published_at": "2027-01-01T14:47:35+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d5338e9ce0d0bd73",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+      "summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+      "published_at": "2027-01-01T14:35:31+00:00",
+      "collected_at": "2027-01-01T22:15:04+00:00",
+      "metadata": {}
     }
   ]
 }
