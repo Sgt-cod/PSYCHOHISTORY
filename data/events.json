@@ -77683,6 +77683,2021 @@
       "published_at": "2026-12-31T18:01:29+00:00",
       "collected_at": "2027-01-01T01:24:20+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-7bc5fccc8d01e46f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "waer.org",
+      "domain": "waer.org",
+      "url": "https://www.waer.org/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-308cb3d32ec9ce82",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Russia tentacles in Europe and beyond are trying to make us into food for Putin imperialism – EUobserver",
+      "summary": "",
+      "source": "euobserver.com",
+      "domain": "euobserver.com",
+      "url": "https://euobserver.com/260024/russias-tentacles-in-europe-and-beyond-are-trying-to-make-us-into-food-for-putins-imperialism",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dafed72ba7eb1fa3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Storm Eric brings New Year weather warnings with heavy rain , strong winds and snow sweeping the united kingdom",
+      "summary": "",
+      "source": "birminghammail.co.uk",
+      "domain": "birminghammail.co.uk",
+      "url": "https://www.birminghammail.co.uk/news/uk-news/storm-eric-brings-new-year-35125325",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9a1631fc0023284b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "sthelensstar.co.uk",
+      "domain": "sthelensstar.co.uk",
+      "url": "https://www.sthelensstar.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1e1063360f9082df",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "bromsgroveadvertiser.co.uk",
+      "domain": "bromsgroveadvertiser.co.uk",
+      "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0e732f64b4610f27",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "cambstimes.co.uk",
+      "domain": "cambstimes.co.uk",
+      "url": "https://www.cambstimes.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-85e0237bcdeec00d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "No greater massacre of tribals has occurred in world history : Nishikant Dubey targets Nehru , Congress over 1948 Kharsawan firing",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279536840/no-greater-massacre-of-tribals-has-occurred-in-world-history-nishikant-dubey-targets-nehru-congress-over-1948-kharsawan-firing",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b444e9fed45a3f4c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "dissexpress.co.uk",
+      "domain": "dissexpress.co.uk",
+      "url": "https://www.dissexpress.co.uk/national/psni-repeatedly-failed-by-stormont-says-police-federation-chairman-176118",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e25ed1f0709df0a0",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Ghana adolescent health programmes reach students and apprentices – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/ghana-adolescent-health-programmes-reach-students-and-apprentices-2",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3e01968098f7d44e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "irvinetimes.com",
+      "domain": "irvinetimes.com",
+      "url": "https://www.irvinetimes.com/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cd69369408590226",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "ipswichstar.co.uk",
+      "domain": "ipswichstar.co.uk",
+      "url": "https://www.ipswichstar.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dee0b79cf3f696b5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "5 Questions : Walter Thoemmes , YMCA of Honolulu president and CEO",
+      "summary": "",
+      "source": "staradvertiser.com",
+      "domain": "staradvertiser.com",
+      "url": "https://www.staradvertiser.com/2027/01/01/editorial/5-questions-with/5-questions-walter-thoemmes-ymca-of-honolulu-president-and-ceo",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-78b4afed33e2a9a8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "huntspost.co.uk",
+      "domain": "huntspost.co.uk",
+      "url": "https://www.huntspost.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d6944952fda155f5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Special edition : POLITICO turns 20",
+      "summary": "",
+      "source": "politico.eu",
+      "domain": "politico.eu",
+      "url": "https://www.politico.eu/newsletter/brussels-playbook/our-next-big-bet",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c0471f0463e4a5aa",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Afghan govt allocates over 5 , 400 acres of land for townships for returnees",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279537273/afghan-govt-allocates-over-5400-acres-of-land-for-townships-for-returnees",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f19cb38b7f20fa66",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "irvinetimes.com",
+      "domain": "irvinetimes.com",
+      "url": "https://www.irvinetimes.com/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-923eb08474f6d162",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "huntspost.co.uk",
+      "domain": "huntspost.co.uk",
+      "url": "https://www.huntspost.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-766a215189542c85",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Dadeldhura schools record 5 , 645 dropouts in three years - myRepublica - The New York Times Partner , Latest news of Nepal in English , Latest News Articles",
+      "summary": "",
+      "source": "myrepublica.com",
+      "domain": "myrepublica.com",
+      "url": "https://myrepublica.com/news/dadeldhura-schools-record-5645-dropouts-in-three-years-69-72.html",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Nepal",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cfcc951b7e967086",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "northwaleschronicle.co.uk",
+      "domain": "northwaleschronicle.co.uk",
+      "url": "https://www.northwaleschronicle.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3cc44d92636bf8d1",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "White whale spotted on Christmas Eve has been identified : Big Island Now",
+      "summary": "",
+      "source": "bigislandnow.com",
+      "domain": "bigislandnow.com",
+      "url": "https://bigislandnow.com/2027/01/01/white-whale-spotted-on-christmas-eve-has-been-identified",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-98b7a7a50f2517f1",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "eastlondonadvertiser.co.uk",
+      "domain": "eastlondonadvertiser.co.uk",
+      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-326356a7ed342599",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "guardian-series.co.uk",
+      "domain": "guardian-series.co.uk",
+      "url": "https://www.guardian-series.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6899e55f4654b7fd",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "JPJ Announces FY2027 Interim Results , Clinic Expansion Lifts Revenue 8 . 6 % to HK$253 . 7 Million",
+      "summary": "",
+      "source": "jcnnewswire.com",
+      "domain": "jcnnewswire.com",
+      "url": "https://www.jcnnewswire.com/pressrelease/112608/2/JPJ-Announces-FY2027-Interim-Results,-Clinic-Expansion-Lifts-Revenue-86-to-HK2537-Million",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Japan",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1d8a74b7b08687f0",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "guardian-series.co.uk",
+      "domain": "guardian-series.co.uk",
+      "url": "https://www.guardian-series.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2b7cfb8e4ea9a7e4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "January 1 , 2027 - Radio Romania International",
+      "summary": "",
+      "source": "rri.ro",
+      "domain": "rri.ro",
+      "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/january-1-2027-id1100083.html",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Romania",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-336ec723be68e5c5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "yourlocalguardian.co.uk",
+      "domain": "yourlocalguardian.co.uk",
+      "url": "https://www.yourlocalguardian.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-77a588fd2a81a547",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "bromsgroveadvertiser.co.uk",
+      "domain": "bromsgroveadvertiser.co.uk",
+      "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0be09be75c54c8ce",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "cravenherald.co.uk",
+      "domain": "cravenherald.co.uk",
+      "url": "https://www.cravenherald.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d29a35b3f2591c24",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "northwaleschronicle.co.uk",
+      "domain": "northwaleschronicle.co.uk",
+      "url": "https://www.northwaleschronicle.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13b4d8145a01861d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Looking back at start of 2026",
+      "summary": "",
+      "source": "dailyrepublic.com",
+      "domain": "dailyrepublic.com",
+      "url": "https://www.dailyrepublic.com/news/looking-back-at-start-of-2026/article_5adb6562-3ebb-4d62-863c-44de52924ada.html",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-30de754a9578811a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Put Ghana before politics , personal interests – citizens urged – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/put-ghana-before-politics-personal-interests-citizens-urged-2",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8802af4dd235be06",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A huge new London Museum tells the city story from the Romans to Banksy",
+      "summary": "",
+      "source": "thestar.com.my",
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/lifestyle/culture/2027/01/01/a-huge-new-london-museum-tells-the-citys-story-from-the-romans-to-banksy",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Malaysia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08432990346cdccd",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Chef Asma Khan serves Indian cuisine at Yale , highlights importance of self - reliance",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279537240/chef-asma-khan-serves-indian-cuisine-at-yale-highlights-importance-of-self-reliance",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-de1ddd2e0511364f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "stratford-herald.com",
+      "domain": "stratford-herald.com",
+      "url": "https://www.stratford-herald.com/national/psni-repeatedly-failed-by-stormont-says-police-federation-chairman-176118",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e95a2e475cc5e1f7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "kentonline.co.uk",
+      "domain": "kentonline.co.uk",
+      "url": "https://www.kentonline.co.uk/news/national/psni-repeatedly-failed-by-stormont-says-police-federation-chairman-176118",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e02d8b074b54e2f3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "eastlondonadvertiser.co.uk",
+      "domain": "eastlondonadvertiser.co.uk",
+      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e07dd21f0c7e4ab2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Ten Killed in Gaza Strip Following Israeli Strikes",
+      "summary": "",
+      "source": "english.globalarabnetwork.com",
+      "domain": "english.globalarabnetwork.com",
+      "url": "https://english.globalarabnetwork.com/2027/01/01/ten-killed-in-gaza-strip-following-israeli-strikes",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Syria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-02263e772ea4341b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "theboltonnews.co.uk",
+      "domain": "theboltonnews.co.uk",
+      "url": "https://www.theboltonnews.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d8971a4010d19cca",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "State Pension age rises to 67 – check your retirement date",
+      "summary": "",
+      "source": "theboltonnews.co.uk",
+      "domain": "theboltonnews.co.uk",
+      "url": "https://www.theboltonnews.co.uk/news/26859322.state-pension-age-rises-67---check-retirement-date",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-46e3195e52650234",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "IM 50th Anniversary : Shopping",
+      "summary": "",
+      "source": "indianapolismonthly.com",
+      "domain": "indianapolismonthly.com",
+      "url": "https://www.indianapolismonthly.com/featured/ims-50th-anniversary-shopping",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5a4df415c4cd40db",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "theboltonnews.co.uk",
+      "domain": "theboltonnews.co.uk",
+      "url": "https://www.theboltonnews.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e0da4ef4545bbb67",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "ASK THE DOCTORS : Increased muscular strength helps in aging process",
+      "summary": "",
+      "source": "rockdalecitizen.com",
+      "domain": "rockdalecitizen.com",
+      "url": "https://www.rockdalecitizen.com/bonus/ask-the-doctors-increased-muscular-strength-helps-in-aging-process/article_f137a551-e9bf-5dbd-baf6-3b803288a38d.html",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6a71e6e99c67ed9e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "North Carolinians have until Jan . 30 to weigh in on proposed Black Bear Plan updates",
+      "summary": "",
+      "source": "wcti12.com",
+      "domain": "wcti12.com",
+      "url": "https://wcti12.com/news/local/north-carolinians-have-until-jan-30-to-weigh-in-on-proposed-black-bear-plan-updates",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-13842bf8c05e33c9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "cambstimes.co.uk",
+      "domain": "cambstimes.co.uk",
+      "url": "https://www.cambstimes.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0657b8d24b05a0f3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Meet the First and Last Immigrants Who Passed Through Ellis Island",
+      "summary": "",
+      "source": "history.com",
+      "domain": "history.com",
+      "url": "https://www.history.com/articles/ellis-island-first-last-immigrants",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4f996ceb25a9d37e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "France raises wolf culling quota despite fall in attacks on livestock",
+      "summary": "",
+      "source": "bignewsnetwork.com",
+      "domain": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279537279/france-raises-wolf-culling-a-despite-fall-in-attacks-on-livestock",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22807ef183492cb9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "sthelensstar.co.uk",
+      "domain": "sthelensstar.co.uk",
+      "url": "https://www.sthelensstar.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-584f1e4157f7abc2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "ipswichstar.co.uk",
+      "domain": "ipswichstar.co.uk",
+      "url": "https://www.ipswichstar.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7ad3848e064cef39",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "bridgwatermercury.co.uk",
+      "domain": "bridgwatermercury.co.uk",
+      "url": "https://www.bridgwatermercury.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-426d98083cc28ea7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "krwg.org",
+      "domain": "krwg.org",
+      "url": "https://www.krwg.org/national-news/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0978d06ef9e9ea0a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Gurez avalanche death toll rises to 31 ; efforts underway to trace those still missing : JK Dy CM Surinder Choudhary",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279537148/gurez-avalanche-death-toll-rises-to-31-efforts-underway-to-trace-those-still-missing-jk-dy-cm-surinder-choudhary",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-71f3112dc0ed507f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The history of Charleston Museum whale skeleton",
+      "summary": "",
+      "source": "postandcourier.com",
+      "domain": "postandcourier.com",
+      "url": "https://www.postandcourier.com/rising-waters/charleston-museum-right-whale-skeleton/article_869ece72-0dc0-49d1-a613-75c5c8a99779.html",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5baad35b047446f9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "wcsufm.org",
+      "domain": "wcsufm.org",
+      "url": "https://www.wcsufm.org/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b1883bf1d4f80650",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Colonel Sanders was 66 with a $105 Social Security check when he hit the road to sell his chicken recipe now KFC worth $16 . 5B",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/colonel-sanders-66-105-social-113000000.html",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-135aa95cb50a6ef5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/psni-repeatedly-failed-stormont-says-111833000.html",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-879bf6d0ce89d6fe",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "11 novels that everyone will be reading in 2027",
+      "summary": "",
+      "source": "dazeddigital.com",
+      "domain": "dazeddigital.com",
+      "url": "https://www.dazeddigital.com/life-culture/article/71489/1/11-novels-that-everyone-will-be-reading-in-2027-books-new-literary-fiction",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-236ed19f18676515",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "gazetteherald.co.uk",
+      "domain": "gazetteherald.co.uk",
+      "url": "https://www.gazetteherald.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-628c57a0687f99f7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-13",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52515de1c2cf1625",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Indian Army inducts 10 - member avalanche rescue team in Gurez GG Sheikh village",
+      "summary": "",
+      "source": "cambodiantimes.com",
+      "domain": "cambodiantimes.com",
+      "url": "http://www.cambodiantimes.com/news/279537152/indian-army-inducts-10-member-avalanche-rescue-team-in-gurez-gg-sheikh-village",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Cambodia",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-19302cef09cd71f9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Next up in Michigan health news ? High costs , a thin safety net , Medicare for All – The Morning Sun",
+      "summary": "",
+      "source": "themorningsun.com",
+      "domain": "themorningsun.com",
+      "url": "https://www.themorningsun.com/2027/01/01/next-up-in-michigan-health-news-high-costs-a-thin-safety-net-medicare-for-all",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a0e1fd3e35829ee",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "ksfr.org",
+      "domain": "ksfr.org",
+      "url": "https://www.ksfr.org/npr-news/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6aae94f32a6624eb",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "leaderlive.co.uk",
+      "domain": "leaderlive.co.uk",
+      "url": "https://www.leaderlive.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af81a6ec5e4c8325",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Chef Asma Khan serves Indian cuisine at Yale , highlights importance of self - reliance",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/Entertainment/20270101/4539354.html",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7abe19fc4758ea9a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "New Missouri laws go into effect Jan . 1 , 2027 | State News",
+      "summary": "",
+      "source": "komu.com",
+      "domain": "komu.com",
+      "url": "https://www.komu.com/news/state/new-medicaid-work-requirements-take-effect-alongside-other-missouri-laws-on-jan-1/article_12222685-8e89-49a9-980e-082281a2b538.html",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5c778d052b47ccda",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "RJ Simpson prepares to lead the premiers into 2027",
+      "summary": "",
+      "source": "nationalpost.com",
+      "domain": "nationalpost.com",
+      "url": "https://nationalpost.com/news/canadian-politics/theres-still-a-team-canada-approach-says-the-man-in-charge-of-keeping-provincial-peace",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e7683986f31b8bef",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "eastlothiancourier.com",
+      "domain": "eastlothiancourier.com",
+      "url": "https://www.eastlothiancourier.com/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cc7ba3d53a3c5505",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "bridgwatermercury.co.uk",
+      "domain": "bridgwatermercury.co.uk",
+      "url": "https://www.bridgwatermercury.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d83c1083d42ca540",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "eastlothiancourier.com",
+      "domain": "eastlothiancourier.com",
+      "url": "https://www.eastlothiancourier.com/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-198ac9b519e5f532",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "westerntelegraph.co.uk",
+      "domain": "westerntelegraph.co.uk",
+      "url": "https://www.westerntelegraph.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b2fc69093569a84c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The year ahead : What the world can expect in 2027",
+      "summary": "",
+      "source": "weaa.org",
+      "domain": "weaa.org",
+      "url": "https://www.weaa.org/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8a7a44edec5bd593",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Duke Energy rates increase Friday ; rates expected to rise 9 % over the next 2 years",
+      "summary": "",
+      "source": "wral.com",
+      "domain": "wral.com",
+      "url": "https://www.wral.com/news/local/duke-energy-rates-increase-rising-9-percent-next-2-years-january-2027",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a560d84ec094fd94",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "We can always improve : Whitney looks to Soldotna future",
+      "summary": "",
+      "source": "peninsulaclarion.com",
+      "domain": "peninsulaclarion.com",
+      "url": "https://www.peninsulaclarion.com/2027/01/01/we-can-always-improve-whitney-looks-to-soldotnas-future",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-826604d1f40ff84b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The year ahead : What the world can expect in 2027",
+      "summary": "",
+      "source": "wemu.org",
+      "domain": "wemu.org",
+      "url": "https://www.wemu.org/npr-national-news/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-46e24e8fab5a53c2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "northwalespioneer.co.uk",
+      "domain": "northwalespioneer.co.uk",
+      "url": "https://www.northwalespioneer.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3bfc1abbbefc2258",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "impartialreporter.com",
+      "domain": "impartialreporter.com",
+      "url": "https://www.impartialreporter.com/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-321d4a60448432f9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "hamhigh.co.uk",
+      "domain": "hamhigh.co.uk",
+      "url": "https://www.hamhigh.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8adf12025b7ffd4b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "klcc.org",
+      "domain": "klcc.org",
+      "url": "https://www.klcc.org/movies-tv/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c10a1a58b3047a1a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "From new Labour Codes to gig worker welfare , Ministry of Labour records major reforms in 2026",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279537155/from-new-labour-codes-to-gig-worker-welfare-ministry-of-labour-records-major-reforms-in-2026",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4380429c418960c8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "ADB to provide USD 200 million additional financing for Bihar road infrastructure",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279537151/adb-to-provide-usd-200-million-additional-financing-for-bihar-road-infrastructure",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-99466f69d8fe3ba1",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "upr.org",
+      "domain": "upr.org",
+      "url": "https://www.upr.org/npr-news/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7a87fde844085095",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Venezuela one year on : hopes of a swift return to democracy after Maduro downfall remain unfulfilled",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/venezuela-one-hopes-swift-return-110018000.html",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8718ef0619d2e09d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Venezuela one year on : hopes of a swift return to democracy after Maduro downfall remain unfulfilled | Venezuela",
+      "summary": "",
+      "source": "theguardian.com",
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df5737447b2d2ae6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Dorset Police Federation warns merger plans could threaten jobs",
+      "summary": "",
+      "source": "bournemouthecho.co.uk",
+      "domain": "bournemouthecho.co.uk",
+      "url": "https://www.bournemouthecho.co.uk/news/26858930.dorset-police-federation-warns-merger-plans-threaten-jobs",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-03ca3e82900d2594",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "AI crackdowns , car seat restrictions : New California laws to know",
+      "summary": "",
+      "source": "latimes.com",
+      "domain": "latimes.com",
+      "url": "https://www.latimes.com/california/story/2027-01-01/ai-crackdowns-car-seat-restrictions-new-california-laws-to-know",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-73a5ff4776519411",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "asianimage.co.uk",
+      "domain": "asianimage.co.uk",
+      "url": "https://www.asianimage.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-22ab7d10c165745f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "yourlocalguardian.co.uk",
+      "domain": "yourlocalguardian.co.uk",
+      "url": "https://www.yourlocalguardian.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1a4b849e1853601",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The year ahead : What the world can expect in 2027",
+      "summary": "",
+      "source": "upr.org",
+      "domain": "upr.org",
+      "url": "https://www.upr.org/npr-news/2026-12-31/the-year-ahead-what-the-world-can-expect-in-2027",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec659660c2b39cc9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "AKD Next Big Test – Sri Lanka Guardian",
+      "summary": "",
+      "source": "slguardian.org",
+      "domain": "slguardian.org",
+      "url": "https://slguardian.org/akds-next-big-test",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Sri Lanka",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0663efc65e0b60f4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Post - Amendment 3 , merging counties should be on the agenda | Editorial",
+      "summary": "",
+      "source": "sun-sentinel.com",
+      "domain": "sun-sentinel.com",
+      "url": "https://www.sun-sentinel.com/2027/01/01/merging-counties-must-now-be-on-floridas-agenda-editorial",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a21e0888a8c55096",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "northwalespioneer.co.uk",
+      "domain": "northwalespioneer.co.uk",
+      "url": "https://www.northwalespioneer.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1731335114284730",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A new Baywatch , Season 3 of The Pitt and more TV coming in January",
+      "summary": "",
+      "source": "wemu.org",
+      "domain": "wemu.org",
+      "url": "https://www.wemu.org/npr-national-news/2027-01-01/a-new-baywatch-season-3-of-the-pitt-and-more-tv-coming-in-january",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e16e7b83ed981710",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "PSNI repeatedly failed by Stormont , says Police Federation chairman",
+      "summary": "",
+      "source": "clydebankpost.co.uk",
+      "domain": "clydebankpost.co.uk",
+      "url": "https://www.clydebankpost.co.uk/news/national/26859258.psni-repeatedly-failed-stormont-says-police-federation-chairman",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c84d8270c60d11bd",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Gurez avalanche death toll rises to 31 ; efforts underway to trace those still missing : JK Dy CM Surinder Choudhary",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279537148/gurez-avalanche-death-toll-rises-to-31-efforts-underway-to-trace-those-still-missing-jk-dy-cm-surinder-choudhary",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-67b99416ab3c6334",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Dont be scared of bats . Theyre allies and protect our tequila",
+      "summary": "",
+      "source": "thetimes.com",
+      "domain": "thetimes.com",
+      "url": "https://www.thetimes.com/world/latin-america/article/bat-man-mexico-tequila-nature-christmas-appeal-s5w5s5d3s",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-61d2e1256174a887",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "NetNewsLedger - Happy 57th Birthday Thunder Bay – Why Does Our City Birthday Pass So Quietly ?",
+      "summary": "",
+      "source": "netnewsledger.com",
+      "domain": "netnewsledger.com",
+      "url": "https://www.netnewsledger.com/2027/01/01/happy-57th-birthday-thunder-bay-why-does-our-citys-birthday-pass-so-quietly",
+      "published_at": "2027-01-01T11:30:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-651008b114e57fd6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "In Pictures : Sparring ponies and sleepy sheepdogs among 2026 animal highlights",
+      "summary": "",
+      "source": "hillingdontimes.co.uk",
+      "domain": "hillingdontimes.co.uk",
+      "url": "https://www.hillingdontimes.co.uk/news/national/26859044.pictures-sparring-ponies-sleepy-sheepdogs-among-2026-animal-highlights",
+      "published_at": "2027-01-01T11:30:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b6e332c0993138d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "ADB to provide USD 200 million additional financing for Bihar road infrastructure",
+      "summary": "",
+      "source": "calcuttanews.net",
+      "domain": "calcuttanews.net",
+      "url": "http://www.calcuttanews.net/news/279537151/adb-to-provide-usd-200-million-additional-financing-for-bihar-road-infrastructure",
+      "published_at": "2027-01-01T11:30:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a1a6b221fa5a10a5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Storm Eric brings snow , rain and wind on New Year Day with united kingdom weather warnings in place",
+      "summary": "",
+      "source": "gazettelive.co.uk",
+      "domain": "gazettelive.co.uk",
+      "url": "https://www.gazettelive.co.uk/news/uk-world-news/storm-eric-brings-snow-rain-35125529",
+      "published_at": "2027-01-01T11:30:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9f5f70647a306f32",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Storm Eric to bring rain , wind and snow on New Year Day",
+      "summary": "",
+      "source": "thenorthernecho.co.uk",
+      "domain": "thenorthernecho.co.uk",
+      "url": "https://www.thenorthernecho.co.uk/news/26859170.storm-eric-bring-rain-wind-snow-new-years-day",
+      "published_at": "2027-01-01T11:30:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-79a2ae05892c4868",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "10 Predictions from a Century Ago That Aged in Surprising Ways",
+      "summary": "",
+      "source": "listverse.com",
+      "domain": "listverse.com",
+      "url": "https://listverse.com/2027/01/01/10-predictions-from-a-century-ago-that-aged-in-surprising-ways",
+      "published_at": "2027-01-01T11:30:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e044c17659b4afc6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:53:42+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0f7c6d1f6b9f04f2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T06:13:43+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d76612bd304d7a86",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:47:07+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b03f61a693594ed2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T11:03:29+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f33bc30257184dfc",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T02:52:11+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f6bfa43fae1f1de1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T12:16:53+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-755a75d505bf2bf2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T00:38:44+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-49cc5435ae50eb0d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Indian-administered Kashmir mourns avalanche victims",
+      "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "published_at": "2027-01-01T12:01:22+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1b57f4e5e25f1896",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ethiopia’s elusive quest for regional hegemony",
+      "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+      "published_at": "2027-01-01T11:59:41+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1d093f2f9f9a18fe",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+      "published_at": "2027-01-01T11:50:58+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bd4e120ba6def0b3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+      "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+      "published_at": "2027-01-01T11:49:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-263d1e218cd4b713",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Who did New Year best? The world welcomes 2027",
+      "summary": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+      "published_at": "2027-01-01T11:37:19+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-0a23f37048cf7a49",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+      "published_at": "2027-01-01T11:15:34+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-a2f575b757619fd7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "published_at": "2027-01-01T10:43:59+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-be1b4c366e17630e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "published_at": "2027-01-01T10:37:01+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-85a7ce2bee4800a0",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "published_at": "2027-01-01T10:31:00+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1fd0178ce697ef9a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New Year protests erupt in Berlin over house evictions",
+      "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "published_at": "2027-01-01T09:57:56+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-23e0e31f7032c9ea",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+      "published_at": "2027-01-01T09:41:06+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-14ebb02ef7239d86",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "published_at": "2027-01-01T08:43:39+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c0d55c4f25e922d2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "published_at": "2027-01-01T08:36:29+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-c70c9daf18e9c6b2",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "published_at": "2027-01-01T08:12:45+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6ecaa420b2d31b50",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "published_at": "2027-01-01T08:07:19+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e99459efd8f61aa6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "published_at": "2027-01-01T07:19:03+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e20e0e643713977c",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "published_at": "2027-01-01T07:10:41+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dd97d186e8c7aeff",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "published_at": "2027-01-01T07:10:27+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2599e7978421f6a7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "published_at": "2027-01-01T07:08:24+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ef4444869779d955",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "published_at": "2027-01-01T07:06:38+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-84ef51c4e9a2add6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+      "summary": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+      "published_at": "2027-01-01T07:04:16+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-338e10a98f218c1f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+      "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+      "published_at": "2027-01-01T06:48:22+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-938bc3343cac03c5",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+      "published_at": "2027-01-01T06:02:08+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-250edab489e49631",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "published_at": "2027-01-01T06:01:15+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-382e4f1702ccd234",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+      "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+      "published_at": "2027-01-01T05:59:38+00:00",
+      "collected_at": "2027-01-01T12:46:35+00:00",
+      "metadata": {}
     }
   ]
 }
