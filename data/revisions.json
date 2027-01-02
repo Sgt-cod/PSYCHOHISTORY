@@ -346,6 +346,20 @@
         }
       ],
       "justification": "Atualização do preço dos mercados preditivos de referência."
+    },
+    {
+      "forecast_id": "FC-20261211-7f7005",
+      "date": "2027-01-02T15:00:19+00:00",
+      "previous_probability": 0.2327,
+      "new_probability": 0.3022,
+      "new_evidence": [
+        {
+          "cluster_id": "CLU-f98e7f950aeffa0b",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "relevance": 0.652
+        }
+      ],
+      "justification": "Revisão alinhada com a análise de persistência inflacionária e incerteza institucional, reduzindo a expectativa de cortes imediatos em comparação com a estimativa anterior."
     }
   ]
 }

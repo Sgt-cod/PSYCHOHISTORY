@@ -13882,6 +13882,489 @@
         "CLU-e643e46680192e54"
       ],
       "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2027-01-02-economy",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T14:49:24+00:00",
+      "dimension": "economy",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A economia global no início de 2027 apresenta um cenário de crescente protecionismo comercial, liderado por medidas tarifárias dos EUA contra o setor automotivo canadense e a exclusão de países africanos de acordos comerciais. A retórica política dos EUA em relação ao Federal Reserve e a persistência de pressões inflacionárias em zonas de conflito, como o Irã, contribuem para um ambiente de incerteza. Embora indicadores macroeconômicos globais até 2025 mostrassem estabilidade, o cenário atual é marcado por tensões comerciais ativas e preocupações com a automação do mercado de trabalho.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-f98e7f950aeffa0b",
+          "why_relevant": "Indica a escalada de uma guerra comercial entre EUA e Canadá através de tarifas automotivas."
+        },
+        {
+          "cluster_id": "CLU-ba2a2124df203590",
+          "why_relevant": "A retórica contra o Federal Reserve gera incerteza sobre a independência da política monetária dos EUA."
+        },
+        {
+          "cluster_id": "CLU-4e457105ef267dd1",
+          "why_relevant": "A remoção de países do programa AGOA sinaliza uma mudança na política de comércio exterior dos EUA com nações africanas."
+        },
+        {
+          "cluster_id": "CLU-213c9ae9c087a2aa",
+          "why_relevant": "Demonstra o impacto direto de orçamentos de guerra na inflação e no poder de compra dos trabalhadores."
+        },
+        {
+          "cluster_id": "CLU-fd86ad8301a2c024",
+          "why_relevant": "Aponta para a automação como um fator de redução de postos de trabalho em economias desenvolvidas."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento do protecionismo comercial e revisão de acordos preferenciais.",
+        "Substituição de mão de obra humana por automação em larga escala.",
+        "Volatilidade na governança econômica devido a tensões políticas internas nos EUA.",
+        "Pressão inflacionária persistente em economias afetadas por conflitos regionais."
+      ],
+      "stability_factors": [
+        "Indicadores macroeconômicos globais (PIB, inflação e desemprego) mantiveram-se relativamente estáveis até 2025.",
+        "Ausência de sinais de alarme para recessão nos EUA no final de 2026."
+      ],
+      "instability_factors": [
+        "Escalada de tarifas comerciais entre EUA e parceiros estratégicos.",
+        "Conflitos regionais impactando a economia local e a inflação.",
+        "Incerteza sobre a autonomia institucional do Federal Reserve.",
+        "Exclusão de nações em desenvolvimento de programas de comércio internacional."
+      ],
+      "possible_consequences": [
+        "Possível retaliação comercial de parceiros afetados pelas tarifas dos EUA.",
+        "Aumento do desemprego estrutural em setores impactados pela automação.",
+        "Desaceleração do crescimento econômico global caso as tensões comerciais se expandam.",
+        "Dificuldade crescente para nações em desenvolvimento acessarem mercados globais."
+      ],
+      "cross_dimension_links": [
+        "A política (relações EUA-Canadá) impacta diretamente a economia global.",
+        "A tecnologia (automação) influencia a estabilidade do mercado de trabalho.",
+        "Conflitos regionais (Irã) afetam a estabilidade macroeconômica local."
+      ],
+      "uncertainties": [
+        "Falta de dados macroeconômicos consolidados para o ano de 2026 e 2027.",
+        "Dificuldade em prever a extensão das retaliações comerciais globais.",
+        "Impacto real da retórica política sobre as decisões efetivas do Federal Reserve."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-18c9f0653ed1279b",
+        "CLU-213c9ae9c087a2aa",
+        "CLU-290998ceb9eec3c3",
+        "CLU-2aeb11c4f4d3132c",
+        "CLU-413ce927a89d11e3",
+        "CLU-4385321a332b3d7d",
+        "CLU-4463eb2bc98c9b82",
+        "CLU-4e457105ef267dd1",
+        "CLU-b5c05be538b621c4",
+        "CLU-ba2a2124df203590",
+        "CLU-ba6a82bae80569d1",
+        "CLU-e5304bebb63e72e5",
+        "CLU-f98e7f950aeffa0b",
+        "CLU-fd86ad8301a2c024",
+        "CLU-fd95f00a72e1f15d"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2027-01-02-geopolitics",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T14:49:24+00:00",
+      "dimension": "geopolitics",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "O cenário geopolítico em 2 de janeiro de 2027 é caracterizado por uma escalada de tensões militares diretas entre EUA, Israel e Irã (CLU-b66063ef195ff620, CLU-3ba7fa6b4caebdab). Simultaneamente, a política externa dos EUA mantém uma postura agressiva através de embargos e tarifas comerciais, afetando Cuba e Canadá (CLU-af53d24f441ac17e, CLU-f98e7f950aeffa0b). A Turquia busca reposicionamento estratégico na OTAN (CLU-7f907e6a871e289a), enquanto conflitos regionais no Sudão e na Palestina continuam a gerar instabilidade humanitária e social (CLU-bc5f4fa0c2360b7a, CLU-397bc49ce8996995, CLU-f3bb4e4f91b98082).",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-b66063ef195ff620",
+          "why_relevant": "Indica conflito militar direto entre EUA, Israel e Irã."
+        },
+        {
+          "cluster_id": "CLU-f98e7f950aeffa0b",
+          "why_relevant": "Demonstra a escalada de guerras comerciais dos EUA contra aliados e rivais."
+        },
+        {
+          "cluster_id": "CLU-7f907e6a871e289a",
+          "why_relevant": "Reflete a tentativa de reajuste nas alianças de defesa entre Turquia, EUA e Rússia."
+        },
+        {
+          "cluster_id": "CLU-af53d24f441ac17e",
+          "why_relevant": "Evidencia o uso de embargos econômicos como ferramenta de pressão geopolítica."
+        },
+        {
+          "cluster_id": "CLU-397bc49ce8996995",
+          "why_relevant": "Demonstra a pressão social interna na Turquia em relação ao conflito Israel-Palestina."
+        },
+        {
+          "cluster_id": "CLU-83ff28f5888903f1",
+          "why_relevant": "Aponta para a internacionalização do conflito no Sudão através de atores externos."
+        },
+        {
+          "cluster_id": "CLU-bc5f4fa0c2360b7a",
+          "why_relevant": "Destaca a crise humanitária como fator de desestabilização regional no Sudão do Sul."
+        },
+        {
+          "cluster_id": "CLU-250edab489e49631",
+          "why_relevant": "Contrasta a retórica oficial russa com o desejo popular por paz no conflito Rússia-Ucrânia."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da beligerância direta entre potências globais e regionais no Oriente Médio.",
+        "Uso intensificado de sanções e tarifas como instrumentos primários de política externa dos EUA.",
+        "Pressão popular crescente em países da OTAN em relação ao conflito Israel-Palestina.",
+        "Internacionalização de conflitos civis africanos por meio de intervenções de terceiros."
+      ],
+      "stability_factors": [
+        "Esforços diplomáticos da Turquia para renegociar sua posição na OTAN.",
+        "Existência de canais de comunicação, ainda que sob tensão, entre potências globais."
+      ],
+      "instability_factors": [
+        "Conflito militar ativo entre EUA, Israel e Irã.",
+        "Crises humanitárias severas no Sudão e Sudão do Sul.",
+        "Escalada de guerras comerciais afetando cadeias de suprimentos globais.",
+        "Instabilidade política e social decorrente de embargos econômicos em Cuba."
+      ],
+      "possible_consequences": [
+        "Possível realinhamento da Turquia na arquitetura de segurança da OTAN.",
+        "Aprofundamento da crise humanitária no Sudão com potencial de migração em massa.",
+        "Desestabilização econômica regional devido às tarifas impostas pelos EUA ao Canadá.",
+        "Possível ampliação do conflito no Oriente Médio caso a retórica de guerra se concretize."
+      ],
+      "cross_dimension_links": [
+        "Impacto de embargos econômicos na saúde pública (Dimensão Social/Saúde).",
+        "Consequências de guerras comerciais na economia global (Dimensão Econômica).",
+        "Crises humanitárias gerando fluxos migratórios (Dimensão Demográfica)."
+      ],
+      "uncertainties": [
+        "A extensão real do envolvimento de 'partes externas' no conflito do Sudão.",
+        "A viabilidade técnica e política da Turquia retornar ao programa F-35.",
+        "A capacidade de contenção do conflito entre EUA, Israel e Irã."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-1448d8ae42c38b76",
+        "CLU-1b57f4e5e25f1896",
+        "CLU-220a06dd19022d14",
+        "CLU-250edab489e49631",
+        "CLU-397bc49ce8996995",
+        "CLU-3ba7fa6b4caebdab",
+        "CLU-7f907e6a871e289a",
+        "CLU-83ff28f5888903f1",
+        "CLU-af53d24f441ac17e",
+        "CLU-b66063ef195ff620",
+        "CLU-bc5f4fa0c2360b7a",
+        "CLU-da899d9f3a29e17b",
+        "CLU-ed45acccc3ddc625",
+        "CLU-f3bb4e4f91b98082",
+        "CLU-f98e7f950aeffa0b"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2027-01-02-technology",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T14:49:24+00:00",
+      "dimension": "technology",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "No início de 2027, o setor de tecnologia mantém o foco na otimização de custos e eficiência operacional em cibersegurança. A introdução de novas ferramentas de IA, como o MAI Cyber 2 Flash, reflete a tendência de democratizar ou tornar mais acessível a detecção de vulnerabilidades, visando reduzir barreiras financeiras para a implementação de defesas avançadas.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-11bd6c285d5c1e4a",
+          "why_relevant": "Indica um movimento corporativo para reduzir custos operacionais em cibersegurança através de IA, visando ampliar a capacidade de detecção de vulnerabilidades."
+        }
+      ],
+      "emerging_trends": [
+        "Busca por eficiência de custos em ferramentas de cibersegurança baseadas em IA.",
+        "Expansão da capacidade de detecção de vulnerabilidades através de modelos de IA mais leves ou otimizados."
+      ],
+      "stability_factors": [
+        "Continuidade do desenvolvimento de soluções de segurança por grandes players do setor tecnológico."
+      ],
+      "instability_factors": [
+        "A necessidade constante de atualização de defesas frente a ameaças cibernéticas em evolução.",
+        "Dependência de infraestruturas de IA para a manutenção da segurança digital."
+      ],
+      "possible_consequences": [
+        "Aumento da adoção de ferramentas de cibersegurança por organizações de menor porte devido à redução de custos.",
+        "Potencial aceleração na correção de vulnerabilidades em sistemas críticos."
+      ],
+      "cross_dimension_links": [
+        "A cibersegurança impacta diretamente a estabilidade de infraestruturas críticas e a proteção de dados sensíveis em outras dimensões."
+      ],
+      "uncertainties": [
+        "A eficácia real das novas ferramentas de IA em comparação com soluções legadas não foi verificada.",
+        "O impacto a longo prazo da redução de custos na qualidade da detecção de ameaças complexas é desconhecido."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-11bd6c285d5c1e4a"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2027-01-02-demography",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T14:49:24+00:00",
+      "dimension": "demography",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A análise demográfica e migratória até 2025 revela uma desaceleração no crescimento populacional global e declínios demográficos em potências como a China. O cenário migratório é caracterizado por crises humanitárias severas, com deslocamentos forçados em zonas de conflito (Iêmen, Sudão, Gaza) e alta mortalidade em rotas marítimas. A assistência a refugiados enfrenta desafios críticos devido a cortes de financiamento, enquanto nações receptoras mantêm políticas de controle de fronteiras rigorosas.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-5dfe900b76adc3bd",
+          "why_relevant": "Evidencia o deslocamento forçado e a crise humanitária no Iêmen e Gaza."
+        },
+        {
+          "cluster_id": "CLU-268581207740feb0",
+          "why_relevant": "Destaca o impacto da violência no Sudão como motor de deslocamento populacional."
+        },
+        {
+          "cluster_id": "CLU-1e55cb7ff3b39c21",
+          "why_relevant": "Indica o aumento da mortalidade em rotas migratórias marítimas."
+        },
+        {
+          "cluster_id": "CLU-aaf9484016cc37fe",
+          "why_relevant": "Registra alta mortalidade de migrantes em rotas para a Espanha."
+        },
+        {
+          "cluster_id": "CLU-4670c852774a32fc",
+          "why_relevant": "Demonstra a vulnerabilidade de refugiados devido à redução de ajuda humanitária no Quênia."
+        },
+        {
+          "cluster_id": "CLU-198bbf582cf9b5ce",
+          "why_relevant": "Reflete a postura de estados nacionais no endurecimento das políticas de fronteira."
+        }
+      ],
+      "emerging_trends": [
+        "Desaceleração do crescimento populacional global.",
+        "Contração demográfica em economias de grande escala como a China.",
+        "Aumento da letalidade em rotas migratórias irregulares.",
+        "Deterioração das condições de vida de refugiados por cortes de auxílio."
+      ],
+      "stability_factors": [
+        "Manutenção de políticas de controle de fronteiras em países desenvolvidos.",
+        "Existência de mecanismos institucionais de monitoramento de crises migratórias."
+      ],
+      "instability_factors": [
+        "Conflitos armados persistentes gerando fluxos migratórios forçados.",
+        "Crise de financiamento para assistência humanitária internacional.",
+        "Declínio populacional em nações com impacto sistêmico na economia global."
+      ],
+      "possible_consequences": [
+        "Aumento da pressão social e política em países de destino devido à migração irregular.",
+        "Possível agravamento de crises humanitárias em campos de refugiados subfinanciados.",
+        "Impactos econômicos de longo prazo decorrentes da inversão da pirâmide etária em países em declínio demográfico."
+      ],
+      "cross_dimension_links": [
+        "Conflitos armados (Geopolítica) como principal motor de deslocamento forçado.",
+        "Cortes de financiamento (Economia) afetando diretamente a sobrevivência de populações migrantes."
+      ],
+      "uncertainties": [
+        "Falta de dados precisos sobre fluxos migratórios para o período de 2026-2027.",
+        "Dificuldade em prever a duração e a escala dos conflitos que geram deslocamentos atuais.",
+        "Impacto real das mudanças demográficas na produtividade econômica global a curto prazo."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-02263e772ea4341b",
+        "CLU-08432990346cdccd",
+        "CLU-0be09be75c54c8ce",
+        "CLU-1731335114284730",
+        "CLU-198bbf582cf9b5ce",
+        "CLU-1e55cb7ff3b39c21",
+        "CLU-268581207740feb0",
+        "CLU-35a4490c4114920e",
+        "CLU-4670c852774a32fc",
+        "CLU-5dfe900b76adc3bd",
+        "CLU-7a87fde844085095",
+        "CLU-aaf9484016cc37fe",
+        "CLU-dc12e3f0b69cde60",
+        "CLU-e07dd21f0c7e4ab2",
+        "CLU-e0da4ef4545bbb67"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2027-01-02-environment",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T14:49:24+00:00",
+      "dimension": "environment",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A situação atual em 2027 é marcada por uma forte correlação entre tensões geopolíticas e a segurança energética global. Conflitos no Estreito de Hormuz, envolvendo ataques a petroleiros e infraestruturas, têm gerado volatilidade imediata nos preços do petróleo. Paralelamente, desastres naturais ligados a fenômenos climáticos, como o El Niño, continuam a causar danos ambientais e a comprometer a integridade de infraestruturas de recursos naturais. A pressão sobre os custos de energia para o consumidor final também é observada.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-89d465f948175e17",
+          "why_relevant": "Relata mortes e vazamentos de óleo decorrentes de conflitos no Estreito de Hormuz."
+        },
+        {
+          "cluster_id": "CLU-478d159f6d7dd435",
+          "why_relevant": "Indica ataques a instalações energéticas na Arábia Saudita e ameaças a portos no Mar Vermelho."
+        },
+        {
+          "cluster_id": "CLU-cfbd8db5233eebb9",
+          "why_relevant": "Documenta vazamento de óleo causado por chuvas extremas ligadas ao El Niño no Equador."
+        },
+        {
+          "cluster_id": "CLU-faba6479b49684db",
+          "why_relevant": "Demonstra a alta sensibilidade dos preços do petróleo a tensões geopolíticas envolvendo o Irã."
+        },
+        {
+          "cluster_id": "CLU-b09d9e1e312d8fe0",
+          "why_relevant": "Confirma danos a petroleiro após colisão com mina marítima no Estreito de Hormuz."
+        },
+        {
+          "cluster_id": "CLU-8a7a44edec5bd593",
+          "why_relevant": "Reflete o aumento nos custos de energia para o consumidor final."
+        },
+        {
+          "cluster_id": "CLU-79ec13779d86753b",
+          "why_relevant": "Aponta para a redução do suprimento global de água devido às mudanças climáticas."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da volatilidade nos preços globais de energia devido a conflitos regionais.",
+        "Vulnerabilidade crescente de infraestruturas energéticas críticas a ataques assimétricos.",
+        "Impacto de eventos climáticos extremos na integridade de infraestruturas de recursos naturais.",
+        "Pressão inflacionária sobre custos de energia para o consumidor."
+      ],
+      "stability_factors": [
+        "Existência de cessar-fogos temporários, como o observado entre Rússia e Ucrânia (CLU-4aa8f5e307da69bc)."
+      ],
+      "instability_factors": [
+        "Conflitos militares ativos em regiões estratégicas de trânsito de petróleo.",
+        "Uso de minas marítimas e ataques a infraestruturas energéticas.",
+        "Eventos climáticos extremos que danificam ativos ambientais e industriais.",
+        "Retórica beligerante entre potências globais e regionais."
+      ],
+      "possible_consequences": [
+        "Interrupções prolongadas no fornecimento global de petróleo.",
+        "Aumento persistente da inflação energética global.",
+        "Danos ambientais de longo prazo decorrentes de vazamentos de óleo em zonas de conflito.",
+        "Escassez de recursos hídricos afetando a segurança alimentar e energética."
+      ],
+      "cross_dimension_links": [
+        "Geopolítica: A instabilidade militar afeta diretamente a segurança energética.",
+        "Economia: A volatilidade dos preços de energia impacta as perspectivas econômicas globais.",
+        "Clima: Mudanças climáticas afetam a disponibilidade de recursos naturais essenciais."
+      ],
+      "uncertainties": [
+        "A extensão real dos danos ambientais causados pelos vazamentos de óleo não está quantificada.",
+        "A duração dos conflitos no Estreito de Hormuz é imprevisível.",
+        "A capacidade de resposta das infraestruturas energéticas a ataques futuros é incerta."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-478d159f6d7dd435",
+        "CLU-4aa8f5e307da69bc",
+        "CLU-79ec13779d86753b",
+        "CLU-89d465f948175e17",
+        "CLU-8a53d2a3fa6ac696",
+        "CLU-8a7a44edec5bd593",
+        "CLU-8c0f35078a679e62",
+        "CLU-af4a28e9fa0c4793",
+        "CLU-b09d9e1e312d8fe0",
+        "CLU-b5c05be538b621c4",
+        "CLU-cfbd8db5233eebb9",
+        "CLU-e5304bebb63e72e5",
+        "CLU-e5fb855eeb73ef47",
+        "CLU-faba6479b49684db",
+        "CLU-fea2c35370b9a461"
+      ],
+      "dropped_event_ids": []
+    },
+    {
+      "id": "AN-2027-01-02-society",
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T14:49:24+00:00",
+      "dimension": "society",
+      "status": "ok",
+      "model": "gemini-3.1-flash-lite",
+      "summary": "A dimensão social e institucional em 2 de janeiro de 2027 é marcada por uma crescente instabilidade manifestada através de protestos civis, polarização política e crises humanitárias agravadas por restrições financeiras e logísticas. Em Israel, a polarização política tem levado a confrontos violentos entre manifestantes e forças de segurança. Simultaneamente, em diversas regiões, a escassez de suprimentos e a instabilidade econômica estão catalisando revoltas populares e mobilizações de segurança, enquanto agências internacionais enfrentam dificuldades operacionais para mitigar crises humanitárias em países como Sudão, Haiti e Afeganistão.",
+      "relevant_events": [
+        {
+          "cluster_id": "CLU-00a1474bce30efc7",
+          "why_relevant": "Demonstra a escalada de violência em protestos anti-governo em Israel."
+        },
+        {
+          "cluster_id": "CLU-3075c5f507164c29",
+          "why_relevant": "Evidencia confrontos diretos entre manifestantes pró-governo e a polícia, indicando aprofundamento da polarização social."
+        },
+        {
+          "cluster_id": "CLU-20f5a437d72f524f",
+          "why_relevant": "Reflete a resposta estatal de mobilização de forças de segurança frente a divisões internas e crise econômica no Irã."
+        },
+        {
+          "cluster_id": "CLU-e4d25162a52ed35c",
+          "why_relevant": "Ilustra como restrições logísticas e de abastecimento geram descontentamento social imediato."
+        },
+        {
+          "cluster_id": "CLU-6b97067e4f848079",
+          "why_relevant": "Demonstra o engajamento de estudantes em pautas de política externa, expandindo o escopo de protestos locais."
+        },
+        {
+          "cluster_id": "CLU-d8dd890f2af1ba3b",
+          "why_relevant": "Indica a falha de instituições humanitárias em atender populações vulneráveis devido à falta de financiamento."
+        },
+        {
+          "cluster_id": "CLU-338e10a98f218c1f",
+          "why_relevant": "Registra a resistência social organizada contra políticas de desarmamento em contextos de instabilidade."
+        },
+        {
+          "cluster_id": "CLU-1fb1793e6abdc7a7",
+          "why_relevant": "Destaca o impacto de decisões geopolíticas externas na estabilidade socioeconômica de nações dependentes de remessas."
+        }
+      ],
+      "emerging_trends": [
+        "Aumento da violência física em manifestações políticas domésticas.",
+        "Mobilização de forças de segurança como resposta primária a crises econômicas e divisões internas.",
+        "Expansão de protestos estudantis para temas de geopolítica internacional.",
+        "Degradação da capacidade de resposta de agências humanitárias por déficit de financiamento."
+      ],
+      "stability_factors": [
+        "Modernização institucional e de treinamento de forças de segurança (ex: Tamil Nadu Police Academy).",
+        "Continuidade de processos eleitorais como mecanismo de transição de poder (ex: Sérvia)."
+      ],
+      "instability_factors": [
+        "Polarização política extrema levando a confrontos violentos.",
+        "Gargalos logísticos e de abastecimento de bens básicos.",
+        "Restrições financeiras internacionais afetando a resiliência de populações vulneráveis.",
+        "Desconfiança pública em relação a narrativas estatais sobre segurança e propaganda."
+      ],
+      "possible_consequences": [
+        "Aumento da repressão estatal em resposta a revoltas populares.",
+        "Agravamento de crises humanitárias em zonas de conflito devido à retirada ou ineficiência de ajuda internacional.",
+        "Radicalização de movimentos sociais em resposta à escassez de bens de consumo.",
+        "Instabilidade política prolongada em regimes com divisões internas profundas."
+      ],
+      "cross_dimension_links": [
+        "Impacto da economia (remessas, suprimentos) na coesão social.",
+        "Influência da geopolítica (ataques, sanções) na mobilização de protestos internos."
+      ],
+      "uncertainties": [
+        "A extensão real da capacidade de controle estatal em países com revoltas em curso.",
+        "O impacto de longo prazo da retirada de forças de paz em zonas de conflito.",
+        "A eficácia das medidas de modernização policial frente ao aumento da agitação social."
+      ],
+      "insufficient_evidence": false,
+      "input_cluster_ids": [
+        "CLU-00a1474bce30efc7",
+        "CLU-08f23fb1fd72de29",
+        "CLU-0bc6efee3ef85062",
+        "CLU-1fb1793e6abdc7a7",
+        "CLU-20f5a437d72f524f",
+        "CLU-3075c5f507164c29",
+        "CLU-338e10a98f218c1f",
+        "CLU-3ea8389cdcd869f2",
+        "CLU-61bff26df5b4549c",
+        "CLU-6b97067e4f848079",
+        "CLU-7beeceff18133ad6",
+        "CLU-adc3795ba039f850",
+        "CLU-d8dd890f2af1ba3b",
+        "CLU-e4d25162a52ed35c",
+        "CLU-e643e46680192e54"
+      ],
+      "dropped_event_ids": []
     }
   ]
 }
