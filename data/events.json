@@ -82012,6 +82012,2081 @@
       "published_at": "2027-01-01T21:49:52+00:00",
       "collected_at": "2027-01-02T06:06:00+00:00",
       "metadata": {}
+    },
+    {
+      "id": "EVT-359267d507616595",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel target Iran leaders as Tehran retaliation kills at least 16 across Gulf",
+      "summary": "",
+      "source": "csmonitor.com",
+      "domain": "csmonitor.com",
+      "url": "https://www.csmonitor.com/World/Middle-East/2027/0102/israel-iran-trump-war-tehran-gulf",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ee910cdb0a771552",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Cubans Facing Deportation Are Stuck in Limbo as Havana Shuts the Door on All U . S . Return Flights",
+      "summary": "",
+      "source": "latintimes.com",
+      "domain": "latintimes.com",
+      "url": "https://www.latintimes.com/homan-cubans-removal-orders-africa-south-america-603729",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a49af8ece02fead3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "bridportnews.co.uk",
+      "domain": "bridportnews.co.uk",
+      "url": "https://www.bridportnews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b31a1dab866544e7",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "thurrockgazette.co.uk",
+      "domain": "thurrockgazette.co.uk",
+      "url": "https://www.thurrockgazette.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2cd0ee05dc46e6c5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Bengaluru BMTC awards contracts for all 4 , 500 electric buses under PM E - DRIVE scheme",
+      "summary": "",
+      "source": "moneycontrol.com",
+      "domain": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/india/bengaluru-s-bmtc-awards-contracts-for-all-4-500-electric-buses-under-pm-e-drive-scheme-14115430.html",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d4ed21a2d6da685c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "LIVE : Trump holds press conference hours after US launches strikes on Iran",
+      "summary": "",
+      "source": "westernmassnews.com",
+      "domain": "westernmassnews.com",
+      "url": "https://www.westernmassnews.com/2027/01/02/iran-war-reignited-with-overnight-strikes-us-israel",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e2606e3ba05517e2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Commerce Department uncertainty may hinder rural grocery stores in need of funding",
+      "summary": "",
+      "source": "thedickinsonpress.com",
+      "domain": "thedickinsonpress.com",
+      "url": "https://www.thedickinsonpress.com/news/north-dakota/commerce-department-uncertainty-may-hinder-rural-grocery-stores-in-need-of-funding",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-88ce5d5f3efaf532",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Ageing pancreatic cells may raise Type 2 Diabetes risk , new study finds",
+      "summary": "",
+      "source": "news.webindia123.com",
+      "domain": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/Health/20270102/4539775.html",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-843923779c31bf34",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "newsshopper.co.uk",
+      "domain": "newsshopper.co.uk",
+      "url": "https://www.newsshopper.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-52bcfb635bb9b652",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "burnhamandhighbridgeweeklynews.co.uk",
+      "domain": "burnhamandhighbridgeweeklynews.co.uk",
+      "url": "https://www.burnhamandhighbridgeweeklynews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df4de5378377ea83",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trump To Address Nation After US - Israeli Strike Blitz Across Iran , Mother Of All Bombs Unleashed",
+      "summary": "",
+      "source": "zerohedge.com",
+      "domain": "zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/trump-address-nation-after-us-israeli-strike-blitz-across-iran-mother-all-bombs",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf008b4ba2b7f495",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "dailyecho.co.uk",
+      "domain": "dailyecho.co.uk",
+      "url": "https://www.dailyecho.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f7556500e12a6845",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "worcesternews.co.uk",
+      "domain": "worcesternews.co.uk",
+      "url": "https://www.worcesternews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cab6065b1ec13847",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel attack Iran : What do we know so far ?",
+      "summary": "",
+      "source": "middleeasteye.net",
+      "domain": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Israel",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1b1f1d2b9a82fae8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Everyone Chasing Homes in Tennessee - Smart Homeowners Are Quietly Buying Here Instead",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/everyones-chasing-homes-tennessee-smart-130000000.html",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-faddce484b99b9de",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "After Grand Meadow fire , mental health professionals support first responders",
+      "summary": "",
+      "source": "postbulletin.com",
+      "domain": "postbulletin.com",
+      "url": "https://www.postbulletin.com/news/local/after-grand-meadow-fire-mental-health-professionals-support-first-responders",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-55f98dc0d5614004",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel launch massive missile and drone strikes against Iran – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+      "summary": "",
+      "source": "thestatesmanonline.com",
+      "domain": "thestatesmanonline.com",
+      "url": "https://thestatesmanonline.com/us-and-israel-launch-massive-missile-and-drone-strikes-against-iran",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-00c23bafc8368fdd",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "cravenherald.co.uk",
+      "domain": "cravenherald.co.uk",
+      "url": "https://www.cravenherald.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ffce969d2b0543cc",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel target Iran leaders as Tehran retaliation kills at least 16 across the Gulf | Wires",
+      "summary": "",
+      "source": "weny.com",
+      "domain": "weny.com",
+      "url": "https://www.weny.com/wires/us-and-israel-target-iran-s-leaders-as-tehrans-retaliation-kills-at-least-16-across/article_64edac39-8991-5247-88cf-11d84b8b475c.html",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4a7e3813d164bafe",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Ahead of U . P . polls , Shia community seeks greater political representation",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/ahead-of-up-polls-shia-community-seeks-greater-political-representation/article71883539.ece",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-581e23fed44ca149",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Five cheetah cubs born at Kuno National Park ; India cheetah population reaches 68",
+      "summary": "",
+      "source": "newdelhitimes.com",
+      "domain": "newdelhitimes.com",
+      "url": "https://www.newdelhitimes.com/five-cheetah-cubs-born-at-kuno-national-park-indias-cheetah-population-reaches-68",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-39177867fe48400d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel launch joint strikes against Iran",
+      "summary": "",
+      "source": "chicoer.com",
+      "domain": "chicoer.com",
+      "url": "https://www.chicoer.com/2027/01/02/us-iran-strikes",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-08e784c9bd81e8ba",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Over 71 , 000 Appointment Letters Issued in 21st Rozgar Mela",
+      "summary": "",
+      "source": "heraldgoa.in",
+      "domain": "heraldgoa.in",
+      "url": "https://www.heraldgoa.in/goa/over-71000-appointment-letters-issued-in-21st-rozgar-mela/500925",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f3b7d92629a6443e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Households 65 and Older Moving to Florida Reported About $179 , 600 in Income on Average . The Ones Leaving Reported About $112 , 100",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/households-65-older-moving-florida-134141000.html",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e93150a68c75854",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Put Ghana before politics , personal interests – citizens urged – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/02/put-ghana-before-politics-personal-interests-citizens-urged-109",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af6a615d18e8ee80",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "london-now.co.uk",
+      "domain": "london-now.co.uk",
+      "url": "https://www.london-now.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-82a989d17698f456",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Met Office issue new snow warning covering the whole of Scotland",
+      "summary": "",
+      "source": "dailyrecord.co.uk",
+      "domain": "dailyrecord.co.uk",
+      "url": "https://www.dailyrecord.co.uk/news/scottish-news/met-office-issue-new-snow-38031760",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2cc8613aea947b3c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Reaction to renewed US and Israeli strikes on Iran",
+      "summary": "",
+      "source": "aol.com",
+      "domain": "aol.com",
+      "url": "https://www.aol.com/articles/reaction-renewed-us-israeli-strikes-110041000.html",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-775df22492d5155c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "6 Things That Made Flannery OConnor a Great Catholic Writer | National Catholic Register",
+      "summary": "",
+      "source": "ncregister.com",
+      "domain": "ncregister.com",
+      "url": "https://www.ncregister.com/commentaries/simonson-flannery-oconnor-six-things",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df59a2c9376ab81f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Storm Eric weather warning for ice as parts of Scotland to dip to - 10C overnight",
+      "summary": "",
+      "source": "dailyrecord.co.uk",
+      "domain": "dailyrecord.co.uk",
+      "url": "https://www.dailyrecord.co.uk/news/scottish-news/storm-eric-weather-warning-ice-38031683",
+      "published_at": "2027-01-02T15:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-df125aa9d28dd8f9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Kenya clinic mental health gap leaves patients without care or drugs",
+      "summary": "",
+      "source": "hapakenya.com",
+      "domain": "hapakenya.com",
+      "url": "https://hapakenya.com/2027/01/02/kenyas-clinic-mental-health-gap-leaves-patients-without-care-or-drugs",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Kenya",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2072a66a193fc699",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "LIVE : Trump holds press conference hours after US launches strikes on Iran",
+      "summary": "",
+      "source": "wandtv.com",
+      "domain": "wandtv.com",
+      "url": "https://www.wandtv.com/2027/01/02/iran-war-reignited-with-overnight-strikes-us-israel",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-680d63351bf09596",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday , health ministry says",
+      "summary": "",
+      "source": "khqa.com",
+      "domain": "khqa.com",
+      "url": "https://www.khqa.com/news/nation-world/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday-health-ministry-says/article_0c796ddf-15c1-585e-9d7c-543bdff6b461.html",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-af4b497f01838d76",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "countypress.co.uk",
+      "domain": "countypress.co.uk",
+      "url": "https://www.countypress.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c7a004ec80642b68",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "chardandilminsternews.co.uk",
+      "domain": "chardandilminsternews.co.uk",
+      "url": "https://www.chardandilminsternews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-cf7de4255d241698",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Universal childcare could fill Virginia empty classrooms",
+      "summary": "",
+      "source": "dailyprogress.com",
+      "domain": "dailyprogress.com",
+      "url": "https://dailyprogress.com/opinion/column/article_548ce7c2-8aa8-5b18-94ab-cf5dec14ed81.html",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae73797760b60984",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "U . S ., Israel launch a wave of deadly strikes , targeting Iran leaders and key nuclear site",
+      "summary": "",
+      "source": "latimes.com",
+      "domain": "latimes.com",
+      "url": "https://www.latimes.com/politics/story/2027-01-02/u-s-israel-launch-wave-of-deadly-strikes-targeting-iran-leaders-key-nuclear-site",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3376e41e910d2ce6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Ukraine - Russia New Year Truce Ends Amid Fresh Ceasefire Violations",
+      "summary": "",
+      "source": "opinionnigeria.com",
+      "domain": "opinionnigeria.com",
+      "url": "https://www.opinionnigeria.com/ukraine-russia-trade-accusations-as-new-year-ceasefire-ends-16-civilians-reportedly-killed",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Nigeria",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6562e122bc2048f5",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Sofia Vergara commands attention in low - cut semi - sheer dress as she parties hard on NYE",
+      "summary": "",
+      "source": "hellomagazine.com",
+      "domain": "hellomagazine.com",
+      "url": "https://www.hellomagazine.com/us/944015/sofia-vergara-commands-attention-low-cut-dress-parties-hard-nye-vacation",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3f31ca7b3a77c51b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "thetelegraphandargus.co.uk",
+      "domain": "thetelegraphandargus.co.uk",
+      "url": "https://www.thetelegraphandargus.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9e6a1009df563a55",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "messengernewspapers.co.uk",
+      "domain": "messengernewspapers.co.uk",
+      "url": "https://www.messengernewspapers.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-f30f2dbe7210e8a8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "LIVE : Trump holds press conference hours after US launches strikes on Iran",
+      "summary": "",
+      "source": "fox5vegas.com",
+      "domain": "fox5vegas.com",
+      "url": "https://www.fox5vegas.com/2027/01/02/iran-war-reignited-with-overnight-strikes-us-israel",
+      "published_at": "2027-01-02T14:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-96b82c0d5d44ef52",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "summary": "",
+      "source": "dailypress.com",
+      "domain": "dailypress.com",
+      "url": "https://www.dailypress.com/2027/01/01/trump-jusitfies-new-iran-strikes",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d196377e0a961cb3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Tunseth wants to strengthen Kenai Peninsula services without raising taxes",
+      "summary": "",
+      "source": "homernews.com",
+      "domain": "homernews.com",
+      "url": "https://www.homernews.com/2027/01/02/tunseth-wants-to-strengthen-kenai-peninsula-services-without-raising-taxes",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-9de3c850a597e8ca",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "hertsad.co.uk",
+      "domain": "hertsad.co.uk",
+      "url": "https://www.hertsad.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd557671729e310f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US , Israel target Iran leaders , escalating unpopular war as Tehran retaliates across region",
+      "summary": "",
+      "source": "newindianexpress.com",
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/world/2027/Jan/02/us-israel-target-irans-leaders-escalating-unpopular-war-as-tehran-retaliates-across-region",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-78f4354924085efb",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "7 shocking NBA stars who could be traded after Anthony Davis",
+      "summary": "",
+      "source": "fansided.com",
+      "domain": "fansided.com",
+      "url": "https://fansided.com/nba/7-shocking-nba-stars-who-could-be-traded-after-anthony-davis",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-17faaff79e41e895",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Spain Likely PM Has 10 Votes to Spare",
+      "summary": "",
+      "source": "riotimesonline.com",
+      "domain": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/feijoo-has-ten-votes-to-spare-as-vox-hedges-on-cabinet",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Brazil",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-65f16cee1ef45db9",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "This is the defining economic policy debate of our time",
+      "summary": "",
+      "source": "hawaiitribune-herald.com",
+      "domain": "hawaiitribune-herald.com",
+      "url": "https://www.hawaiitribune-herald.com/2027/01/02/opinion/this-is-the-defining-economic-policy-debate-of-our-time",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-da9f87e0a38b06a8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "ALTERNATE ENERGY : At the Crossroads : AI and date centers in a nutshell",
+      "summary": "",
+      "source": "fltimes.com",
+      "domain": "fltimes.com",
+      "url": "https://www.fltimes.com/news/environment/alternate-energy-at-the-crossroads-ai-and-date-centers-in-a-nutshell/article_c1b332f4-b763-4c2e-b7d8-4c65928da822.html",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-86e8644e5bd180f6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US - Iran news today : US , Israel target Iran leaders as Tehran retaliation kills at least 16 across Gulf",
+      "summary": "",
+      "source": "abc7.com",
+      "domain": "abc7.com",
+      "url": "https://abc7.com/post/us-iran-news-today-embassy-doha-damaged-drone-attack-conflict-spreads-gulf-region/20222028",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ae5f3dca73a596a6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "U . S . embassy in Saudi Arabia was on fire after being struck in attack",
+      "summary": "",
+      "source": "jcpost.com",
+      "domain": "jcpost.com",
+      "url": "https://jcpost.com/posts/a4e3e18f-3273-45af-8193-e79df90cf152",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-62c675d37b4f36a2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Transparency must be there ; its absence leads to speculation , Justice Kathpalia",
+      "summary": "",
+      "source": "indiagazette.com",
+      "domain": "indiagazette.com",
+      "url": "http://www.indiagazette.com/news/279539161/transparency-must-be-there-its-absence-leads-to-speculation-justice-kathpalia",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5e2c809d6753c76a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "WRITE ON : All those holiday organ recital | Opinion",
+      "summary": "",
+      "source": "fltimes.com",
+      "domain": "fltimes.com",
+      "url": "https://www.fltimes.com/opinion/write-on-all-those-holiday-organ-recitals/article_96db3c6d-c1d7-4979-a732-472cc73a3cdf.html",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ec717254ffc9ea9d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Put Ghana before politics , personal interests – citizens urged – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/02/put-ghana-before-politics-personal-interests-citizens-urged-107",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ebb5696f5b5aff82",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "BIGGER PICTURE , Part 2 : Sadly , Happy Tails may be in critical condition",
+      "summary": "",
+      "source": "fltimes.com",
+      "domain": "fltimes.com",
+      "url": "https://www.fltimes.com/opinion/bigger-picture-part-2-sadly-happy-tails-may-be-in-critical-condition/article_c7dcd41f-01d4-49ff-a471-71e264dcbc3a.html",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-517f5f829ba105b8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "summary": "",
+      "source": "aljazeera.com",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again",
+      "published_at": "2027-01-02T14:30:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fee987214092a8d2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trumpiana : Lion King , lame duck , angry bird , mad emperor !",
+      "summary": "",
+      "source": "americanbazaaronline.com",
+      "domain": "americanbazaaronline.com",
+      "url": "https://americanbazaaronline.com/2027/01/02/trumpiana-lion-king-lame-duck-angry-bird-mad-emperor-495869",
+      "published_at": "2027-01-02T14:15:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-4d47b7206ccc1b71",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Iran internet falls to 2 % of normal as US and Israeli strikes resume",
+      "summary": "",
+      "source": "thenextweb.com",
+      "domain": "thenextweb.com",
+      "url": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink",
+      "published_at": "2027-01-02T14:15:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-30f2c5700900ee2b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Desperate pelicans face danger looking for food that scarce because of El Niño – Macomb Daily",
+      "summary": "",
+      "source": "macombdaily.com",
+      "domain": "macombdaily.com",
+      "url": "https://www.macombdaily.com/2027/01/02/desperate-pelicans-face-danger-looking-for-food-thats-scarce-because-of-el-nino",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1f1b6df731a5f301",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Deb Haaland agenda faces New Mexico economic and population challenges",
+      "summary": "",
+      "source": "abqjournal.com",
+      "domain": "abqjournal.com",
+      "url": "https://www.abqjournal.com/data/haalands-agenda-faces-new-mexicos-low-rankings/3192080",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-bbc6b5ec21c73fb6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Some of TalkTalk united kingdom broadband users could face changes in 2027 after BT buy",
+      "summary": "",
+      "source": "ispreview.co.uk",
+      "domain": "ispreview.co.uk",
+      "url": "https://www.ispreview.co.uk/index.php/2027/01/some-of-talktalks-uk-broadband-users-could-face-changes-in-2027-after-bt-buy.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-3e8ea600b729ee0a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "borehamwoodtimes.co.uk",
+      "domain": "borehamwoodtimes.co.uk",
+      "url": "https://www.borehamwoodtimes.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0932a242fe8f576a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "lynnnews.co.uk",
+      "domain": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/fresh-snow-and-ice-warnings-issued-across-uk-by-met-office-176135",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5b26bc56b8928454",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Congress sets up seven - member task force on delimitation , Ajay Maken to head panel",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/congress-sets-up-seven-member-task-force-on-delimitation-ajay-maken-to-head-panel/article71883441.ece",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-511c720ee7e43094",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Milton Gord Krantz reflects on long and winding career",
+      "summary": "",
+      "source": "insidehalton.com",
+      "domain": "insidehalton.com",
+      "url": "https://www.insidehalton.com/news/former-milton-mayor-gord-krantz-reflects/article_c6952be4-fc03-5382-b49e-22984e5c9773.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b854da3177503982",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel target Iran leaders as Tehran retaliation kills at least 16 across the Gulf",
+      "summary": "",
+      "source": "toronto.citynews.ca",
+      "domain": "toronto.citynews.ca",
+      "url": "https://toronto.citynews.ca/2027/01/02/us-and-israel-target-irans-leaders-as-iranian-drone-debris-kills-12-in-saudi-arabia",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5dca4f8642c0ce8b",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Greece Labor Market : Six Changes Coming In 2027",
+      "summary": "",
+      "source": "in.gr",
+      "domain": "in.gr",
+      "url": "https://www.in.gr/2027/01/02/english-edition/greeces-labor-market-six-changes-coming-in-2027",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Greece",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-fd6698999ebe708f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Nearly 100 people killed , 389 wounded , in U . S . and Israeli strikes in Iran Saturday , Iran health ministry says | Nation & World",
+      "summary": "",
+      "source": "newschannel20.com",
+      "domain": "newschannel20.com",
+      "url": "https://www.newschannel20.com/news/nation-world/nearly-100-people-killed-389-wounded-in-u-s-and-israeli-strikes-in-iran-saturday/article_4cce8698-fc02-57e4-aa5d-8a4c981fcb48.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-ea3bc809244694db",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Iran … continuity of leadership and the test of decision - making | Manal El - Zobaidi",
+      "summary": "",
+      "source": "middle-east-online.com",
+      "domain": "middle-east-online.com",
+      "url": "https://middle-east-online.com/en/iran%e2%80%a6-continuity-leadership-and-test-decision-making",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Iraq",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-eca29fe41c3de496",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "bordertelegraph.com",
+      "domain": "bordertelegraph.com",
+      "url": "https://www.bordertelegraph.com/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-959748c88e88dd23",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Bruyère Health Foundation : Specialized care for aging and complex patients",
+      "summary": "",
+      "source": "obj.ca",
+      "domain": "obj.ca",
+      "url": "https://obj.ca/bruyere-health-foundation-giving-guide-2026",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d5ec7e94205c076d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "glasgowtimes.co.uk",
+      "domain": "glasgowtimes.co.uk",
+      "url": "https://www.glasgowtimes.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-6490a34e2d4e1a9d",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "northsomersettimes.co.uk",
+      "domain": "northsomersettimes.co.uk",
+      "url": "https://www.northsomersettimes.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-122ceb73933d7483",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "kidderminstershuttle.co.uk",
+      "domain": "kidderminstershuttle.co.uk",
+      "url": "https://www.kidderminstershuttle.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-c4a08af1a9382600",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Rent control is still a bad idea for Wisconsin",
+      "summary": "",
+      "source": "madison.com",
+      "domain": "madison.com",
+      "url": "https://madison.com/opinion/column/article_89b29795-aba8-4916-94a4-d0b1bee00ffe.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-32162f0563662d2c",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Iran strikes back as officials vow crushing response to new US - Israeli aggression",
+      "summary": "",
+      "source": "presstv.co.uk",
+      "domain": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2027/01/02/784648/us-israeli-aggression-against-iran-triggers-regional-escalation-as-tehran-launches-retaliatory-opera%20class=column-beyond-headlines-h-p",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-e0288de624b01ec4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Put Ghana before politics , personal interests – citizens urged – Ghanamma . com",
+      "summary": "",
+      "source": "ghanamma.com",
+      "domain": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/02/put-ghana-before-politics-personal-interests-citizens-urged-105",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Ghana",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a04404e1ae48e386",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Self - enumeration for Census 2027 in Salem from January 10",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/self-enumeration-for-census-2027-in-salem-from-january-10/article71883210.ece",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-795dd029ba1eb502",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "dudleynews.co.uk",
+      "domain": "dudleynews.co.uk",
+      "url": "https://www.dudleynews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-dc91321b1008f606",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Tom Hauf on the Campbell Conversations",
+      "summary": "",
+      "source": "wrvo.org",
+      "domain": "wrvo.org",
+      "url": "https://www.wrvo.org/podcast/tuned-to-yesterday/2027-01-02/tom-hauf-on-the-campbell-conversations",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-671e501377bd4de4",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Trump cites threat of aerosolized fentanyl , chemical weapons in justifying new Iran strikes",
+      "summary": "",
+      "source": "fox8live.com",
+      "domain": "fox8live.com",
+      "url": "https://www.fox8live.com/2027/01/02/trump-cites-threat-aerosolized-fentanyl-chemical-weapons-justifying-new-iran-strikes-2",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0ecce1851a7642ba",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "basingstokegazette.co.uk",
+      "domain": "basingstokegazette.co.uk",
+      "url": "https://www.basingstokegazette.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-d32c89d274653d66",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "stourbridgenews.co.uk",
+      "domain": "stourbridgenews.co.uk",
+      "url": "https://www.stourbridgenews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-63bc2578be4c3bbd",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "malverngazette.co.uk",
+      "domain": "malverngazette.co.uk",
+      "url": "https://www.malverngazette.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-0a0fe2b51c907c47",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "stroudnewsandjournal.co.uk",
+      "domain": "stroudnewsandjournal.co.uk",
+      "url": "https://www.stroudnewsandjournal.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2f80590894257af2",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "A churchyard encampment was torn down . Community endured",
+      "summary": "",
+      "source": "niagarafallsreview.ca",
+      "domain": "niagarafallsreview.ca",
+      "url": "https://www.niagarafallsreview.ca/opinion/contributors/i-got-to-know-the-people-living-in-the-encampment-on-the-grounds-of-my-church-until-it-was-cleared-i-want-you-to-know-them-too/article_aee07941-4797-57da-b95a-60d7fca15393.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "Canada",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-652c3588ed1d27be",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "U . S . embassy in Saudi Arabia was on fire after being struck in attack",
+      "summary": "",
+      "source": "littleapplepost.com",
+      "domain": "littleapplepost.com",
+      "url": "https://littleapplepost.com/posts/a4e3e18f-3273-45af-8193-e79df90cf152",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-5d635da28920dd05",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/white-house-intelligence-release-offers-131523000.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-024b552c51fc1a9f",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Cuba diplomatic rupture with Washington fuels fears of a devastating Caribbean conflict - London Business News",
+      "summary": "",
+      "source": "londonlovesbusiness.com",
+      "domain": "londonlovesbusiness.com",
+      "url": "https://londonlovesbusiness.com/cubas-diplomatic-rupture-with-washington-fuels-fears-of-a-devastating-caribbean-conflict",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-b07fe041ed99708e",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "wandsworthguardian.co.uk",
+      "domain": "wandsworthguardian.co.uk",
+      "url": "https://www.wandsworthguardian.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a404fa139c0953f3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US , Israel relaunch campaign against Iran ; Israel says it targeted Iran supreme leader",
+      "summary": "",
+      "source": "dakotanewsnow.com",
+      "domain": "dakotanewsnow.com",
+      "url": "https://www.dakotanewsnow.com/2027/01/02/iran-war-reignited-with-overnight-strikes-us-israel",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-a455375444ba9d21",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "The new Congress will count more nonreligious members",
+      "summary": "",
+      "source": "muscatinejournal.com",
+      "domain": "muscatinejournal.com",
+      "url": "https://muscatinejournal.com/news/nation-world/government-politics/article_9e406db8-dbb2-5829-aa13-8702fffe29c8.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-27839edb87286b35",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "northwichguardian.co.uk",
+      "domain": "northwichguardian.co.uk",
+      "url": "https://www.northwichguardian.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-2669c177f29e7477",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Met Office issues new snow and ice warnings for large parts of united kingdom",
+      "summary": "",
+      "source": "aol.co.uk",
+      "domain": "aol.co.uk",
+      "url": "https://www.aol.co.uk/articles/met-office-issues-snow-ice-132051000.html",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-7736e01849141fc8",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "halesowennews.co.uk",
+      "domain": "halesowennews.co.uk",
+      "url": "https://www.halesowennews.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1a8c21bcabe1c8d3",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Poland braces for escalating Russian hybrid warfare as fears grow of wider NATO confrontation - London Business News",
+      "summary": "",
+      "source": "londonlovesbusiness.com",
+      "domain": "londonlovesbusiness.com",
+      "url": "https://londonlovesbusiness.com/poland-braces-for-escalating-russian-hybrid-warfare-as-fears-grow-of-wider-nato-confrontation",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-101504be521393cf",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "No dearth of funds to tackle drinking water crisis in Yadgir : Minister Sharan Prakash Patil",
+      "summary": "",
+      "source": "thehindu.com",
+      "domain": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/karnataka/no-dearth-of-funds-to-tackle-drinking-water-crisis-in-yadgir-minister-sharan-prakash-patil/article71883467.ece",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "India",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-8e47d118ee80fa6a",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+      "summary": "",
+      "source": "kimt.com",
+      "domain": "kimt.com",
+      "url": "https://www.kimt.com/news/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-again/article_616c0078-7cc1-448b-84dc-79ebe792a51d.html",
+      "published_at": "2027-01-02T13:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United States",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-1bb5367a81d583d6",
+      "collector": "gdelt",
+      "category_hint": "demography",
+      "title": "Fresh snow and ice warnings issued across united kingdom by Met Office",
+      "summary": "",
+      "source": "yorkpress.co.uk",
+      "domain": "yorkpress.co.uk",
+      "url": "https://www.yorkpress.co.uk/news/national/26860505.fresh-snow-ice-warnings-issued-across-uk-met-office",
+      "published_at": "2027-01-02T13:45:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {
+        "source_country": "United Kingdom",
+        "language": "English"
+      }
+    },
+    {
+      "id": "EVT-98c417836c016fc7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T13:33:15+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-2ddba383f4448eed",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T14:05:09+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-ecd63b4b4d436267",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T15:08:12+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-584dd51faa477a8a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T02:33:52+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9d33709549fecf5b",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:01:22+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-74c69e453201d5a7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T11:15:04+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cbc2ef162ccf3044",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T01:47:25+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1b0e3b74f3d7e763",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How Pepsi lost its fizz in the soda wars",
+      "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T01:07:52+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f1c23e0d0c1de5d3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Smokejumping and other unusual career paths to new US Congress",
+      "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T08:45:58+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f3dafb2ebbdac8b1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T03:28:53+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-39b6b05ac189aafa",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "summary": "In Ghana, textiles that are not selling are being turned into acoustic panels and speakers, showing how this West African country’s mounting clothing waste can become a resource.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-3a418b03e3631d7d",
+      "collector": "rss",
+      "category_hint": "society",
+      "title": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
+      "summary": "The UN’s new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month “humanitarian pause” in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties and their allies to respect the truce on every active front.",
+      "source": "UN News",
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169099",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aa9e3f0c9d0fceb7",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "The curious case of India’s lost property detective",
+      "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+      "published_at": "2027-01-02T14:49:25+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b944960ecc7a2884",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+      "summary": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+      "published_at": "2027-01-02T14:48:19+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-d38117f5913870db",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+      "summary": "An Israeli strike targeted a vehicle at the al-Sina'a intersection in western Gaza City. Palestinian media reported.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+      "published_at": "2027-01-02T14:48:11+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9fde12bd5e5ad6b6",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+      "published_at": "2027-01-02T14:43:40+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-19f63f9b26ddad63",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+      "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+      "published_at": "2027-01-02T14:35:18+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-505d2204c1600509",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+      "published_at": "2027-01-02T14:29:26+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-1ca0eaa6c5b62f39",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+      "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+      "published_at": "2027-01-02T14:25:09+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-cc3949190c915828",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T14:25:03+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-86d597e823c73927",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+      "published_at": "2027-01-02T14:03:11+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-aaf6cd1c4a3b0fc1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "summary": "Eisenkot pledges to cripple Iran's nuclear and military capabilities as Israel renews its campaign against Tehran",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+      "published_at": "2027-01-02T14:01:19+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-7ad5deddf8e7d547",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T13:24:32+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-02dc2ef2f0f24159",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "summary": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+      "published_at": "2027-01-02T13:10:36+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f42bc4a2a027feb1",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+      "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+      "published_at": "2027-01-02T12:39:03+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-abf16765d608d33a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "summary": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+      "published_at": "2027-01-02T12:36:43+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-f645c2b198dad3ca",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T12:08:01+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-b08c32290424f41d",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "summary": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+      "published_at": "2027-01-02T11:54:55+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-4866fa4e9487c3b8",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran’s top security official vows retaliation",
+      "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "published_at": "2027-01-02T11:38:43+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5f489fd89c00e3e4",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "summary": "Countries around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T11:19:59+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-5e273736c9015b54",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "America’s military supremacy is exposing the limits of its power",
+      "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "published_at": "2027-01-02T11:02:26+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-e933cc84edc5325e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "published_at": "2027-01-02T10:43:57+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-dae4ed87e221fa77",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "published_at": "2027-01-02T10:00:45+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-bc3e4108a9980ae3",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "published_at": "2027-01-02T09:48:13+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6bb412753395581a",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "published_at": "2027-01-02T09:43:48+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-6a481fc7b9d6001f",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Brighton 4-2 Manchester United LIVE: Premier League",
+      "summary": "Updates with reaction and interview coverage from our live text commentary stream as Bruno Fernandes headlined.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "published_at": "2027-01-02T09:32:50+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "EVT-9b600d454418806e",
+      "collector": "rss",
+      "category_hint": "geopolitics",
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
+      "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+      "source": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "published_at": "2027-01-02T09:03:12+00:00",
+      "collected_at": "2027-01-02T15:18:51+00:00",
+      "metadata": {}
     }
   ]
 }

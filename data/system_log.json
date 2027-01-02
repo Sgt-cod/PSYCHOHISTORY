@@ -4369,6 +4369,33 @@
         "ai_revised": 1,
         "ai_rejected": 1
       }
+    },
+    {
+      "time": "2027-01-02T15:20:24+00:00",
+      "level": "INFO",
+      "module": "collector",
+      "message": "coleta concluída",
+      "extra": {
+        "slot": 124923,
+        "collected": 197,
+        "new_events": 137,
+        "sources_ok": 4,
+        "sources_failed": 0,
+        "failures": []
+      }
+    },
+    {
+      "time": "2027-01-02T15:20:37+00:00",
+      "level": "INFO",
+      "module": "processor",
+      "message": "processamento concluído",
+      "extra": {
+        "events": 5746,
+        "clusters": 4877,
+        "new_or_rebuilt": 4877,
+        "duplicates_merged": 869,
+        "indicator_alerts": 3
+      }
     }
   ]
 }
